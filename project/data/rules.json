@@ -1,0 +1,147 @@
+{
+  "schema": "weishu.v5.rules/1",
+  "status": "已定稿",
+  "scope": {
+    "majorCovenants": 11,
+    "minorCovenants": 16,
+    "evolutionRoutes": 22,
+    "evolutionAtLayer": 200,
+    "noLayerHardCap999": true,
+    "squadSize": 8,
+    "playerCount": 4,
+    "testLayer": 300,
+    "bossTestSeconds": 60,
+    "minSingleTeamShare": 0.25
+  },
+  "economy": {
+    "status": "已定稿",
+    "goldPerRound": {
+      "start": 6,
+      "incrementPerRound": 1,
+      "cap": 19,
+      "capStartRound": 14
+    },
+    "carryGold": false,
+    "buyCommon": 3,
+    "sellCommon": 1,
+    "refresh": 1,
+    "freezeShop": 0,
+    "endlessFreeRefreshFromRound": 15
+  },
+  "economyMissing": {
+    "status": "待讨论",
+    "sharedStockCounts": null,
+    "shopOddsMatrix": null,
+    "shopTierUpgradeCostMatrix": null,
+    "gearLootDistribution": null,
+    "kjeragStackEventValues": null,
+    "threeCopyEliteExceptions": null
+  },
+  "evolution": {
+    "status": "已定稿",
+    "minimumUniqueMajorMembers": 6,
+    "bonusEligibleStackerCount": 2,
+    "bonusStackAccelerationStopsAfter200": true,
+    "routeChosenOncePermanently": true
+  },
+  "combat": {
+    "noRecursiveExtraDamage": true,
+    "bossVirtualFreezeMayAct": true,
+    "coldAloneTriggersBreak": false,
+    "breakTriggerOnlyVirtualFrozen": true,
+    "equipmentSlots": 2
+  },
+  "kjerag": {
+    "status": "已定稿",
+    "squad": [
+      "雪猎",
+      "初雪",
+      "极光",
+      "灵知",
+      "银灰",
+      "凛御银灰",
+      "圣聆初雪",
+      "锏"
+    ],
+    "modules": {
+      "雪猎": "uniequip_002_snhunt",
+      "初雪": "uniequip_002_slbell",
+      "极光": "uniequip_002_aurora",
+      "灵知": "uniequip_002_gnosis",
+      "银灰": "uniequip_002_svrash",
+      "凛御银灰": "uniequip_002_svash2",
+      "圣聆初雪": "uniequip_002_sbell2",
+      "锏": "uniequip_002_blkkgt"
+    },
+    "skills": {
+      "雪猎": "skchr_snhunt_2",
+      "初雪": "skchr_slbell_2",
+      "极光": "skchr_aurora_2",
+      "灵知": "skchr_gnosis_2",
+      "银灰": "skchr_svrash_3",
+      "凛御银灰": "skchr_svash2_2",
+      "圣聆初雪": "skchr_sbell2_3",
+      "锏": "skchr_blkkgt_3"
+    },
+    "virtualFreeze": {
+      "secondColdCreatesVirtualFreeze": true,
+      "bossKeepsActing": true,
+      "realFreezeForBoss": false,
+      "resistanceFlat": -15,
+      "durationRule": "max(previousColdRemaining,newColdDuration)",
+      "thirdColdBehavior": "refreshOnly",
+      "nativeAllyBuffBypass": true,
+      "compatManualGnosis": false,
+      "degenFinisherColdSeconds": null,
+      "nativeUnitPatchRequired": true,
+      "nativeEffectsPatchRequired": true
+    },
+    "break": {
+      "status": "待定稿",
+      "damageType": null,
+      "kAt200": null,
+      "growthPerLayer": null,
+      "coldFactor": 0.0,
+      "virtualFreezeFactor": 1.0,
+      "requireSuccessfulDirectDamage": true,
+      "consumeStateOnProc": true,
+      "nonRecursive": true,
+      "coldCanTrigger": false,
+      "consumesCold": false,
+      "deprecatedHalfColdProposal": {
+        "factor": 0.5,
+        "status": "废弃/替换",
+        "reason": "历史助手候选，用户2026-11-13明确寒冷本身不触发或消耗破冰"
+      }
+    },
+    "eternal": {
+      "status": "待定稿",
+      "damageType": "true",
+      "dpsAt200": null,
+      "growthPerLayer": null,
+      "tickIntervalSeconds": 1,
+      "usesOperatorBonuses": false,
+      "nonRecursive": true
+    },
+    "historicalColdMultiplier": {
+      "expression": "1.35 + 0.01*S",
+      "adopted": null,
+      "use": false,
+      "reason": "旧代理模型存在此表达式，但未找到用户明确批准；执行中隔离（use=false），状态待核验"
+    },
+    "tests": {
+      "status": "候选",
+      "experimentV44": "03_true_high only a sensitivity input, never approved"
+    }
+  },
+  "knownCaveats": {
+    "source": [
+      "2026-11-16 user handoff",
+      "V4.4 original experimental source records"
+    ],
+    "v44SourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "originalPanelNotEqualCustom": true,
+    "approvedBreakCoefficients": false,
+    "approvedEternalCoefficients": false
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "schema": "weishu.v5.minors/1",
+  "source": "v3.2 audit + authoritative handoff",
+  "minor": [
+    {
+      "id": "legacy_rule_034",
+      "category": "小盟约",
+      "name": "精准",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "攻击成长、物理/法术穿透，2/3人口；层数与实际命中伤害逐次结算",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "统一防御/法抗逐次结算已接入；精准额外穿透本体待接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_035",
+      "category": "小盟约",
+      "name": "迅捷",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "技能完成概率返还SP；连续施法链不重复返还，独立自然充能周期解锁",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "完整技能SP链锁核心已接入；概率/回技力数值仍为候选",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_036",
+      "category": "小盟约",
+      "name": "灵巧",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "攻击速度成长、位置/光环条件、高速上限与叠层来源",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_037",
+      "category": "小盟约",
+      "name": "奥术",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "法术攻击成长、附加法术伤害只触发一次，3人口减抗另算",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "额外伤害源防递归的公共事件接口已接入；增伤/减抗本体待接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_038",
+      "category": "小盟约",
+      "name": "坚守",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "生命/减伤/承伤反击；需要敌方真实攻击事件",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_039",
+      "category": "小盟约",
+      "name": "助力",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "防御、支持和复活时间；治疗支持价值单独计算",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_040",
+      "category": "小盟约",
+      "name": "奇迹",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "仅本人直接攻击触发；三种等概率效果；概率上限50%，持续期间不重入，具体概率曲线待定",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "直接攻击一次抽样、三效果和不可重入已接入；概率曲线待定",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_041",
+      "category": "小盟约",
+      "name": "投资人",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "仅山拥有该标签；一次获得时驻守额外执行一次，不产生递归；原3人门槛与单人归属需核对",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_042",
+      "category": "小盟约",
+      "name": "突袭",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "攻/生命成长，久未攻击后的攻速、部署与落点特殊条件",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_043",
+      "category": "小盟约",
+      "name": "不屈",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "独立死亡事件各判一次复活；达到高层可100%，不能增加硬复活次数上限",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "死亡事件独立判定/不封顶已接入；复活HP比例待定",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_044",
+      "category": "小盟约",
+      "name": "独行",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "恰好1名独行有效：攻击/生命+60%、初始技力+15；第二名出现失效",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "恰好一名时ATK/HP+60%与起始SP+15已接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_045",
+      "category": "小盟约",
+      "name": "协防干员",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "协防范围、普通与额外伤害的独立增益，以及承伤减免",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_046",
+      "category": "小盟约",
+      "name": "聚合",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "治疗与元素损伤恢复、庇护/减伤；不能强行改作输出盟约",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_047",
+      "category": "小盟约",
+      "name": "调和",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "有效主盟约人数+1，六人口进化与炎3/6/9人数均计入；实际场上人数不增加",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有效人口+1已接入，商店/全盟约标签更复杂情况待验",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_048",
+      "category": "小盟约",
+      "name": "绝技",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "精锐2人口攻击强化，5精锐技能SP消耗变化；按真实合成身份判断",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_049",
+      "category": "小盟约",
+      "name": "罗德岛",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "2人功能性战术协作，每战一次；完整正式成员和具体效果待定",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    }
+  ]
+}

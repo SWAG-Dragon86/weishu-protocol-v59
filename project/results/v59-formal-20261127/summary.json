@@ -1,0 +1,27 @@
+{
+  "schema": "weishu.v59.p1.native-paired/1",
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "targetRound": 50,
+  "policies": [
+    "mature-bridge-adaptive-layout"
+  ],
+  "engine": "native Match + native server Battle",
+  "browserTest": false,
+  "approvalScope": "FORMAL_NATURAL_ABYSS",
+  "formalBossAccepted": 0,
+  "summary": [
+    {
+      "seed": 20261127,
+      "policy": "mature-bridge-adaptive-layout",
+      "passed": true,
+      "reachedPrep": 50,
+      "reachedTarget": true,
+      "ended": false,
+      "nativeSettlements": 205,
+      "endlessStarted": true,
+      "formalBossTrials": 1,
+      "bossGatePassed": true,
+      "formalBossAccepted": 0
+    }
+  ]
+}

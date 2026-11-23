@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {auditSSOT} from '../src/ssot.mjs';
+import {auditV44} from '../src/audit-v44.mjs';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const ssot=auditSSOT(root),history=auditV44(root);
+fs.mkdirSync(path.join(root,'results'),{recursive:true});
+fs.writeFileSync(path.join(root,'results','V5.0_112场三账本复核.json'),JSON.stringify(history,null,2)+'\n');
+fs.writeFileSync(path.join(root,'results','V5.0_唯一数据源校验.json'),JSON.stringify(ssot,null,2)+'\n');
+console.log(JSON.stringify({ssot,history:{cases:history.cases,arithmeticReconciled:history.arithmeticReconciled,inferredDrone2Pct:history.inferredDrone2Pct,uncreditedEternal:history.uncreditedEternal,formalAccepted:0}},null,2));
+if(!ssot.ok || history.arithmeticReconciled!==112)process.exitCode=2;

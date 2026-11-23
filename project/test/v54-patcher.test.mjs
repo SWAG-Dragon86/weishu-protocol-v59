@@ -1,0 +1,24 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const project=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+test('private-engine patch is idempotent, revision-locked, and refuses silent drift',t=>{
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'weishu-v54-patch-'));
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+  fs.mkdirSync(path.join(dir,'server/match'),{recursive:true});
+  fs.writeFileSync(path.join(dir,'.yoshu-source-revision'),'55f528e9fc4872388360ee85e13eca8594856204');
+  const file=path.join(dir,'server/match/Match.js');
+  const original="import { PlayerState } from './PlayerState.js';\nexport class Match {\n constructor(opts) {\n    if (this.test && opts.journal !== false) installTestTrace(this, opts);\n }\n}\n";
+  fs.writeFileSync(file,original);
+  const script=path.join(project,'scripts/patch-v54-engine.mjs');
+  const run=()=>spawnSync(process.execPath,[script,'--engine',dir],{encoding:'utf8'});
+  let r=run();assert.equal(r.status,0,r.stderr);
+  const patched=fs.readFileSync(file,'utf8');assert.equal((patched.match(/installWeishuV54\(this\)/g)||[]).length,1);
+  r=run();assert.equal(r.status,0,r.stderr);assert.equal(fs.readFileSync(file,'utf8'),patched);
+  fs.appendFileSync(file,'\n// user-changed');r=run();assert.notEqual(r.status,0);assert.match(r.stderr,/diverged/);
+  assert.ok(fs.existsSync(path.join(dir,'server/match/weishuV54.mjs')));
+});

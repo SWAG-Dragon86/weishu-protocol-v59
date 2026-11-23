@@ -1,0 +1,31 @@
+{
+  "schema": "weishu.v5.source-provenance/1",
+  "files": [
+    {
+      "name": "sources/卫戍协议_新对话完整交接_2026-11-16.txt",
+      "sha256": "a6cc327ef14cf4b0ccfc061a96a6d04cf42f9eb6c15fc60acbe704f5f65593cd",
+      "purpose": "authoritative user handoff"
+    },
+    {
+      "name": "sources/卫戍协议_v3.2_已完成机制逐项审计.csv",
+      "sha256": "49f7ca9d1c4aebc33d0d652b86f7a24fe2ed6861eaf1ac774a7f5da72f74350f",
+      "purpose": "older route+system audit"
+    },
+    {
+      "name": "sources/卫戍协议_v0.6_可追溯单卡输入.csv",
+      "sha256": "ddd902445eb1147251102d946396cf08085c6d3a8a9d4a5d0bbfbdedb6ef2979",
+      "purpose": "v0.6 per-card research"
+    },
+    {
+      "name": "sources/卫戍协议_逐阶单卡平衡阶段报告_v0.6.md",
+      "sha256": "e8ff3c929262f09db7af9b6ae03fbb51091649d1af479399cc1968353c3c2cb3",
+      "purpose": "v0.6 partial test report"
+    },
+    {
+      "name": "upstream-adapter/data/project-rules.json",
+      "sha256": "dce0d9d2efc213e9dd98577a4312d58c16caf113220caab2a7feac26c22f79d1",
+      "purpose": "v4.4 inherited Kjerag rule config"
+    }
+  ],
+  "policy": "Newer authoritative decisions override older audits; unidentified conflicts are flagged, never silently resolved"
+}

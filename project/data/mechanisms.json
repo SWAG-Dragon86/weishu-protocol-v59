@@ -1,0 +1,1445 @@
+{
+  "schema": "weishu.v5.mechanisms/1",
+  "mechanisms": [
+    {
+      "id": "legacy_rule_001",
+      "category": "大盟约",
+      "name": "拉特兰",
+      "covenant": "拉特兰",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_002",
+      "category": "大盟约",
+      "name": "炎",
+      "covenant": "炎",
+      "status": "已定稿",
+      "mechanism": "12名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_003",
+      "category": "大盟约",
+      "name": "谢拉格",
+      "covenant": "谢拉格",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_004",
+      "category": "大盟约",
+      "name": "维多利亚",
+      "covenant": "维多利亚",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_005",
+      "category": "大盟约",
+      "name": "萨尔贡",
+      "covenant": "萨尔贡",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_006",
+      "category": "大盟约",
+      "name": "阿戈尔",
+      "covenant": "阿戈尔",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_007",
+      "category": "大盟约",
+      "name": "叙拉古",
+      "covenant": "叙拉古",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_008",
+      "category": "大盟约",
+      "name": "卡西米尔",
+      "covenant": "卡西米尔",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_009",
+      "category": "大盟约",
+      "name": "莱塔尼亚",
+      "covenant": "莱塔尼亚",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_010",
+      "category": "大盟约",
+      "name": "伊比利亚",
+      "covenant": "伊比利亚",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_011",
+      "category": "大盟约",
+      "name": "乌萨斯",
+      "covenant": "乌萨斯",
+      "status": "已定稿",
+      "mechanism": "11名正式成员；完整3/6/额外档位和核心效果按既定设计",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "成员名单已定稿；基础增益部分系数待定",
+      "historicImplementation": "成员名单/六人口门槛/基础事件入口已登记，完整主盟约效果待接入",
+      "sources": [
+        "2026-11-16交接C、v1.1",
+        "V1.1/V2.0/V2.5已进行条件代理"
+      ]
+    },
+    {
+      "id": "legacy_rule_012",
+      "category": "大盟约进化",
+      "name": "炽天弹幕",
+      "covenant": "拉特兰",
+      "status": "已定稿",
+      "mechanism": "继续原弹药机制，强化弹药容量与高频齐射；不新增另一套独立弹药",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_013",
+      "category": "大盟约进化",
+      "name": "终末狙击",
+      "covenant": "拉特兰",
+      "status": "已定稿",
+      "mechanism": "技能触发越律，持续技全程、瞬发短时；穿防/抗；只继承瞄准进度，越律降低自身DEF/RES，且不增加弹药",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_014",
+      "category": "大盟约进化",
+      "name": "灼燃",
+      "covenant": "炎",
+      "status": "已定稿",
+      "mechanism": "专注灼燃；选择该路线后炎佑立即消失，本局永久不再召唤",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_015",
+      "category": "大盟约进化",
+      "name": "人间百艺",
+      "covenant": "炎",
+      "status": "已定稿",
+      "mechanism": "从三种祝福选择一种；保持炎佑、九炎双龙；三祝福九炎均有质变",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心；武道/铸造/丰收三祝福互斥已校验",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_016",
+      "category": "大盟约进化",
+      "name": "永冻",
+      "covenant": "谢拉格",
+      "status": "已定稿",
+      "mechanism": "沿用已有寒冷、冻结控制路线，不假定Boss能被冻住",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_017",
+      "category": "大盟约进化",
+      "name": "破冰",
+      "covenant": "谢拉格",
+      "status": "已定稿",
+      "mechanism": "利用已有寒冷/冻结条件增伤进行强攻",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "已接入寒冷与破冰事件；倍率待定",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_018",
+      "category": "大盟约进化",
+      "name": "装备进化",
+      "covenant": "维多利亚",
+      "status": "已定稿",
+      "mechanism": "保留维式重锤与装备升级机制；仅存在1件可进化装备时可自动进化",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_019",
+      "category": "大盟约进化",
+      "name": "帝国军团",
+      "covenant": "维多利亚",
+      "status": "已定稿",
+      "mechanism": "维多利亚军团路线；不得用装备进化相同的奖励替代",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_020",
+      "category": "大盟约进化",
+      "name": "密林血性",
+      "covenant": "萨尔贡",
+      "status": "已定稿",
+      "mechanism": "保留原萨尔贡技能叠攻速，路线强调实战持续作战；不创建群猎/突袭翻版",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_021",
+      "category": "大盟约进化",
+      "name": "沙海吞噬",
+      "covenant": "萨尔贡",
+      "status": "已定稿",
+      "mechanism": "保留萨尔贡既有流沙与迟钝机制，不新增追猎转移",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_022",
+      "category": "大盟约进化",
+      "name": "极限吞噬",
+      "covenant": "阿戈尔",
+      "status": "已定稿",
+      "mechanism": "每战重新吞食前方友军，原有属性类型与阻挡继承不变；不全队共鸣、不跨回合保留",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "已接入吞噬事件；数值候选",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_023",
+      "category": "大盟约进化",
+      "name": "生命演化",
+      "covenant": "阿戈尔",
+      "status": "已定稿",
+      "mechanism": "参与击杀即时永久成长ATK、HP、DEF，普通/精英/Boss分级；同一敌人一次，出售失去成长",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_024",
+      "category": "大盟约进化",
+      "name": "暗影法则",
+      "covenant": "叙拉古",
+      "status": "已定稿",
+      "mechanism": "击杀后重新隐匿，破隐强化与群攻，Boss暗杀进度；不靠杀小兵才能反复产生所有收益",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_025",
+      "category": "大盟约进化",
+      "name": "血债清算",
+      "covenant": "叙拉古",
+      "status": "已定稿",
+      "mechanism": "基于已有异常状态及血债触发累积，保留Boss/召唤物/形态转换规则",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "已接入实际失血血债事件；数值候选",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_026",
+      "category": "大盟约进化",
+      "name": "冠军之路",
+      "covenant": "卡西米尔",
+      "status": "已定稿",
+      "mechanism": "任意友方部署积累共享声望；最近部署的卡西米尔限时成为冠军；可存新机会并轮替",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_027",
+      "category": "大盟约进化",
+      "name": "骑士誓约",
+      "covenant": "卡西米尔",
+      "status": "已定稿",
+      "mechanism": "卡西米尔阻挡者与攻击同一目标的攻击者协同：守护减伤与原有全范围真伤强化、晕眩保留",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_028",
+      "category": "大盟约进化",
+      "name": "失谐禁谱",
+      "covenant": "莱塔尼亚",
+      "status": "已定稿",
+      "mechanism": "我方攻击与敌方攻击/施法积失谐；达阈值后敌下次攻击逆律：法术反噬、降攻、附近共鸣；Boss不中断",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_029",
+      "category": "大盟约进化",
+      "name": "命运变奏",
+      "covenant": "莱塔尼亚",
+      "status": "已定稿",
+      "mechanism": "强奏→舒缓→高潮→强奏，只有莱塔尼亚放技能推进；高潮固定时长，不因乐部产生而持续",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_030",
+      "category": "大盟约进化",
+      "name": "审判庭·猎潮",
+      "covenant": "伊比利亚",
+      "status": "已定稿",
+      "mechanism": "持续输出寻找弱点后处决，不擅自改为瞬间必杀或新补刀追猎",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_031",
+      "category": "大盟约进化",
+      "name": "深潮蔓延",
+      "covenant": "伊比利亚",
+      "status": "已定稿",
+      "mechanism": "保留伊比利亚原有法术DOT、减速与弹射；额外伤害不得递归",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_032",
+      "category": "大盟约进化",
+      "name": "帝国铁军",
+      "covenant": "乌萨斯",
+      "status": "已定稿",
+      "mechanism": "击杀叠战功的成长路线，已有乌萨斯临时层数规则保持",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_033",
+      "category": "大盟约进化",
+      "name": "皇帝国度",
+      "covenant": "乌萨斯",
+      "status": "已定稿",
+      "mechanism": "保留乌萨斯进化的第二条路线；不能擅自用帝国铁军重复奖励代替",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "核心机制方向已确定；数值候选非定稿",
+      "historicImplementation": "机制登记；V2.0旧版候选事件仍保留，尚未迁入统一事件核心",
+      "sources": [
+        "v1.6_22进化路线原样保留.csv",
+        "V1.6机制表；V2.0旧代理；V2.7候选敏感度"
+      ]
+    },
+    {
+      "id": "legacy_rule_034",
+      "category": "小盟约",
+      "name": "精准",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "攻击成长、物理/法术穿透，2/3人口；层数与实际命中伤害逐次结算",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "统一防御/法抗逐次结算已接入；精准额外穿透本体待接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_035",
+      "category": "小盟约",
+      "name": "迅捷",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "技能完成概率返还SP；连续施法链不重复返还，独立自然充能周期解锁",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "完整技能SP链锁核心已接入；概率/回技力数值仍为候选",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_036",
+      "category": "小盟约",
+      "name": "灵巧",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "攻击速度成长、位置/光环条件、高速上限与叠层来源",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_037",
+      "category": "小盟约",
+      "name": "奥术",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "法术攻击成长、附加法术伤害只触发一次，3人口减抗另算",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "额外伤害源防递归的公共事件接口已接入；增伤/减抗本体待接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_038",
+      "category": "小盟约",
+      "name": "坚守",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "生命/减伤/承伤反击；需要敌方真实攻击事件",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_039",
+      "category": "小盟约",
+      "name": "助力",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "防御、支持和复活时间；治疗支持价值单独计算",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_040",
+      "category": "小盟约",
+      "name": "奇迹",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "仅本人直接攻击触发；三种等概率效果；概率上限50%，持续期间不重入，具体概率曲线待定",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "直接攻击一次抽样、三效果和不可重入已接入；概率曲线待定",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_041",
+      "category": "小盟约",
+      "name": "投资人",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "仅山拥有该标签；一次获得时驻守额外执行一次，不产生递归；原3人门槛与单人归属需核对",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_042",
+      "category": "小盟约",
+      "name": "突袭",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "攻/生命成长，久未攻击后的攻速、部署与落点特殊条件",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_043",
+      "category": "小盟约",
+      "name": "不屈",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "独立死亡事件各判一次复活；达到高层可100%，不能增加硬复活次数上限",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "死亡事件独立判定/不封顶已接入；复活HP比例待定",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_044",
+      "category": "小盟约",
+      "name": "独行",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "恰好1名独行有效：攻击/生命+60%、初始技力+15；第二名出现失效",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "恰好一名时ATK/HP+60%与起始SP+15已接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_045",
+      "category": "小盟约",
+      "name": "协防干员",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "协防范围、普通与额外伤害的独立增益，以及承伤减免",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_046",
+      "category": "小盟约",
+      "name": "聚合",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "治疗与元素损伤恢复、庇护/减伤；不能强行改作输出盟约",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_047",
+      "category": "小盟约",
+      "name": "调和",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "有效主盟约人数+1，六人口进化与炎3/6/9人数均计入；实际场上人数不增加",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有效人口+1已接入，商店/全盟约标签更复杂情况待验",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_048",
+      "category": "小盟约",
+      "name": "绝技",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "精锐2人口攻击强化，5精锐技能SP消耗变化；按真实合成身份判断",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_049",
+      "category": "小盟约",
+      "name": "罗德岛",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "2人功能性战术协作，每战一次；完整正式成员和具体效果待定",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制方向已确认；标注的系数或成员缺口保持待定",
+      "historicImplementation": "有历史代理/局部校验，完整统一事件未接入",
+      "sources": [
+        "2026-11-16交接E、v2.5",
+        "V2.5条件压力与事件校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_050",
+      "category": "系统规则",
+      "name": "盟约结构",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "11大盟约、炎12人，其余各11人，成员可能跨盟约重复",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "目录/阵容资格已接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_051",
+      "category": "系统规则",
+      "name": "小盟约体系",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "16种，远见删除，罗德岛新增，投资人仅山",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "已定稿（罗德岛成员待核）",
+      "historicImplementation": "16标签登记，5类关键事件/资格部分接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_052",
+      "category": "系统规则",
+      "name": "200层进化",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "六有效成员、永久二选一；小盟约不进化",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "路线门槛和互斥校验已接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_053",
+      "category": "系统规则",
+      "name": "额外叠层加速",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "六人口+两名不同重复叠层特质；达200层后只停止这部分加速",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "已定稿，系数候选",
+      "historicImplementation": "有条件登记，叠层事件未迁入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_054",
+      "category": "系统规则",
+      "name": "层数上限",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "不设999层硬上限",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "1200层回归通过",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_055",
+      "category": "系统规则",
+      "name": "额外伤害防递归",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "额外攻击不能再次触发自身/其他额外伤害",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "direct/extra路径隔离",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_056",
+      "category": "系统规则",
+      "name": "终极模拟Boss门槛",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "四人共享血池=4×单份ABYSS；一队60秒目标为完整池25%",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "同一Boss账本已接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_057",
+      "category": "系统规则",
+      "name": "装备栏",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "单角色最多两件装备，输出终端可双维式重锤",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "双锤上限校验和属性加成基础接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_058",
+      "category": "系统规则",
+      "name": "维多利亚重锤",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "所有维多利亚干员有重锤；每25层奖励重锤的经济/随机性",
+      "numericStatus": "候选",
+      "historicDesignStatus": "配装规则已定稿，获取与概率需核",
+      "historicImplementation": "配装检查/基础属性已接入，特效未全接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_059",
+      "category": "系统规则",
+      "name": "精锐合成",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "同名3张合成精锐，特殊卡保留特殊条件",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "卡牌事件和真实技能等级未接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_060",
+      "category": "系统规则",
+      "name": "经济",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "起始6金币、每回合+1至14回合19、15后19；不存金币",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "仅清单保留，经济过程未接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_061",
+      "category": "系统规则",
+      "name": "商店/无尽",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "正常刷新1金币，冻结免费，15回合起无尽免费刷新",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "经济过程未接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_062",
+      "category": "系统规则",
+      "name": "共享库存",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "4人共享有限卡池，售出返回库存",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "方向已定稿，库存具体容量待核",
+      "historicImplementation": "未接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_063",
+      "category": "系统规则",
+      "name": "商店倾向",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "3有效主盟约成员提高同盟约刷出权重，6人增量翻倍；多标签只取最高",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "机制已定稿，权重候选",
+      "historicImplementation": "未接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_064",
+      "category": "系统规则",
+      "name": "炎九人",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "3/6/9档位与9炎双龙，调和人口计入",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "9人/调和资格校验；实体炎佑未接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_065",
+      "category": "系统规则",
+      "name": "Boss虚拟冻结",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "Boss达到冻结条件转虚拟冻结、继续行动、仍被判为冻结用于触发",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "寒冷层级+Boss正常行动+破冰接口已接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_066",
+      "category": "系统规则",
+      "name": "Boss特殊技能",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "七Boss各有特殊行为、位移、AOE和仇恨",
+      "numericStatus": "候选",
+      "historicDesignStatus": "设计需求明确，具体行为尚未统一",
+      "historicImplementation": "只有基础攻击占位；不可作完整通关率",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_067",
+      "category": "系统规则",
+      "name": "技能完整时轴",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "SP增长、技能结束、攻击恢复、攻击间隔、技能连发、弹药与召唤",
+      "numericStatus": "候选",
+      "historicDesignStatus": "设计规则已成型，逐卡数据有缺失",
+      "historicImplementation": "只保留部分接口，待新的第1步",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_068",
+      "category": "系统规则",
+      "name": "三人口与六人口并存",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "支持高效三人口小羁绊混搭，也支持六人口进化",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "门槛/注册，完整混搭技能尚未接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_069",
+      "category": "系统规则",
+      "name": "追加伤害口径",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "同一来源只计一次，任何额外伤害不可触发额外伤害",
+      "numericStatus": "候选",
+      "historicDesignStatus": "已定稿",
+      "historicImplementation": "统一事件源计数已接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_070",
+      "category": "系统规则",
+      "name": "掉血与阵亡",
+      "covenant": null,
+      "status": "已定稿",
+      "mechanism": "死亡、复活、替身优先级；漏怪仍可失败",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "已定稿方向，具体位移/敌人路径待核",
+      "historicImplementation": "死亡/复活/替身部分接入",
+      "sources": [
+        "2026-11-16交接B/F、历版代码",
+        "交接B/F与历版事件/数值表"
+      ]
+    },
+    {
+      "id": "legacy_rule_071",
+      "category": "个人特质/卡池特例",
+      "name": "地灵",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "莱塔尼亚＋独行，I阶；常用S1，S2控制待测",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_072",
+      "category": "个人特质/卡池特例",
+      "name": "老鲤",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "V阶炎；商道生威随炎层数成长，不能恢复投资人",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_073",
+      "category": "个人特质/卡池特例",
+      "name": "山",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "唯一投资人；获得时驻守额外结算一次，弱点打击须选低防类型",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_074",
+      "category": "个人特质/卡池特例",
+      "name": "锏",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "VI阶谢拉格＋卡西米尔＋迅捷；不再按获得/部署时叠层，锏终结斩附寒",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_075",
+      "category": "个人特质/卡池特例",
+      "name": "史尔特尔",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "VI阶突袭＋不屈，保留新版定位",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_076",
+      "category": "个人特质/卡池特例",
+      "name": "深律",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "V阶莱塔尼亚；深沉回响按层数提高生命/防御，治疗/法盾保留",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_077",
+      "category": "个人特质/卡池特例",
+      "name": "早露",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "IV阶乌萨斯；每次开技能锁定不同敌人给永久层数",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_078",
+      "category": "个人特质/卡池特例",
+      "name": "复奏",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "II阶莱塔尼亚＋奇迹；每回合首次主动刷新叠层，整备区有效",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_079",
+      "category": "个人特质/卡池特例",
+      "name": "佩佩",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "V阶萨尔贡＋灵巧；睡眠/眩晕事件为自身及身后有效羁绊叠层",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_080",
+      "category": "个人特质/卡池特例",
+      "name": "缇缇",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "V阶萨尔贡＋精准；睡眠/眩晕产生双盟约叠层",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_081",
+      "category": "个人特质/卡池特例",
+      "name": "水月",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "IV阶阿戈尔＋灵巧；范围减速随盟约层数成长",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_082",
+      "category": "个人特质/卡池特例",
+      "name": "Mon3tr",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "旧层数上限特质废弃；新周围干员首次有效叠层额外结算一次，不递归",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_083",
+      "category": "个人特质/卡池特例",
+      "name": "凛御银灰",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "身前一格谢拉格/灵巧干员定点强化叠层，不能递归",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_084",
+      "category": "个人特质/卡池特例",
+      "name": "薇薇安娜",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "V阶卡西米尔＋莱塔尼亚＋奥术；共享已激活盟约技能共鸣叠层",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_085",
+      "category": "个人特质/卡池特例",
+      "name": "见行者",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "III阶拉特兰恢复S2和身后叠层",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_086",
+      "category": "个人特质/卡池特例",
+      "name": "焰影苇草",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "VI阶维多利亚＋精准，兼顾治疗与伤害",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_087",
+      "category": "个人特质/卡池特例",
+      "name": "白铁",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "IV阶维多利亚＋助力，装备升级",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_088",
+      "category": "个人特质/卡池特例",
+      "name": "凯瑟琳",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "III阶维多利亚＋灵巧，获取重锤",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_089",
+      "category": "个人特质/卡池特例",
+      "name": "阿斯卡纶",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "V阶多段/持续伤害可触发外部装备冻结，冻结不属于自身机制",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_090",
+      "category": "个人特质/卡池特例",
+      "name": "卡涅利安",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "现莱塔尼亚＋迅捷；不恢复旧萨尔贡标签",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_091",
+      "category": "个人特质/卡池特例",
+      "name": "归溟幽灵鲨",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "阿戈尔替身持续法伤，先处理复活；替身时长原版未核",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_092",
+      "category": "个人特质/卡池特例",
+      "name": "普罗旺斯",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "叙拉古获取/刷新经济效果，不能移除",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_093",
+      "category": "个人特质/卡池特例",
+      "name": "至简",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "萨尔贡；一元购买例外",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_094",
+      "category": "个人特质/卡池特例",
+      "name": "真理",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "低价购买例外，不能回退为通用三金币",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_095",
+      "category": "个人特质/卡池特例",
+      "name": "海霓",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "恢复阿戈尔正式名单，不能删除",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    },
+    {
+      "id": "legacy_rule_096",
+      "category": "个人特质/卡池特例",
+      "name": "安哲拉",
+      "covenant": null,
+      "status": "待讨论",
+      "mechanism": "同时关联阿戈尔与伊比利亚正式名单",
+      "numericStatus": "待讨论",
+      "historicDesignStatus": "设计已记录；具体属性/技能轴如未确认仍待数值复核",
+      "historicImplementation": "已入总清单；逐卡真实战斗技能待原计划第三步处理",
+      "sources": [
+        "2026-11-16交接D",
+        "历版定稿交接；个别模块在V2.4/V3.1局部校验"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "weishu.v59.formal-boss-acceptance/2",
+  "status": "FORMAL_ACCEPTED",
+  "formalBossTrials": 1,
+  "formalBossAccepted": 1,
+  "approvalDigest": "fd4d0c6f4da87ca5bd41e2455d74828f5b35ad6e67c465369837254737339c19",
+  "approvalReference": "本对话用户在《卫戍协议》V5.9 正式审批与最终开发中，以项目规则决策者身份批准此准确摘要下的 190 项。184 项采用 recommended，6 项按明文决策执行。随后用户在永冻公式确认中选择“按原审批包下档，以 200 层为起点”。仅授权种子 20261127 首场 Boss。",
+  "ledger": "20261127-mature-bridge-adaptive-layout.json",
+  "engineExit": 0,
+  "regressions": [
+    {
+      "name": "engineering",
+      "logName": "engineering.log",
+      "tests": 289,
+      "pass": 289,
+      "fail": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "name": "upstream",
+      "logName": "upstream.log",
+      "tests": 75,
+      "pass": 75,
+      "fail": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "name": "native-routes",
+      "logName": "native-routes.log",
+      "tests": 57,
+      "pass": 57,
+      "fail": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  ],
+  "ssot": {
+    "ok": true,
+    "errors": [],
+    "counts": {
+      "cards": 122,
+      "major": 11,
+      "minor": 16,
+      "routes": 22,
+      "memberships": 122,
+      "sourceMechanisms": 96,
+      "tierConfirmed": 18,
+      "panelVerified": 34,
+      "eliteApproved": 0
+    }
+  },
+  "boss": {
+    "phase": "NATIVE_CLEAR",
+    "gameSeconds": 44.86666666666667,
+    "maxHp": 12000000,
+    "damage": 12000000,
+    "share": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "weishu.v5.conflicts/1",
+  "conflicts": [
+    {
+      "card": "雪猎",
+      "field": "sourceChessTier",
+      "approved": null,
+      "legacyCandidate": [
+        2,
+        3
+      ],
+      "resolution": "do not substitute source chess tier for custom rank",
+      "status": "待讨论"
+    },
+    {
+      "card": "初雪",
+      "field": "sourceChessTier",
+      "approved": null,
+      "legacyCandidate": [
+        3,
+        4
+      ],
+      "resolution": "v4.1 selected high-tier historical source for a REFERENCE only",
+      "status": "待讨论"
+    },
+    {
+      "card": "银灰",
+      "field": "sourceChessTier",
+      "approved": null,
+      "legacyCandidate": [
+        4,
+        5
+      ],
+      "resolution": "v4.1 selected high-tier historical source for a REFERENCE only",
+      "status": "待讨论"
+    }
+  ]
+}

@@ -1,0 +1,1861 @@
+TAP version 13
+# Subtest: Windows InvokeNode does not leak Tee-Object stdout into return array
+ok 1 - Windows InvokeNode does not leak Tee-Object stdout into return array
+  ---
+  duration_ms: 1.4551
+  type: 'test'
+  ...
+# Subtest: Windows launcher uses a numeric exit code to gate native execution
+ok 2 - Windows launcher uses a numeric exit code to gate native execution
+  ---
+  duration_ms: 0.4106
+  type: 'test'
+  ...
+# Subtest: SSOT checksums and all known records
+ok 3 - SSOT checksums and all known records
+  ---
+  duration_ms: 57.4655
+  type: 'test'
+  ...
+# Subtest: four states are explicitly present across separate record classes
+ok 4 - four states are explicitly present across separate record classes
+  ---
+  duration_ms: 8.1901
+  type: 'test'
+  ...
+# Subtest: retired and replaced cards never reappear
+ok 5 - retired and replaced cards never reappear
+  ---
+  duration_ms: 8.0572
+  type: 'test'
+  ...
+# Subtest: dual-allegiance identity preserved for 锏 and 安哲拉
+ok 6 - dual-allegiance identity preserved for 锏 and 安哲拉
+  ---
+  duration_ms: 13.1741
+  type: 'test'
+  ...
+# Subtest: break coefficients may not silently become approved
+ok 7 - break coefficients may not silently become approved
+  ---
+  duration_ms: 0.2972
+  type: 'test'
+  ...
+# Subtest: V4.4 112 cases have exact three-account arithmetic after explicit source labels
+ok 8 - V4.4 112 cases have exact three-account arithmetic after explicit source labels
+  ---
+  duration_ms: 10.5137
+  type: 'test'
+  ...
+# Subtest: V4.4 drone death in boss1 is distinct from direct damage events
+ok 9 - V4.4 drone death in boss1 is distinct from direct damage events
+  ---
+  duration_ms: 4.2798
+  type: 'test'
+  ...
+# Subtest: V4.4 eternal true damage uncredited to player is explicit
+ok 10 - V4.4 eternal true damage uncredited to player is explicit
+  ---
+  duration_ms: 5.3946
+  type: 'test'
+  ...
+# Subtest: new native HP ledger records ordinary damage once, hpLoss once, owner credit properly
+ok 11 - new native HP ledger records ordinary damage once, hpLoss once, owner credit properly
+  ---
+  duration_ms: 11.6344
+  type: 'test'
+  ...
+# Subtest: uncredited Eternal true damage separated from player credit
+ok 12 - uncredited Eternal true damage separated from player credit
+  ---
+  duration_ms: 0.8816
+  type: 'test'
+  ...
+# Subtest: native ledger detects missing ordinary damageApplied
+ok 13 - native ledger detects missing ordinary damageApplied
+  ---
+  duration_ms: 0.5682
+  type: 'test'
+  ...
+# Subtest: economy starts at 6, caps at 19, resets without carrying
+ok 14 - economy starts at 6, caps at 19, resets without carrying
+  ---
+  duration_ms: 3.0114
+  type: 'test'
+  ...
+# Subtest: endless refresh is free at and after round15
+ok 15 - endless refresh is free at and after round15
+  ---
+  duration_ms: 0.7712
+  type: 'test'
+  ...
+# Subtest: insufficient money prevents purchase
+ok 16 - insufficient money prevents purchase
+  ---
+  duration_ms: 5.6252
+  type: 'test'
+  ...
+# Subtest: three copy merge, double merge denied
+ok 17 - three copy merge, double merge denied
+  ---
+  duration_ms: 1.1139
+  type: 'test'
+  ...
+# Subtest: gear never exceeds two slots
+ok 18 - gear never exceeds two slots
+  ---
+  duration_ms: 0.5523
+  type: 'test'
+  ...
+# Subtest: stacking de-duplicates events and blocks extra-damage recursion
+ok 19 - stacking de-duplicates events and blocks extra-damage recursion
+  ---
+  duration_ms: 0.7464
+  type: 'test'
+  ...
+# Subtest: evolution requires layer 200 and six deployed major operators
+ok 20 - evolution requires layer 200 and six deployed major operators
+  ---
+  duration_ms: 1.0393
+  type: 'test'
+  ...
+# Subtest: evolution permanently locks after selection
+ok 21 - evolution permanently locks after selection
+  ---
+  duration_ms: 0.568
+  type: 'test'
+  ...
+# Subtest: synthetic 300-layer ensemble does not acquire false formal approval
+ok 22 - synthetic 300-layer ensemble does not acquire false formal approval
+  ---
+  duration_ms: 0.6248
+  type: 'test'
+  ...
+# Subtest: bonus acceleration ceases at 200 while ordinary stacking still continues
+ok 23 - bonus acceleration ceases at 200 while ordinary stacking still continues
+  ---
+  duration_ms: 1.2691
+  type: 'test'
+  ...
+# Subtest: failed additional-damage recursion does not consume de-duplication key
+ok 24 - failed additional-damage recursion does not consume de-duplication key
+  ---
+  duration_ms: 1.4256
+  type: 'test'
+  ...
+# Subtest: two identical IDs cannot activate pre-200 stacking acceleration
+ok 25 - two identical IDs cannot activate pre-200 stacking acceleration
+  ---
+  duration_ms: 0.7618
+  type: 'test'
+  ...
+# Subtest: source harvesting can extract E2 elite and module alternatives without approving them
+ok 26 - source harvesting can extract E2 elite and module alternatives without approving them
+  ---
+  duration_ms: 149.4326
+  type: 'test'
+  ...
+# Subtest: Harmony contributes one effective major member without adding a physical operator
+ok 27 - Harmony contributes one effective major member without adding a physical operator
+  ---
+  duration_ms: 13.2057
+  type: 'test'
+  ...
+# Subtest: V5.0 canonical lock detects unsanctioned edit without mutating source data
+ok 28 - V5.0 canonical lock detects unsanctioned edit without mutating source data
+  ---
+  duration_ms: 1182.6176
+  type: 'test'
+  ...
+# Subtest: 12 unapproved monotonically ordered research profiles, P10 reference matches original V4.4 K300=110
+ok 29 - 12 unapproved monotonically ordered research profiles, P10 reference matches original V4.4 K300=110
+  ---
+  duration_ms: 1.9527
+  type: 'test'
+  ...
+# Subtest: 840 main native tasks and 28 extra ATK trials, 868 in total
+ok 30 - 840 main native tasks and 28 extra ATK trials, 868 in total
+  ---
+  duration_ms: 22.3602
+  type: 'test'
+  ...
+# Subtest: a valid 14-battle native result passes with a casualty allowed
+ok 31 - a valid 14-battle native result passes with a casualty allowed
+  ---
+  duration_ms: 1.3605
+  type: 'test'
+  ...
+# Subtest: duplicate and missing routes rejected
+ok 32 - duplicate and missing routes rejected
+  ---
+  duration_ms: 12.0803
+  type: 'test'
+  ...
+# Subtest: source- and seed-mismatched or fake formal results rejected
+ok 33 - source- and seed-mismatched or fake formal results rejected
+  ---
+  duration_ms: 0.3728
+  type: 'test'
+  ...
+# Subtest: missing modules/gear invalidates reference; missing battle output never counts
+ok 34 - missing modules/gear invalidates reference; missing battle output never counts
+  ---
+  duration_ms: 0.5643
+  type: 'test'
+  ...
+# Subtest: leaks do not filter 25-percent research candidates
+ok 35 - leaks do not filter 25-percent research candidates
+  ---
+  duration_ms: 6.3652
+  type: 'test'
+  ...
+# Subtest: partial data cannot be selected as full five-seed seven-boss success
+ok 36 - partial data cannot be selected as full five-seed seven-boss success
+  ---
+  duration_ms: 2.2508
+  type: 'test'
+  ...
+# Subtest: research never modifies canonical data lock
+ok 37 - research never modifies canonical data lock
+  ---
+  duration_ms: 43.2417
+  type: 'test'
+  ...
+# Subtest: new runner supports compact mode with isolated atkPct research buff
+ok 38 - new runner supports compact mode with isolated atkPct research buff
+  ---
+  duration_ms: 29.9117
+  type: 'test'
+  ...
+# Subtest: V5.2 has exactly 490 construction+420 layer+28 attack, 938 native, 30 synthetic
+ok 39 - V5.2 has exactly 490 construction+420 layer+28 attack, 938 native, 30 synthetic
+  ---
+  duration_ms: 6.6537
+  type: 'test'
+  ...
+# Subtest: seven unique reversible builds each preserve 8 operators and 16 items
+ok 40 - seven unique reversible builds each preserve 8 operators and 16 items
+  ---
+  duration_ms: 58.1597
+  type: 'test'
+  ...
+# Subtest: layer coefficients use exact separate research candidates, with no SSOT write
+ok 41 - layer coefficients use exact separate research candidates, with no SSOT write
+  ---
+  duration_ms: 69.454
+  type: 'test'
+  ...
+# Subtest: plan includes 7×5 and 3×2×5 and 2×1 batches
+ok 42 - plan includes 7×5 and 3×2×5 and 2×1 batches
+  ---
+  duration_ms: 31.7424
+  type: 'test'
+  ...
+# Subtest: replay metadata exact and zero cap counted as valid
+ok 43 - replay metadata exact and zero cap counted as valid
+  ---
+  duration_ms: 6.3865
+  type: 'test'
+  ...
+# Subtest: reject duplicate/absent boss or fabricated acceptance
+ok 44 - reject duplicate/absent boss or fabricated acceptance
+  ---
+  duration_ms: 1.9914
+  type: 'test'
+  ...
+# Subtest: reject source/fixture mismatch, missing observations and silent ATK no-op
+ok 45 - reject source/fixture mismatch, missing observations and silent ATK no-op
+  ---
+  duration_ms: 4.5364
+  type: 'test'
+  ...
+# Subtest: V5.2 runner injects atk probe on tick and captures actual hitCap from native fx
+ok 46 - V5.2 runner injects atk probe on tick and captures actual hitCap from native fx
+  ---
+  duration_ms: 44.0279
+  type: 'test'
+  ...
+# Subtest: economic fixtures cannot be counted as real odds or formal trials
+ok 47 - economic fixtures cannot be counted as real odds or formal trials
+  ---
+  duration_ms: 73.8687
+  type: 'test'
+  ...
+# Subtest: every alternative main skill exists in V5.1 native full-elite source record
+ok 48 - every alternative main skill exists in V5.1 native full-elite source record
+  ---
+  duration_ms: 33.7017
+  type: 'test'
+  ...
+# Subtest: V5.2.1 is strictly 140 missed gear tests +28 repaired ATK tests, V5.2 plan unchanged
+ok 49 - V5.2.1 is strictly 140 missed gear tests +28 repaired ATK tests, V5.2 plan unchanged
+  ---
+  duration_ms: 11.9216
+  type: 'test'
+  ...
+# Subtest: new B7, B8 exactly swap two existing 2-item loadouts, without modifying roster
+ok 50 - new B7, B8 exactly swap two existing 2-item loadouts, without modifying roster
+  ---
+  duration_ms: 38.7084
+  type: 'test'
+  ...
+# Subtest: native result schema validates 14 x each configured extension/attribute batch
+ok 51 - native result schema validates 14 x each configured extension/attribute batch
+  ---
+  duration_ms: 8.1262
+  type: 'test'
+  ...
+# Subtest: attribute failures are rejected, including fake after values, missing buffs, missing events
+ok 52 - attribute failures are rejected, including fake after values, missing buffs, missing events
+  ---
+  duration_ms: 1.3838
+  type: 'test'
+  ...
+# Subtest: research config cannot turn into formal acceptance or bypass hit cap logging
+ok 53 - research config cannot turn into formal acceptance or bypass hit cap logging
+  ---
+  duration_ms: 0.4498
+  type: 'test'
+  ...
+# Subtest: native fixed-source ATK formula: atkMul scales full final attack, atkPct does not scale atkFinal
+ok 54 - native fixed-source ATK formula: atkMul scales full final attack, atkPct does not scale atkFinal
+  ---
+  duration_ms: 0.2049
+  type: 'test'
+  ...
+# Subtest: source contains isolated new multiplicative native buff and actual damage event audit
+ok 55 - source contains isolated new multiplicative native buff and actual damage event audit
+  ---
+  duration_ms: 157.3772
+  type: 'test'
+  ...
+# Subtest: V5.2 historical result is preserved with 910/938, no prior re-execution
+ok 56 - V5.2 historical result is preserved with 910/938, no prior re-execution
+  ---
+  duration_ms: 55.0381
+  type: 'test'
+  ...
+# Subtest: V5.2.2 native buff applied only AFTER Battle.start()
+ok 57 - V5.2.2 native buff applied only AFTER Battle.start()
+  ---
+  duration_ms: 1.1256
+  type: 'test'
+  ...
+# Subtest: V5.2.2 runs only 28 ATK tests and preserves old runner
+ok 58 - V5.2.2 runs only 28 ATK tests and preserves old runner
+  ---
+  duration_ms: 33.9122
+  type: 'test'
+  ...
+# Subtest: canonical data remains intact and source range is 122 audit cards
+ok 59 - canonical data remains intact and source range is 122 audit cards
+  ---
+  duration_ms: 83.231
+  type: 'test'
+  ...
+# Subtest: four-team layout rosters each have eight unique named cards (not auto approved)
+ok 60 - four-team layout rosters each have eight unique named cards (not auto approved)
+  ---
+  duration_ms: 75.0189
+  type: 'test'
+  ...
+# Subtest: dynamic boosts near elite then downweights already elite without zero
+ok 61 - dynamic boosts near elite then downweights already elite without zero
+  ---
+  duration_ms: 1.1028
+  type: 'test'
+  ...
+# Subtest: A finite shared cap changes only after purchase, B/C never deplete
+ok 62 - A finite shared cap changes only after purchase, B/C never deplete
+  ---
+  duration_ms: 1.222
+  type: 'test'
+  ...
+# Subtest: shop-level gate is enforced for all policies
+ok 63 - shop-level gate is enforced for all policies
+  ---
+  duration_ms: 5.0768
+  type: 'test'
+  ...
+# Subtest: dynamic distribution depends only on each players own copies
+ok 64 - dynamic distribution depends only on each players own copies
+  ---
+  duration_ms: 1.2039
+  type: 'test'
+  ...
+# Subtest: all policies are deterministic, spend within budget and cap 8 elite each player
+ok 65 - all policies are deterministic, spend within budget and cap 8 elite each player
+  ---
+  duration_ms: 491.2235
+  type: 'test'
+  ...
+# Subtest: paired deltas have reproducible 95% CI and matched seeds
+ok 66 - paired deltas have reproducible 95% CI and matched seeds
+  ---
+  duration_ms: 219.2964
+  type: 'test'
+  ...
+# Subtest: Windows launcher never redirects active logs into output-cleanup directory
+ok 67 - Windows launcher never redirects active logs into output-cleanup directory
+  ---
+  duration_ms: 147.9307
+  type: 'test'
+  ...
+# Subtest: V5.3.1 cleanup limits deletions to exact generated report filenames
+ok 68 - V5.3.1 cleanup limits deletions to exact generated report filenames
+  ---
+  duration_ms: 153.0846
+  type: 'test'
+  ...
+# Subtest: V5.0 canonical data lock unaffected by research policy
+ok 69 - V5.0 canonical data lock unaffected by research policy
+  ---
+  duration_ms: 59.8612
+  type: 'test'
+  ...
+# Subtest: holding zero, one, two normals or one elite does not change drawing weight
+ok 70 - holding zero, one, two normals or one elite does not change drawing weight
+  ---
+  duration_ms: 0.8228
+  type: 'test'
+  ...
+# Subtest: sale feedback is seller-only, positive, nonstacking and cleared by purchase
+ok 71 - sale feedback is seller-only, positive, nonstacking and cleared by purchase
+  ---
+  duration_ms: 0.769
+  type: 'test'
+  ...
+# Subtest: holding no change and sale feedback raises actual probability, not absolute +5 percentage points
+ok 72 - holding no change and sale feedback raises actual probability, not absolute +5 percentage points
+  ---
+  duration_ms: 0.6342
+  type: 'test'
+  ...
+# Subtest: finite reference and infinite fixed stock remain unchanged in prior research module
+ok 73 - finite reference and infinite fixed stock remain unchanged in prior research module
+  ---
+  duration_ms: 0.2503
+  type: 'test'
+  ...
+# Subtest: all policies remain deterministic with common 5-free round-15 schedule
+ok 74 - all policies remain deterministic with common 5-free round-15 schedule
+  ---
+  duration_ms: 110.4335
+  type: 'test'
+  ...
+# Subtest: round 15 gets free quota immediately; 5-free cap then paid
+ok 75 - round 15 gets free quota immediately; 5-free cap then paid
+  ---
+  duration_ms: 6.6374
+  type: 'test'
+  ...
+# Subtest: no sales makes dynamic sale policy exactly equal infinite fixed, across multiple scenes
+ok 76 - no sales makes dynamic sale policy exactly equal infinite fixed, across multiple scenes
+  ---
+  duration_ms: 52.5877
+  type: 'test'
+  ...
+# Subtest: controlled legal sale has refund, sale event, and reacquisition tracking
+ok 77 - controlled legal sale has refund, sale event, and reacquisition tracking
+  ---
+  duration_ms: 6.2358
+  type: 'test'
+  ...
+# Subtest: invalid free quota, start round and multiplier fail before simulation
+ok 78 - invalid free quota, start round and multiplier fail before simulation
+  ---
+  duration_ms: 1.1942
+  type: 'test'
+  ...
+# Subtest: static weights ignore original leftover count
+ok 79 - static weights ignore original leftover count
+  ---
+  duration_ms: 2.0603
+  type: 'test'
+  ...
+# Subtest: sale gains only personal 1.05 weight, holding does not change anything, purchase restores
+ok 80 - sale gains only personal 1.05 weight, holding does not change anything, purchase restores
+  ---
+  duration_ms: 36.7388
+  type: 'test'
+  ...
+# Subtest: round15 free 5, no cumulative allowance, failed spends do not consume free
+ok 81 - round15 free 5, no cumulative allowance, failed spends do not consume free
+  ---
+  duration_ms: 20.5733
+  type: 'test'
+  ...
+# Subtest: shared pool copied over 12 has no stock barrier; special DIY stock still finite
+ok 82 - shared pool copied over 12 has no stock barrier; special DIY stock still finite
+  ---
+  duration_ms: 0.9891
+  type: 'test'
+  ...
+# Subtest: V533 ledger: 12 copies from a 10-copy pool preserve signed native accounting
+ok 83 - V533 ledger: 12 copies from a 10-copy pool preserve signed native accounting
+  ---
+  duration_ms: 17.364
+  type: 'test'
+  ...
+# Subtest: Holding ordinary or elite (without selling) cannot alter base shop weight
+ok 84 - Holding ordinary or elite (without selling) cannot alter base shop weight
+  ---
+  duration_ms: 0.8129
+  type: 'test'
+  ...
+# Subtest: Seller-specific +5%, repeated sales do not compound; a legitimate re-buy clears boost
+ok 85 - Seller-specific +5%, repeated sales do not compound; a legitimate re-buy clears boost
+  ---
+  duration_ms: 0.7715
+  type: 'test'
+  ...
+# Subtest: Native static weights stay constant even with negative ledger
+ok 86 - Native static weights stay constant even with negative ledger
+  ---
+  duration_ms: 0.8846
+  type: 'test'
+  ...
+# Subtest: Each player gets five free refreshes from round 15 and unused charges do not carry over
+ok 87 - Each player gets five free refreshes from round 15 and unused charges do not carry over
+  ---
+  duration_ms: 2.3789
+  type: 'test'
+  ...
+# Subtest: Additional native free charges remain after V5.3.3 quota reset
+ok 88 - Additional native free charges remain after V5.3.3 quota reset
+  ---
+  duration_ms: 0.4972
+  type: 'test'
+  ...
+# Subtest: Disabled adapter never modifies vanilla Match methods or probabilities; no double install
+ok 89 - Disabled adapter never modifies vanilla Match methods or probabilities; no double install
+  ---
+  duration_ms: 0.8955
+  type: 'test'
+  ...
+# Subtest: held normal and elite cannot change shop weight
+ok 90 - held normal and elite cannot change shop weight
+  ---
+  duration_ms: 7.8312
+  type: 'test'
+  ...
+# Subtest: sale seller only +5%, no stacking, rebuy resets; failed sale no boost
+ok 91 - sale seller only +5%, no stacking, rebuy resets; failed sale no boost
+  ---
+  duration_ms: 4.672
+  type: 'test'
+  ...
+# Subtest: native signed stock ledger overdraws while preserving copy identity
+ok 92 - native signed stock ledger overdraws while preserving copy identity
+  ---
+  duration_ms: 1.0754
+  type: 'test'
+  ...
+# Subtest: pool rebuild remains infinite and sale boost follows the player
+ok 93 - pool rebuild remains infinite and sale boost follows the player
+  ---
+  duration_ms: 0.7819
+  type: 'test'
+  ...
+# Subtest: R15 grants five base free, R16 expires unused quota, trait-free charges remain intact
+ok 94 - R15 grants five base free, R16 expires unused quota, trait-free charges remain intact
+  ---
+  duration_ms: 1.5827
+  type: 'test'
+  ...
+# Subtest: native Boss R14 victory enters endless R15; a defeat stays defeat
+ok 95 - native Boss R14 victory enters endless R15; a defeat stays defeat
+  ---
+  duration_ms: 3.2995
+  type: 'test'
+  ...
+# Subtest: endless normal waves get a legal faction pick after the original 15-slot schedule
+ok 96 - endless normal waves get a legal faction pick after the original 15-slot schedule
+  ---
+  duration_ms: 2.7103
+  type: 'test'
+  ...
+# Subtest: hidden core path reaches 16, preserving its R15 boss while active
+ok 97 - hidden core path reaches 16, preserving its R15 boss while active
+  ---
+  duration_ms: 1.1636
+  type: 'test'
+  ...
+# Subtest: FakeBattle actually counted and never mislabeled as native Boss
+ok 98 - FakeBattle actually counted and never mislabeled as native Boss
+  ---
+  duration_ms: 1.9327
+  type: 'test'
+  ...
+# Subtest: original player and Match methods restored on uninstall
+ok 99 - original player and Match methods restored on uninstall
+  ---
+  duration_ms: 2.2195
+  type: 'test'
+  ...
+# Subtest: R15 refresh trait grants an extra free click during five base clicks, sixth must be free
+ok 100 - R15 refresh trait grants an extra free click during five base clicks, sixth must be free
+  ---
+  duration_ms: 1.1021
+  type: 'test'
+  ...
+# Subtest: R15 external-free charge generated mid-refresh is carried into R16, base is reset
+ok 101 - R15 external-free charge generated mid-refresh is carried into R16, base is reset
+  ---
+  duration_ms: 0.641
+  type: 'test'
+  ...
+# Subtest: private-engine patch is idempotent, revision-locked, and refuses silent drift
+ok 102 - private-engine patch is idempotent, revision-locked, and refuses silent drift
+  ---
+  duration_ms: 2398.477
+  type: 'test'
+  ...
+# Subtest: default free quota exactly starts at round 15
+ok 103 - default free quota exactly starts at round 15
+  ---
+  duration_ms: 4.3593
+  type: 'test'
+  ...
+# Subtest: no owned-normal-card weight factor
+ok 104 - no owned-normal-card weight factor
+  ---
+  duration_ms: 0.7259
+  type: 'test'
+  ...
+# Subtest: negative pool balance still yields positive finite draw probability
+ok 105 - negative pool balance still yields positive finite draw probability
+  ---
+  duration_ms: 0.3959
+  type: 'test'
+  ...
+# Subtest: sold feedback only changes selling owner weight
+ok 106 - sold feedback only changes selling owner weight
+  ---
+  duration_ms: 0.4346
+  type: 'test'
+  ...
+# Subtest: sell bonus does not modify another id
+ok 107 - sell bonus does not modify another id
+  ---
+  duration_ms: 0.2951
+  type: 'test'
+  ...
+# Subtest: roll eligible even after oversubscription
+ok 108 - roll eligible even after oversubscription
+  ---
+  duration_ms: 0.6534
+  type: 'test'
+  ...
+# Subtest: tier gate excludes tier-5 at low shop level
+ok 109 - tier gate excludes tier-5 at low shop level
+  ---
+  duration_ms: 0.4102
+  type: 'test'
+  ...
+# Subtest: sold multiplier never stacks merely from Set
+ok 110 - sold multiplier never stacks merely from Set
+  ---
+  duration_ms: 0.3483
+  type: 'test'
+  ...
+# Subtest: fixture includes original V5.0 official eight-Kjerag roster
+ok 111 - fixture includes original V5.0 official eight-Kjerag roster
+  ---
+  duration_ms: 2.1006
+  type: 'test'
+  ...
+# Subtest: P2 preserves two existing Kjerag research routes
+ok 112 - P2 preserves two existing Kjerag research routes
+  ---
+  duration_ms: 0.89
+  type: 'test'
+  ...
+# Subtest: P1 runner uses native PlayState methods, cannot manually grant gold/layer/elite
+ok 113 - P1 runner uses native PlayState methods, cannot manually grant gold/layer/elite
+  ---
+  duration_ms: 107.781
+  type: 'test'
+  ...
+# Subtest: P2 uses actual native Battle and does not count experimental gear as legal
+ok 114 - P2 uses actual native Battle and does not count experimental gear as legal
+  ---
+  duration_ms: 116.1379
+  type: 'test'
+  ...
+# Subtest: P0 edge detects legitimate unused 5-free expiry
+ok 115 - P0 edge detects legitimate unused 5-free expiry
+  ---
+  duration_ms: 156.7464
+  type: 'test'
+  ...
+# Subtest: sale after sale may log rebuy only after actual prior sale
+ok 116 - sale after sale may log rebuy only after actual prior sale
+  ---
+  duration_ms: 4.0387
+  type: 'test'
+  ...
+# Subtest: existing official source files are unmodified and sealed
+ok 117 - existing official source files are unmodified and sealed
+  ---
+  duration_ms: 42.1626
+  type: 'test'
+  ...
+# Subtest: V5.5.1 hidden branch fixture is injected AFTER native R14 prep-end snapshot
+ok 118 - V5.5.1 hidden branch fixture is injected AFTER native R14 prep-end snapshot
+  ---
+  duration_ms: 96.6654
+  type: 'test'
+  ...
+# Subtest: V5.6 targets the locked V5.0 Kjerag eight (never substitutes)
+ok 119 - V5.6 targets the locked V5.0 Kjerag eight (never substitutes)
+  ---
+  duration_ms: 19.5684
+  type: 'test'
+  ...
+# Subtest: All 22 evolution routes retained, not automatically activated
+ok 120 - All 22 evolution routes retained, not automatically activated
+  ---
+  duration_ms: 2.829
+  type: 'test'
+  ...
+# Subtest: Third normal is prioritized over first, no purchase of already golden
+ok 121 - Third normal is prioritized over first, no purchase of already golden
+  ---
+  duration_ms: 0.6315
+  type: 'test'
+  ...
+# Subtest: V5.6 preserves round-15 base five, no hard refresh quota changes
+ok 122 - V5.6 preserves round-15 base five, no hard refresh quota changes
+  ---
+  duration_ms: 0.4239
+  type: 'test'
+  ...
+# Subtest: Economic receipt counts native owned elite and gear without inventing quantities
+ok 123 - Economic receipt counts native owned elite and gear without inventing quantities
+  ---
+  duration_ms: 4.4627
+  type: 'test'
+  ...
+# Subtest: Formal Boss gate refuses partial builds and unimplemented custom routes
+ok 124 - Formal Boss gate refuses partial builds and unimplemented custom routes
+  ---
+  duration_ms: 1.8813
+  type: 'test'
+  ...
+# Subtest: P1 study does not inject gold, layers, hand cards, or promote units
+ok 125 - P1 study does not inject gold, layers, hand cards, or promote units
+  ---
+  duration_ms: 28.161
+  type: 'test'
+  ...
+# Subtest: Probes are explicitly natural R30 non-Boss, native Battle, without forced 300 stacks
+ok 126 - Probes are explicitly natural R30 non-Boss, native Battle, without forced 300 stacks
+  ---
+  duration_ms: 60.1527
+  type: 'test'
+  ...
+# Subtest: Paired operating policies are compared by matching seeds and identical strict rosters
+ok 127 - Paired operating policies are compared by matching seeds and identical strict rosters
+  ---
+  duration_ms: 173.1142
+  type: 'test'
+  ...
+# Subtest: V5.0 locked official data unchanged, all original source statuses retained
+ok 128 - V5.0 locked official data unchanged, all original source statuses retained
+  ---
+  duration_ms: 35.8306
+  type: 'test'
+  ...
+# Subtest: V57: exactly eleven majors with two mutually exclusive routes
+ok 129 - V57: exactly eleven majors with two mutually exclusive routes
+  ---
+  duration_ms: 4.4464
+  type: 'test'
+  ...
+# Subtest: V57: 199 layers insufficient even with six members
+ok 130 - V57: 199 layers insufficient even with six members
+  ---
+  duration_ms: 0.5655
+  type: 'test'
+  ...
+# Subtest: V57: six members needed even at 999 layers
+ok 131 - V57: six members needed even at 999 layers
+  ---
+  duration_ms: 0.2024
+  type: 'test'
+  ...
+# Subtest: V57: 200 layers and six members are eligible in PREP
+ok 132 - V57: 200 layers and six members are eligible in PREP
+  ---
+  duration_ms: 0.1534
+  type: 'test'
+  ...
+# Subtest: V57: cannot select in COMBAT or once READY
+ok 133 - V57: cannot select in COMBAT or once READY
+  ---
+  duration_ms: 0.3255
+  type: 'test'
+  ...
+# Subtest: V57: in live mode all numeric-incomplete battle routes fail closed
+ok 134 - V57: in live mode all numeric-incomplete battle routes fail closed
+  ---
+  duration_ms: 1.8447
+  type: 'test'
+  ...
+# Subtest: V57: research shell choice permanent, opposite route unavailable even at 999
+ok 135 - V57: research shell choice permanent, opposite route unavailable even at 999
+  ---
+  duration_ms: 0.7729
+  type: 'test'
+  ...
+# Subtest: V57: selection is isolated per seat and per major
+ok 136 - V57: selection is isolated per seat and per major
+  ---
+  duration_ms: 0.8695
+  type: 'test'
+  ...
+# Subtest: V57: rejected handler does not commit a route
+ok 137 - V57: rejected handler does not commit a route
+  ---
+  duration_ms: 0.9046
+  type: 'test'
+  ...
+# Subtest: V57: approved callback can commit route only when it successfully installs
+ok 138 - V57: approved callback can commit route only when it successfully installs
+  ---
+  duration_ms: 0.9711
+  type: 'test'
+  ...
+# Subtest: V57: exception from handler cannot leave a half-selected route
+ok 139 - V57: exception from handler cannot leave a half-selected route
+  ---
+  duration_ms: 1.6611
+  type: 'test'
+  ...
+# Subtest: V57: runtime shell can read native-like bond state without injecting a layer or piece
+ok 140 - V57: runtime shell can read native-like bond state without injecting a layer or piece
+  ---
+  duration_ms: 2.411
+  type: 'test'
+  ...
+# Subtest: V57: cannot select with unknown original major mapping
+ok 141 - V57: cannot select with unknown original major mapping
+  ---
+  duration_ms: 1.8118
+  type: 'test'
+  ...
+# Subtest: V57: source audit derives 122 cards and 22 unique official routes, retains unknowns
+ok 142 - V57: source audit derives 122 cards and 22 unique official routes, retains unknowns
+  ---
+  duration_ms: 19.998
+  type: 'test'
+  ...
+# Subtest: V57: 96 original PlayerState histories are read as actual earlier evidence
+ok 143 - V57: 96 original PlayerState histories are read as actual earlier evidence
+  ---
+  duration_ms: 45.6479
+  type: 'test'
+  ...
+# Subtest: V57: duplicate 22-route registry is rejected before runtime install
+ok 144 - V57: duplicate 22-route registry is rejected before runtime install
+  ---
+  duration_ms: 0.598
+  type: 'test'
+  ...
+# Subtest: V57: pinned private-engine patch is exact, additive and idempotent
+ok 145 - V57: pinned private-engine patch is exact, additive and idempotent
+  ---
+  duration_ms: 1985.103
+  type: 'test'
+  ...
+# Subtest: 22 route options are exposed without changing original public fields
+ok 146 - 22 route options are exposed without changing original public fields
+  ---
+  duration_ms: 4.76
+  type: 'test'
+  ...
+# Subtest: live transport selects only authenticated own seat, no resources changed
+ok 147 - live transport selects only authenticated own seat, no resources changed
+  ---
+  duration_ms: 9.6583
+  type: 'test'
+  ...
+# Subtest: formal mode rejects unimplemented effects and permits no mutation
+ok 148 - formal mode rejects unimplemented effects and permits no mutation
+  ---
+  duration_ms: 0.5598
+  type: 'test'
+  ...
+# Subtest: 200 layer, six-member, phase, ready and active requirements enforced
+ok 149 - 200 layer, six-member, phase, ready and active requirements enforced
+  ---
+  duration_ms: 1.4875
+  type: 'test'
+  ...
+# Subtest: one player choice cannot consume another player choice
+ok 150 - one player choice cannot consume another player choice
+  ---
+  duration_ms: 0.6082
+  type: 'test'
+  ...
+# Subtest: original public/private and handle implementations restore on uninstall
+ok 151 - original public/private and handle implementations restore on uninstall
+  ---
+  duration_ms: 0.5101
+  type: 'test'
+  ...
+# Subtest: route uses distinct members instead of harmony or a native count bonus
+ok 152 - route uses distinct members instead of harmony or a native count bonus
+  ---
+  duration_ms: 8.8844
+  type: 'test'
+  ...
+# file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_%E5%BC%80%E5%8F%91/project/scripts/patch-v58-engine.mjs:26
+#   if(!fs.existsSync(path.join(repo,f))||digest(fs.readFileSync(path.join(repo,f)))!==sha)throw Error('V58 private engine has untracked edits: '+f);
+#                                                                                                ^
+# Error: V58 private engine has untracked edits: public/js/main.js
+#     at file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_%E5%BC%80%E5%8F%91/project/scripts/patch-v58-engine.mjs:26:96
+#     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+# Node.js v22.16.0
+# Subtest: private pinned engine additive patch is idempotent and preserves old route hook
+ok 153 - private pinned engine additive patch is idempotent and preserves old route hook
+  ---
+  duration_ms: 2546.3578
+  type: 'test'
+  ...
+# Subtest: all 300-layer 60s formal criteria explicitly met => accepted
+ok 154 - all 300-layer 60s formal criteria explicitly met => accepted
+  ---
+  duration_ms: 6.0948
+  type: 'test'
+  ...
+# Subtest: four-player combined 25% damage is the pass criterion
+ok 155 - four-player combined 25% damage is the pass criterion
+  ---
+  duration_ms: 1.1098
+  type: 'test'
+  ...
+# Subtest: fake battle in economy disqualifies formal P2
+ok 156 - fake battle in economy disqualifies formal P2
+  ---
+  duration_ms: 0.4254
+  type: 'test'
+  ...
+# Subtest: route transaction shell without actual effect never counts as finished
+ok 157 - route transaction shell without actual effect never counts as finished
+  ---
+  duration_ms: 0.4905
+  type: 'test'
+  ...
+# Subtest: predefined 300 stacks and unverifiable gear fail the gate
+ok 158 - predefined 300 stacks and unverifiable gear fail the gate
+  ---
+  duration_ms: 0.6754
+  type: 'test'
+  ...
+# Subtest: mismatched match seeds and duplicate players fail independent of combat damage
+ok 159 - mismatched match seeds and duplicate players fail independent of combat damage
+  ---
+  duration_ms: 0.3958
+  type: 'test'
+  ...
+# Subtest: earlier P1 FakeBattle results cannot pass even with eight elite
+ok 160 - earlier P1 FakeBattle results cannot pass even with eight elite
+  ---
+  duration_ms: 0.8063
+  type: 'test'
+  ...
+# {"status":"PRESET_ACQUISITION","seed":20261124,"edition":"act1autochess","identity":"char_422_aurora","purchases":[{"roll":19,"slot":1,"price":3,"id":"chess_char_3_02_a"},{"roll":23,"slot":1,"price":3,"id":"chess_char_3_02_a"},{"roll":55,"slot":1,"price":3,"id":"chess_char_3_02_a"}],"normal":"chess_char_3_02_a","elite":"chess_char_3_02_b","eliteUid":4,"worn":{"id":"chess_item_3_04_e_a","uid":5},"normalHit":1000,"frozenHit":1875,"skill":"skchr_aurora_2","module":"uniequip_002_aurora","formalAccepted":false}
+# Subtest: Aurora exact first-season identity can be shopped, merged, equipped, deployed and use her known native skill
+ok 161 - Aurora exact first-season identity can be shopped, merged, equipped, deployed and use her known native skill
+  ---
+  duration_ms: 629.5039
+  type: 'test'
+  ...
+# {"status":"RESEARCH","route":"legacy_rule_019","layers":200,"gain":20,"damage":440,"shots":1,"volleys":5}
+# {"status":"RESEARCH","route":"legacy_rule_019","layers":300,"gain":24,"damage":740,"shots":1,"volleys":5}
+# {"status":"RESEARCH","route":"legacy_rule_019","layers":1001,"gain":52.04,"damage":2843,"shots":1,"volleys":2}
+# {"status":"RESEARCH","route":"legacy_rule_019","layers":1600,"gain":76,"damage":4640,"shots":1,"volleys":2}
+# {"status":"RESEARCH","route":"legacy_rule_033","layers":200,"baseline":100,"damage":115,"timeBeforeLeak":8.9,"stats":{"openings":0,"refreshes":0,"damageHits":0,"damage":0,"devours":0,"stackCasts":0,"slowFields":0,"ammoCasts":0,"addedRounds":0,"champions":0,"guardTriggers":0,"oathPulses":0,"countryStarts":1,"countryBoostedHits":1,"countryTransfers":1,"countryRefreshes":1}}
+# {"status":"RESEARCH","route":"legacy_rule_033","layers":300,"baseline":100,"damage":119,"timeBeforeLeak":8.9,"stats":{"openings":0,"refreshes":0,"damageHits":0,"damage":0,"devours":0,"stackCasts":0,"slowFields":0,"ammoCasts":0,"addedRounds":0,"champions":0,"guardTriggers":0,"oathPulses":0,"countryStarts":1,"countryBoostedHits":1,"countryTransfers":1,"countryRefreshes":1}}
+# {"status":"RESEARCH","route":"legacy_rule_033","layers":1001,"baseline":100,"damage":147.0399999999936,"timeBeforeLeak":8.9,"stats":{"openings":0,"refreshes":0,"damageHits":0,"damage":0,"devours":0,"stackCasts":0,"slowFields":0,"ammoCasts":0,"addedRounds":0,"champions":0,"guardTriggers":0,"oathPulses":0,"countryStarts":1,"countryBoostedHits":1,"countryTransfers":1,"countryRefreshes":1}}
+# {"status":"RESEARCH","route":"legacy_rule_033","layers":1600,"baseline":100,"damage":171,"timeBeforeLeak":8.9,"stats":{"openings":0,"refreshes":0,"damageHits":0,"damage":0,"devours":0,"stackCasts":0,"slowFields":0,"ammoCasts":0,"addedRounds":0,"champions":0,"guardTriggers":0,"oathPulses":0,"countryStarts":1,"countryBoostedHits":1,"countryTransfers":1,"countryRefreshes":1}}
+# {"status":"RESEARCH","route":"legacy_rule_013","layers":200,"physical":49,"arts":83,"def":119,"res":20}
+# {"status":"RESEARCH","route":"legacy_rule_013","layers":300,"physical":51.39999999999418,"arts":83.80000000000291,"def":119,"res":20}
+# {"status":"RESEARCH","route":"legacy_rule_013","layers":1001,"physical":68.22400000000198,"arts":89.40799999999581,"def":119,"res":20}
+# {"status":"RESEARCH","route":"legacy_rule_013","layers":1600,"physical":82.60000000000582,"arts":94.19999999999709,"def":119,"res":20}
+# {"status":"RESEARCH","route":"legacy_rule_014","layers":200,"burn":36.36}
+# {"status":"RESEARCH","route":"legacy_rule_014","layers":300,"burn":60.915}
+# {"status":"RESEARCH","route":"legacy_rule_014","layers":1001,"burn":409.91836499999994}
+# {"status":"RESEARCH","route":"legacy_rule_014","layers":1600,"burn":953.43}
+# {"status":"RESEARCH","route":"legacy_rule_024","layers":200,"damage":127.30000000001746,"splash":34.20000000001164}
+# {"status":"RESEARCH","route":"legacy_rule_024","layers":300,"damage":144.05000000001746,"splash":38.70000000001164}
+# {"status":"RESEARCH","route":"legacy_rule_024","layers":1001,"damage":261.46749999999884,"splash":70.24499999999534}
+# {"status":"RESEARCH","route":"legacy_rule_024","layers":1600,"damage":361.800000000012,"splash":97.20000000001164}
+# {"status":"RESEARCH","route":"legacy_rule_025","layers":200,"damage":2640}
+# {"status":"RESEARCH","route":"legacy_rule_025","layers":300,"damage":3000}
+# {"status":"RESEARCH","route":"legacy_rule_025","layers":1001,"damage":5523.5999999999985}
+# {"status":"RESEARCH","route":"legacy_rule_025","layers":1600,"damage":7680}
+# {"status":"RESEARCH","route":"legacy_rule_028","layers":200,"damage":50.39999999999418,"enemyAtk":16.85}
+# {"status":"RESEARCH","route":"legacy_rule_028","layers":300,"damage":56,"enemyAtk":16.5}
+# {"status":"RESEARCH","route":"legacy_rule_028","layers":1001,"damage":95.25599999999395,"enemyAtk":14.046500000000002}
+# {"status":"RESEARCH","route":"legacy_rule_028","layers":1600,"damage":128.8000000000029,"enemyAtk":11.95}
+# {"status":"RESEARCH","route":"legacy_rule_029","layers":200,"peak":1.32,"strong":1.16}
+# {"status":"RESEARCH","route":"legacy_rule_029","layers":300,"peak":1.38,"strong":1.19}
+# {"status":"RESEARCH","route":"legacy_rule_029","layers":1001,"peak":1.8006,"strong":1.4003}
+# {"status":"RESEARCH","route":"legacy_rule_029","layers":1600,"peak":2.16,"strong":1.58}
+# {"status":"RESEARCH","route":"legacy_rule_030","layers":200,"damage":48}
+# {"status":"RESEARCH","route":"legacy_rule_030","layers":300,"damage":56}
+# {"status":"RESEARCH","route":"legacy_rule_030","layers":1001,"damage":112.08000000000175}
+# {"status":"RESEARCH","route":"legacy_rule_030","layers":1600,"damage":160}
+# {"status":"RESEARCH","route":"legacy_rule_031","layers":200,"dots":1457.2799999999843,"splash":264,"ticks":5,"move":0.612}
+# {"status":"RESEARCH","route":"legacy_rule_031","layers":300,"dots":1887.5520000000251,"splash":271.1999999999971,"ticks":5,"move":0.5915999999999999}
+# {"status":"RESEARCH","route":"legacy_rule_031","layers":1001,"dots":5485.922956799986,"splash":321.67200000000594,"ticks":5,"move":0.44859599999999994}
+# {"status":"RESEARCH","route":"legacy_rule_031","layers":1600,"dots":9368.063999999998,"splash":364.8000000000029,"ticks":5,"move":0.374}
+# {"status":"RESEARCH","route":"legacy_rule_032","layers":200,"extraAtk":12,"extraDef":6}
+# {"status":"RESEARCH","route":"legacy_rule_032","layers":300,"extraAtk":15,"extraDef":7.5}
+# {"status":"RESEARCH","route":"legacy_rule_032","layers":1001,"extraAtk":36.03,"extraDef":18.014999999999986}
+# {"status":"RESEARCH","route":"legacy_rule_032","layers":1600,"extraAtk":54,"extraDef":27}
+# {"status":"RESEARCH","route":"legacy_rule_015","layers":200,"martial":{"dmgDealtMul":1.15,"aspd":12},"forge":{"defPct":0.0675,"dmgTakenMul":0.91},"harvest":{"hpRegenRatio":0.018,"resFlat":2.4}}
+# {"status":"RESEARCH","route":"legacy_rule_015","layers":300,"martial":{"dmgDealtMul":1.18,"aspd":14.399999999999999},"forge":{"defPct":0.081,"dmgTakenMul":0.892},"harvest":{"hpRegenRatio":0.021599999999999998,"resFlat":2.88}}
+# {"status":"RESEARCH","route":"legacy_rule_015","layers":1001,"martial":{"dmgDealtMul":1.3902999999999999,"aspd":31.223999999999997},"forge":{"defPct":0.17563499999999999,"dmgTakenMul":0.7658200000000001},"harvest":{"hpRegenRatio":0.046835999999999996,"resFlat":6.2448}}
+# {"status":"RESEARCH","route":"legacy_rule_015","layers":1600,"martial":{"dmgDealtMul":1.5699999999999998,"aspd":45.599999999999994},"forge":{"defPct":0.2565,"dmgTakenMul":0.658},"harvest":{"hpRegenRatio":0.06839999999999999,"resFlat":9.12}}
+# {"status":"RESEARCH","route":"legacy_rule_018","layers":200,"multiplier":1.1400000000000001,"advancedId":"chess_item_1_01_e_b"}
+# {"status":"RESEARCH","route":"legacy_rule_018","layers":300,"multiplier":1.18,"advancedId":"chess_item_1_01_e_b"}
+# {"status":"RESEARCH","route":"legacy_rule_018","layers":1001,"multiplier":1.4604,"advancedId":"chess_item_1_01_e_b"}
+# {"status":"RESEARCH","route":"legacy_rule_018","layers":1600,"multiplier":1.7000000000000002,"advancedId":"chess_item_1_01_e_b"}
+# {"status":"RESEARCH","route":"legacy_rule_023","layers":200,"uid":1,"atk":5,"hp":20,"def":3.75}
+# {"status":"RESEARCH","route":"legacy_rule_023","layers":300,"uid":1,"atk":8,"hp":32,"def":6}
+# {"status":"RESEARCH","route":"legacy_rule_023","layers":1001,"uid":1,"atk":29.029999999999998,"hp":116.11999999999999,"def":21.772499999999997}
+# {"status":"RESEARCH","route":"legacy_rule_023","layers":1600,"uid":1,"atk":47,"hp":188,"def":35.25}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_012","seed":20261119,"bondId":"lateranoShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_013","seed":20261119,"bondId":"lateranoShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_014","seed":20261120,"bondId":"yanShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_015","seed":20261120,"bondId":"yanShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_016","seed":20261119,"bondId":"kjeragShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_017","seed":20261119,"bondId":"kjeragShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_018","seed":20261119,"bondId":"victoriaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_019","seed":20261119,"bondId":"victoriaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_020","seed":20261121,"bondId":"sargonShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_021","seed":20261120,"bondId":"sargonShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_022","seed":20261119,"bondId":"egirShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_023","seed":20261119,"bondId":"egirShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_024","seed":20261119,"bondId":"siracusaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_025","seed":20261119,"bondId":"siracusaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_026","seed":20261119,"bondId":"kazimierzShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_027","seed":20261119,"bondId":"kazimierzShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_028","seed":20261119,"bondId":"lethaniaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_029","seed":20261119,"bondId":"lethaniaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_030","seed":20261119,"bondId":"iberiaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_031","seed":20261119,"bondId":"iberiaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_032","seed":20261120,"bondId":"ursusShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_033","seed":20261120,"bondId":"ursusShip"}
+# Subtest: 019 a native multi-hit volley charges once and the cannon hits both ground and air
+ok 162 - 019 a native multi-hit volley charges once and the cannon hits both ground and air
+  ---
+  duration_ms: 195.0916
+  type: 'test'
+  ...
+# Subtest: 033 country follows its carrier, anchors on retreat, and transfers without resetting time
+ok 163 - 033 country follows its carrier, anchors on retreat, and transfers without resetting time
+  ---
+  duration_ms: 259.3794
+  type: 'test'
+  ...
+# Subtest: 033 a second allied cast replaces the single country and clears pressure from the previous area
+ok 164 - 033 a second allied cast replaces the single country and clears pressure from the previous area
+  ---
+  duration_ms: 13.3112
+  type: 'test'
+  ...
+# Subtest: 013 skill window changes native physical and arts mitigation without changing ammo
+ok 165 - 013 skill window changes native physical and arts mitigation without changing ammo
+  ---
+  duration_ms: 155.9882
+  type: 'test'
+  ...
+# Subtest: 013 penetration is active for the opening hit of an accepted skill
+ok 166 - 013 penetration is active for the opening hit of an accepted skill
+  ---
+  duration_ms: 23.909
+  type: 'test'
+  ...
+# Subtest: 014 hits charge native burn and the chosen route suppresses Yanyou even while paused
+ok 167 - 014 hits charge native burn and the chosen route suppresses Yanyou even while paused
+  ---
+  duration_ms: 74.0203
+  type: 'test'
+  ...
+# Subtest: 024 hides on a real kill and charges a boss ambush without adds
+ok 168 - 024 hides on a real kill and charges a boss ambush without adds
+  ---
+  duration_ms: 81.8165
+  type: 'test'
+  ...
+# Subtest: 025 charges actual HP loss against an abnormal enemy once and clears debt on form change
+ok 169 - 025 charges actual HP loss against an abnormal enemy once and clears debt on form change
+  ---
+  duration_ms: 22.1658
+  type: 'test'
+  ...
+# Subtest: 028 triggers at the native enemy attack boundary and resonates around the enemy
+ok 170 - 028 triggers at the native enemy attack boundary and resonates around the enemy
+  ---
+  duration_ms: 43.4351
+  type: 'test'
+  ...
+# Subtest: 029 only own Lethania casts advance and climax keeps its original clock
+ok 171 - 029 only own Lethania casts advance and climax keeps its original clock
+  ---
+  duration_ms: 111.8688
+  type: 'test'
+  ...
+# Subtest: 030 sustained focus is required before native weak-point arts damage
+ok 172 - 030 sustained focus is required before native weak-point arts damage
+  ---
+  duration_ms: 40.9692
+  type: 'test'
+  ...
+# Subtest: 031 amplifies the original Iberia DOT, slow and splash without making another application
+ok 173 - 031 amplifies the original Iberia DOT, slow and splash without making another application
+  ---
+  duration_ms: 498.5967
+  type: 'test'
+  ...
+# Subtest: 032 awards kill merit separately from the native layer ledger
+ok 174 - 032 awards kill merit separately from the native layer ledger
+  ---
+  duration_ms: 14.8502
+  type: 'test'
+  ...
+# Subtest: 015 mutually exclusive blessing travels through the protocol and each type changes Battle stats at nine
+ok 175 - 015 mutually exclusive blessing travels through the protocol and each type changes Battle stats at nine
+  ---
+  duration_ms: 355.4718
+  type: 'test'
+  ...
+# Subtest: 018 advances exactly one legal item automatically and respects Match stock and advanced Battle stats
+ok 176 - 018 advances exactly one legal item automatically and respects Match stock and advanced Battle stats
+  ---
+  duration_ms: 121.491
+  type: 'test'
+  ...
+# Subtest: 023 credits distinct wildlife deaths, persists through native Match, and clears on sale
+ok 177 - 023 credits distinct wildlife deaths, persists through native Match, and clears on sale
+  ---
+  duration_ms: 272.7381
+  type: 'test'
+  ...
+# Subtest: all implemented routes pass the real Match eligibility, permanent lock and pause/resume matrix
+ok 178 - all implemented routes pass the real Match eligibility, permanent lock and pause/resume matrix
+  ---
+  duration_ms: 2398.7432
+  type: 'test'
+  ...
+# Subtest: first Boss validates all 190 decision IDs against the pinned ABYSS profile
+ok 179 - first Boss validates all 190 decision IDs against the pinned ABYSS profile
+  ---
+  duration_ms: 5.6627
+  type: 'test'
+  ...
+# Subtest: formal roster uses only the locked base economy and leaves public vanilla untouched
+ok 180 - formal roster uses only the locked base economy and leaves public vanilla untouched
+  ---
+  duration_ms: 2.0547
+  type: 'test'
+  ...
+# Subtest: a candidate or unrelated approval cannot authorize the run
+ok 181 - a candidate or unrelated approval cannot authorize the run
+  ---
+  duration_ms: 37.9378
+  type: 'test'
+  ...
+# Subtest: invalid input IDs, missing fields, data drift and shared pool conflicts stop the gate
+ok 182 - invalid input IDs, missing fields, data drift and shared pool conflicts stop the gate
+  ---
+  duration_ms: 10137.057
+  type: 'test'
+  ...
+# Subtest: Boss report reconciles attribution and rejects coerced layer numbers
+ok 183 - Boss report reconciles attribution and rejects coerced layer numbers
+  ---
+  duration_ms: 5.3824
+  type: 'test'
+  ...
+# Subtest: confirmed Degen form stops gaining inherited deployment layers and deals more damage from active covenants
+ok 184 - confirmed Degen form stops gaining inherited deployment layers and deals more damage from active covenants
+  ---
+  duration_ms: 475.9141
+  type: 'test'
+  ...
+# Subtest: Mizuki restores Skillful membership and modifies one native slow aura at high layers
+ok 185 - Mizuki restores Skillful membership and modifies one native slow aura at high layers
+  ---
+  duration_ms: 110.1388
+  type: 'test'
+  ...
+# Subtest: SilverAsh extends a single native front-tile layer event without recursive settlement
+ok 186 - SilverAsh extends a single native front-tile layer event without recursive settlement
+  ---
+  duration_ms: 39.8555
+  type: 'test'
+  ...
+# Subtest: both Specter forms switch, tick their native Arts aura, and exit the substitute after 20 seconds
+ok 187 - both Specter forms switch, tick their native Arts aura, and exit the substitute after 20 seconds
+  ---
+  duration_ms: 197.2512
+  type: 'test'
+  ...
+# Subtest: the opt-in regulation edition keeps the restored operator identities and native aura
+ok 188 - the opt-in regulation edition keeps the restored operator identities and native aura
+  ---
+  duration_ms: 561.2449
+  type: 'test'
+  ...
+# Subtest: adaptive study keeps native seed bans and opens Aurora stock under its exact identity
+ok 189 - adaptive study keeps native seed bans and opens Aurora stock under its exact identity
+  ---
+  duration_ms: 478.9544
+  type: 'test'
+  ...
+# Subtest: native measurement separates tagged route HP and preserves actual timestamps
+ok 190 - native measurement separates tagged route HP and preserves actual timestamps
+  ---
+  duration_ms: 207.3053
+  type: 'test'
+  ...
+# Subtest: native measurement captures immediate onStart damage and separates elemental gauge from HP
+ok 191 - native measurement captures immediate onStart damage and separates elemental gauge from HP
+  ---
+  duration_ms: 16.1692
+  type: 'test'
+  ...
+# Subtest: custom Match, Battle wire, validation, settlement and HUD agree at 999 layers
+ok 192 - custom Match, Battle wire, validation, settlement and HUD agree at 999 layers
+  ---
+  duration_ms: 441.659
+  type: 'test'
+  ...
+# Subtest: original Match, Battle wire, validation, settlement and HUD agree at 999 layers
+ok 193 - original Match, Battle wire, validation, settlement and HUD agree at 999 layers
+  ---
+  duration_ms: 161.8939
+  type: 'test'
+  ...
+# {"status":"RESEARCH_NATIVE_ACQUISITION","key":"rosa","tier":4,"charId":"char_197_poca","bond":"ursusShip","purchases":[{"roll":1,"price":3},{"roll":5,"price":3},{"roll":8,"price":3}]}
+# {"status":"RESEARCH_NATIVE_ACQUISITION","key":"echo","tier":5,"charId":"char_x_weishu_echo","bond":"lethaniaShip","purchases":[{"roll":1,"price":4},{"roll":5,"price":4},{"roll":52,"price":4}]}
+# {"status":"RESEARCH_NATIVE_EFFECT","key":"rosa","elite":false,"locksPerCast":2,"permanentLayers":4}
+# {"status":"RESEARCH_NATIVE_EFFECT","key":"rosa","elite":true,"locksPerCast":2,"permanentLayers":4}
+# {"status":"RESEARCH_NATIVE_EFFECT","key":"echo","rows":[{"elite":false,"layers":200,"hp":800,"def":160,"shield":450},{"elite":false,"layers":300,"hp":1200,"def":240,"shield":450},{"elite":false,"layers":1001,"hp":4004,"def":800.8000000000001,"shield":450},{"elite":false,"layers":1600,"hp":6400,"def":1280,"shield":450},{"elite":true,"layers":200,"hp":1200,"def":240,"shield":810},{"elite":true,"layers":300,"hp":1800,"def":360,"shield":810},{"elite":true,"layers":1001,"hp":6006,"def":1201.2,"shield":810},{"elite":true,"layers":1600,"hp":9600,"def":1920,"shield":810}]}
+# Subtest: rosa has native stock, normal and elite purchase paths and real Battle identity
+ok 194 - rosa has native stock, normal and elite purchase paths and real Battle identity
+  ---
+  duration_ms: 378.6869
+  type: 'test'
+  ...
+# Subtest: echo has native stock, normal and elite purchase paths and real Battle identity
+ok 195 - echo has native stock, normal and elite purchase paths and real Battle identity
+  ---
+  duration_ms: 128.4263
+  type: 'test'
+  ...
+# Subtest: Rosa locks each enemy once per cast and records permanent native layer gains
+ok 196 - Rosa locks each enemy once per cast and records permanent native layer gains
+  ---
+  duration_ms: 202.1634
+  type: 'test'
+  ...
+# Subtest: Echo healing and arts-only shield settle in Battle and the elite converts more layers
+ok 197 - Echo healing and arts-only shield settle in Battle and the elite converts more layers
+  ---
+  duration_ms: 60.4216
+  type: 'test'
+  ...
+# {"status":"RESEARCH","route":"legacy_rule_016","layers":200,"damagePerPulse":50000}
+# {"status":"RESEARCH","route":"legacy_rule_017","layers":200,"damagePerShatter":3800}
+# {"status":"RESEARCH","route":"legacy_rule_016","layers":300,"damagePerPulse":75000}
+# {"status":"RESEARCH","route":"legacy_rule_017","layers":300,"damagePerShatter":6500}
+# {"status":"RESEARCH","route":"legacy_rule_016","layers":1001,"damagePerPulse":250250}
+# {"status":"RESEARCH","route":"legacy_rule_017","layers":1001,"damagePerShatter":25427}
+# {"status":"RESEARCH","route":"legacy_rule_022","layers":200,"inheritedAttack":1100}
+# {"status":"RESEARCH","route":"legacy_rule_022","layers":300,"inheritedAttack":1150}
+# {"status":"RESEARCH","route":"legacy_rule_022","layers":1001,"inheritedAttack":1500.5000000000002}
+# {"status":"RESEARCH","route":"legacy_rule_020","layers":200,"addedStackSeconds":2}
+# {"status":"RESEARCH","route":"legacy_rule_021","layers":200,"moveMultiplier":0.72,"original":0.75}
+# {"status":"RESEARCH","route":"legacy_rule_020","layers":300,"addedStackSeconds":3}
+# {"status":"RESEARCH","route":"legacy_rule_021","layers":300,"moveMultiplier":0.68875,"original":0.725}
+# {"status":"RESEARCH","route":"legacy_rule_020","layers":1001,"addedStackSeconds":10.01}
+# {"status":"RESEARCH","route":"legacy_rule_021","layers":1001,"moveMultiplier":0.483725,"original":0.54975}
+# {"status":"RESEARCH","route":"legacy_rule_012","layers":200,"startingAmmo":89,"originalAmmo":81}
+# {"status":"RESEARCH","route":"legacy_rule_012","layers":300,"startingAmmo":127,"originalAmmo":111}
+# {"status":"RESEARCH","route":"legacy_rule_012","layers":1001,"startingAmmo":481,"originalAmmo":321}
+# {"status":"RESEARCH","route":"legacy_rule_026","layers":200,"championDamageMultiplier":1.12,"rotations":1}
+# {"status":"RESEARCH","route":"legacy_rule_026","layers":300,"championDamageMultiplier":1.16,"rotations":1}
+# {"status":"RESEARCH","route":"legacy_rule_026","layers":1001,"championDamageMultiplier":1.4404,"rotations":1}
+# {"status":"RESEARCH","route":"legacy_rule_027","layers":200,"guardTaken":9000,"pulse":924,"originalPulse":840}
+# {"status":"RESEARCH","route":"legacy_rule_027","layers":300,"guardTaken":8700,"pulse":949.1999999992549,"originalPulse":840}
+# {"status":"RESEARCH","route":"legacy_rule_027","layers":1001,"guardTaken":6597,"pulse":1125.8519999999553,"originalPulse":840}
+# Subtest: native Match preserves one choice and pauses it after losing a sixth distinct member
+ok 198 - native Match preserves one choice and pauses it after losing a sixth distinct member
+  ---
+  duration_ms: 365.9106
+  type: 'test'
+  ...
+# Subtest: native Eternal profiles keep full cancellation on the original curve and settle one bounded hit on each alternative
+ok 199 - native Eternal profiles keep full cancellation on the original curve and settle one bounded hit on each alternative
+  ---
+  duration_ms: 303.3752
+  type: 'test'
+  ...
+# Subtest: Shatter leaves virtual freeze intact for indirect skill damage
+ok 200 - Shatter leaves virtual freeze intact for indirect skill damage
+  ---
+  duration_ms: 7.6883
+  type: 'test'
+  ...
+# Subtest: native Eternal candidate at 200 layers
+ok 201 - native Eternal candidate at 200 layers
+  ---
+  duration_ms: 11.7187
+  type: 'test'
+  ...
+# Subtest: native Shatter candidate at 200 layers
+ok 202 - native Shatter candidate at 200 layers
+  ---
+  duration_ms: 10.8068
+  type: 'test'
+  ...
+# Subtest: native Eternal candidate at 300 layers
+ok 203 - native Eternal candidate at 300 layers
+  ---
+  duration_ms: 7.7301
+  type: 'test'
+  ...
+# Subtest: native Shatter candidate at 300 layers
+ok 204 - native Shatter candidate at 300 layers
+  ---
+  duration_ms: 9.2139
+  type: 'test'
+  ...
+# Subtest: native Eternal candidate at 1001 layers
+ok 205 - native Eternal candidate at 1001 layers
+  ---
+  duration_ms: 6.3637
+  type: 'test'
+  ...
+# Subtest: native Shatter candidate at 1001 layers
+ok 206 - native Shatter candidate at 1001 layers
+  ---
+  duration_ms: 4.5584
+  type: 'test'
+  ...
+# Subtest: native wind can open the same virtual window and normal play receives no candidate damage
+ok 207 - native wind can open the same virtual window and normal play receives no candidate damage
+  ---
+  duration_ms: 16.1871
+  type: 'test'
+  ...
+# Subtest: native boss hit guard still blocks a 300000 Eternal pulse
+ok 208 - native boss hit guard still blocks a 300000 Eternal pulse
+  ---
+  duration_ms: 3.67
+  type: 'test'
+  ...
+# Subtest: native Devour research grows actual inherited ATK and preserves block and per-Battle state
+ok 209 - native Devour research grows actual inherited ATK and preserves block and per-Battle state
+  ---
+  duration_ms: 79.8372
+  type: 'test'
+  ...
+# Subtest: Quicksand choice requires the native seasonal effect
+ok 210 - Quicksand choice requires the native seasonal effect
+  ---
+  duration_ms: 2.201
+  type: 'test'
+  ...
+# Subtest: native Sargon skill and quicksand grow independently at 200, 300, and 1001
+ok 211 - native Sargon skill and quicksand grow independently at 200, 300, and 1001
+  ---
+  duration_ms: 529.5621
+  type: 'test'
+  ...
+# Subtest: native Salvo extends the existing ammo bar once per activation and clears attack speed on end
+ok 212 - native Salvo extends the existing ammo bar once per activation and clears attack speed on end
+  ---
+  duration_ms: 17.5646
+  type: 'test'
+  ...
+# Subtest: native Champion banks deployments and rotates to the latest eligible operator
+ok 213 - native Champion banks deployments and rotates to the latest eligible operator
+  ---
+  duration_ms: 38.4647
+  type: 'test'
+  ...
+# Subtest: native Knight Oath guards the cooperative block and boosts the existing true-damage pulse
+ok 214 - native Knight Oath guards the cooperative block and boosts the existing true-damage pulse
+  ---
+  duration_ms: 398.5929
+  type: 'test'
+  ...
+# Subtest: Gavial healing multiplier changes below half HP in form a
+ok 215 - Gavial healing multiplier changes below half HP in form a
+  ---
+  duration_ms: 232.7686
+  type: 'test'
+  ...
+# Subtest: Gnosis grants Kjerag status resistance only after his delay in form a
+ok 216 - Gnosis grants Kjerag status resistance only after his delay in form a
+  ---
+  duration_ms: 80.5954
+  type: 'test'
+  ...
+# Subtest: Philae reduces element damage and restores SP only for apoptosis in form a
+ok 217 - Philae reduces element damage and restores SP only for apoptosis in form a
+  ---
+  duration_ms: 17.3839
+  type: 'test'
+  ...
+# Subtest: Gladiia gives her Abyssal hunter ally the passive regeneration in form a
+ok 218 - Gladiia gives her Abyssal hunter ally the passive regeneration in form a
+  ---
+  duration_ms: 71.0488
+  type: 'test'
+  ...
+# Subtest: Snow Hunter adds a distinct beast hit and cold on skill use in form a
+ok 219 - Snow Hunter adds a distinct beast hit and cold on skill use in form a
+  ---
+  duration_ms: 91.855
+  type: 'test'
+  ...
+# Subtest: Blemish targets and amplifies her hit against a sleeping enemy in form a
+ok 220 - Blemish targets and amplifies her hit against a sleeping enemy in form a
+  ---
+  duration_ms: 36.8663
+  type: 'test'
+  ...
+# Subtest: Blemish grants attack SP to a hurt-SP ally in form a
+ok 221 - Blemish grants attack SP to a hurt-SP ally in form a
+  ---
+  duration_ms: 24.9407
+  type: 'test'
+  ...
+# Subtest: Passenger gains the isolated bonus only while adjacent tiles are clear in form a
+ok 222 - Passenger gains the isolated bonus only while adjacent tiles are clear in form a
+  ---
+  duration_ms: 26.4921
+  type: 'test'
+  ...
+# Subtest: Malist applies the insight probability and multiplier to a real attack in form a
+ok 223 - Malist applies the insight probability and multiplier to a real attack in form a
+  ---
+  duration_ms: 73.4973
+  type: 'test'
+  ...
+# Subtest: Gavial healing multiplier changes below half HP in form b
+ok 224 - Gavial healing multiplier changes below half HP in form b
+  ---
+  duration_ms: 36.6182
+  type: 'test'
+  ...
+# Subtest: Gnosis grants Kjerag status resistance only after his delay in form b
+ok 225 - Gnosis grants Kjerag status resistance only after his delay in form b
+  ---
+  duration_ms: 53.0737
+  type: 'test'
+  ...
+# Subtest: Philae reduces element damage and restores SP only for apoptosis in form b
+ok 226 - Philae reduces element damage and restores SP only for apoptosis in form b
+  ---
+  duration_ms: 15.9841
+  type: 'test'
+  ...
+# Subtest: Gladiia gives her Abyssal hunter ally the passive regeneration in form b
+ok 227 - Gladiia gives her Abyssal hunter ally the passive regeneration in form b
+  ---
+  duration_ms: 11.5793
+  type: 'test'
+  ...
+# Subtest: Snow Hunter adds a distinct beast hit and cold on skill use in form b
+ok 228 - Snow Hunter adds a distinct beast hit and cold on skill use in form b
+  ---
+  duration_ms: 5.8744
+  type: 'test'
+  ...
+# Subtest: Blemish targets and amplifies her hit against a sleeping enemy in form b
+ok 229 - Blemish targets and amplifies her hit against a sleeping enemy in form b
+  ---
+  duration_ms: 6.2878
+  type: 'test'
+  ...
+# Subtest: Blemish grants attack SP to a hurt-SP ally in form b
+ok 230 - Blemish grants attack SP to a hurt-SP ally in form b
+  ---
+  duration_ms: 6.0777
+  type: 'test'
+  ...
+# Subtest: Passenger gains the isolated bonus only while adjacent tiles are clear in form b
+ok 231 - Passenger gains the isolated bonus only while adjacent tiles are clear in form b
+  ---
+  duration_ms: 39.262
+  type: 'test'
+  ...
+# Subtest: Malist applies the insight probability and multiplier to a real attack in form b
+ok 232 - Malist applies the insight probability and multiplier to a real attack in form b
+  ---
+  duration_ms: 7.3547
+  type: 'test'
+  ...
+# Subtest: ordinary Titi grants Sargon attack speed only above the HP cutoff
+ok 233 - ordinary Titi grants Sargon attack speed only above the HP cutoff
+  ---
+  duration_ms: 15.8693
+  type: 'test'
+  ...
+# Subtest: elite Mantra applies global insight only at the nearer enemy gate
+ok 234 - elite Mantra applies global insight only at the nearer enemy gate
+  ---
+  duration_ms: 49.3334
+  type: 'test'
+  ...
+# Subtest: Texas adds her initial DP using the native start event in form a
+ok 235 - Texas adds her initial DP using the native start event in form a
+  ---
+  duration_ms: 14.0017
+  type: 'test'
+  ...
+# Subtest: 技力光环·术师 only strengthens the matching ally class in form a
+ok 236 - 技力光环·术师 only strengthens the matching ally class in form a
+  ---
+  duration_ms: 22.6427
+  type: 'test'
+  ...
+# Subtest: 技力光环·辅助 only strengthens the matching ally class in form a
+ok 237 - 技力光环·辅助 only strengthens the matching ally class in form a
+  ---
+  duration_ms: 4.8236
+  type: 'test'
+  ...
+# Subtest: Angelina grants attack speed and idle-only HP regeneration in form a
+ok 238 - Angelina grants attack speed and idle-only HP regeneration in form a
+  ---
+  duration_ms: 19.3847
+  type: 'test'
+  ...
+# Subtest: Texas adds her initial DP using the native start event in form b
+ok 239 - Texas adds her initial DP using the native start event in form b
+  ---
+  duration_ms: 4.8466
+  type: 'test'
+  ...
+# Subtest: 技力光环·术师 only strengthens the matching ally class in form b
+ok 240 - 技力光环·术师 only strengthens the matching ally class in form b
+  ---
+  duration_ms: 11.5515
+  type: 'test'
+  ...
+# Subtest: 技力光环·辅助 only strengthens the matching ally class in form b
+ok 241 - 技力光环·辅助 only strengthens the matching ally class in form b
+  ---
+  duration_ms: 5.9134
+  type: 'test'
+  ...
+# Subtest: Angelina grants attack speed and idle-only HP regeneration in form b
+ok 242 - Angelina grants attack speed and idle-only HP regeneration in form b
+  ---
+  duration_ms: 4.6877
+  type: 'test'
+  ...
+# Subtest: SilverAsh reveals a stealth enemy inside his own range in form a
+ok 243 - SilverAsh reveals a stealth enemy inside his own range in form a
+  ---
+  duration_ms: 18.33
+  type: 'test'
+  ...
+# Subtest: Flametail consumes one native dodge on the next direct attack in form a
+ok 244 - Flametail consumes one native dodge on the next direct attack in form a
+  ---
+  duration_ms: 12.4823
+  type: 'test'
+  ...
+# Subtest: Estelle heals only for a nearby enemy death in form a
+ok 245 - Estelle heals only for a nearby enemy death in form a
+  ---
+  duration_ms: 9.0337
+  type: 'test'
+  ...
+# Subtest: SilverAsh reveals a stealth enemy inside his own range in form b
+ok 246 - SilverAsh reveals a stealth enemy inside his own range in form b
+  ---
+  duration_ms: 32.1007
+  type: 'test'
+  ...
+# Subtest: Flametail consumes one native dodge on the next direct attack in form b
+ok 247 - Flametail consumes one native dodge on the next direct attack in form b
+  ---
+  duration_ms: 3.0369
+  type: 'test'
+  ...
+# Subtest: Estelle heals only for a nearby enemy death in form b
+ok 248 - Estelle heals only for a nearby enemy death in form b
+  ---
+  duration_ms: 2.5381
+  type: 'test'
+  ...
+# Subtest: baseline rules preserve 11-covenant project constraints as unapproved numeric fields
+ok 249 - baseline rules preserve 11-covenant project constraints as unapproved numeric fields
+  ---
+  duration_ms: 28.8394
+  type: 'test'
+  ...
+# Subtest: Kjerag major route numeric coefficient is not silently inferred
+ok 250 - Kjerag major route numeric coefficient is not silently inferred
+  ---
+  duration_ms: 1.183
+  type: 'test'
+  ...
+# Subtest: second cold makes virtual freeze without native stop flags
+ok 251 - second cold makes virtual freeze without native stop flags
+  ---
+  duration_ms: 2.0955
+  type: 'test'
+  ...
+# Subtest: third cold refreshes only, no duplicate freeze entry
+ok 252 - third cold refreshes only, no duplicate freeze entry
+  ---
+  duration_ms: 0.9015
+  type: 'test'
+  ...
+# Subtest: native direct freeze is converted without bypassing allys statuses
+ok 253 - native direct freeze is converted without bypassing allys statuses
+  ---
+  duration_ms: 0.6456
+  type: 'test'
+  ...
+# Subtest: Cold alone never triggers or consumes Break, even on successful direct hit
+ok 254 - Cold alone never triggers or consumes Break, even on successful direct hit
+  ---
+  duration_ms: 1.0073
+  type: 'test'
+  ...
+# Subtest: a direct hit on virtual frozen boss is full-power, and extra cannot recurse
+ok 255 - a direct hit on virtual frozen boss is full-power, and extra cannot recurse
+  ---
+  duration_ms: 0.9471
+  type: 'test'
+  ...
+# Subtest: additional damage event with custom tag never triggers state consumption
+ok 256 - additional damage event with custom tag never triggers state consumption
+  ---
+  duration_ms: 10.3224
+  type: 'test'
+  ...
+# Subtest: non-direct hit and zero-damage hit never consume cold
+ok 257 - non-direct hit and zero-damage hit never consume cold
+  ---
+  duration_ms: 34.9547
+  type: 'test'
+  ...
+# Subtest: eternal seconds inherit neither personal damage nor frozen-preference bonus in raw amount
+ok 258 - eternal seconds inherit neither personal damage nor frozen-preference bonus in raw amount
+  ---
+  duration_ms: 4.254
+  type: 'test'
+  ...
+# Subtest: no official passing claim can arise from numeric test parameters alone
+ok 259 - no official passing claim can arise from numeric test parameters alone
+  ---
+  duration_ms: 0.5115
+  type: 'test'
+  ...
+# Subtest: Aurora on virtually frozen Boss gets source blackboard damage rule without stopping Boss
+ok 260 - Aurora on virtually frozen Boss gets source blackboard damage rule without stopping Boss
+  ---
+  duration_ms: 0.7134
+  type: 'test'
+  ...
+# Subtest: Aurora virtual-frozen hit never invents missing blackboard
+ok 261 - Aurora virtual-frozen hit never invents missing blackboard
+  ---
+  duration_ms: 0.3731
+  type: 'test'
+  ...
+# Subtest: Eternal true pulse excludes Gnosis only during pulse and restores exact buff
+ok 262 - Eternal true pulse excludes Gnosis only during pulse and restores exact buff
+  ---
+  duration_ms: 4.469
+  type: 'test'
+  ...
+# Subtest: virtual freeze exposes native frozen flag but keeps Boss action enabled
+ok 263 - virtual freeze exposes native frozen flag but keeps Boss action enabled
+  ---
+  duration_ms: 57.9198
+  type: 'test'
+  ...
+# Subtest: incompatible native engine is rejected rather than freezing a Boss
+ok 264 - incompatible native engine is rejected rather than freezing a Boss
+  ---
+  duration_ms: 0.9598
+  type: 'test'
+  ...
+# Subtest: upstream Gnosis receives native freeze flag without invented manual 1.5 buff
+ok 265 - upstream Gnosis receives native freeze flag without invented manual 1.5 buff
+  ---
+  duration_ms: 0.7889
+  type: 'test'
+  ...
+# Subtest: Aurora native frozen damage is handled once by the upstream kit
+ok 266 - Aurora native frozen damage is handled once by the upstream kit
+  ---
+  duration_ms: 1.0583
+  type: 'test'
+  ...
+# Subtest: 锏 finisher chills every ranged enemy before its hit when duration explicitly supplied
+ok 267 - 锏 finisher chills every ranged enemy before its hit when duration explicitly supplied
+  ---
+  duration_ms: 1.7748
+  type: 'test'
+  ...
+# Subtest: finisher with undetermined duration is logged and cannot silently assign cold seconds
+ok 268 - finisher with undetermined duration is logged and cannot silently assign cold seconds
+  ---
+  duration_ms: 0.6106
+  type: 'test'
+  ...
+# Subtest: patch tool detects both exact upstream anchor points without editing the repository
+ok 269 - patch tool detects both exact upstream anchor points without editing the repository
+  ---
+  duration_ms: 2869.7095
+  type: 'test'
+  ...
+# Subtest: all 8 custom Kjerag slots have real elite entries with selected skill and module
+ok 270 - all 8 custom Kjerag slots have real elite entries with selected skill and module
+  ---
+  duration_ms: 20.7582
+  type: 'test'
+  ...
+# Subtest: reference high-tier priority does not downgrade historical SilverAsh or Pramanix
+ok 271 - reference high-tier priority does not downgrade historical SilverAsh or Pramanix
+  ---
+  duration_ms: 1.6215
+  type: 'test'
+  ...
+# Subtest: all records preserve upstream skill+module, but are uniquely identified
+ok 272 - all records preserve upstream skill+module, but are uniquely identified
+  ---
+  duration_ms: 3.1546
+  type: 'test'
+  ...
+# Subtest: no module in both current and chosen source must be treated as failure
+ok 273 - no module in both current and chosen source must be treated as failure
+  ---
+  duration_ms: 2.1891
+  type: 'test'
+  ...
+# Subtest: absence of elite operator must block a full eight-person run
+ok 274 - absence of elite operator must block a full eight-person run
+  ---
+  duration_ms: 9.3747
+  type: 'test'
+  ...
+# Subtest: legacy option remains available without silently using it for high-tier selection
+ok 275 - legacy option remains available without silently using it for high-tier selection
+  ---
+  duration_ms: 0.8902
+  type: 'test'
+  ...
+# Subtest: records cannot declare a non-elite E1 phase as an elite operator
+ok 276 - records cannot declare a non-elite E1 phase as an elite operator
+  ---
+  duration_ms: 0.9793
+  type: 'test'
+  ...
+# Subtest: each of eight elites has exactly two item ids
+ok 277 - each of eight elites has exactly two item ids
+  ---
+  duration_ms: 3.5003
+  type: 'test'
+  ...
+# Subtest: every selected item is a documented golden equipment candidate
+ok 278 - every selected item is a documented golden equipment candidate
+  ---
+  duration_ms: 0.7021
+  type: 'test'
+  ...
+# Subtest: research loadout explicitly disclaims economic proof
+ok 279 - research loadout explicitly disclaims economic proof
+  ---
+  duration_ms: 3.743
+  type: 'test'
+  ...
+# Subtest: V4.4 telemetry records genuine boss HP damage and operator attribution
+ok 280 - V4.4 telemetry records genuine boss HP damage and operator attribution
+  ---
+  duration_ms: 15.5563
+  type: 'test'
+  ...
+# Subtest: V4.4 telemetry preserves source-less route damage attribution correctly
+ok 281 - V4.4 telemetry preserves source-less route damage attribution correctly
+  ---
+  duration_ms: 1.0786
+  type: 'test'
+  ...
+# Subtest: V4.4 telemetry tracks skill starts and native unit identity
+ok 282 - V4.4 telemetry tracks skill starts and native unit identity
+  ---
+  duration_ms: 2.752
+  type: 'test'
+  ...
+# Subtest: V4.4 telemetry distinguishes virtual freeze that still acts from unexpected immobilization
+ok 283 - V4.4 telemetry distinguishes virtual freeze that still acts from unexpected immobilization
+  ---
+  duration_ms: 1.9852
+  type: 'test'
+  ...
+# Subtest: V4.4 telemetry stores positional data without circular serialization
+ok 284 - V4.4 telemetry stores positional data without circular serialization
+  ---
+  duration_ms: 0.9994
+  type: 'test'
+  ...
+# Subtest: V4.4 telemetry event quota is enforced without corrupting aggregates
+ok 285 - V4.4 telemetry event quota is enforced without corrupting aggregates
+  ---
+  duration_ms: 0.8318
+  type: 'test'
+  ...
+# Subtest: unapproved route coefficients are still disabled in the authoritative config
+ok 286 - unapproved route coefficients are still disabled in the authoritative config
+  ---
+  duration_ms: 0.9343
+  type: 'test'
+  ...
+# Subtest: experimental route coefficients may be calculated without declaring them canon
+ok 287 - experimental route coefficients may be calculated without declaring them canon
+  ---
+  duration_ms: 10.0406
+  type: 'test'
+  ...
+# Subtest: historical 317x break and cold 4.35x remain disabled
+ok 288 - historical 317x break and cold 4.35x remain disabled
+  ---
+  duration_ms: 2.3095
+  type: 'test'
+  ...
+# Subtest: V4.4 telemetry collects enemy-spawn and attack hooks
+ok 289 - V4.4 telemetry collects enemy-spawn and attack hooks
+  ---
+  duration_ms: 1.5856
+  type: 'test'
+  ...
+1..289
+# tests 289
+# suites 0
+# pass 289
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 19693.464

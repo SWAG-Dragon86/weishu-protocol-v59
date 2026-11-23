@@ -1,0 +1,59 @@
+{
+  "schema": "weishu.v5.rejections/1",
+  "history": [
+    {
+      "name": "缄默德克萨斯",
+      "status": "废弃",
+      "reason": "整张取消",
+      "source": "2026-11-16 handoff C/D/E"
+    },
+    {
+      "name": "寒檀",
+      "status": "废弃",
+      "reason": "从既定卡池移除",
+      "source": "2026-11-16 handoff C/D/E"
+    },
+    {
+      "name": "水灯心",
+      "status": "废弃",
+      "reason": "商店删除",
+      "source": "2026-11-16 handoff C/D/E"
+    },
+    {
+      "name": "普通诗怀雅",
+      "status": "废弃",
+      "reason": "被风絮等替换",
+      "source": "2026-11-16 handoff C/D/E"
+    },
+    {
+      "name": "琳琅诗怀雅",
+      "status": "废弃",
+      "reason": "被风絮等替换",
+      "source": "2026-11-16 handoff C/D/E"
+    },
+    {
+      "name": "鸿雪",
+      "status": "废弃",
+      "reason": "由缇缇替换",
+      "source": "2026-11-16 handoff C/D/E"
+    },
+    {
+      "name": "酒神",
+      "status": "废弃",
+      "reason": "由焰影苇草替换",
+      "source": "2026-11-16 handoff C/D/E"
+    },
+    {
+      "name": "远见",
+      "status": "废弃",
+      "reason": "小盟约彻底删除",
+      "source": "2026-11-16 handoff C/D/E"
+    },
+    {
+      "name": "望",
+      "status": "候选",
+      "reason": "尚未纳入正式炎12人，候选而非废弃",
+      "source": "2026-11-16 handoff C/D/E"
+    }
+  ]
+}
