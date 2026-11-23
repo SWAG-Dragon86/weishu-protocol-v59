@@ -1,0 +1,216 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
+import { buildRc1Data, rcDigest, covenants, routes, levels, rcRouteValue } from '../src/v59-rc1-data.mjs';
+import { auditSSOT } from '../src/ssot.mjs';
+
+export const root=fileURLToPath(new URL('../',import.meta.url));
+export const engine=path.join(root,'运行环境','v59-rc1-engine');
+const source=path.join(root,'Stronghold-Protocol');
+const stamp=path.join(engine,'rc1-build.json');
+const reports=path.join(root,'reports','v59-rc1');
+const pin='55f528e9fc4872388360ee85e13eca8594856204';
+
+function replace(text,old,next) {
+  assert.equal(text.split(old).length,2,'Patch context drift: '+old);
+  return text.replace(old,next);
+}
+
+const scaleHelper=`
+function rc1Scale(battle, bondId, base, oldSlope, layers) {
+  const slope = battle.data.raw.config?.weishuRC1?.bonds?.[bondId]?.slope;
+  return layers <= 200 || slope == null ? base + oldSlope * layers
+    : base + 200 * oldSlope + (layers - 200) * slope;
+}
+`;
+
+function patched(relative, lines) {
+  const body=fs.readFileSync(path.join(source,relative),'utf8').replaceAll('\r\n','\n');
+  const content=lines.reduce((text,[before,after])=>replace(text,before,after),body);
+  fs.writeFileSync(path.join(engine,relative),content);
+}
+
+function coreBonds() {
+  patched('server/sim/content/bonds/core.js',[
+    ['const num = S.num;','const num = S.num;\n'+scaleHelper],
+    ['num(bb.base_atk) + num(bb.atk_per_stack) * L()', "rc1Scale(battle, 'yanShip', num(bb.base_atk), num(bb.atk_per_stack), L())"],
+    ['num(main.base_time, 0) + num(main.time_per_stack, 0) * L',"rc1Scale(battle, 'sargonShip', num(main.base_time, 0), num(main.time_per_stack, 0), L)"],
+    ["num(bb.base_damage_scale, 1) + num(bb.damage_scale_per_stack, 0) * S.bondLayers(battle, pid, 'victoriaShip')",
+      "rc1Scale(battle, 'victoriaShip', num(bb.base_damage_scale, 1), num(bb.damage_scale_per_stack, 0), S.bondLayers(battle, pid, 'victoriaShip'))"],
+    ["ex + per * S.bondLayers(battle, pid, 'kjeragShip')", "rc1Scale(battle, 'kjeragShip', ex, per, S.bondLayers(battle, pid, 'kjeragShip'))"],
+    ["1 + num(bb.base_ammo_percent, 0) + num(bb.ammo_percent_per_stack, 0) * S.bondLayers(battle, pid, 'lateranoShip')",
+      "1 + rc1Scale(battle, 'lateranoShip', num(bb.base_ammo_percent, 0), num(bb.ammo_percent_per_stack, 0), S.bondLayers(battle, pid, 'lateranoShip'))"],
+    ["num(bb.base_max_hp, 0) + num(bb.max_hp_per_stack, 0) * S.bondLayers(battle, pid, 'egirShip')",
+      "rc1Scale(battle, 'egirShip', num(bb.base_max_hp, 0), num(bb.max_hp_per_stack, 0), S.bondLayers(battle, pid, 'egirShip'))"],
+    ["num(bb.base_damage, 0) + num(bb.damage_per_stack, 0) * S.bondLayers(battle, pid, 'siracusaShip')",
+      "rc1Scale(battle, 'siracusaShip', num(bb.base_damage, 0), num(bb.damage_per_stack, 0), S.bondLayers(battle, pid, 'siracusaShip'))"],
+    ["num(bb.base_max_atk_when_born, 0) + num(bb.max_atk_when_born_per_stack, 0) * S.bondLayers(battle, pid, 'kazimierzShip')",
+      "rc1Scale(battle, 'kazimierzShip', num(bb.base_max_atk_when_born, 0), num(bb.max_atk_when_born_per_stack, 0), S.bondLayers(battle, pid, 'kazimierzShip'))"],
+    ['if (version) reg.installExtra(battle);','if (version || battle.data.raw.config?.weishuRC1) reg.installExtra(battle);'],
+  ]);
+  patched('server/sim/content/bonds/regulation.js',[
+    ['const num = S.num;','const num = S.num;\n'+scaleHelper],
+    ["atk: num(bb.atk_base) + num(bb.atk_per_stack) * L,\n      hp:",
+      "atk: rc1Scale(battle, 'ursusShip', num(bb.atk_base), num(bb.atk_per_stack), L),\n      hp:"],
+    ['(num(bb.dot_atk_scale_base) + num(bb.dot_atk_scale_per_stack) * L) * st.stacks',
+      "rc1Scale(battle, 'iberiaShip', num(bb.dot_atk_scale_base), num(bb.dot_atk_scale_per_stack), L) * st.stacks"],
+    ["num(bb.atk_base) + num(bb.atk_per_stack) * S.bondLayers(battle, pid, 'lethaniaShip')",
+      "rc1Scale(battle, 'lethaniaShip', num(bb.atk_base), num(bb.atk_per_stack), S.bondLayers(battle, pid, 'lethaniaShip'))"],
+    ["if (!S.isVersionData() || !battle || !Array.isArray(battle.players)) return;",
+      "if (!battle || !Array.isArray(battle.players) || (!S.isVersionData() && !battle.data.raw.config?.weishuRC1)) return;"],
+    ["function installSargon2(battle, pid, effectId, members) {",
+      "function installSargon2(battle, pid, effectId, members, terrainOnly = false) {"],
+    ["  battle.on('skillStart', ({ unit }) => {\n    if (!set.has(unit)) return;\n    const L = S.bondLayers(battle, pid, 'sargonShip');",
+      "  if (!terrainOnly) battle.on('skillStart', ({ unit }) => {\n    if (!set.has(unit)) return;\n    const L = S.bondLayers(battle, pid, 'sargonShip');"],
+    ["    for (const [bondId, effectId, fn] of EXTRA) {",
+      `    const sand = p.bonds?.sargonShip;
+    if (battle.data.raw.config?.weishuRC1 && sand?.active && sand.count >= 6 && sand.layers >= 200 &&
+        S.playerBondRecord(battle, pid, 'sargonShip')?.effectId !== 'bondeffect_sargon_2' &&
+        p.input.weishuResearchRoutes?.some(route => route.routeId === 'legacy_rule_021' && route.bondId === 'sargonShip')) {
+      const members = S.bondMembers(battle, pid, 'sargonShip');
+      if (members.length) installSargon2(battle, pid, 'bondeffect_sargon_2', members, true);
+    }
+    for (const [bondId, effectId, fn] of EXTRA) {`],
+  ]);
+  patched('server/match/weishuV57.mjs',[
+    ["sargonQuicksandAvailable:bondId==='sargonShip'&&gd.bond(bondId)?.effectId==='bondeffect_sargon_2'",
+      "sargonQuicksandAvailable:bondId==='sargonShip'&&(!!gd.raw.config?.weishuRC1||gd.bond(bondId)?.effectId==='bondeffect_sargon_2')"],
+  ]);
+}
+
+function researchRoutes() {
+  patched('server/sim/weishuResearchEvolution.js',[
+    ["  const isEcho = unit => unit?.def.raw?.weishuResearchCard && unit.def.charId === 'char_x_weishu_echo';",
+      "  const isEcho = unit => unit?.def.raw?.weishuResearchCard && (unit.def.charId === 'char_x_weishu_echo' || unit.def.raw.weishuRc1Echo);"],
+    ["  battle.on('deploy', ({ unit }) => { if (isEcho(unit)) updateEcho(unit); });",
+      `  battle.on('deploy', ({ unit }) => {
+    if (!isEcho(unit)) return;
+    updateEcho(unit);
+    if (!unit.def.raw.weishuRc1Echo) return;
+    if (unit.def.raw.module?.active) battle.addBuff(unit,{key:'rc1:bassline:module',mods:{dmgTakenMul:0.85}});
+    battle.every(0.5, () => {
+      if (!unit.alive || !unit.deployed) return;
+      const adjacent=battle.allyUnits.some(ally=>ally!==unit && ally.kind==='op' && ally.alive && ally.deployed &&
+        Math.max(Math.abs(ally.x-unit.x),Math.abs(ally.y-unit.y)) <= 1);
+      battle.addBuff(unit,{key:'rc1:bassline:teaching', duration:0.75,mods:{resFlat:12+(adjacent?4:0)}});
+    }, {owner:unit});
+  });`],
+    ["    const candidate = route === eternal && battle.flags.weishuEternalLeaderCurve\n      ? battle.flags.weishuEternalLeaderCurve : candidates[route];",
+      "    const candidate = battle.data.raw.config?.weishuRC1?.routes?.[route] ?? (route === eternal && battle.flags.weishuEternalLeaderCurve\n      ? battle.flags.weishuEternalLeaderCurve : candidates[route]);"],
+    ["    const amount = candidate.base + (bond.layers - 200) * candidate.perLayer;",
+      `    const L = bond.layers, n = L - 200;
+    const tail = candidate.tail;
+    const amount = tail && L > tail.afterLayer ? tail.valueAt3000 + tail.slopeAbove3000 * (L - tail.afterLayer)
+      : candidate.base + n * candidate.perLayer + (candidate.quadratic ?? 0) * n * n;`],
+    ["    } else if (isEcho(unit)) {\n      const target",
+      `    } else if (unit.def.raw.weishuRc1Echo && isEcho(unit)) {
+      const range = new Set();
+      const width=battle.grid.cols;
+      for (let r=unit.tileR-1;r<=unit.tileR+1;r++) for(let c=unit.tileC-1;c<=unit.tileC+1;c++) {
+        if(battle.grid.inRect(r,c))range.add(r*width+c);
+      }
+      battle.addBuff(unit,{key:'rc1:bassline:heal-only',duration:skill.duration,flags:{disarm:true}});
+      const heal = () => {
+        const allies=battle.injuredAlliesInKeys([...range],unit,true);
+        const target=allies.sort((a,b)=>a.hpRatio-b.hpRatio)[0];
+        if(!target)return;
+        battle.heal({source:unit,target,amount:unit.s.atk});
+        battle.addBuff(target,{key:echoKey+':shield',refresh:'replace',duration:8,
+          shield:unit.s.atk*skill.bb['attack@scale'],shieldType:'arts',source:unit});
+        battle.fx('shield',{x:target.x,y:target.y,id:target.id,from:unit.id});
+      };
+      heal();
+      battle.every(skill.bb.base_attack_time, (b,job)=>{
+        if(!unit.alive || !skill.active) { job.cancel(); return; }
+        heal();
+      },{owner:unit});
+    } else if (isEcho(unit)) {
+      const target`],
+    ["  legacy_rule_014(battle, scope, bond) {\n    battle.on('damageApplied'",
+      `  legacy_rule_014(battle, scope, bond) {
+    const rc1 = battle.data.raw.config?.weishuRC1?.routes?.legacy_rule_014;
+    if (rc1?.extras) {
+      const ember = new WeakMap();
+      const fragility = rc1.extras.cooldownElementalFragilityPct / 100;
+      battle.on('hit', event => {
+        const end = ember.get(event.target);
+        if (end != null && event.dmg.type === 'elemental' && battle.time <= end &&
+            scope.coefficient(bond)) event.dmg.mul *= 1 + fragility;
+      });
+      battle.on('elementBurst', ({ source, credit, target, element }) => {
+        const actor = credit ?? source;
+        if (element !== 'burn' || !scope.coefficient(bond) || !scope.isMember(actor, bond) || !isEnemy(target)) return;
+        if ((ember.get(target) ?? -1) >= battle.time) return;
+        const duration = rc1.extras.emberDurationSec;
+        const end = battle.time + duration;
+        ember.set(target,end);
+        battle.every(1, (b, job) => {
+          if (!target.alive || battle.time > end + 1e-7) {
+            if (ember.get(target) === end) ember.delete(target);
+            job.cancel();
+            return;
+          }
+          if (scope.coefficient(bond)) {
+            const layers = scope.player.bonds[bond].layers;
+            routeDamage(battle, scope, bond, actor, target, 8000 + 5 * (layers - 200), 'true', 'rc1-ember');
+            scope.record(bond,'emberTicks');
+          }
+        }, { owner:target });
+      });
+    }
+    battle.on('damageApplied'`],
+    ["      battle.dealElementDamage({ source: null, credit: source, target, element: 'burn',\n        amount: source.s.atk * value, tags: ['custom:evolution:scorch'] });",
+      `      const gauge=battle.dealElementDamage({ source:null, credit:source, target, element:'burn',
+        amount:source.s.atk*value, tags:['custom:evolution:scorch'] });
+      if (rc1?.extras && gauge > 0 && target.alive && openHp(target)) {
+        const levels=Object.keys(rc1.extras.directHitElementalToHpConversion).map(Number).sort((a,b)=>a-b);
+        const values=rc1.extras.directHitElementalToHpConversion;
+        const L=scope.player.bonds[bond].layers;
+        const upper=levels.find(n=>n>=L) ?? levels.at(-1);
+        const lower=levels[levels.indexOf(upper)-1] ?? upper;
+        const ratio=lower===upper || L>=upper?values[upper]:values[lower]+(L-lower)*(values[upper]-values[lower])/(upper-lower);
+        routeDamage(battle,scope,bond,source,target,gauge*ratio,'elemental','rc1-scorch');
+      }`],
+  ]);
+}
+
+export function prepareRc1() {
+  assert.ok(auditSSOT(root).ok);
+  assert.equal(fs.readFileSync(path.join(source,'.yoshu-source-revision'),'utf8').trim(),pin);
+  const {data,changes,conflicts}=buildRc1Data(root);
+  fs.mkdirSync(reports,{recursive:true});
+  fs.cpSync(source,engine,{recursive:true,filter:file=>!(path.basename(file)==='node_modules')});
+  if (!fs.existsSync(path.join(engine,'node_modules'))) {
+    fs.cpSync(path.join(source,'node_modules'),path.join(engine,'node_modules'),{recursive:true});
+  }
+  for(const name of ['chess','garrisons','tokens','enemies','bonds','effects','bands','config']) {
+    fs.writeFileSync(path.join(engine,'data',name+'.json'),JSON.stringify(data[name])+'\n');
+  }
+  coreBonds();
+  researchRoutes();
+  patched('server/sim/attack/health.js',[
+    ['export function leaderHitCancelled(battle, target, amount) {',
+      'export function leaderHitCancelled(battle, target, amount) {\n  if (battle.data.raw.config?.weishuRC1) return false;'],
+  ]);
+  const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
+    'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js',
+    'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
+    'server/match/weishuV57.mjs'];
+  const sha256=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex')]));
+  const result={scope:'RC1_CANDIDATE',pin,rcDigest,sha256,counts:{operators:changes.length,covenants:covenants.length,routes:routes.length},conflicts};
+  fs.writeFileSync(stamp,JSON.stringify(result,null,2)+'\n');
+  fs.writeFileSync(path.join(reports,'runtime-diff.json'),JSON.stringify({...result,operators:changes,
+    bonds:covenants.map(b=>({id:b.bondId,name:b.covenant,field:b.feature,oldBase:b.oldBase,
+      oldSlope:b.oldSlope,newSlope:b.recommendedSlope,
+      before:Object.fromEntries(levels.map(L=>[L,b.oldAt200+(L-200)*b.oldSlope])),
+      after:Object.fromEntries(levels.map(L=>[L,b.oldAt200+(L-200)*b.recommendedSlope]))})),
+    routes:routes.map(r=>({id:r.routeId,oldBase:r.originalResearchBase,oldSlope:r.originalResearchSlope,
+      levels:Object.fromEntries(levels.map(L=>[L,rcRouteValue(data.config.weishuRC1.routes[r.routeId],L)]))}))},null,2)+'\n');
+  return result;
+}
+
+if (process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
+  console.log(JSON.stringify(prepareRc1()));
+}

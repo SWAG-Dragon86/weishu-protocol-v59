@@ -1,0 +1,51 @@
+{
+  "schema": "weishu.v59.mech-valuation/1",
+  "attackDamage": {
+    "phys": "max(raw*(1-pctIgnoreDEF?) - effectiveDEF, 0.05*raw) (resolve on native Battle)",
+    "arts": "max(raw*(1-effectiveRES/100),0.05*raw)",
+    "true": "raw after registered damage-modifier, avoid recursive damage events",
+    "effectiveDPS": "sum(actual enemy HP removed, capped by actual remaining enemy/boss pool) / battle game seconds"
+  },
+  "devour": {
+    "source": "server/sim/content/bonds/core.js; src/v59-research-evolution.mjs",
+    "perTargetValue": "marginal effective dps from swallowed base ATK inheritance + survival gain + legitimate permanent growth - donor DPS/control/deployed-slot loss",
+    "candidateSpecialAtL": "0.10+0.000166666667*(L-200)",
+    "legalPrerequisites": "valid swallowed identity target & position & route unlock; not on Boss/ally-assist for new stack; once per identity per battle",
+    "inputs": [
+      "legally swallowed unit original baseATK",
+      "how long inherited ATK stays active",
+      "missed attacks and displaced donor",
+      "actual buffs for regen/first resurrection",
+      "normal-battle permanent stack deltas"
+    ],
+    "mustNotDo": "credit invisible/dead donor output; simulate fake prey in boss round"
+  },
+  "merit": {
+    "source": "src/v59-research-evolution.mjs",
+    "candidateAtL": "meritATK=12+0.03*(L-200); per-legal-kill attack += meritATK, defense += meritATK/2",
+    "historyPersistence": "NOT proven; preserve approved historic rules; match-side persistent ledger must be justified and tested before enable",
+    "score": "Σ(t) of real active merit ATK buff * effective attacking uptime plus damage avoided by real DEF buff",
+    "mustNotDo": "assign 20 synthetic merit stacks to boss round"
+  },
+  "champion": {
+    "source": "src/v59-research-evolution.mjs",
+    "candidateAtL": "bonus=0.12+0.000117647059*(L-200)",
+    "legalTrigger": "5 valid allied deployments -> most recently eligible Kazimierz champion for 6s; spend 5 reputation, no fake deployment",
+    "score": "sum_of_actual_champion_effective_hp_during_buffs - identical no-buff matched run, / observed_seconds",
+    "mustNotDo": "classify zero damage from no attack windows as proof bonus coefficient useless"
+  },
+  "relativeStackValue": {
+    "measuredRate": "sum(legally applied permanent stack increases) / sum(eligible completed normal rounds)",
+    "actualMarginalPerRound": "[U(L + measuredRate) - U(L)] / U(L) in same enemies, roster, equipment and game seconds",
+    "target": "3.333% per eligible normal round in comparable, non-saturated effect channels; not equal total team DPS",
+    "ifSaturated": "report marginal=0 and duration/coverage cap, do not uncap without approval",
+    "ifNotTriggered": "TRIGGER_NOT_MET, do not count as measured zero-utility",
+    "differentChannels": [
+      "enemy HP removed",
+      "effective ally HP damage prevented",
+      "heal and shield actually absorbed",
+      "crowd control target-seconds",
+      "economic net Gold or unit advantage"
+    ]
+  }
+}

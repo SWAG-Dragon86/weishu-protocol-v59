@@ -1,0 +1,5779 @@
+{
+  "schema": "weishu.v59.operator-reference-rc/3",
+  "source": [
+    "V5.9 data/cards.json",
+    "third-round native individual audit",
+    "four operator wiki researched patch"
+  ],
+  "rules": {
+    "talentNotChanged": true,
+    "skillEffectsNotInvented": true,
+    "noAutoApproval": true
+  },
+  "operators": [
+    {
+      "id": "op_001",
+      "name": "地灵",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 1,
+      "tierStatus": "已定稿",
+      "jobCandidate": "Supporter",
+      "charId": "char_183_skgoat",
+      "edition": "act2autochess-v2_1",
+      "normal": {
+        "hp": 946.0,
+        "atk": 411.0,
+        "def": 83.0,
+        "res": 15.0,
+        "interval": 1.9,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1225.0,
+        "atk": 477.0,
+        "def": 116.0,
+        "res": 20.0,
+        "interval": 1.9,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S1",
+      "skillIdObservedOrProposed": "skcom_atk_up[2]",
+      "moduleIdObservedOrProposed": "uniequip_002_skgoat",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "莱塔尼亚＋独行，I阶；常用S1，S2控制待测",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Earthspirit.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act2autochess-v2_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_002",
+      "name": "幽灵鲨",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Guard",
+      "charId": "char_143_ghost",
+      "edition": "act1autochess",
+      "normal": {
+        "hp": 1878.0,
+        "atk": 547.0,
+        "def": 274.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2380.0,
+        "atk": 720.0,
+        "def": 361.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S1",
+      "skillIdObservedOrProposed": "skcom_atk_up[3]",
+      "moduleIdObservedOrProposed": "uniequip_002_ghost",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Specter.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act1autochess",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_003",
+      "name": "德克萨斯",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Vanguard",
+      "charId": "char_102_texas",
+      "edition": "default",
+      "normal": {
+        "hp": 1285.0,
+        "atk": 410.0,
+        "def": 260.0,
+        "res": 0.0,
+        "interval": 1.05,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1828.0,
+        "atk": 525.0,
+        "def": 332.0,
+        "res": 0.0,
+        "interval": 1.05,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_texas_2",
+      "moduleIdObservedOrProposed": "uniequip_002_texas",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Texas.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_004",
+      "name": "惊蛰",
+      "major": [
+        "炎"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Caster",
+      "charId": "char_306_leizi",
+      "edition": "default",
+      "normal": {
+        "hp": 1041.0,
+        "atk": 530.0,
+        "def": 93.0,
+        "res": 15.0,
+        "interval": 2.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1391.0,
+        "atk": 677.0,
+        "def": 111.0,
+        "res": 20.0,
+        "interval": 2.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_leizi_2",
+      "moduleIdObservedOrProposed": "uniequip_002_leizi",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Leizi.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_005",
+      "name": "慕斯",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Guard",
+      "charId": "char_185_frncat",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1750.0,
+        "atk": 531.0,
+        "def": 290.0,
+        "res": 10.0,
+        "interval": 1.25,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2342.0,
+        "atk": 653.0,
+        "def": 339.0,
+        "res": 15.0,
+        "interval": 1.1574074074074074,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S1",
+      "skillIdObservedOrProposed": "skchr_frncat_1",
+      "moduleIdObservedOrProposed": "uniequip_002_frncat",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Mousse.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_006",
+      "name": "折桠",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Defender",
+      "charId": "char_4207_branch",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2849.0,
+        "atk": 637.0,
+        "def": 392.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3824.0,
+        "atk": 792.0,
+        "def": 528.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_branch_2",
+      "moduleIdObservedOrProposed": "uniequip_002_branch",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Vetochki.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_007",
+      "name": "拉普兰德",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Guard",
+      "charId": "char_140_whitew",
+      "edition": "act1autochess",
+      "normal": {
+        "hp": 1759.0,
+        "atk": 551.0,
+        "def": 288.0,
+        "res": 10.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2272.0,
+        "atk": 680.0,
+        "def": 341.0,
+        "res": 15.0,
+        "interval": 1.25,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_whitew_2",
+      "moduleIdObservedOrProposed": "uniequip_002_whitew",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Lappland.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act1autochess",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_008",
+      "name": "普罗旺斯",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Sniper",
+      "charId": "char_145_prove",
+      "edition": "default",
+      "normal": {
+        "hp": 1215.0,
+        "atk": 599.0,
+        "def": 148.0,
+        "res": 0.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1527.0,
+        "atk": 783.0,
+        "def": 223.0,
+        "res": 0.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_prove_1",
+      "moduleIdObservedOrProposed": "uniequip_002_prove",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "叙拉古获取/刷新经济效果，不能移除",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Provence.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_009",
+      "name": "深靛",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Caster",
+      "charId": "char_469_indigo",
+      "edition": "default",
+      "normal": {
+        "hp": 1139.0,
+        "atk": 921.0,
+        "def": 102.0,
+        "res": 20.0,
+        "interval": 3.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1356.0,
+        "atk": 1135.0,
+        "def": 113.0,
+        "res": 20.0,
+        "interval": 2.912621359223301,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_indigo_2",
+      "moduleIdObservedOrProposed": "uniequip_002_indigo",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Indigo.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_010",
+      "name": "烈夏",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Guard",
+      "charId": "char_194_leto",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1707.0,
+        "atk": 548.0,
+        "def": 297.0,
+        "res": 10.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2098.0,
+        "atk": 697.0,
+        "def": 376.0,
+        "res": 10.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_leto_2",
+      "moduleIdObservedOrProposed": "uniequip_002_leto",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Leto.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_011",
+      "name": "艾丝黛尔",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Guard",
+      "charId": "char_127_estell",
+      "edition": "default",
+      "normal": {
+        "hp": 2040.0,
+        "atk": 512.0,
+        "def": 252.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2589.0,
+        "atk": 674.0,
+        "def": 298.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S1",
+      "skillIdObservedOrProposed": "skchr_estell_2",
+      "moduleIdObservedOrProposed": "uniequip_002_estell",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Estelle.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_012",
+      "name": "角峰",
+      "major": [
+        "谢拉格"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Defender",
+      "charId": "char_199_yak",
+      "edition": "default",
+      "normal": {
+        "hp": 2466.0,
+        "atk": 313.0,
+        "def": 478.0,
+        "res": 5.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3404.0,
+        "atk": 358.0,
+        "def": 648.0,
+        "res": 5.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_yak_2",
+      "moduleIdObservedOrProposed": "uniequip_002_yak",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Matterhorn.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_013",
+      "name": "野鬃",
+      "major": [
+        "卡西米尔"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Vanguard",
+      "charId": "char_496_wildmn",
+      "edition": "default",
+      "normal": {
+        "hp": 1482.0,
+        "atk": 443.0,
+        "def": 290.0,
+        "res": 0.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1971.0,
+        "atk": 564.0,
+        "def": 347.0,
+        "res": 0.0,
+        "interval": 0.970873786407767,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_wildmn_2",
+      "moduleIdObservedOrProposed": "uniequip_002_wildmn",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Wild%20Mane.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_014",
+      "name": "隐现",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 1,
+      "tierStatus": "候选",
+      "jobCandidate": "Sniper",
+      "charId": "char_498_inside",
+      "edition": "default",
+      "normal": {
+        "hp": 1123.0,
+        "atk": 422.0,
+        "def": 140.0,
+        "res": 0.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1421.0,
+        "atk": 531.0,
+        "def": 167.0,
+        "res": 0.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_inside_2",
+      "moduleIdObservedOrProposed": "uniequip_002_inside",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Insider.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_015",
+      "name": "Miss.Christine",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Caster",
+      "charId": "char_4198_christ",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 960.0,
+        "atk": 469.0,
+        "def": 93.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1279.0,
+        "atk": 581.0,
+        "def": 111.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_christ_2",
+      "moduleIdObservedOrProposed": "uniequip_002_christ",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Miss.Christine.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_016",
+      "name": "哈洛德",
+      "major": [
+        "谢拉格",
+        "维多利亚"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Medic",
+      "charId": "char_4114_harold",
+      "edition": "default",
+      "normal": {
+        "hp": 1176.0,
+        "atk": 295.0,
+        "def": 78.0,
+        "res": 10.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1408.0,
+        "atk": 381.0,
+        "def": 94.0,
+        "res": 10.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_harold_2",
+      "moduleIdObservedOrProposed": "uniequip_002_harold",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Harold.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_017",
+      "name": "复奏",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 2,
+      "tierStatus": "已定稿",
+      "jobCandidate": "Caster",
+      "charId": "char_4031_liesel",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1174.0,
+        "atk": 670.0,
+        "def": 101.0,
+        "res": 15.0,
+        "interval": 2.9,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1517.0,
+        "atk": 832.0,
+        "def": 119.0,
+        "res": 20.0,
+        "interval": 2.9,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_liesel_2",
+      "moduleIdObservedOrProposed": "uniequip_002_liesel",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "II阶莱塔尼亚＋奇迹；每回合首次主动刷新叠层，整备区有效",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Ripresa.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_018",
+      "name": "奥斯塔",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Sniper",
+      "charId": "char_346_aosta",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1728.0,
+        "atk": 587.0,
+        "def": 167.0,
+        "res": 0.0,
+        "interval": 2.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2308.0,
+        "atk": 717.0,
+        "def": 186.0,
+        "res": 0.0,
+        "interval": 2.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_aosta_2",
+      "moduleIdObservedOrProposed": "uniequip_002_aosta",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Aosta.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_019",
+      "name": "安哲拉",
+      "major": [
+        "阿戈尔",
+        "伊比利亚"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Sniper",
+      "charId": "char_218_cuttle",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1163.0,
+        "atk": 881.0,
+        "def": 101.0,
+        "res": 0.0,
+        "interval": 2.7,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1473.0,
+        "atk": 1109.0,
+        "def": 120.0,
+        "res": 0.0,
+        "interval": 2.7,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S1",
+      "skillIdObservedOrProposed": "skcom_atk_up[3]",
+      "moduleIdObservedOrProposed": "uniequip_002_cuttle",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "同时关联阿戈尔与伊比利亚正式名单",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Andreana.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_020",
+      "name": "小满",
+      "major": [
+        "炎"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Supporter",
+      "charId": "char_4122_grabds",
+      "edition": "default",
+      "normal": {
+        "hp": 977.0,
+        "atk": 442.0,
+        "def": 81.0,
+        "res": 15.0,
+        "interval": 1.7592592592592593,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1270.0,
+        "atk": 553.0,
+        "def": 95.0,
+        "res": 20.0,
+        "interval": 1.6964285714285714,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_grabds_2",
+      "moduleIdObservedOrProposed": "uniequip_002_grabds",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Grain%20Buds.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_021",
+      "name": "折光",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Caster",
+      "charId": "char_499_kaitou",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 948.0,
+        "atk": 496.0,
+        "def": 89.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1265.0,
+        "atk": 609.0,
+        "def": 105.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_kaitou_2",
+      "moduleIdObservedOrProposed": "uniequip_002_kaitou",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Diamante.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_022",
+      "name": "泡泡",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Defender",
+      "charId": "char_381_bubble",
+      "edition": "default",
+      "normal": {
+        "hp": 2391.0,
+        "atk": 314.0,
+        "def": 495.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3373.0,
+        "atk": 358.0,
+        "def": 682.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_bubble_2",
+      "moduleIdObservedOrProposed": "uniequip_002_bubble",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Bubble.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_023",
+      "name": "洛洛",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Caster",
+      "charId": "char_4040_rockr",
+      "edition": "default",
+      "normal": {
+        "hp": 1078.0,
+        "atk": 283.0,
+        "def": 99.0,
+        "res": 15.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1406.0,
+        "atk": 341.0,
+        "def": 128.0,
+        "res": 20.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_rockr_2",
+      "moduleIdObservedOrProposed": "uniequip_002_rockr",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Rockrock.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_024",
+      "name": "灰毫",
+      "major": [
+        "卡西米尔"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Defender",
+      "charId": "char_431_ashlok",
+      "edition": "default",
+      "normal": {
+        "hp": 2218.0,
+        "atk": 728.0,
+        "def": 379.0,
+        "res": 0.0,
+        "interval": 2.8,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3155.0,
+        "atk": 895.0,
+        "def": 494.0,
+        "res": 0.0,
+        "interval": 2.8,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skcom_atk_up[3]",
+      "moduleIdObservedOrProposed": "uniequip_002_ashlok",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Ashlock.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_025",
+      "name": "瑰盐",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Medic",
+      "charId": "char_4163_rosesa",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1285.0,
+        "atk": 254.0,
+        "def": 121.0,
+        "res": 0.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1634.0,
+        "atk": 334.0,
+        "def": 143.0,
+        "res": 0.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_rosesa_2",
+      "moduleIdObservedOrProposed": "uniequip_002_rosesa",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Rose%20Salt.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_026",
+      "name": "真理",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Supporter",
+      "charId": "char_195_glassb",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 991.0,
+        "atk": 436.0,
+        "def": 84.0,
+        "res": 15.0,
+        "interval": 1.9,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1279.0,
+        "atk": 513.0,
+        "def": 99.0,
+        "res": 20.0,
+        "interval": 1.532258064516129,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_glassb_2",
+      "moduleIdObservedOrProposed": "uniequip_002_glassb",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "低价购买例外，不能回退为通用三金币",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Istina.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_027",
+      "name": "矩",
+      "major": [
+        "炎"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Sniper",
+      "charId": "char_4221_ju",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1243.0,
+        "atk": 817.0,
+        "def": 95.0,
+        "res": 0.0,
+        "interval": 2.4,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1589.0,
+        "atk": 1012.0,
+        "def": 113.0,
+        "res": 0.0,
+        "interval": 2.4,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_ju_2",
+      "moduleIdObservedOrProposed": "uniequip_002_ju",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Ju.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_028",
+      "name": "砾",
+      "major": [
+        "卡西米尔"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Specialist",
+      "charId": "char_237_gravel",
+      "edition": "default",
+      "normal": {
+        "hp": 1267.0,
+        "atk": 352.0,
+        "def": 281.0,
+        "res": 0.0,
+        "interval": 0.93,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1612.0,
+        "atk": 430.0,
+        "def": 363.0,
+        "res": 0.0,
+        "interval": 0.93,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S1",
+      "skillIdObservedOrProposed": "skchr_gravel_2",
+      "moduleIdObservedOrProposed": "uniequip_002_gravel",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Gravel.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_029",
+      "name": "莎草",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Medic",
+      "charId": "char_4139_papyrs",
+      "edition": "default",
+      "normal": {
+        "hp": 1440.0,
+        "atk": 338.0,
+        "def": 124.0,
+        "res": 0.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1639.0,
+        "atk": 450.0,
+        "def": 173.0,
+        "res": 0.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S1",
+      "skillIdObservedOrProposed": "skchr_papyrs_1",
+      "moduleIdObservedOrProposed": "uniequip_002_papyrs",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Papyrus.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_030",
+      "name": "蓝毒",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Sniper",
+      "charId": "char_129_bluep",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 953.0,
+        "atk": 442.0,
+        "def": 104.0,
+        "res": 5.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1152.0,
+        "atk": 548.0,
+        "def": 123.0,
+        "res": 5.0,
+        "interval": 0.9803921568627451,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S1",
+      "skillIdObservedOrProposed": "skchr_bluep_1",
+      "moduleIdObservedOrProposed": "uniequip_002_bluep",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Blue%20Poison.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_031",
+      "name": "送葬人",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Sniper",
+      "charId": "char_279_excu",
+      "edition": "default",
+      "normal": {
+        "hp": 1694.0,
+        "atk": 613.0,
+        "def": 161.0,
+        "res": 0.0,
+        "interval": 2.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2146.0,
+        "atk": 750.0,
+        "def": 179.0,
+        "res": 0.0,
+        "interval": 2.233009708737864,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_excu_2",
+      "moduleIdObservedOrProposed": "uniequip_002_excu",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Executor.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_032",
+      "name": "雪猎",
+      "major": [
+        "谢拉格"
+      ],
+      "tier": 2,
+      "tierStatus": "候选",
+      "jobCandidate": "Sniper",
+      "charId": "char_4211_snhunt",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1274.0,
+        "atk": 831.0,
+        "def": 171.0,
+        "res": 0.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1725.0,
+        "atk": 1013.0,
+        "def": 208.0,
+        "res": 0.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_snhunt_2",
+      "moduleIdObservedOrProposed": "uniequip_002_snhunt",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Snow%20Hunter.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_033",
+      "name": "乌啾",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4224_turdus",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1419.0,
+        "atk": 376.0,
+        "def": 140.0,
+        "res": 0.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1757.0,
+        "atk": 480.0,
+        "def": 166.0,
+        "res": 0.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_turdus_2",
+      "moduleIdObservedOrProposed": "uniequip_002_turdus",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_034",
+      "name": "伺夜",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_427_vigil",
+      "edition": "default",
+      "normal": {
+        "hp": 1439.0,
+        "atk": 378.0,
+        "def": 130.0,
+        "res": 0.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1798.0,
+        "atk": 454.0,
+        "def": 161.0,
+        "res": 0.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_vigil_3",
+      "moduleIdObservedOrProposed": "uniequip_002_vigil",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_035",
+      "name": "凯瑟琳",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 3,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_4162_cathy",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2144.0,
+        "atk": 456.0,
+        "def": 353.0,
+        "res": 0.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2644.0,
+        "atk": 546.0,
+        "def": 423.0,
+        "res": 0.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_cathy_2",
+      "moduleIdObservedOrProposed": "uniequip_002_cathy",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "III阶维多利亚＋灵巧，获取重锤",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_036",
+      "name": "初雪",
+      "major": [
+        "谢拉格"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_174_slbell",
+      "edition": "default",
+      "normal": {
+        "hp": 1251.0,
+        "atk": 356.0,
+        "def": 89.0,
+        "res": 33.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1615.0,
+        "atk": 411.0,
+        "def": 99.0,
+        "res": 33.0,
+        "interval": 1.5384615384615385,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_slbell_2",
+      "moduleIdObservedOrProposed": "uniequip_002_slbell",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_037",
+      "name": "卡涅利安",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_426_billro",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1726.0,
+        "atk": 761.0,
+        "def": 198.0,
+        "res": 15.0,
+        "interval": 2.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2178.0,
+        "atk": 906.0,
+        "def": 218.0,
+        "res": 15.0,
+        "interval": 2.0,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_billro_3",
+      "moduleIdObservedOrProposed": "uniequip_002_billro",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "现莱塔尼亚＋迅捷；不恢复旧萨尔贡标签",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_038",
+      "name": "历阵锐枪芬",
+      "major": [
+        "卡西米尔"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1036_fang2",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1558.0,
+        "atk": 503.0,
+        "def": 295.0,
+        "res": 0.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2057.0,
+        "atk": 612.0,
+        "def": 344.0,
+        "res": 0.0,
+        "interval": 0.970873786407767,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_fang2_2",
+      "moduleIdObservedOrProposed": "uniequip_002_fang2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_039",
+      "name": "奥尔佳",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4245_alga",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1431.0,
+        "atk": 563.0,
+        "def": 353.0,
+        "res": 0.0,
+        "interval": 1.05,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1997.0,
+        "atk": 660.0,
+        "def": 424.0,
+        "res": 0.0,
+        "interval": 1.05,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_alga_2",
+      "moduleIdObservedOrProposed": "uniequip_002_alga",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_040",
+      "name": "忍冬",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4026_vulpis",
+      "edition": "default",
+      "normal": {
+        "hp": 1481.0,
+        "atk": 485.0,
+        "def": 304.0,
+        "res": 0.0,
+        "interval": 1.05,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2020.0,
+        "atk": 588.0,
+        "def": 354.0,
+        "res": 0.0,
+        "interval": 1.05,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_vulpis_3",
+      "moduleIdObservedOrProposed": "uniequip_002_vulpis",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_041",
+      "name": "斯卡蒂",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_263_skadi",
+      "edition": "default",
+      "normal": {
+        "hp": 2938.0,
+        "atk": 875.0,
+        "def": 220.0,
+        "res": 0.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3853.0,
+        "atk": 1045.0,
+        "def": 249.0,
+        "res": 0.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_skadi_3",
+      "moduleIdObservedOrProposed": "uniequip_002_skadi",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_042",
+      "name": "旅骨",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4232_hbound",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 916.0,
+        "atk": 373.0,
+        "def": 84.0,
+        "res": 30.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1198.0,
+        "atk": 459.0,
+        "def": 96.0,
+        "res": 30.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_hbound_2",
+      "moduleIdObservedOrProposed": "uniequip_002_hbound",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_043",
+      "name": "极光",
+      "major": [
+        "谢拉格"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_422_aurora",
+      "edition": "act1autochess",
+      "normal": {
+        "hp": 3100.0,
+        "atk": 747.0,
+        "def": 539.0,
+        "res": 0.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 4042.0,
+        "atk": 922.0,
+        "def": 635.0,
+        "res": 0.0,
+        "interval": 1.85,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_aurora_2",
+      "moduleIdObservedOrProposed": "uniequip_002_aurora",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act1autochess",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_044",
+      "name": "海沫",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4066_highmo",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1919.0,
+        "atk": 569.0,
+        "def": 385.0,
+        "res": 0.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2349.0,
+        "atk": 644.0,
+        "def": 437.0,
+        "res": 0.0,
+        "interval": 1.25,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_highmo_1",
+      "moduleIdObservedOrProposed": "uniequip_002_highmo",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_045",
+      "name": "海霓",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4079_haini",
+      "edition": "default",
+      "normal": {
+        "hp": 1267.0,
+        "atk": 365.0,
+        "def": 90.0,
+        "res": 33.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1534.0,
+        "atk": 434.0,
+        "def": 113.0,
+        "res": 33.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_haini_2",
+      "moduleIdObservedOrProposed": "uniequip_002_haini",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "恢复阿戈尔正式名单，不能删除",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_046",
+      "name": "深巡",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4137_udflow",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2334.0,
+        "atk": 364.0,
+        "def": 508.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3020.0,
+        "atk": 458.0,
+        "def": 678.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_udflow_2",
+      "moduleIdObservedOrProposed": "uniequip_002_udflow",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_047",
+      "name": "瑕光",
+      "major": [
+        "卡西米尔"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_423_blemsh",
+      "edition": "default",
+      "normal": {
+        "hp": 2334.0,
+        "atk": 428.0,
+        "def": 476.0,
+        "res": 10.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3096.0,
+        "atk": 522.0,
+        "def": 581.0,
+        "res": 10.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_blemsh_3",
+      "moduleIdObservedOrProposed": "uniequip_002_blemsh",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_048",
+      "name": "空弦",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_332_archet",
+      "edition": "default",
+      "normal": {
+        "hp": 1364.0,
+        "atk": 454.0,
+        "def": 146.0,
+        "res": 0.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1590.0,
+        "atk": 538.0,
+        "def": 180.0,
+        "res": 0.0,
+        "interval": 0.9803921568627451,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_archet_3",
+      "moduleIdObservedOrProposed": "uniequip_002_archet",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_049",
+      "name": "耶拉",
+      "major": [
+        "谢拉格"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4013_kjera",
+      "edition": "default",
+      "normal": {
+        "hp": 1121.0,
+        "atk": 246.0,
+        "def": 101.0,
+        "res": 20.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1450.0,
+        "atk": 300.0,
+        "def": 116.0,
+        "res": 20.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_kjera_2",
+      "moduleIdObservedOrProposed": "uniequip_002_kjera",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_050",
+      "name": "能天使",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_103_angel",
+      "edition": "default",
+      "normal": {
+        "hp": 1338.0,
+        "atk": 464.0,
+        "def": 136.0,
+        "res": 0.0,
+        "interval": 0.8695652173913043,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1670.0,
+        "atk": 559.0,
+        "def": 153.0,
+        "res": 0.0,
+        "interval": 0.8695652173913043,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_angel_3",
+      "moduleIdObservedOrProposed": "uniequip_002_angel",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_051",
+      "name": "至简",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": "Caster",
+      "charId": "char_4054_malist",
+      "edition": "default",
+      "normal": {
+        "hp": 1064.0,
+        "atk": 268.0,
+        "def": 100.0,
+        "res": 20.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1375.0,
+        "atk": 327.0,
+        "def": 115.0,
+        "res": 20.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_malist_2",
+      "moduleIdObservedOrProposed": "uniequip_002_malist",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "萨尔贡；一元购买例外",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Minimalist.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_052",
+      "name": "菲莱",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4148_philae",
+      "edition": "default",
+      "normal": {
+        "hp": 2323.0,
+        "atk": 507.0,
+        "def": 435.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3148.0,
+        "atk": 642.0,
+        "def": 516.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_philae_2",
+      "moduleIdObservedOrProposed": "uniequip_002_philae",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_053",
+      "name": "见行者",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 3,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_4036_forcer",
+      "edition": "act1autochess",
+      "normal": {
+        "hp": 1510.0,
+        "atk": 528.0,
+        "def": 316.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1999.0,
+        "atk": 666.0,
+        "def": 365.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_forcer_2",
+      "moduleIdObservedOrProposed": "uniequip_002_forcer",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "III阶拉特兰恢复S2和身后叠层",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act1autochess",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_054",
+      "name": "车尔尼",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4047_pianst",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2247.0,
+        "atk": 500.0,
+        "def": 461.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3050.0,
+        "atk": 593.0,
+        "def": 583.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_pianst_2",
+      "moduleIdObservedOrProposed": "uniequip_002_pianst",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_055",
+      "name": "风絮",
+      "major": [
+        "炎"
+      ],
+      "tier": 3,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4222_taraxa",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1556.0,
+        "atk": 368.0,
+        "def": 168.0,
+        "res": 0.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1746.0,
+        "atk": 437.0,
+        "def": 196.0,
+        "res": 0.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_taraxa_2",
+      "moduleIdObservedOrProposed": "none",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_056",
+      "name": "仇白",
+      "major": [
+        "炎"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4082_qiubai",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1959.0,
+        "atk": 607.0,
+        "def": 333.0,
+        "res": 10.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2304.0,
+        "atk": 733.0,
+        "def": 399.0,
+        "res": 10.0,
+        "interval": 1.2380952380952381,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_qiubai_3",
+      "moduleIdObservedOrProposed": "uniequip_002_qiubai",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_057",
+      "name": "余",
+      "major": [
+        "炎"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_2026_yu",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2703.0,
+        "atk": 548.0,
+        "def": 444.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3500.0,
+        "atk": 694.0,
+        "def": 532.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_yu_3",
+      "moduleIdObservedOrProposed": "uniequip_002_yu",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_058",
+      "name": "信仰搅拌机",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4194_rmixer",
+      "edition": "default",
+      "normal": {
+        "hp": 2638.0,
+        "atk": 418.0,
+        "def": 513.0,
+        "res": 0.0,
+        "interval": 1.1009174311926606,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3537.0,
+        "atk": 515.0,
+        "def": 669.0,
+        "res": 0.0,
+        "interval": 1.1009174311926606,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_rmixer_3",
+      "moduleIdObservedOrProposed": "uniequip_002_rmixer",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_059",
+      "name": "安洁莉娜",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_291_aglina",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1108.0,
+        "atk": 474.0,
+        "def": 100.0,
+        "res": 25.0,
+        "interval": 1.9,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1382.0,
+        "atk": 571.0,
+        "def": 113.0,
+        "res": 25.0,
+        "interval": 1.9,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_aglina_3",
+      "moduleIdObservedOrProposed": "uniequip_002_aglina",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_060",
+      "name": "异客",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_472_pasngr",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1215.0,
+        "atk": 603.0,
+        "def": 116.0,
+        "res": 20.0,
+        "interval": 2.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1442.0,
+        "atk": 746.0,
+        "def": 125.0,
+        "res": 20.0,
+        "interval": 2.1904761904761902,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_pasngr_1",
+      "moduleIdObservedOrProposed": "uniequip_002_pasngr",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_061",
+      "name": "归溟幽灵鲨",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1023_ghost2",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2214.0,
+        "atk": 637.0,
+        "def": 267.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2804.0,
+        "atk": 775.0,
+        "def": 303.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_ghost2_2",
+      "moduleIdObservedOrProposed": "uniequip_002_ghost2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "阿戈尔替身持续法伤，先处理复活；替身时长原版未核",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_062",
+      "name": "斥罪",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4065_judge",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2960.0,
+        "atk": 711.0,
+        "def": 474.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3836.0,
+        "atk": 874.0,
+        "def": 583.0,
+        "res": 10.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_judge_2",
+      "moduleIdObservedOrProposed": "uniequip_002_judge",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_063",
+      "name": "早露",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 4,
+      "tierStatus": "已定稿",
+      "jobCandidate": "SNIPER",
+      "charId": "char_197_poca",
+      "edition": "act3autochess-v3_1-research",
+      "normal": {
+        "hp": 1351,
+        "atk": 890,
+        "def": 100,
+        "res": 0,
+        "interval": 2.4,
+        "block": 1,
+        "cost": 22
+      },
+      "elite": {
+        "hp": 1619,
+        "atk": 1007,
+        "def": 115,
+        "res": 0,
+        "interval": 2.4,
+        "block": 1,
+        "cost": 22
+      },
+      "skillSelectedCandidate": "S3",
+      "skillIdObservedOrProposed": "skchr_poca_3",
+      "moduleIdObservedOrProposed": "uniequip_002_poca",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "技能S3锁定每个不同敌人，战斗内增加临时乌萨斯层数；同技能同敌人只计1次；不同施放可再次计数；战斗结束清零、不改永久层数",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "用户2026-11-16最终纠偏：临时层数，战斗结束清零；原cards.json永久层数措辞已过期"
+      },
+      "originalPanelRef": [
+        "https://terra-archive.net/en/operators/char_197_poca"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "FOUR_OPERATOR_WIKI_E2_AND_BACKUP_GAME_DATA",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": {
+        "source": "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Rosa.json",
+        "observedBlobSha": "14a6b146b0fa232778b795a44bbf6911bc3c6518",
+        "skillM3Example": "S3 M3 15 initialSP / 30 spCost / 8s / 4 heavy targets",
+        "moduleStage3Example": "SIE-X stage3 penetration 60% heavy DEF and extra 60% ATK phys",
+        "warning": "Wikipedia skill M3 data not automatically equal to AutoChess current skill tier; do not double-apply module."
+      }
+    },
+    {
+      "id": "op_064",
+      "name": "星熊",
+      "major": [
+        "炎"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_136_hsguma",
+      "edition": "default",
+      "normal": {
+        "hp": 2849.0,
+        "atk": 356.0,
+        "def": 557.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3513.0,
+        "atk": 455.0,
+        "def": 757.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_hsguma_2",
+      "moduleIdObservedOrProposed": "uniequip_002_hsguma",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_065",
+      "name": "森蚺",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_416_zumama",
+      "edition": "act1autochess",
+      "normal": {
+        "hp": 3440.0,
+        "atk": 835.0,
+        "def": 519.0,
+        "res": 0.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 4121.0,
+        "atk": 1029.0,
+        "def": 671.0,
+        "res": 0.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_zumama_3",
+      "moduleIdObservedOrProposed": "uniequip_002_zumama",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act1autochess",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_066",
+      "name": "水月",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 4,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_437_mizuki",
+      "edition": "default",
+      "normal": {
+        "hp": 1336.0,
+        "atk": 724.0,
+        "def": 302.0,
+        "res": 30.0,
+        "interval": 3.5,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1736.0,
+        "atk": 899.0,
+        "def": 338.0,
+        "res": 30.0,
+        "interval": 2.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_mizuki_2",
+      "moduleIdObservedOrProposed": "uniequip_002_mizuki",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "IV阶阿戈尔＋灵巧；范围减速随盟约层数成长",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_067",
+      "name": "流明",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4042_lumen",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1569.0,
+        "atk": 432.0,
+        "def": 88.0,
+        "res": 10.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1859.0,
+        "atk": 534.0,
+        "def": 103.0,
+        "res": 10.0,
+        "interval": 2.375,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_lumen_3",
+      "moduleIdObservedOrProposed": "uniequip_002_lumen",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_068",
+      "name": "涤火杰西卡",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1034_jesca2",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2589.0,
+        "atk": 461.0,
+        "def": 522.0,
+        "res": 0.0,
+        "interval": 1.7999999999999998,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3445.0,
+        "atk": 570.0,
+        "def": 676.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_jesca2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_jesca2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_069",
+      "name": "温蒂",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_400_weedy",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1803.0,
+        "atk": 548.0,
+        "def": 327.0,
+        "res": 0.0,
+        "interval": 1.1111111111111112,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2255.0,
+        "atk": 684.0,
+        "def": 371.0,
+        "res": 0.0,
+        "interval": 1.1111111111111112,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_weedy_3",
+      "moduleIdObservedOrProposed": "uniequip_002_weedy",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_070",
+      "name": "灵知",
+      "major": [
+        "谢拉格"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_206_gnosis",
+      "edition": "default",
+      "normal": {
+        "hp": 1587.0,
+        "atk": 410.0,
+        "def": 116.0,
+        "res": 25.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1989.0,
+        "atk": 477.0,
+        "def": 142.0,
+        "res": 25.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_gnosis_2",
+      "moduleIdObservedOrProposed": "uniequip_002_gnosis",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_071",
+      "name": "玛恩纳",
+      "major": [
+        "卡西米尔"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4064_mlynar",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 3241.0,
+        "atk": 326.0,
+        "def": 426.0,
+        "res": 15.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3907.0,
+        "atk": 380.0,
+        "def": 476.0,
+        "res": 15.0,
+        "interval": 1.1428571428571428,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_mlynar_3",
+      "moduleIdObservedOrProposed": "uniequip_002_mlynar",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_072",
+      "name": "白铁",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 4,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_4072_ironmn",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2042.0,
+        "atk": 517.0,
+        "def": 354.0,
+        "res": 0.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2493.0,
+        "atk": 609.0,
+        "def": 423.0,
+        "res": 0.0,
+        "interval": 1.4285714285714286,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_ironmn_3",
+      "moduleIdObservedOrProposed": "uniequip_002_ironmn",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "IV阶维多利亚＋助力，装备升级",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_073",
+      "name": "百炼嘉维尔",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1026_gvial2",
+      "edition": "default",
+      "normal": {
+        "hp": 2179.0,
+        "atk": 610.0,
+        "def": 320.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2811.0,
+        "atk": 777.0,
+        "def": 390.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_gvial2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_gvial2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_074",
+      "name": "维伊",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4226_veen",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1215.0,
+        "atk": 1142.0,
+        "def": 108.0,
+        "res": 20.0,
+        "interval": 3.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1484.0,
+        "atk": 1405.0,
+        "def": 117.0,
+        "res": 20.0,
+        "interval": 3.0,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_veen_3",
+      "moduleIdObservedOrProposed": "uniequip_002_veen",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_075",
+      "name": "艾雅法拉",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_180_amgoat",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1359.0,
+        "atk": 562.0,
+        "def": 109.0,
+        "res": 20.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1744.0,
+        "atk": 675.0,
+        "def": 118.0,
+        "res": 20.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_amgoat_3",
+      "moduleIdObservedOrProposed": "uniequip_002_amgoat",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_076",
+      "name": "莫斯提马",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_213_mostma",
+      "edition": "default",
+      "normal": {
+        "hp": 1428.0,
+        "atk": 734.0,
+        "def": 110.0,
+        "res": 20.0,
+        "interval": 2.9,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1695.0,
+        "atk": 874.0,
+        "def": 125.0,
+        "res": 20.0,
+        "interval": 2.761904761904762,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_mostma_3",
+      "moduleIdObservedOrProposed": "uniequip_002_mostma",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_077",
+      "name": "赫拉格",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_188_helage",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2868.0,
+        "atk": 658.0,
+        "def": 283.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3732.0,
+        "atk": 799.0,
+        "def": 317.0,
+        "res": 0.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_helage_2",
+      "moduleIdObservedOrProposed": "uniequip_002_helage",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_078",
+      "name": "远牙",
+      "major": [
+        "卡西米尔"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_430_fartth",
+      "edition": "default",
+      "normal": {
+        "hp": 1217.0,
+        "atk": 1020.0,
+        "def": 133.0,
+        "res": 0.0,
+        "interval": 2.7,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1419.0,
+        "atk": 1233.0,
+        "def": 153.0,
+        "res": 0.0,
+        "interval": 2.5714285714285716,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_fartth_3",
+      "moduleIdObservedOrProposed": "uniequip_002_fartth",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_079",
+      "name": "银灰",
+      "major": [
+        "谢拉格"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_172_svrash",
+      "edition": "default",
+      "normal": {
+        "hp": 2022.0,
+        "atk": 603.0,
+        "def": 329.0,
+        "res": 10.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2569.0,
+        "atk": 738.0,
+        "def": 374.0,
+        "res": 10.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_svrash_3",
+      "moduleIdObservedOrProposed": "uniequip_002_svrash",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_080",
+      "name": "风笛",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_222_bpipe",
+      "edition": "default",
+      "normal": {
+        "hp": 1738.0,
+        "atk": 517.0,
+        "def": 313.0,
+        "res": 0.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2383.0,
+        "atk": 629.0,
+        "def": 359.0,
+        "res": 0.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_bpipe_2",
+      "moduleIdObservedOrProposed": "uniequip_002_bpipe",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_081",
+      "name": "黑键",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 4,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4046_ebnhlz",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1359.0,
+        "atk": 1186.0,
+        "def": 120.0,
+        "res": 20.0,
+        "interval": 3.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1570.0,
+        "atk": 1438.0,
+        "def": 130.0,
+        "res": 24.0,
+        "interval": 3.0,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_ebnhlz_2",
+      "moduleIdObservedOrProposed": "uniequip_004_ebnhlz",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_082",
+      "name": "Mon3tr",
+      "major": [],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4179_monstr",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1492.0,
+        "atk": 447.0,
+        "def": 176.0,
+        "res": 0.0,
+        "interval": 2.3360655737704916,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1653.0,
+        "atk": 557.0,
+        "def": 236.0,
+        "res": 0.0,
+        "interval": 2.3360655737704916,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_monstr_3",
+      "moduleIdObservedOrProposed": "uniequip_002_monstr",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "旧层数上限特质废弃；新周围干员首次有效叠层额外结算一次，不递归",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_083",
+      "name": "乌尔比安",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4145_ulpia",
+      "edition": "default",
+      "normal": {
+        "hp": 4947.0,
+        "atk": 1362.0,
+        "def": 0.0,
+        "res": 0.0,
+        "interval": 2.5,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 6155.0,
+        "atk": 1613.0,
+        "def": 0.0,
+        "res": 0.0,
+        "interval": 2.5,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_ulpia_3",
+      "moduleIdObservedOrProposed": "uniequip_002_ulpia",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_084",
+      "name": "佩佩",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 5,
+      "tierStatus": "已定稿",
+      "jobCandidate": "Guard",
+      "charId": "char_4058_pepe",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2223.0,
+        "atk": 1118.0,
+        "def": 328.0,
+        "res": 0.0,
+        "interval": 1.8,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2839.0,
+        "atk": 1342.0,
+        "def": 367.0,
+        "res": 0.0,
+        "interval": 1.8,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": "S3",
+      "skillIdObservedOrProposed": "skchr_pepe_3",
+      "moduleIdObservedOrProposed": "uniequip_002_pepe",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "V阶萨尔贡＋灵巧；睡眠/眩晕事件为自身及身后有效羁绊叠层",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Pepe.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_085",
+      "name": "冻河",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4244_tocka",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1315.0,
+        "atk": 704.0,
+        "def": 198.0,
+        "res": 10.0,
+        "interval": 2.1,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1562.0,
+        "atk": 795.0,
+        "def": 216.0,
+        "res": 10.0,
+        "interval": 2.1,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_tocka_3",
+      "moduleIdObservedOrProposed": "none",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_086",
+      "name": "凛御银灰",
+      "major": [
+        "谢拉格"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1045_svash2",
+      "edition": "default",
+      "normal": {
+        "hp": 1732.0,
+        "atk": 507.0,
+        "def": 342.0,
+        "res": 15.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2364.0,
+        "atk": 621.0,
+        "def": 395.0,
+        "res": 15.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_svash2_2",
+      "moduleIdObservedOrProposed": "uniequip_002_svash2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "身前一格谢拉格/灵巧干员定点强化叠层，不能递归",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_087",
+      "name": "号角",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4039_horn",
+      "edition": "default",
+      "normal": {
+        "hp": 2200.0,
+        "atk": 806.0,
+        "def": 452.0,
+        "res": 0.0,
+        "interval": 2.8,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2775.0,
+        "atk": 977.0,
+        "def": 615.0,
+        "res": 0.0,
+        "interval": 2.8,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_horn_3",
+      "moduleIdObservedOrProposed": "uniequip_002_horn",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_088",
+      "name": "圣约送葬人",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1032_excu2",
+      "edition": "default",
+      "normal": {
+        "hp": 1967.0,
+        "atk": 612.0,
+        "def": 418.0,
+        "res": 0.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2314.0,
+        "atk": 732.0,
+        "def": 485.0,
+        "res": 0.0,
+        "interval": 1.2380952380952381,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_excu2_2",
+      "moduleIdObservedOrProposed": "uniequip_002_excu2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_089",
+      "name": "圣聆初雪",
+      "major": [
+        "谢拉格"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1046_sbell2",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1687.0,
+        "atk": 752.0,
+        "def": 233.0,
+        "res": 15.0,
+        "interval": 1.5384615384615385,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1933.0,
+        "atk": 880.0,
+        "def": 274.0,
+        "res": 15.0,
+        "interval": 2.0,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_sbell2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_sbell2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_090",
+      "name": "山",
+      "major": [],
+      "tier": 5,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_264_f12yin",
+      "edition": "default",
+      "normal": {
+        "hp": 2250.0,
+        "atk": 499.0,
+        "def": 299.0,
+        "res": 0.0,
+        "interval": 0.78,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2738.0,
+        "atk": 608.0,
+        "def": 352.0,
+        "res": 0.0,
+        "interval": 0.7090909090909091,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_f12yin_2",
+      "moduleIdObservedOrProposed": "uniequip_002_f12yin",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "唯一投资人；获得时驻守额外结算一次，弱点打击须选低防类型",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_091",
+      "name": "录武官",
+      "major": [
+        "炎"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4196_reckpr",
+      "edition": "default",
+      "normal": {
+        "hp": 1422.0,
+        "atk": 443.0,
+        "def": 99.0,
+        "res": 0.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1610.0,
+        "atk": 507.0,
+        "def": 118.0,
+        "res": 0.0,
+        "interval": 2.7403846153846154,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_reckpr_2",
+      "moduleIdObservedOrProposed": "uniequip_002_reckpr",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_092",
+      "name": "怒潮凛冬",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1051_headb2",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2301.0,
+        "atk": 1100.0,
+        "def": 346.0,
+        "res": 0.0,
+        "interval": 1.8,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2981.0,
+        "atk": 1297.0,
+        "def": 408.0,
+        "res": 0.0,
+        "interval": 1.8,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_headb2_2",
+      "moduleIdObservedOrProposed": "uniequip_002_headb2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_093",
+      "name": "棘刺",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_293_thorns",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2063.0,
+        "atk": 601.0,
+        "def": 333.0,
+        "res": 10.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2587.0,
+        "atk": 730.0,
+        "def": 379.0,
+        "res": 10.0,
+        "interval": 1.2380952380952381,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_thorns_3",
+      "moduleIdObservedOrProposed": "uniequip_002_thorns",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_094",
+      "name": "歌蕾蒂娅",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_474_glady",
+      "edition": "act1autochess",
+      "normal": {
+        "hp": 1754.0,
+        "atk": 640.0,
+        "def": 281.0,
+        "res": 0.0,
+        "interval": 1.8,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2232.0,
+        "atk": 792.0,
+        "def": 314.0,
+        "res": 0.0,
+        "interval": 1.8,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_glady_3",
+      "moduleIdObservedOrProposed": "uniequip_002_glady",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act1autochess",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_095",
+      "name": "深律",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 5,
+      "tierStatus": "已定稿",
+      "jobCandidate": "TANK",
+      "charId": "char_4109_baslin",
+      "edition": "act3autochess-v3_1-research",
+      "normal": {
+        "hp": 1994,
+        "atk": 378,
+        "def": 467,
+        "res": 10,
+        "interval": 1.2,
+        "block": 3,
+        "cost": 20
+      },
+      "elite": {
+        "hp": 2574,
+        "atk": 449,
+        "def": 544,
+        "res": 10,
+        "interval": 1.2,
+        "block": 3,
+        "cost": 20
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_baslin_2",
+      "moduleIdObservedOrProposed": "uniequip_002_baslin",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "深沉回响随莱塔尼亚层数提高自身生命/防御；保留守护者职业、技能治疗友军和法术屏障",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://terra-archive.net/en/operators/char_4109_baslin"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "FOUR_OPERATOR_WIKI_E2_AND_BACKUP_GAME_DATA",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": {
+        "source": "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Bassline.json",
+        "observedBlobSha": "7e8e254136b74bd430a00b8b406c2c545f6569d0",
+        "skillM3Example": "S2 M3 53 initialSP / 60 spCost / 60s, heal + arts barrier",
+        "moduleStage3Example": "GUA-Y stage3 RES +14, adjacent allies extra RES +5",
+        "warning": "Wikipedia skill M3 data not automatically equal to AutoChess current skill tier; do not double-apply module."
+      }
+    },
+    {
+      "id": "op_096",
+      "name": "焰尾",
+      "major": [
+        "卡西米尔"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_420_flamtl",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1560.0,
+        "atk": 456.0,
+        "def": 313.0,
+        "res": 0.0,
+        "interval": 1.05,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2118.0,
+        "atk": 554.0,
+        "def": 365.0,
+        "res": 0.0,
+        "interval": 1.05,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_flamtl_3",
+      "moduleIdObservedOrProposed": "uniequip_002_flamtl",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_097",
+      "name": "纯烬艾雅法拉",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1016_agoat2",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1237.0,
+        "atk": 362.0,
+        "def": 87.0,
+        "res": 10.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1481.0,
+        "atk": 443.0,
+        "def": 102.0,
+        "res": 10.0,
+        "interval": 2.85,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_agoat2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_agoat2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_098",
+      "name": "维娜·维多利亚",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1019_siege2",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2200.0,
+        "atk": 574.0,
+        "def": 348.0,
+        "res": 15.0,
+        "interval": 1.0,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2921.0,
+        "atk": 688.0,
+        "def": 396.0,
+        "res": 15.0,
+        "interval": 1.1574074074074074,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_siege2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_siege2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_099",
+      "name": "缇缇",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 5,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_4056_titi",
+      "edition": "default",
+      "normal": {
+        "hp": 1208.0,
+        "atk": 464.0,
+        "def": 93.0,
+        "res": 20.0,
+        "interval": 1.3114754098360655,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1439.0,
+        "atk": 572.0,
+        "def": 109.0,
+        "res": 20.0,
+        "interval": 1.3114754098360655,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_titi_3",
+      "moduleIdObservedOrProposed": "uniequip_002_titi",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "V阶萨尔贡＋精准；睡眠/眩晕产生双盟约叠层",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_100",
+      "name": "老鲤",
+      "major": [
+        "炎"
+      ],
+      "tier": 5,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_322_lmlee",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1917.0,
+        "atk": 684.0,
+        "def": 395.0,
+        "res": 0.0,
+        "interval": 0.8695652173913043,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2455.0,
+        "atk": 828.0,
+        "def": 441.0,
+        "res": 0.0,
+        "interval": 0.8333333333333334,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_lmlee_2",
+      "moduleIdObservedOrProposed": "uniequip_002_lmlee",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "V阶炎；商道生威随炎层数成长，不能恢复投资人",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_101",
+      "name": "艾丽妮",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4009_irene",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2201.0,
+        "atk": 507.0,
+        "def": 282.0,
+        "res": 0.0,
+        "interval": 1.0743801652892562,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2688.0,
+        "atk": 648.0,
+        "def": 361.0,
+        "res": 0.0,
+        "interval": 1.0743801652892562,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_irene_3",
+      "moduleIdObservedOrProposed": "uniequip_002_irene",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_102",
+      "name": "薇薇安娜",
+      "major": [
+        "卡西米尔",
+        "莱塔尼亚"
+      ],
+      "tier": 5,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_4098_vvana",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2219.0,
+        "atk": 551.0,
+        "def": 371.0,
+        "res": 15.0,
+        "interval": 1.25,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2924.0,
+        "atk": 663.0,
+        "def": 421.0,
+        "res": 15.0,
+        "interval": 1.25,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_vvana_3",
+      "moduleIdObservedOrProposed": "uniequip_002_vvana",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "V阶卡西米尔＋莱塔尼亚＋奥术；共享已激活盟约技能共鸣叠层",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_103",
+      "name": "贝洛内",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4037_demetr",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2152.0,
+        "atk": 514.0,
+        "def": 298.0,
+        "res": 0.0,
+        "interval": 0.78,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2606.0,
+        "atk": 640.0,
+        "def": 336.0,
+        "res": 0.0,
+        "interval": 0.4875,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_demetr_2",
+      "moduleIdObservedOrProposed": "uniequip_002_demetr",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_104",
+      "name": "铃兰",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_358_lisa",
+      "edition": "default",
+      "normal": {
+        "hp": 1184.0,
+        "atk": 457.0,
+        "def": 107.0,
+        "res": 25.0,
+        "interval": 1.9,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1480.0,
+        "atk": 516.0,
+        "def": 121.0,
+        "res": 25.0,
+        "interval": 1.8269230769230769,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_lisa_3",
+      "moduleIdObservedOrProposed": "uniequip_002_lisa",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_105",
+      "name": "阿斯卡纶",
+      "major": [],
+      "tier": 5,
+      "tierStatus": "已定稿",
+      "jobCandidate": "SPECIAL",
+      "charId": "char_4132_ascln",
+      "edition": "default",
+      "normal": {
+        "hp": 1393,
+        "atk": 763,
+        "def": 283,
+        "res": 30,
+        "interval": 3.5,
+        "block": 0,
+        "cost": 19
+      },
+      "elite": {
+        "hp": 1652,
+        "atk": 890,
+        "def": 316,
+        "res": 30,
+        "interval": 3.5,
+        "block": 0,
+        "cost": 19
+      },
+      "skillSelectedCandidate": "S2",
+      "skillIdObservedOrProposed": "skchr_ascln_2",
+      "moduleIdObservedOrProposed": "uniequip_002_ascln",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "范围攻击、减速和持续法术伤害保留；合法持续伤害命中可与谢拉格“不融冰”等外部装备触发寒冷/冻结；自身不生成寒冷、冻结或谢拉格盟约层数",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://terra-archive.net/en/operators/char_4132_ascln"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "FOUR_OPERATOR_WIKI_E2_AND_BACKUP_GAME_DATA",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": {
+        "source": "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Ascalon.json",
+        "observedBlobSha": "4ee76b700359e9264a99627d2512edad8457a55e",
+        "skillM3Example": "S2 M3 15 initialSP / 20 spCost / 35s, ATK +130%, ground slow -60%",
+        "moduleStage3Example": "AMB-X stage3 DOT+slow: 11% current ATK arts/s, max3 stacks",
+        "warning": "Wikipedia skill M3 data not automatically equal to AutoChess current skill tier; do not double-apply module."
+      }
+    },
+    {
+      "id": "op_106",
+      "name": "黍",
+      "major": [
+        "炎"
+      ],
+      "tier": 5,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_2025_shu",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2513.0,
+        "atk": 417.0,
+        "def": 493.0,
+        "res": 10.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3270.0,
+        "atk": 505.0,
+        "def": 595.0,
+        "res": 10.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_shu_3",
+      "moduleIdObservedOrProposed": "uniequip_002_shu",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_107",
+      "name": "克莱门莎",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4231_clemnt",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2040.0,
+        "atk": 798.0,
+        "def": 315.0,
+        "res": 10.0,
+        "interval": 0.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2491.0,
+        "atk": 902.0,
+        "def": 352.0,
+        "res": 10.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_clemnt_2",
+      "moduleIdObservedOrProposed": "none",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_108",
+      "name": "史尔特尔",
+      "major": [],
+      "tier": 6,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_350_surtr",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2216.0,
+        "atk": 572.0,
+        "def": 343.0,
+        "res": 15.0,
+        "interval": 1.25,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2680.0,
+        "atk": 717.0,
+        "def": 455.0,
+        "res": 15.0,
+        "interval": 1.25,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_surtr_3",
+      "moduleIdObservedOrProposed": "uniequip_003_surtr",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "VI阶突袭＋不屈，保留新版定位",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_109",
+      "name": "塑心",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_245_cello",
+      "edition": "default",
+      "normal": {
+        "hp": 936.0,
+        "atk": 430.0,
+        "def": 93.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1322.0,
+        "atk": 522.0,
+        "def": 104.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_cello_1",
+      "moduleIdObservedOrProposed": "uniequip_002_cello",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_110",
+      "name": "塔露拉",
+      "major": [
+        "乌萨斯"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4247_oxi",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 2415.0,
+        "atk": 778.0,
+        "def": 361.0,
+        "res": 10.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2743.0,
+        "atk": 866.0,
+        "def": 403.0,
+        "res": 10.0,
+        "interval": 1.2,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_oxi_3",
+      "moduleIdObservedOrProposed": "none",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_111",
+      "name": "夕",
+      "major": [
+        "炎"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_2015_dusk",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1404.0,
+        "atk": 805.0,
+        "def": 106.0,
+        "res": 20.0,
+        "interval": 2.9,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1857.0,
+        "atk": 982.0,
+        "def": 120.0,
+        "res": 20.0,
+        "interval": 2.9,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_dusk_2",
+      "moduleIdObservedOrProposed": "uniequip_002_dusk",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_112",
+      "name": "引星棘刺",
+      "major": [
+        "伊比利亚"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1039_thorn2",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 926.0,
+        "atk": 405.0,
+        "def": 89.0,
+        "res": 42.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1210.0,
+        "atk": 519.0,
+        "def": 100.0,
+        "res": 42.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_thorn2_2",
+      "moduleIdObservedOrProposed": "uniequip_002_thorn2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_113",
+      "name": "新约能天使",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1041_angel2",
+      "edition": "default",
+      "normal": {
+        "hp": 1720.0,
+        "atk": 617.0,
+        "def": 120.0,
+        "res": 10.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2215.0,
+        "atk": 762.0,
+        "def": 140.0,
+        "res": 10.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_angel2_2",
+      "moduleIdObservedOrProposed": "uniequip_002_angel2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_114",
+      "name": "止颂",
+      "major": [
+        "莱塔尼亚"
+      ],
+      "tier": 6,
+      "tierStatus": "已定稿",
+      "jobCandidate": "WARRIOR",
+      "charId": "char_4011_lessng",
+      "edition": "default",
+      "normal": {
+        "hp": 2798,
+        "atk": 866,
+        "def": 232,
+        "res": 0,
+        "interval": 1.5,
+        "block": 1,
+        "cost": 18
+      },
+      "elite": {
+        "hp": 3384,
+        "atk": 984,
+        "def": 262,
+        "res": 0,
+        "interval": 1.5,
+        "block": 1,
+        "cost": 18
+      },
+      "skillSelectedCandidate": "S3",
+      "skillIdObservedOrProposed": "skchr_lessng_3",
+      "moduleIdObservedOrProposed": "uniequip_002_lessng",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "VI阶莱塔尼亚近战单体输出，继承原作负面状态免疫、对阻挡敌人强化及受伤后攻击提升；用户未批准额外按层数增伤，不新增新机制",
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://terra-archive.net/en/operators/char_4011_lessng"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "FOUR_OPERATOR_WIKI_E2_AND_BACKUP_GAME_DATA",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": {
+        "source": "https://github.com/arkpedia/arkpedia-data/blob/main/release/pages/operators/Lessing.json",
+        "observedBlobSha": "bfce484d244ed4c18695c3fa148e8ac979b3ed85",
+        "skillM3Example": "S3 M3 30 initialSP / 40 spCost / 20s, atk at 220% on blocked enemy",
+        "moduleStage3Example": "DRE-X stage3 on damage ATK +20% for 15s",
+        "warning": "Wikipedia skill M3 data not automatically equal to AutoChess current skill tier; do not double-apply module."
+      }
+    },
+    {
+      "id": "op_115",
+      "name": "浊心斯卡蒂",
+      "major": [
+        "阿戈尔"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1012_skadi2",
+      "edition": "default",
+      "normal": {
+        "hp": 1202.0,
+        "atk": 332.0,
+        "def": 186.0,
+        "res": 0.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1598.0,
+        "atk": 409.0,
+        "def": 234.0,
+        "res": 0.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_skadi2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_skadi2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_116",
+      "name": "烛煌",
+      "major": [
+        "炎"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1040_blaze2",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1206.0,
+        "atk": 587.0,
+        "def": 108.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1472.0,
+        "atk": 739.0,
+        "def": 148.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_blaze2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_blaze2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_117",
+      "name": "焰影苇草",
+      "major": [
+        "维多利亚"
+      ],
+      "tier": 6,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_1020_reed2",
+      "edition": "default",
+      "normal": {
+        "hp": 1361.0,
+        "atk": 466.0,
+        "def": 67.0,
+        "res": 20.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1668.0,
+        "atk": 589.0,
+        "def": 78.0,
+        "res": 20.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_reed2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_reed2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "VI阶维多利亚＋精准，兼顾治疗与伤害",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_118",
+      "name": "真言",
+      "major": [
+        "萨尔贡"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4204_mantra",
+      "edition": "act3autochess-v3_1",
+      "normal": {
+        "hp": 1071.0,
+        "atk": 614.0,
+        "def": 107.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1453.0,
+        "atk": 775.0,
+        "def": 122.0,
+        "res": 15.0,
+        "interval": 1.6,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_mantra_3",
+      "moduleIdObservedOrProposed": "uniequip_002_mantra",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_act3autochess-v3_1",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_119",
+      "name": "耀骑士临光",
+      "major": [
+        "卡西米尔"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1014_nearl2",
+      "edition": "default",
+      "normal": {
+        "hp": 2698.0,
+        "atk": 918.0,
+        "def": 247.0,
+        "res": 0.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 3593.0,
+        "atk": 1143.0,
+        "def": 279.0,
+        "res": 0.0,
+        "interval": 1.5,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_nearl2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_nearl2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_120",
+      "name": "荒芜拉普兰德",
+      "major": [
+        "叙拉古"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_1038_whitw2",
+      "edition": "default",
+      "normal": {
+        "hp": 1142.0,
+        "atk": 312.0,
+        "def": 98.0,
+        "res": 20.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1541.0,
+        "atk": 381.0,
+        "def": 111.0,
+        "res": 20.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_whitw2_3",
+      "moduleIdObservedOrProposed": "uniequip_002_whitw2",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_121",
+      "name": "蕾缪安",
+      "major": [
+        "拉特兰"
+      ],
+      "tier": 6,
+      "tierStatus": "候选",
+      "jobCandidate": null,
+      "charId": "char_4193_lemuen",
+      "edition": "default",
+      "normal": {
+        "hp": 1158.0,
+        "atk": 1030.0,
+        "def": 143.0,
+        "res": 0.0,
+        "interval": 2.7,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 1470.0,
+        "atk": 1294.0,
+        "def": 164.0,
+        "res": 0.0,
+        "interval": 2.7,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_lemuen_3",
+      "moduleIdObservedOrProposed": "uniequip_002_lemuen",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": null,
+        "mechanismStatus": "待讨论",
+        "numericStatus": "待讨论",
+        "source": null
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    },
+    {
+      "id": "op_122",
+      "name": "锏",
+      "major": [
+        "谢拉格",
+        "卡西米尔"
+      ],
+      "tier": 6,
+      "tierStatus": "已定稿",
+      "jobCandidate": null,
+      "charId": "char_4116_blkkgt",
+      "edition": "default",
+      "normal": {
+        "hp": 2168.0,
+        "atk": 518.0,
+        "def": 274.0,
+        "res": 0.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "elite": {
+        "hp": 2767.0,
+        "atk": 661.0,
+        "def": 367.0,
+        "res": 0.0,
+        "interval": 1.3,
+        "block": null,
+        "cost": null
+      },
+      "skillSelectedCandidate": null,
+      "skillIdObservedOrProposed": "skchr_blkkgt_3",
+      "moduleIdObservedOrProposed": "uniequip_002_blkkgt",
+      "skillApproval": "候选",
+      "mechanism": {
+        "description": "VI阶谢拉格＋卡西米尔＋迅捷；不再按获得/部署时叠层，锏终结斩附寒",
+        "mechanismStatus": "已定稿",
+        "numericStatus": "待讨论",
+        "source": "2026-11-16交接D"
+      },
+      "originalPanelRef": [
+        "https://github.com/yeyeye613/Arknights-alliance-tool/blob/master/frontend/src/data/operators.guicheng.json"
+      ],
+      "sourceLevelNote": "正常形态工程版本面板约等于E2 Lv1/技能4；精锐工程版本面板约等于E2 Lv60/技能7，勿额外叠潜能/信赖/模组",
+      "sourceClass": "NATIVE_ENGINE_FORMS_FROM_default",
+      "approval": "研究建议／未批量批准",
+      "wikiVerifiedLatest": null
+    }
+  ],
+  "status": "COMPLETE_REFERENCE_PANELS_NOT_FORMAL_SKILL_APPROVAL",
+  "approvalPolicy": "Original wiki/natively sourced panels by name; technical final implementation retains user-approved special mechanics and existing skill/module choices.",
+  "recordsCompleteness": {
+    "total": 122,
+    "identityUnique": 122,
+    "normalBasePanelPresent": 122,
+    "eliteBasePanelPresent": 122,
+    "skillIdCandidatePresent": 122,
+    "moduleIdCandidatePresent": 122,
+    "skillChoicePending": 122,
+    "tierPending": 104
+  }
+}

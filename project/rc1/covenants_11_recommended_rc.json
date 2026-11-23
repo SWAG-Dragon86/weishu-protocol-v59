@@ -1,0 +1,891 @@
+{
+  "schema": "weishu.v59.covenant-rate-rc/3",
+  "targetPerRoundFraction": 0.03333333333333333,
+  "targetJustification": "已批准永冻(30000,125/L)×谢拉格R30-R50每回合8层：125×8/30000=3.333%",
+  "sampleNotRepresentative": true,
+  "covenants": [
+    {
+      "covenant": "拉特兰",
+      "sourceFile": "data/bonds.json",
+      "bondId": "lateranoShip",
+      "feature": "弹药容量倍率",
+      "effectiveMetric": "1+bonus",
+      "originalBaseField": "base_ammo_percent",
+      "originalSlopeField": "ammo_percent_per_stack",
+      "oldBase": 0.05,
+      "oldSlope": 0.015,
+      "oldAt200": 4.05,
+      "normalLayersPerRound": 9.0,
+      "rateEvidence": "LEGACY_SLOPE_IMPLIED_RATE_PROXY_UNMEASURED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.00718,
+      "recommendedEngineBase": 0.05,
+      "unsafeEquivalentGlobalBase_DoNotApply": 0.05,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 3.333333,
+      "estimate200": 4.05,
+      "estimate300": 4.768,
+      "estimate1001": 9.80118,
+      "estimate1600": 14.102,
+      "estimate3000": 24.154,
+      "completeness": "速率未测；此数值基于原曲线反推，不能当成平衡实测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "仅主效应的名义归一化，不等于Boss DPS等效",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.015,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 6.2415465932952,
+          "high-def": 7.124095043623538,
+          "high-res": 6.9986494975454105,
+          "boss": 6.92530897719289
+        },
+        "medianPct": 6.9619792373691505,
+        "rangePct": 0.8825484503283381,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": false
+      },
+      "calibrationStatus": "BLOCKED_RATE_PROXY_UNMEASURED",
+      "changeReason": "四场景边际提升近似一致，仍需实测层数和越律弹药",
+      "estimate2200": 18.41,
+      "estimate10000": 74.414,
+      "priorV2Slope": 0.015,
+      "calibrationMethod": "SENSITIVITY_MATCHED_PROXY_RATE",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 6.96198,
+        "predictMedianPct": 3.332468,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 6.24155,
+            "predicted": 2.987622
+          },
+          {
+            "scenario": "high-def",
+            "original": 7.1241,
+            "predicted": 3.410069
+          },
+          {
+            "scenario": "high-res",
+            "original": 6.99865,
+            "predicted": 3.35002
+          },
+          {
+            "scenario": "boss",
+            "original": 6.92531,
+            "predicted": 3.314915
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 4.05718
+    },
+    {
+      "covenant": "炎",
+      "sourceFile": "data/bonds.json",
+      "bondId": "yanShip",
+      "feature": "全炎攻击倍率",
+      "effectiveMetric": "1+bonus",
+      "originalBaseField": "base_atk",
+      "originalSlopeField": "atk_per_stack",
+      "oldBase": 0.23,
+      "oldSlope": 0.009,
+      "oldAt200": 3.03,
+      "normalLayersPerRound": 11.222222222,
+      "rateEvidence": "LEGACY_SLOPE_IMPLIED_RATE_PROXY_UNMEASURED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.009,
+      "recommendedEngineBase": 0.23,
+      "unsafeEquivalentGlobalBase_DoNotApply": 0.23,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 3.333333,
+      "estimate200": 3.03,
+      "estimate300": 3.93,
+      "estimate1001": 10.239,
+      "estimate1600": 15.63,
+      "estimate3000": 28.23,
+      "completeness": "速率未测；此数值基于原曲线反推，不能当成平衡实测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "仅主效应的名义归一化，不等于Boss DPS等效",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.009,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 3.0743087100302793,
+          "high-def": 3.2421242859289072,
+          "high-res": 3.230285545969444,
+          "boss": 3.3218383969080767
+        },
+        "medianPct": 3.236204915949176,
+        "rangePct": 0.24752968687779742,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": false
+      },
+      "calibrationStatus": "BLOCKED_RATE_PROXY_UNMEASURED",
+      "changeReason": "旧四场景约3.07%~3.32%，误差有限",
+      "estimate2200": 21.03,
+      "estimate10000": 91.23,
+      "priorV2Slope": 0.009,
+      "calibrationMethod": "RETAIN_V2_NEAR_TARGET",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 3.236205,
+        "predictMedianPct": 3.236205,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 3.07431,
+            "predicted": 3.07431
+          },
+          {
+            "scenario": "high-def",
+            "original": 3.24212,
+            "predicted": 3.24212
+          },
+          {
+            "scenario": "high-res",
+            "original": 3.23029,
+            "predicted": 3.23029
+          },
+          {
+            "scenario": "boss",
+            "original": 3.32184,
+            "predicted": 3.32184
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 3.039
+    },
+    {
+      "covenant": "谢拉格",
+      "sourceFile": "data/bonds.json",
+      "bondId": "kjeragShip",
+      "feature": "寒冷/冻结额外伤害倍率",
+      "effectiveMetric": "multiplier",
+      "originalBaseField": "base_ex_damage_scale",
+      "originalSlopeField": "ex_damage_scale_per_stack",
+      "oldBase": 1.35,
+      "oldSlope": 0.01,
+      "oldAt200": 3.35,
+      "normalLayersPerRound": 8.0,
+      "rateEvidence": "R30-R50_REAL_NATIVE_MATCH_SINGLE_SEED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.0102,
+      "recommendedEngineBase": 1.35,
+      "unsafeEquivalentGlobalBase_DoNotApply": 0.558333333,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 2.435821,
+      "estimate200": 3.35,
+      "estimate300": 4.37,
+      "estimate1001": 11.5202,
+      "estimate1600": 17.63,
+      "estimate3000": 31.91,
+      "completeness": "可执行归一化建议；仅1种子自然叠层速率观测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "仅主效应的名义归一化，不等于Boss DPS等效",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.013958333,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 3.2965875643855775,
+          "high-def": 3.1994540437415644,
+          "high-res": 3.2253576552519103,
+          "boss": 3.371751161410622
+        },
+        "medianPct": 3.2609726098187437,
+        "rangePct": 0.17229711766905753,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": true
+      },
+      "changeReason": "不影响已批准永冻和破冰暂定系数",
+      "calibrationStatus": "CONDITIONAL_SINGLE_SEED_EMPIRICAL",
+      "estimate2200": 23.75,
+      "estimate10000": 103.31,
+      "priorV2Slope": 0.0102,
+      "calibrationMethod": "RETAIN_V2_MATCHED_SINGLE_SEED",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 3.260975,
+        "predictMedianPct": 3.326195,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 3.29659,
+            "predicted": 3.362522
+          },
+          {
+            "scenario": "high-def",
+            "original": 3.19945,
+            "predicted": 3.263439
+          },
+          {
+            "scenario": "high-res",
+            "original": 3.22536,
+            "predicted": 3.289867
+          },
+          {
+            "scenario": "boss",
+            "original": 3.37175,
+            "predicted": 3.439185
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 3.3602
+    },
+    {
+      "covenant": "维多利亚",
+      "sourceFile": "data/bonds.json",
+      "bondId": "victoriaShip",
+      "feature": "带装备者伤害倍率",
+      "effectiveMetric": "multiplier",
+      "originalBaseField": "base_damage_scale",
+      "originalSlopeField": "damage_scale_per_stack",
+      "oldBase": 1.25,
+      "oldSlope": 0.008,
+      "oldAt200": 2.85,
+      "normalLayersPerRound": 11.875,
+      "rateEvidence": "LEGACY_SLOPE_IMPLIED_RATE_PROXY_UNMEASURED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.008,
+      "recommendedEngineBase": 1.25,
+      "unsafeEquivalentGlobalBase_DoNotApply": 1.25,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 3.333333,
+      "estimate200": 2.85,
+      "estimate300": 3.65,
+      "estimate1001": 9.258,
+      "estimate1600": 14.05,
+      "estimate3000": 25.25,
+      "completeness": "速率未测；此数值基于原曲线反推，不能当成平衡实测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "仅主效应的名义归一化，不等于Boss DPS等效",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.008,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": null,
+          "high-def": 152.33877890905342,
+          "high-res": 152.33186063547296,
+          "boss": null
+        },
+        "medianPct": 152.33531977226318,
+        "rangePct": 0.00691827358045316,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": false
+      },
+      "calibrationStatus": "BLOCKED_RATE_PROXY_UNMEASURED",
+      "changeReason": "两场景无基线输出，正场景相对增量超150%，不能据此调低斜率",
+      "estimate2200": 18.85,
+      "estimate10000": 81.25,
+      "priorV2Slope": 0.008,
+      "calibrationMethod": "RETAIN_V2_ZERO_BASELINE",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 152.33532,
+        "predictMedianPct": 152.33532,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 0.0,
+            "predicted": 0.0
+          },
+          {
+            "scenario": "high-def",
+            "original": 152.33878,
+            "predicted": 152.33878
+          },
+          {
+            "scenario": "high-res",
+            "original": 152.33186,
+            "predicted": 152.33186
+          },
+          {
+            "scenario": "boss",
+            "original": 0.0,
+            "predicted": 0.0
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 2.858
+    },
+    {
+      "covenant": "萨尔贡",
+      "sourceFile": "data/bonds.json",
+      "bondId": "sargonShip",
+      "feature": "每次技能叠buff有效持续秒数",
+      "effectiveMetric": "raw",
+      "originalBaseField": "base_time",
+      "originalSlopeField": "time_per_stack",
+      "oldBase": 5,
+      "oldSlope": 0.22,
+      "oldAt200": 49.0,
+      "normalLayersPerRound": 24.7,
+      "rateEvidence": "R30-R50_REAL_NATIVE_MATCH_SINGLE_SEED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.22,
+      "recommendedEngineBase": 5,
+      "unsafeEquivalentGlobalBase_DoNotApply": 35.77462888,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 11.089796,
+      "estimate200": 49.0,
+      "estimate300": 71.0,
+      "estimate1001": 225.22,
+      "estimate1600": 357.0,
+      "estimate3000": 665.0,
+      "completeness": "可执行归一化建议；仅1种子自然叠层速率观测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "持续时间超过实际战斗时长会饱和，必须按Buff活跃占比核算",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.066126856,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 0.43972352927932995,
+          "high-def": 0.21871150935938033,
+          "high-res": 0.19624978055628656,
+          "boss": 0.6307384077489095
+        },
+        "medianPct": 0.32921751931935517,
+        "rangePct": 0.434488627192623,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": true
+      },
+      "changeReason": "BUFF持续时间饱和，按DPS比例盲调会误判",
+      "calibrationStatus": "RESTORE_ORIGINAL_PENDING_TRIGGER_TEST",
+      "estimate2200": 489.0,
+      "estimate10000": 2205.0,
+      "priorV2Slope": 0.22,
+      "calibrationMethod": "RETAIN_V2_DURATION_SATURATES",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 0.329215,
+        "predictMedianPct": 0.329215,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 0.43972,
+            "predicted": 0.43972
+          },
+          {
+            "scenario": "high-def",
+            "original": 0.21871,
+            "predicted": 0.21871
+          },
+          {
+            "scenario": "high-res",
+            "original": 0.19625,
+            "predicted": 0.19625
+          },
+          {
+            "scenario": "boss",
+            "original": 0.63074,
+            "predicted": 0.63074
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 49.22
+    },
+    {
+      "covenant": "阿戈尔",
+      "sourceFile": "data/bonds.json",
+      "bondId": "egirShip",
+      "feature": "成员最大生命倍率",
+      "effectiveMetric": "1+bonus",
+      "originalBaseField": "base_max_hp",
+      "originalSlopeField": "max_hp_per_stack",
+      "oldBase": 0.35,
+      "oldSlope": 0.01,
+      "oldAt200": 3.35,
+      "normalLayersPerRound": 20.0,
+      "rateEvidence": "R30-R50_REAL_NATIVE_MATCH_SINGLE_SEED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.0033,
+      "recommendedEngineBase": 0.35,
+      "unsafeEquivalentGlobalBase_DoNotApply": 1.233333333,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 1.970149,
+      "estimate200": 3.35,
+      "estimate300": 3.68,
+      "estimate1001": 5.9933,
+      "estimate1600": 7.97,
+      "estimate3000": 12.59,
+      "completeness": "可执行归一化建议；仅1种子自然叠层速率观测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "仅主效应的名义归一化，不等于Boss DPS等效",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.005583333,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 9.999985000907444,
+          "high-def": 10.370494507546885,
+          "high-res": 10.17411746157766,
+          "boss": 9.999985000907444
+        },
+        "medianPct": 10.087051231242551,
+        "rangePct": 0.3705095066394417,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": true
+      },
+      "changeReason": "按旧引擎10%敏感度回缩，生命/复活须独立估值",
+      "calibrationStatus": "CONDITIONAL_SINGLE_SEED_EMPIRICAL",
+      "estimate2200": 9.95,
+      "estimate10000": 35.69,
+      "priorV2Slope": 0.0033,
+      "calibrationMethod": "RETAIN_V2_SINGLE_SEED",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 10.087055,
+        "predictMedianPct": 3.328728,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 9.99999,
+            "predicted": 3.299997
+          },
+          {
+            "scenario": "high-def",
+            "original": 10.37049,
+            "predicted": 3.422262
+          },
+          {
+            "scenario": "high-res",
+            "original": 10.17412,
+            "predicted": 3.35746
+          },
+          {
+            "scenario": "boss",
+            "original": 9.99999,
+            "predicted": 3.299997
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 3.3533
+    },
+    {
+      "covenant": "叙拉古",
+      "sourceFile": "data/bonds.json",
+      "bondId": "siracusaShip",
+      "feature": "隐匿/血债触发基准真实伤害",
+      "effectiveMetric": "raw",
+      "originalBaseField": "base_damage",
+      "originalSlopeField": "damage_per_stack",
+      "oldBase": 5000,
+      "oldSlope": 50,
+      "oldAt200": 15000,
+      "normalLayersPerRound": 10.0,
+      "rateEvidence": "LEGACY_SLOPE_IMPLIED_RATE_PROXY_UNMEASURED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 31.1,
+      "recommendedEngineBase": 5000,
+      "unsafeEquivalentGlobalBase_DoNotApply": 5000.0,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 3.333333,
+      "estimate200": 15000.0,
+      "estimate300": 18110.0,
+      "estimate1001": 39911.1,
+      "estimate1600": 58540.0,
+      "estimate3000": 102080.0,
+      "completeness": "速率未测；此数值基于原曲线反推，不能当成平衡实测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "仅主效应的名义归一化，不等于Boss DPS等效",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 50.0,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 4.923703170385323,
+          "high-def": 5.447489796558382,
+          "high-res": 5.390487385306115,
+          "boss": 5.32368024738565
+        },
+        "medianPct": 5.357083816345883,
+        "rangePct": 0.5237866261730586,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": false
+      },
+      "calibrationStatus": "BLOCKED_RATE_PROXY_UNMEASURED",
+      "changeReason": "四场景正增益约4.92%~5.45%，缩放后约3.06%~3.39%",
+      "estimate2200": 77200.0,
+      "estimate10000": 319780.0,
+      "priorV2Slope": 50.0,
+      "calibrationMethod": "SENSITIVITY_MATCHED_PROXY_RATE",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 5.357085,
+        "predictMedianPct": 3.332107,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 4.9237,
+            "predicted": 3.062541
+          },
+          {
+            "scenario": "high-def",
+            "original": 5.44749,
+            "predicted": 3.388339
+          },
+          {
+            "scenario": "high-res",
+            "original": 5.39049,
+            "predicted": 3.352885
+          },
+          {
+            "scenario": "boss",
+            "original": 5.32368,
+            "predicted": 3.311329
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 15031.1
+    },
+    {
+      "covenant": "卡西米尔",
+      "sourceFile": "data/bonds.json",
+      "bondId": "kazimierzShip",
+      "feature": "部署后攻击上限倍率",
+      "effectiveMetric": "1+bonus",
+      "originalBaseField": "base_max_atk_when_born",
+      "originalSlopeField": "max_atk_when_born_per_stack",
+      "oldBase": 0.5,
+      "oldSlope": 0.01,
+      "oldAt200": 3.5,
+      "normalLayersPerRound": 34.0,
+      "rateEvidence": "R30-R50_REAL_NATIVE_MATCH_SINGLE_SEED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.01,
+      "recommendedEngineBase": 0.5,
+      "unsafeEquivalentGlobalBase_DoNotApply": 1.81372549,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 9.714286,
+      "estimate200": 3.5,
+      "estimate300": 4.5,
+      "estimate1001": 11.51,
+      "estimate1600": 17.5,
+      "estimate3000": 31.5,
+      "completeness": "可执行归一化建议；仅1种子自然叠层速率观测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "仅主效应的名义归一化，不等于Boss DPS等效",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.003431373,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 1.6999361179069599,
+          "high-def": 9.346465190366635,
+          "high-res": 7.92143559462317,
+          "boss": 2.845930828245627
+        },
+        "medianPct": 5.383683211434398,
+        "rangePct": 7.646529072459675,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": true
+      },
+      "changeReason": "场景原增益1.70%~9.35%，部署机会和冠军不同",
+      "calibrationStatus": "RESTORE_ORIGINAL_PENDING_TRIGGER_TEST",
+      "estimate2200": 23.5,
+      "estimate10000": 101.5,
+      "priorV2Slope": 0.01,
+      "calibrationMethod": "RETAIN_V2_SCENE_DIVERGENCE",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 5.383685,
+        "predictMedianPct": 5.383685,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 1.69994,
+            "predicted": 1.69994
+          },
+          {
+            "scenario": "high-def",
+            "original": 9.34647,
+            "predicted": 9.34647
+          },
+          {
+            "scenario": "high-res",
+            "original": 7.92144,
+            "predicted": 7.92144
+          },
+          {
+            "scenario": "boss",
+            "original": 2.84593,
+            "predicted": 2.84593
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 3.51
+    },
+    {
+      "covenant": "莱塔尼亚",
+      "sourceFile": "data/versions/act3autochess-v3_1/bonds.json",
+      "bondId": "lethaniaShip",
+      "feature": "技能生效时攻击倍率",
+      "effectiveMetric": "1+bonus",
+      "originalBaseField": "atk_base",
+      "originalSlopeField": "atk_per_stack",
+      "oldBase": 0.3,
+      "oldSlope": 0.01,
+      "oldAt200": 3.3,
+      "normalLayersPerRound": 11.0,
+      "rateEvidence": "LEGACY_SLOPE_IMPLIED_RATE_PROXY_UNMEASURED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.00625,
+      "recommendedEngineBase": 0.3,
+      "unsafeEquivalentGlobalBase_DoNotApply": 0.3,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 3.333333,
+      "estimate200": 3.3,
+      "estimate300": 3.925,
+      "estimate1001": 8.30625,
+      "estimate1600": 12.05,
+      "estimate3000": 20.8,
+      "completeness": "速率未测；此数值基于原曲线反推，不能当成平衡实测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "达到实际触发/减伤/概率上限后边际收益会饱和",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.01,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 5.041948594404921,
+          "high-def": 3.665261695229273,
+          "high-res": 10.695113744246692,
+          "boss": 5.627438117195774
+        },
+        "medianPct": 5.334693355800347,
+        "rangePct": 7.0298520490174194,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": false
+      },
+      "calibrationStatus": "BLOCKED_RATE_PROXY_UNMEASURED",
+      "changeReason": "控制/治疗和技能触发窗口未纳入单一DPS，须逐场景核对",
+      "estimate2200": 15.8,
+      "estimate10000": 64.55,
+      "priorV2Slope": 0.01,
+      "calibrationMethod": "SENSITIVITY_MATCHED_PROXY_RATE_HIGH_VARIANCE",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 5.334695,
+        "predictMedianPct": 3.334184,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 5.04195,
+            "predicted": 3.151219
+          },
+          {
+            "scenario": "high-def",
+            "original": 3.66526,
+            "predicted": 2.290787
+          },
+          {
+            "scenario": "high-res",
+            "original": 10.69511,
+            "predicted": 6.684444
+          },
+          {
+            "scenario": "boss",
+            "original": 5.62744,
+            "predicted": 3.51715
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 3.30625
+    },
+    {
+      "covenant": "伊比利亚",
+      "sourceFile": "data/versions/act3autochess-v3_1/bonds.json",
+      "bondId": "iberiaShip",
+      "feature": "DOT攻击系数",
+      "effectiveMetric": "raw",
+      "originalBaseField": "dot_atk_scale_base",
+      "originalSlopeField": "dot_atk_scale_per_stack",
+      "oldBase": 0.11,
+      "oldSlope": 0.0006,
+      "oldAt200": 0.22999999999999998,
+      "normalLayersPerRound": 12.777777778,
+      "rateEvidence": "LEGACY_SLOPE_IMPLIED_RATE_PROXY_UNMEASURED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.000312,
+      "recommendedEngineBase": 0.11,
+      "unsafeEquivalentGlobalBase_DoNotApply": 0.11,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 3.333333,
+      "estimate200": 0.23,
+      "estimate300": 0.2612,
+      "estimate1001": 0.479912,
+      "estimate1600": 0.6668,
+      "estimate3000": 1.1036,
+      "completeness": "速率未测；此数值基于原曲线反推，不能当成平衡实测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "仅主效应的名义归一化，不等于Boss DPS等效",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.0006,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 7.857426449028919,
+          "high-def": 4.584623770694748,
+          "high-res": 4.95051203140592,
+          "boss": 8.100210796923399
+        },
+        "medianPct": 6.403969240217419,
+        "rangePct": 3.5155870262286513,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": false
+      },
+      "calibrationStatus": "BLOCKED_RATE_PROXY_UNMEASURED",
+      "changeReason": "旧场景4.58%~8.10%不同，群体与高抗另算",
+      "estimate2200": 0.854,
+      "estimate10000": 3.2876,
+      "priorV2Slope": 0.0006,
+      "calibrationMethod": "SENSITIVITY_MATCHED_PROXY_RATE_HIGH_VARIANCE",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 6.40397,
+        "predictMedianPct": 3.330064,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 7.85743,
+            "predicted": 4.085864
+          },
+          {
+            "scenario": "high-def",
+            "original": 4.58462,
+            "predicted": 2.384002
+          },
+          {
+            "scenario": "high-res",
+            "original": 4.95051,
+            "predicted": 2.574265
+          },
+          {
+            "scenario": "boss",
+            "original": 8.10021,
+            "predicted": 4.212109
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 0.230312
+    },
+    {
+      "covenant": "乌萨斯",
+      "sourceFile": "data/versions/act3autochess-v3_1/bonds.json",
+      "bondId": "ursusShip",
+      "feature": "攻击倍率",
+      "effectiveMetric": "1+bonus",
+      "originalBaseField": "atk_base",
+      "originalSlopeField": "atk_per_stack",
+      "oldBase": 0.35,
+      "oldSlope": 0.0075,
+      "oldAt200": 2.85,
+      "normalLayersPerRound": 12.666666667,
+      "rateEvidence": "LEGACY_SLOPE_IMPLIED_RATE_PROXY_UNMEASURED",
+      "formulaAtLayerL": "for L<=200 use exact original engine formula; for L>200 only named main-effect field = F_old(200)+recommendedSlope*(L-200); no other mechanic changes.",
+      "recommendedSlope": 0.00416,
+      "recommendedEngineBase": 0.35,
+      "unsafeEquivalentGlobalBase_DoNotApply": 0.35,
+      "implementationPolicy": "KEEP_OLD_CURVE_TO_200_THEN_NEW_SLOPE",
+      "nominalRelativeGrowthPerNormalRoundPct": 3.333333,
+      "estimate200": 2.85,
+      "estimate300": 3.266,
+      "estimate1001": 6.18216,
+      "estimate1600": 8.674,
+      "estimate3000": 14.498,
+      "completeness": "速率未测；此数值基于原曲线反推，不能当成平衡实测",
+      "mechanismConstraints": "不改变角色数量、召唤数、每件装备增益、叠层事件、数量上限、技能触发或历史设计",
+      "importantCaveat": "达到实际触发/减伤/概率上限后边际收益会饱和",
+      "approval": "隔离候选；非用户正式数值批准；Codex需以合法自然增长与原生Battle重算",
+      "priorCandidateSlope": 0.0075,
+      "scenarioEmpiricalSensitivity": {
+        "pctPerNormalRoundByScenario": {
+          "single": 6.6232670292752145,
+          "high-def": 5.4087365749738385,
+          "high-res": 5.0565786301359985,
+          "boss": 6.687567634935796
+        },
+        "medianPct": 6.016001802124526,
+        "rangePct": 1.6309890047997975,
+        "source": "previous 44-pair Battle sensitivity, original configuration",
+        "rateMeasured": false
+      },
+      "calibrationStatus": "BLOCKED_RATE_PROXY_UNMEASURED",
+      "changeReason": "原四场景5.06%~6.69%，按现有研究阵容缩放",
+      "estimate2200": 11.17,
+      "estimate10000": 43.618,
+      "priorV2Slope": 0.0075,
+      "calibrationMethod": "SENSITIVITY_MATCHED_PROXY_RATE",
+      "formalApproval": "UNAPPROVED_ISOLATED_RC_CANDIDATE",
+      "oldBattleEstimatedAfterSlopeScaling": {
+        "assumption": "FIRST_ORDER_LINEAR_EXTRAPOLATION_ONLY_NO_NATIVE_RC_RUN",
+        "medianOldPct": 6.016005,
+        "predictMedianPct": 3.336877,
+        "perScenarioPct": [
+          {
+            "scenario": "single",
+            "original": 6.62327,
+            "predicted": 3.673707
+          },
+          {
+            "scenario": "high-def",
+            "original": 5.40874,
+            "predicted": 3.000048
+          },
+          {
+            "scenario": "high-res",
+            "original": 5.05658,
+            "predicted": 2.804716
+          },
+          {
+            "scenario": "boss",
+            "original": 6.68757,
+            "predicted": 3.709372
+          }
+        ]
+      },
+      "reasonNotProofOfBalance": "effective gain depends on legal stacks, saturation, skill cycles, summons, costs, survivability, map, target; old Battle sensitivity only.",
+      "estimate201": 2.85416
+    }
+  ],
+  "validation": "源自原生Battle旧参数44组敏感度，不是新参数全链路测试",
+  "knownMeasured": 4,
+  "unmeasuredProxy": 7,
+  "targetInterpretation": "3.333% approximate marginal gain per eligible normal round for COMPARABLE non-saturated primary effect; NOT equal total team DPS or all scenario utility.",
+  "description": "V5.9 mathematically calibrated candidate for Codex isolated implementation, NOT combat-verified final approval.",
+  "status": "RESEARCH_CANDIDATE_FOR_CODEX_DO_NOT_PROMOTE_TO_FORMAL",
+  "measurementCoverage": {
+    "4_single_seed_natural": [
+      "谢拉格",
+      "萨尔贡",
+      "阿戈尔",
+      "卡西米尔"
+    ],
+    "7_rate_proxy_not_measured": [
+      "拉特兰",
+      "炎",
+      "维多利亚",
+      "叙拉古",
+      "莱塔尼亚",
+      "伊比利亚",
+      "乌萨斯"
+    ],
+    "oldBattleScenarios": 44,
+    "newCandidateNativeBattleRecalibration": false
+  }
+}

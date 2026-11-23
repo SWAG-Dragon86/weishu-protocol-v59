@@ -1,0 +1,100 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { createHash } from 'node:crypto';
+import { spawnSync } from 'node:child_process';
+import { engine, root, prepareRc1 } from './prepare-v59-rc1.mjs';
+import { rcDigest } from '../src/v59-rc1-data.mjs';
+
+const [mode,...args]=process.argv.slice(2);
+assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','verify'].includes(mode),
+  'Choose prepare, natural, routes, marginal, browser, browser-combat or verify');
+function readManifest() {
+  const built=JSON.parse(fs.readFileSync(path.join(engine,'rc1-build.json'),'utf8'));
+  assert.equal(built.rcDigest,rcDigest,'Rebuild after changes to RC1 source data');
+  for(const [file,hash] of Object.entries(built.sha256)) {
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex'),hash,file);
+  }
+  assert.deepEqual(built.counts,{operators:122,covenants:11,routes:22});
+  return built;
+}
+if (mode==='prepare') {
+  console.log(JSON.stringify(prepareRc1()));
+} else if(mode==='verify') {
+  console.log(JSON.stringify(readManifest()));
+} else {
+  const manifest=readManifest();
+  const files={natural:'run-v59-native-paired.mjs',routes:'run-v59-combat-matrix.mjs',marginal:'run-v59-combat-matrix.mjs',
+    browser:'run-v59-browser-coop.mjs','browser-combat':'run-v59-final-browser.mjs'};
+  const relative='运行环境/v59-rc1-engine';
+  const parent=path.join(root,'scripts');
+  let code=fs.readFileSync(path.join(parent,files[mode]),'utf8').replaceAll('\r\n','\n')
+    .replaceAll('../Stronghold-Protocol/', '../'+relative+'/').replaceAll("path.join(root, 'Stronghold-Protocol')","path.join(root,'"+relative+"')");
+  if(mode==='natural') {
+    code=code.replace("import { GameData }","import { abyssBossProfile } from '../src/v59-formal-boss.mjs';\n"+
+      "import { observeRc1Funds } from '../src/v59-rc1-economy.mjs';\nimport { GameData }")
+      .replace("const targets = ['谢拉格', '拉特兰', '叙拉古', '阿戈尔'];",
+        "const targets = JSON.parse(process.env.WEISHU_RC1_TARGETS ?? '[\"谢拉格\",\"萨尔贡\",\"卡西米尔\",\"阿戈尔\"]');")
+      .replace(/const adaptiveData = values\['adaptive-rosters'\] \? withResearchAurora\(getData\(\),[\s\S]*?\) : undefined;/,
+        "const adaptiveData = getData();")
+      .replace("const candidateData = values['historical-operators'] ? withHistoricalOperatorResearch(adaptiveData) : adaptiveData;",
+        "const candidateData = adaptiveData;")
+      .replace("const lockedEconomy = Boolean(mode || values['locked-economy']);","const lockedEconomy = true;")
+      .replace("if (mode) {","assert.ok(!mode,'Use the independent RC1 admission report. The 190-field acceptance belongs to V5.9.');\nif (mode) {")
+      .replace("    harness.start();","    const readFunds = observeRc1Funds(match);\n    harness.start();")
+      .replace("natural = { seed, policy, executionPassed: true,",
+        "natural = { seed, policy, executionPassed: true, moneyLedger:readFunds(), rc1Digest:rosterData.config.weishuRC1.digest,")
+      .replace("previewBoss(match, seats, receipts.map(row => row.admission), normalize);",
+        "previewBoss(match, seats, receipts.map(row => row.admission), normalize, abyssBossProfile(rosterData,'boss_5',14));")
+      .replace("bossPairs = null;","bossPairs = null;\n  match.bossId = 'boss_5';")
+      .replace("approvalScope: mode === 'formal' ?","rc1Digest:rosterData.config.weishuRC1.digest, approvalScope: mode === 'formal' ?");
+    assert.ok(code.includes("const adaptiveData = getData();"));
+  }
+  if(mode==='routes' || mode==='marginal') {
+    code=code.replace("const regulation = loadData(versionDataDir('act3autochess@V3_1'), { expected:[] });",
+      "const regulation = getData();")
+      .replace("bundles.set(regulationId + '-research', withResearchCards(regulation));","bundles.set(regulationId + '-research', regulation);")
+      .replace("checkpoints:[199,200,2001,2200,4000]",
+        "checkpoints:[199,200,300,1001,1600,2200,3000,10000]")
+      .replace("'Stronghold-Protocol/.yoshu-source-revision'", "'"+relative+"/.yoshu-source-revision'")
+      .replace("status:'RESEARCH_ONLY', seconds:60","status:'RC1_CANDIDATE', rc1Digest:getData().config.weishuRC1.digest, seconds:60")
+      .replace("profileType:'RESEARCH_ONE_SEAT_MATCHED_BATTLE', researchParameters:route.id === 'legacy_rule_016' ? pulseProfiles.lower :\n"+
+        "        { ...researchRouteCoefficients[route.id],...researchRouteSettings[route.id] },",
+        "profileType:'RC1_ONE_SEAT_MATCHED_BATTLE', researchParameters:bundle.config.weishuRC1.routes[route.id],")
+      .replace("const curves = Object.entries(pulseProfiles).map(([id,config]) => ({ id, ...config }));",
+        "const curves = [{ id:'rc1-unbounded', ...bundle.config.weishuRC1.routes[route] }];")
+      .replace("return [300,1200,1600].flatMap", "return [200,300,1001,1600,3000,10000].flatMap")
+      .replace("const pulse = curve.cap ? Math.min(curve.cap, curve.base + (bondLayers - 200) * curve.perLayer) : null;",
+        "const pulse = curve.base + (bondLayers - 200) * curve.perLayer;")
+      .replace("return { route, curve, layers:bondLayers, pulse, trace, result };",
+        "assert.ok(trace.pulses.length > 0, 'Missing native Eternal hits');\n"+
+        "    assert.ok(trace.pulses.every(row=>!row.cancellation), 'An RC1 Eternal hit was rejected');\n"+
+        "    return { route, curve, layers:bondLayers, pulse, trace, result };");
+  }
+  if (mode==='marginal') {
+    code="import { measureRc1Marginal } from './measure-v59-rc1-marginal.mjs';\n"+code
+      .replace("const standard = !focusedOnly", "const standard = false && !focusedOnly")
+      .replace("damage:unit.stats.dmg, healed:unit.stats.heal", "damage:unit.stats.dmg, taken:unit.stats.taken, healed:unit.stats.heal")
+      .replace("try {\n  if (wantsRoutes)",
+        "try {\n  const observed=JSON.parse(fs.readFileSync(path.join(root,'reports/v59-rc1/growth-and-route-summary.json'),'utf8'));\n"+
+        "  const marginal=measureRc1Marginal({observed,records:ssot.routes.routes,sourceForRoute,profiles,runTrial});\n"+
+        "  fs.writeFileSync(path.join(out,'rc1-marginal.json'),JSON.stringify(marginal,null,2)+'\\n');\n  if (wantsRoutes)");
+  }
+  if(mode==='browser') {
+    code=code.replace("SP_ASSET_INDEX: '0', SP_STUDIO", "SP_WEISHU_V59_ROUTES:'research', SP_VERSION_DEFAULT:'act2autochess', SP_VERSIONS:'act2autochess', SP_ASSET_INDEX: '0', SP_STUDIO")
+      .replace("const report = { schema:", "const report = { rc1Digest:'"+manifest.rcDigest+"', schema:");
+  }
+  if(mode==='browser-combat') {
+    code=code.replace("const report = { pin,", "const report = { pin, rc1Digest:'"+manifest.rcDigest+"',");
+  }
+  const script=path.join(parent,'.rc1-exec-'+mode+'-'+process.pid+'.mjs');
+  fs.writeFileSync(script,code,{flag:'wx'});
+  try {
+    const defaults=mode==='natural'?['--seed-list','20261124,20261126,20261127,20261134','--rounds','50','--bridge-only',
+      '--mature-bridge','--reuse-gear','--adaptive-rosters','--adapt-layout','--boss-preview','--approved-loadouts']:
+      mode==='routes'&&!args.includes('--eternal-probe')?['--route-endurance']: mode==='browser-combat'?['--snapshot-states']:[];
+    const run=spawnSync(process.execPath,[script,...defaults,...args],{cwd:root,stdio:'inherit'});
+    if(run.error)throw run.error;
+    process.exitCode=run.status ?? 1;
+  } finally { fs.unlinkSync(script); }
+}
