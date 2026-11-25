@@ -70,6 +70,12 @@ async function deploy(client) {
   assert.ok(piece, 'No purchased operator to deploy');
   const tile = await client.freeTileFor(piece.uid);
   assert.ok(tile, 'No legal deployment tile');
+  const rendered = await waitState(client, (uid, row, col) => {
+    const view = globalThis.__SP_VIEW__;
+    return Boolean(view?.pieceScreenRect(uid) &&
+      (view.raw?.tileScreen?.(row, col) || view.raw?.debug?.cam));
+  }, piece.uid, tile.row, tile.col);
+  await rendered.dispose();
   const from = await client.piecePoint(piece.uid);
   const to = await client.tilePoint(tile.row, tile.col);
   assert.ok(from && to, 'Could not locate the purchased operator or tile on screen');

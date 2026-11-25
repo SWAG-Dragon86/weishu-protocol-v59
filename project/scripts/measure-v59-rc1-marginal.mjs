@@ -45,3 +45,26 @@ export function measureRc1Marginal({ observed, records, sourceForRoute, profiles
   }
   return { status:'ISOLATED_RESEARCH', rc1Digest:rcDigest, unchangedBaseData:true, rows };
 }
+
+export function measureRc1Gear({ records, sourceForRoute, profiles, runTrial }) {
+  const gear=['chess_item_1_01_e_b','chess_item_1_02_e_b'];
+  return ['legacy_rule_018','legacy_rule_019'].flatMap(routeId=>{
+    const route=records.find(row=>row.id===routeId);
+    const {bundle,bondId,members}=sourceForRoute(route);
+    return [200,300,1001,1600,3000,10000].map(layers=>{
+      const options={scenario:profiles[1],bondId,bondLayers:layers,flags:{layerGainsEnabled:false}};
+      const cases=[false,gear].map(equipment=>{
+        const withoutRoute=runTrial(bundle,members,{...options,gear:equipment});
+        const withRoute=runTrial(bundle,members,{...options,gear:equipment,route:routeId});
+        assert.equal(withoutRoute.errors+withRoute.errors,0);
+        return {equipment,dps:withRoute.dps,controlDps:withoutRoute.dps,deltaDps:withRoute.dps-withoutRoute.dps,
+          mechanics:withRoute.researched};
+      });
+      if(routeId==='legacy_rule_019'){
+        assert.equal(cases[0].mechanics?.chargeEvents??0,0,'Unequipped operators must not charge the cannon');
+        assert.ok(cases[1].mechanics?.chargeEvents>0 && cases[1].mechanics?.cannonShots>0);
+      }
+      return {routeId,name:route.name,layers,cases,gearRouteInteractionDps:cases[1].deltaDps-cases[0].deltaDps};
+    });
+  });
+}

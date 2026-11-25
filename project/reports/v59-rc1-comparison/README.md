@@ -14,7 +14,7 @@
 
 逐卡按角色 ID 查找，区分各期次同编号的不同干员。第三行的唯一缺口为深律。RC1 要求守护者 `char_4109_baslin`、`skchr_baslin_2` 与 `uniequip_002_baslin`。现有隔离实现使用 `char_x_weishu_echo` 技术身份、研究治疗技能 `skx_weishu_echo` 及另一组面板。
 
-早露的隔离数据已有 IV 阶和同身份 S3。其精锐攻击／防御参考面板为 1007／115，现有数据装入默认模组后为 1067／145，无模组时相同。RC1 要求锁定叠层仅在本场有效，现有研究监听调用 `battle.addLayers`，正常波次结算会把这类收益写入永久层数。阿斯卡纶与止颂的引用面板可从自选形态复核，现有证据使用 S1，RC1 分别指定 S2、S3 和相应模组。止颂在该自选记录也缺少 RC1 指定的莱塔尼亚身份。[卡牌研究数据](../../src/v59-research-cards.mjs) · [早露监听](../../src/v59-research-evolution.mjs:122) · [Match 结算](../../Stronghold-Protocol/server/match/match/settle.js:70)
+早露的隔离数据已有 IV 阶和同身份 S3。其精锐攻击／防御参考面板为 1007／115，现有数据装入默认模组后为 1067／145，无模组时相同。用户已正式确认 S3 的锁定叠层永久保留并跨回合结算。同一次 S3 按不同锁定目标累加，每个目标只记一次。原 RC1 附带说明将叠层时效写成临时，现行项目规则以这次确认及原生结算为准。阿斯卡纶与止颂的引用面板可从自选形态复核，现有证据使用 S1，RC1 分别指定 S2、S3 和相应模组。止颂在该自选记录也缺少 RC1 指定的莱塔尼亚身份。[卡牌研究数据](../../src/v59-research-cards.mjs) · [早露监听](../../src/v59-research-evolution.mjs#L122) · [Match 结算](../../Stronghold-Protocol/server/match/match/settle.js#L70)
 
 精锐面板按原生选装解析，攻击间隔使用引擎的 `BAT × 100 ÷ ASPD`。逐项 JSON 也保留无模组面板。各期次存在同身份记录与单一对局可合法取得、指定技能模组真正被选择是三个不同检查项。[选装解析](../../Stronghold-Protocol/shared/loadoutRecord.js) · [攻击间隔](../../Stronghold-Protocol/server/sim/units.js:163)
 

@@ -5,10 +5,11 @@ import { pathToFileURL } from 'node:url';
 import { engine, root } from './prepare-v59-rc1.mjs';
 import { operators, covenants, routes, levels, rcRouteValue, rcDigest } from '../src/v59-rc1-data.mjs';
 
-const reports=path.join(root,'reports','v59-rc1');
+const reports=path.join(root,'reports',process.argv.includes('--next')?'v59-rc1-next':'v59-rc1');
 const native=rel=>import(pathToFileURL(path.join(engine,rel)));
 const { getData }=await native('server/data.js');
 const { makeBattle,enemyRec,chessRec }=await native('test/helpers/battleHarness.js');
+const { makeMatch }=await native('test/match/harness.js');
 const { GameData }=await native('server/match/gamedata.js');
 const { kitOf }=await native('server/sim/content/index.js');
 const { leaderHitCancelled }=await native('server/sim/attack/health.js');
@@ -111,7 +112,21 @@ summary.rosa=forms.filter(row=>row.charId==='char_197_poca').map(record=>{
   h.run(3);
   assert.equal(pending(),2);
   assert.equal(h.b.errorCount,0);
-  return {id:record.chessId,role:record.isGolden?'elite':'normal',distinctTargets:2,settleableLayers:pending()};
+  const m=makeMatch({data,seed:20261125,mode:'coop',humans:4,fake:false,clientCombat:false,instant:true});
+  try {
+    m.start();
+    m.toPrep(1);
+    const player=m.m.order[0];
+    const starting=player.layers.ursusShip??0;
+    m.m.lastResults.set(player.playerId,h.b.result().perPlayer.p1);
+    m.m.settle(null,null);
+    assert.equal(player.layers.ursusShip,starting+2);
+    m.toPrep(2);
+    assert.equal(player.layers.ursusShip,starting+2);
+    assert.equal(m.m.errorCount,0);
+    return {id:record.chessId,role:record.isGolden?'elite':'normal',distinctTargets:2,settleableLayers:pending(),
+      persistedAtRound2:player.layers.ursusShip-starting};
+  } finally { m.m.dispose(); }
 });
 
 const sargon='sargonShip', sand='legacy_rule_021', sargonUnit='rc1_sand_probe';

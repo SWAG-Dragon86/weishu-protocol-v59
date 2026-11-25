@@ -10,7 +10,6 @@ export const root=fileURLToPath(new URL('../',import.meta.url));
 export const engine=path.join(root,'运行环境','v59-rc1-engine');
 const source=path.join(root,'Stronghold-Protocol');
 const stamp=path.join(engine,'rc1-build.json');
-const reports=path.join(root,'reports','v59-rc1');
 const pin='55f528e9fc4872388360ee85e13eca8594856204';
 
 function replace(text,old,next) {
@@ -104,6 +103,15 @@ function researchRoutes() {
     const tail = candidate.tail;
     const amount = tail && L > tail.afterLayer ? tail.valueAt3000 + tail.slopeAbove3000 * (L - tail.afterLayer)
       : candidate.base + n * candidate.perLayer + (candidate.quadratic ?? 0) * n * n;`],
+    ["    freezes.set(target, { owner, buff, nextPulse: old?.nextPulse ?? this.time + 1 });",
+      `    const credit = battle.data.raw.config?.weishuRC1
+      ? creditedOperator(opts.source) ?? old?.credit ??
+        battle.allyUnits.find(unit => unit.kind === 'op' && unit.ownerId === owner &&
+          unit.alive && unit.deployed && isMember(battle, unit, kjerag))
+      : null;
+    freezes.set(target, { owner, buff, credit, nextPulse: old?.nextPulse ?? this.time + 1 });`],
+    ["extraDamage(state.owner, target, amount, 'custom:kjerag:eternal');",
+      "extraDamage(state.owner, target, amount, 'custom:kjerag:eternal', state.credit ?? null);"],
     ["    } else if (isEcho(unit)) {\n      const target",
       `    } else if (unit.def.raw.weishuRc1Echo && isEcho(unit)) {
       const range = new Set();
@@ -176,7 +184,8 @@ function researchRoutes() {
   ]);
 }
 
-export function prepareRc1() {
+export function prepareRc1({reportName='v59-rc1'} = {}) {
+  const reports=path.join(root,'reports',reportName);
   assert.ok(auditSSOT(root).ok);
   assert.equal(fs.readFileSync(path.join(source,'.yoshu-source-revision'),'utf8').trim(),pin);
   const {data,changes,conflicts}=buildRc1Data(root);
@@ -194,8 +203,14 @@ export function prepareRc1() {
     ['export function leaderHitCancelled(battle, target, amount) {',
       'export function leaderHitCancelled(battle, target, amount) {\n  if (battle.data.raw.config?.weishuRC1) return false;'],
   ]);
+  patched('server/sim/content/enemies.js',[
+    ["  enemy_9012_acloon: '炎佑 is a bond summon (bonds.js)',",
+      "  enemy_9025_aclts: '莱塔尼亚小节 is driven by the covenant summon (regulation.js)',\n"+
+      "  enemy_9026_acltm: '莱塔尼亚乐章 is driven by the covenant summon (regulation.js)',\n"+
+      "  enemy_9012_acloon: '炎佑 is a bond summon (bonds.js)',"],
+  ]);
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
-    'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js',
+    'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js','server/sim/content/enemies.js',
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
     'server/match/weishuV57.mjs'];
   const sha256=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex')]));
@@ -212,5 +227,5 @@ export function prepareRc1() {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
-  console.log(JSON.stringify(prepareRc1()));
+  console.log(JSON.stringify(prepareRc1(process.argv.includes('--next')?{reportName:'v59-rc1-next'}:{})));
 }

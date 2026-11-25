@@ -5,13 +5,17 @@ import { fileURLToPath } from 'node:url';
 import { covenants, rcDigest } from '../src/v59-rc1-data.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const output = path.join(root, 'reports', 'v59-rc1');
+const next = process.argv.includes('--next');
+const output = path.join(root, 'reports', next ? 'v59-rc1-next' : 'v59-rc1');
 const results = path.join(root, 'results');
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (file, value) => fs.writeFileSync(path.join(output, file), JSON.stringify(value, null, 2) + '\n');
 const diff = read(path.join(output, 'runtime-diff.json'));
 assert.equal(diff.rcDigest, rcDigest);
 const cards = new Map(diff.operators.flatMap(row => row.forms.map(form => [form.id, form])));
+const moduleId = value => value === 'none' ? null : value ?? null;
+const gearSource = source => ['buy','reward','choice','garrison'].includes(source) ||
+  (typeof source === 'string' && /^garrison:[A-Z][A-Z0-9_]*$/.test(source));
 
 function reportRows(ledger, boss) {
   return ledger.receipts.map(receipt => {
@@ -27,14 +31,14 @@ function reportRows(ledger, boss) {
     const wornItems = worn.flatMap(holder => holder.items);
     const equipment = wornItems.filter(item => events.some(event => event.kind === 'item' && event.uid === item.uid &&
       event.id === item.id && (event.hook === 'onMerge' || event.hook === 'onGain' &&
-        ['buy', 'reward', 'choice', 'garrison'].includes(event.source))));
+        gearSource(event.source))));
     const merges = units.filter(unit => receipt.roster.some(card => card.goldenId === unit.chessId) &&
       events.some(event => event.kind === 'chess' && event.hook === 'onMerge' &&
         event.id === unit.chessId && event.uid === unit.uid && event.consumed?.length > 1));
     const loadoutDifferences = loadouts.filter(unit => {
       const expected = cards.get(unit.chessId);
       return !expected || (unit.skillId ?? null) !== (expected.skill ?? null) ||
-        (unit.moduleId ?? null) !== (expected.module ?? null);
+        moduleId(unit.moduleId) !== moduleId(expected.module);
     });
     const routeEvents = boss?.fields.find(field => field.players.includes(player))
       ?.researchRouteEvents[player]?.[selected?.id] ?? {};
@@ -54,8 +58,22 @@ function reportRows(ledger, boss) {
       if (loadouts.length !== 8 || loadoutDifferences.length) failures.push('SKILL_MODULE_LOADOUT');
       if (!Object.values(routeEvents).some(value => typeof value === 'number' && value > 0)) failures.push('ROUTE_BATTLE_EVENT');
     }
+    const playerRounds=ledger.rounds.filter(row=>row.player===player);
+    const eliminated=playerRounds.find(row=>!row.alive)?.round;
+    const lastLiving=playerRounds.findLast(row=>row.alive);
+    const preceding=ledger.combats.filter(row=>row.players[player] && row.round >= (lastLiving?.round??0)-2);
+    const relevantCombat=preceding.slice(-4).map(row=>({round:row.round,kind:row.kind,seconds:row.seconds,
+      leaks:row.players[player].leaks,leakTypes:row.players[player].leakTypes,damage:row.players[player].damage}));
+    const purchases=Object.groupBy(receipt.transactions.filter(row=>['buy','buyItem','reward'].includes(row.type)),row=>row.type);
     return { player, major:receipt.major, alive:round?.alive ?? false, lp:round?.lp ?? null, layers:receipt.majorLayers,
       deployed:receipt.deployedCount, targetElite:receipt.targetEliteOnBoard, equipment:receipt.targetEliteGearOnBoard,
+      bondState:round?.nativeBond??null, lastLivingRound:lastLiving?.round??null,
+      eliminationRound:eliminated ? eliminated-1 : round?.alive ? null : ledger.reachedPrep,
+      lastLivingLp:lastLiving?.lp??null, relevantCombat, missingTargetElites:receipt.roster
+        .filter(card=>!card.goldenUids.some(uid=>round?.lineup.some(piece=>piece.area==='board'&&piece.uid===uid)))
+        .map(card=>({id:card.id,name:card.name,normalCopies:card.normalUids.length,eliteCopies:card.goldenUids.length})),
+      transactions:Object.fromEntries(Object.entries(purchases).map(([type,rows])=>[type,{count:rows.length,
+        cost:rows.reduce((sum,row)=>sum+(row.cost??0),0)}])),
       verifiedItemSources:equipment.length, verifiedMerges:merges.length, verifiedLoadouts:loadouts.length - loadoutDifferences.length,
       loadoutDifferences, chosen:selected?.id ?? null, routeEvents, failures };
   });
@@ -83,8 +101,9 @@ function reportBoss(boss) {
 
 const runs = [];
 const rates = new Map(covenants.map(row => [row.bondId, []]));
-const available = fs.readdirSync(results).filter(name => /^v59-rc1-(?:natural-final-[ABC]|exact-300-final)-locked$/.test(name));
-assert.equal(available.length, 4, 'Three natural cohorts and the exact-300 cohort are required');
+const available = fs.readdirSync(results).filter(name => (next ? /^v59-rc1-next-[ABC]$/ :
+  /^v59-rc1-(?:natural-final-[ABC]|exact-300-final)-locked$/).test(name));
+assert.equal(available.length, next ? 3 : 4, 'Required natural cohorts are missing');
 for (const entry of available) {
   const groupDir = path.join(results, entry);
   const summaryFile = path.join(groupDir, 'summary.json');
@@ -112,21 +131,30 @@ for (const entry of available) {
       outcome:ledger.outcome });
     if (boss?.normalized) continue;
     for (const receipt of ledger.receipts) {
-      const series = ledger.rounds.filter(row => row.player === receipt.player && row.alive && row.nativeBond?.active);
+      const series = ledger.rounds.filter(row => row.player === receipt.player);
       if (series.length < 2 || !rates.has(receipt.majorLayerBondId)) continue;
-      const first = series[0], last = series.at(-1);
-      if (last.round === first.round) continue;
-      const seconds = ledger.combats.filter(row => row.round >= first.round && row.round < last.round &&
-        row.kind === 'normal' && row.players[receipt.player]).reduce((sum, row) => sum + row.seconds, 0);
-      const layers = last.nativeBond.layers - first.nativeBond.layers;
+      const bond=receipt.majorLayerBondId;
+      const ownFields=new Map(ledger.combats.filter(row=>row.kind==='normal'&&row.players[receipt.player])
+        .map(row=>[row.round,row]));
+      const intervals=series.slice(1).flatMap((end,index)=>{
+        const start=series[index],field=ownFields.get(start.round);
+        if(!field || !start.alive || !end.alive || !start.nativeBond?.active || end.round!==start.round+1)return [];
+        const persistent=(end.layers[bond]??0)-(start.layers[bond]??0);
+        const battle=field.players[receipt.player].settledLayers?.[bond]??0;
+        return [{round:start.round,seconds:field.seconds,persistent,battle,prepAndOther:persistent-battle}];
+      });
+      if(!intervals.length)continue;
+      const startRound=intervals[0].round,endRound=intervals.at(-1).round+1;
+      const seconds=intervals.reduce((sum,row)=>sum+row.seconds,0), layers=intervals.reduce((sum,row)=>sum+row.persistent,0);
       rates.get(receipt.majorLayerBondId).push({ group:entry, seed:ledger.seed, player:receipt.player,
-        startRound:first.round, endRound:last.round, startLayers:first.nativeBond.layers, endLayers:last.nativeBond.layers,
-        layers, layersPerRound:layers / (last.round - first.round), ownFieldSeconds:seconds,
+        startRound,endRound,completedRounds:intervals.length,intervals,
+        settledBattleLayers:intervals.reduce((sum,row)=>sum+row.battle,0),
+        layers, layersPerRound:layers / intervals.length, ownFieldSeconds:seconds,
         layersPerOwnFieldSecond:seconds > 0 ? layers / seconds : null });
     }
   }
 }
-assert.equal(runs.length, 13, 'Four seeds per natural cohort and one exact-300 run are required');
+assert.equal(runs.length, next ? 12 : 13, 'Four seeds per natural cohort are required');
 
 const matrices = fs.readdirSync(results).filter(name => name.startsWith('v59-combat-matrix-')).map(name => {
   const dir = path.join(results, name);
@@ -148,7 +176,7 @@ const triggered = new Set([...routeTrials, ...routes, ...special, ...focused]
 const growth = covenants.map(row => {
   const samples = rates.get(row.bondId);
   const layerSum = samples.reduce((sum, sample) => sum + sample.layers, 0);
-  const roundSum = samples.reduce((sum, sample) => sum + sample.endRound - sample.startRound, 0);
+  const roundSum = samples.reduce((sum, sample) => sum + sample.completedRounds, 0);
   const battleSamples = samples.filter(sample => sample.ownFieldSeconds > 0);
   const battleSum = battleSamples.reduce((sum, sample) => sum + sample.ownFieldSeconds, 0);
   const battleLayerSum = battleSamples.reduce((sum, sample) => sum + sample.layers, 0);

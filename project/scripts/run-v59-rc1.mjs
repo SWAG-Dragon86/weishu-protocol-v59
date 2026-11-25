@@ -56,6 +56,7 @@ if (mode==='prepare') {
       .replace("bundles.set(regulationId + '-research', withResearchCards(regulation));","bundles.set(regulationId + '-research', regulation);")
       .replace("checkpoints:[199,200,2001,2200,4000]",
         "checkpoints:[199,200,300,1001,1600,2200,3000,10000]")
+      .replace("const layers = [200, 300, 1001, 1600];","const layers = [200,300,1001,1600,3000,10000];")
       .replace("'Stronghold-Protocol/.yoshu-source-revision'", "'"+relative+"/.yoshu-source-revision'")
       .replace("status:'RESEARCH_ONLY', seconds:60","status:'RC1_CANDIDATE', rc1Digest:getData().config.weishuRC1.digest, seconds:60")
       .replace("profileType:'RESEARCH_ONE_SEAT_MATCHED_BATTLE', researchParameters:route.id === 'legacy_rule_016' ? pulseProfiles.lower :\n"+
@@ -71,12 +72,20 @@ if (mode==='prepare') {
         "    assert.ok(trace.pulses.every(row=>!row.cancellation), 'An RC1 Eternal hit was rejected');\n"+
         "    return { route, curve, layers:bondLayers, pulse, trace, result };");
   }
+  if (mode==='routes' && args.includes('--focused-only')) {
+    code="import { measureRc1Gear } from './measure-v59-rc1-marginal.mjs';\n"+code
+      .replace("  if (focusedOnly) fs.writeFileSync(",
+        "  if (focusedOnly) fs.writeFileSync(path.join(out,'rc1-gear.json'),JSON.stringify({ pin, rows:"+
+        "measureRc1Gear({records:ssot.routes.routes,sourceForRoute,profiles,runTrial}) },null,2)+'\\n');\n"+
+        "  if (focusedOnly) fs.writeFileSync(");
+  }
   if (mode==='marginal') {
+    const reports = args.includes('--next')?'v59-rc1-next':'v59-rc1';
     code="import { measureRc1Marginal } from './measure-v59-rc1-marginal.mjs';\n"+code
       .replace("const standard = !focusedOnly", "const standard = false && !focusedOnly")
       .replace("damage:unit.stats.dmg, healed:unit.stats.heal", "damage:unit.stats.dmg, taken:unit.stats.taken, healed:unit.stats.heal")
       .replace("try {\n  if (wantsRoutes)",
-        "try {\n  const observed=JSON.parse(fs.readFileSync(path.join(root,'reports/v59-rc1/growth-and-route-summary.json'),'utf8'));\n"+
+        "try {\n  const observed=JSON.parse(fs.readFileSync(path.join(root,'reports/"+reports+"/growth-and-route-summary.json'),'utf8'));\n"+
         "  const marginal=measureRc1Marginal({observed,records:ssot.routes.routes,sourceForRoute,profiles,runTrial});\n"+
         "  fs.writeFileSync(path.join(out,'rc1-marginal.json'),JSON.stringify(marginal,null,2)+'\\n');\n  if (wantsRoutes)");
   }

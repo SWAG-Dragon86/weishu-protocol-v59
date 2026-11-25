@@ -11,14 +11,23 @@ export function measureBattle(battle) {
   const actor = unit => unit?.ownerUnit ?? unit;
   const routeTags = tags => tags?.some(tag => typeof tag === 'string' &&
     (tag.startsWith('custom:evolution:') || tag.startsWith('custom:kjerag:')));
-  let extraDepth = 0, nestedExtra = 0, uncreditedEnemyHp = 0;
+  const routeStack = [];
+  let nestedExtra = 0, nativeRedistributions = 0, uncreditedEnemyHp = 0;
   const dealDamage = battle.dealDamage;
   battle.dealDamage = function (...args) {
-    if (!routeTags((args[2] ?? args[0])?.tags)) return dealDamage.apply(this, args);
-    if (extraDepth > 0) nestedExtra++;
-    extraDepth++;
+    const tags = (args[2] ?? args[0])?.tags;
+    if (!routeTags(tags)) return dealDamage.apply(this, args);
+    const parent = routeStack.at(-1);
+    if (parent) {
+      // 圣杯 splits the existing hit, keeps the original tags and appends its own once.
+      const split = !parent.includes('chalice') && tags.length === parent.length + 1 &&
+        tags.at(-1) === 'chalice' && parent.every((tag, index) => tags[index] === tag);
+      if (split) nativeRedistributions++;
+      else nestedExtra++;
+    }
+    routeStack.push(tags);
     try { return dealDamage.apply(this, args); }
-    finally { extraDepth--; }
+    finally { routeStack.pop(); }
   };
   const addBuff = battle.addBuff;
   battle.addBuff = function (target, spec) {
@@ -121,6 +130,6 @@ export function measureBattle(battle) {
       burstSeconds, burstDps:burstSeconds > 0 ? burst / burstSeconds : null,
       cycleDps:cycleSeconds > 0 ? cycles.reduce((n, row) => n + row.damage, 0) / cycleSeconds : null, cycles,
       taggedRouteDamage, damageEvents:hp.length, hitTargets:new Set(hp.map(hit => hit.target)).size,
-      nestedExtra, uncreditedEnemyHp, errors:battle.errorCount, counts, layerReasons, elementalGauge };
+      nestedExtra, nativeRedistributions, uncreditedEnemyHp, errors:battle.errorCount, counts, layerReasons, elementalGauge };
   };
 }
