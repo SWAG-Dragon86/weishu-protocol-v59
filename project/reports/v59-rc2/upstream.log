@@ -1,0 +1,518 @@
+TAP version 13
+# Subtest: spec: JSON-safe round trip; a browser-built battle and the server battle give identical results (real sim, many rounds)
+ok 1 - spec: JSON-safe round trip; a browser-built battle and the server battle give identical results (real sim, many rounds)
+  ---
+  duration_ms: 7172.2222
+  type: 'test'
+  ...
+# Subtest: client-side combat is outcome-identical to server-run combat (same seed: LP, funds, layers every round)
+ok 2 - client-side combat is outcome-identical to server-run combat (same seed: LP, funds, layers every round)
+  ---
+  duration_ms: 5842.8712
+  type: 'test'
+  ...
+# Subtest: COMBAT: humans get their own spec (authoritative), bots are simulated by the server; no b.snap / b.ev; progress in m.public
+ok 3 - COMBAT: humans get their own spec (authoritative), bots are simulated by the server; no b.snap / b.ev; progress in m.public
+  ---
+  duration_ms: 26.3869
+  type: 'test'
+  ...
+# Subtest: validation: implausible client results are rejected and replaced by the server's simulation
+ok 4 - validation: implausible client results are rejected and replaced by the server's simulation
+  ---
+  duration_ms: 408.8798
+  type: 'test'
+  ...
+# Subtest: takeover: an authority that disconnects mid-combat loses its field; the server re-simulates it; reconnect gets a display replica
+ok 5 - takeover: an authority that disconnects mid-combat loses its field; the server re-simulates it; reconnect gets a display replica
+  ---
+  duration_ms: 102.3682
+  type: 'test'
+  ...
+# Subtest: takeover: a connected client that never reports is taken over at time limit + 15 s grace; departed players are settled at once
+ok 6 - takeover: a connected client that never reports is taken over at time limit + 15 s grace; departed players are settled at once
+  ---
+  duration_ms: 202.5021
+  type: 'test'
+  ...
+# Subtest: observing: no watching while the own battle runs; after it ends a teammate's spec + clock; eliminated players watch anything
+ok 7 - observing: no watching while the own battle runs; after it ends a teammate's spec + clock; eliminated players watch anything
+  ---
+  duration_ms: 13.2104
+  type: 'test'
+  ...
+# Subtest: Final Assault: two client-run pair fields share the server pool (b.progress bossDmg), b.pool ≤ 4 Hz, victory, per-player damage
+ok 8 - Final Assault: two client-run pair fields share the server pool (b.progress bossDmg), b.pool ≤ 4 Hz, victory, per-player damage
+  ---
+  duration_ms: 189.4042
+  type: 'test'
+  ...
+# Subtest: Final Assault: leaks and leader LP effects from b.progress drain the team LP; all-human overtime after 120 real s at 1 LP/real s; team LP 0 → b.end → defeat
+ok 9 - Final Assault: leaks and leader LP effects from b.progress drain the team LP; all-human overtime after 120 real s at 1 LP/real s; team LP 0 → b.end → defeat
+  ---
+  duration_ms: 144.1603
+  type: 'test'
+  ...
+# Subtest: Final Assault: the authority leaves → its partner's replica takes over; nobody left → the server paces the field (credits only new damage)
+ok 10 - Final Assault: the authority leaves → its partner's replica takes over; nobody left → the server paces the field (credits only new damage)
+  ---
+  duration_ms: 158.4195
+  type: 'test'
+  ...
+# Subtest: 联防 under client-side combat: helpers' reported end state (HP%, SP) carries into the spec; everyone gets the spec; authority = lowest-seat helper
+ok 11 - 联防 under client-side combat: helpers' reported end state (HP%, SP) carries into the spec; everyone gets the spec; authority = lowest-seat helper
+  ---
+  duration_ms: 18.0437
+  type: 'test'
+  ...
+# Subtest: SP_VERIFY=all: an accepted but wrong client result is replaced by the server simulation
+ok 12 - SP_VERIFY=all: an accepted but wrong client result is replaced by the server simulation
+  ---
+  duration_ms: 113.7596
+  type: 'test'
+  ...
+# Subtest: LocalBossPool (client) and CreditPool (server takeover) keep the shared pool consistent
+ok 13 - LocalBossPool (client) and CreditPool (server takeover) keep the shared pool consistent
+  ---
+  duration_ms: 0.3757
+  type: 'test'
+  ...
+# Subtest: full co-op match with client-side combat and the real sim reaches RESULT with zero errors (humans on AI 托管)
+ok 14 - full co-op match with client-side combat and the real sim reaches RESULT with zero errors (humans on AI 托管)
+  ---
+  duration_ms: 42820.7837
+  type: 'test'
+  ...
+# Subtest: fuzz: random / hostile b.progress and b.result frames never throw, never corrupt, never end a field early
+ok 15 - fuzz: random / hostile b.progress and b.result frames never throw, never corrupt, never end a field early
+  ---
+  duration_ms: 622.5666
+  type: 'test'
+  ...
+# Subtest: Final Assault: a forged b.progress (bossDmg 1e13, leaks 1e6) is credited only up to the field clock's budget — one frame never empties the pool or the team LP
+ok 16 - Final Assault: a forged b.progress (bossDmg 1e13, leaks 1e6) is credited only up to the field clock's budget — one frame never empties the pool or the team LP
+  ---
+  duration_ms: 202.8497
+  type: 'test'
+  ...
+# Subtest: Final Assault: an early boss b.result (forced at t≈0) does not end the pair's fight — the partner takes the field over and the sender is never its authority again
+ok 17 - Final Assault: an early boss b.result (forced at t≈0) does not end the pair's fight — the partner takes the field over and the sender is never its authority again
+  ---
+  duration_ms: 324.6112
+  type: 'test'
+  ...
+# Subtest: Final Assault: a 999-layer kill faster than the budget — the 'cleared' b.result whose report covers the pool waits for the budget, no takeover (QA 6b)
+ok 18 - Final Assault: a 999-layer kill faster than the budget — the 'cleared' b.result whose report covers the pool waits for the budget, no takeover (QA 6b)
+  ---
+  duration_ms: 358.896
+  type: 'test'
+  ...
+# Subtest: boss bounty eligibility: forced real results on a team victory qualify; synthetic, leaked and team defeat do not
+ok 19 - boss bounty eligibility: forced real results on a team victory qualify; synthetic, leaked and team defeat do not
+  ---
+  duration_ms: 2324.8597
+  type: 'test'
+  ...
+# Subtest: Final Assault, a modified authority: LP charged by b.progress while both leaked lists are empty pays no perfect-payout card
+ok 20 - Final Assault, a modified authority: LP charged by b.progress while both leaked lists are empty pays no perfect-payout card
+  ---
+  duration_ms: 192.741
+  type: 'test'
+  ...
+# Subtest: Final Assault, a modified authority: one seat's reported leak cannot be moved to the other — nobody is paid
+ok 21 - Final Assault, a modified authority: one seat's reported leak cannot be moved to the other — nobody is paid
+  ---
+  duration_ms: 511.2817
+  type: 'test'
+  ...
+# Subtest: Final Assault, honest authority: the seat whose half let nothing through is paid, the leaker is not; a leader's own LP effect costs nobody the card
+ok 22 - Final Assault, honest authority: the seat whose half let nothing through is paid, the leaker is not; a leader's own LP effect costs nobody the card
+  ---
+  duration_ms: 2126.9853
+  type: 'test'
+  ...
+# Subtest: Final Assault, honest clients (client-side combat): a leak on one half costs that seat its perfect-payout card, not its partner; the leader's own LP effect costs nobody
+ok 23 - Final Assault, honest clients (client-side combat): a leak on one half costs that seat its perfect-payout card, not its partner; the leader's own LP effect costs nobody
+  ---
+  duration_ms: 479.5672
+  type: 'test'
+  ...
+# Subtest: b.progress carries `leaksBy`, the per-player split of a boss field's leak LP (shared/protocol.js)
+ok 24 - b.progress carries `leaksBy`, the per-player split of a boss field's leak LP (shared/protocol.js)
+  ---
+  duration_ms: 0.63
+  type: 'test'
+  ...
+# Subtest: Final Assault: a 'cleared' b.result whose report does NOT cover the pool is still handed over (the partner takes the field)
+ok 25 - Final Assault: a 'cleared' b.result whose report does NOT cover the pool is still handed over (the partner takes the field)
+  ---
+  duration_ms: 209.563
+  type: 'test'
+  ...
+# Subtest: Final Assault run on the server (nobody connected at its start): a human who reconnects gets b.pool with the field's own damage acknowledged
+ok 26 - Final Assault run on the server (nobody connected at its start): a human who reconnects gets b.pool with the field's own damage acknowledged
+  ---
+  duration_ms: 577.5325
+  type: 'test'
+  ...
+# Subtest: prep-side layer gains stop at 999; a gain at the cap adds nothing and fires no onLayers
+ok 27 - prep-side layer gains stop at 999; a gain at the cap adds nothing and fires no onLayers
+  ---
+  duration_ms: 58.2804
+  type: 'test'
+  ...
+# Subtest: IN_BATTLE gains merged at settlement stop at 999 too; below the cap they apply in full
+ok 28 - IN_BATTLE gains merged at settlement stop at 999 too; below the cap they apply in full
+  ---
+  duration_ms: 124.1942
+  type: 'test'
+  ...
+# Subtest: m.public players[].bonds: every bond with members, layers or a tier — the m.private list minus thresholds / countsHand
+ok 29 - m.public players[].bonds: every bond with members, layers or a tier — the m.private list minus thresholds / countsHand
+  ---
+  duration_ms: 84.0883
+  type: 'test'
+  ...
+# Subtest: m.public players[].bonds of an eliminated player: [] (nobody can watch them), even with layers and pending gains
+ok 30 - m.public players[].bonds of an eliminated player: [] (nobody can watch them), even with layers and pending gains
+  ---
+  duration_ms: 13.841
+  type: 'test'
+  ...
+# Subtest: bondsWithGains: adds a result's layerGains like settle() (floored, ≤ 999), never mutates, ignores unknown bonds
+ok 31 - bondsWithGains: adds a result's layerGains like settle() (floored, ≤ 999), never mutates, ignores unknown bonds
+  ---
+  duration_ms: 4.5922
+  type: 'test'
+  ...
+# Subtest: after COMBAT the views carry the battle's gains until SETTLE makes them persistent (once); the state is untouched meanwhile
+ok 32 - after COMBAT the views carry the battle's gains until SETTLE makes them persistent (once); the state is untouched meanwhile
+  ---
+  duration_ms: 60.3489
+  type: 'test'
+  ...
+# Subtest: the 联防 phase keeps showing the gains (a teammate watching the helper sees the layers his battle reached)
+ok 33 - the 联防 phase keeps showing the gains (a teammate watching the helper sees the layers his battle reached)
+  ---
+  duration_ms: 40.6168
+  type: 'test'
+  ...
+# Subtest: the 联防 field fights with the layers the helper's own combat reached (PRTS 联防阶段 "以其阵地当前的状态"), capped like the settlement, which still adds them once
+ok 34 - the 联防 field fights with the layers the helper's own combat reached (PRTS 联防阶段 "以其阵地当前的状态"), capped like the settlement, which still adds them once
+  ---
+  duration_ms: 37.5499
+  type: 'test'
+  ...
+# Subtest: runner: state().bondLayers = the absolute live counts of the bonds that grew (≤ 999), published when one grows, kept through the round
+ok 35 - runner: state().bondLayers = the absolute live counts of the bonds that grew (≤ 999), published when one grows, kept through the round
+  ---
+  duration_ms: 578.3166
+  type: 'test'
+  ...
+# Subtest: runner: ownerOps(ownerId) = that player's operators in the battle on screen (a teammate's popup members), [] elsewhere
+ok 36 - runner: ownerOps(ownerId) = that player's operators in the battle on screen (a teammate's popup members), [] elsewhere
+  ---
+  duration_ms: 238.6754
+  type: 'test'
+  ...
+# Subtest: runner: a battle that disables gains (联防 / boss) publishes no live layers
+ok 37 - runner: a battle that disables gains (联防 / boss) publishes no live layers
+  ---
+  duration_ms: 570.8853
+  type: 'test'
+  ...
+# Subtest: runner: watched normal DIY operator is a bond member before and after deployment
+ok 38 - runner: watched normal DIY operator is a bond member before and after deployment
+  ---
+  duration_ms: 407.0849
+  type: 'test'
+  ...
+# {"elite":false,"specPick":{"charId":"char_017_huang","skillIndex":1,"uniEquipId":"uniequip_002_huang"},"initialMetaOps":0,"runnerOps":[{"kind":"op","ownerId":"p_1","defId":"chess_char_5_diy1_a","diy":{"charId":"char_017_huang","skillIndex":1,"uniEquipId":"uniequip_002_huang"}}],"yanMembers":1}
+# Subtest: runner: watched elite DIY operator is a bond member before and after deployment
+ok 39 - runner: watched elite DIY operator is a bond member before and after deployment
+  ---
+  duration_ms: 184.6533
+  type: 'test'
+  ...
+# {"elite":true,"specPick":{"charId":"char_017_huang","skillIndex":1,"uniEquipId":"uniequip_002_huang"},"initialMetaOps":0,"runnerOps":[{"kind":"op","ownerId":"p_1","defId":"chess_char_5_diy1_b","diy":{"charId":"char_017_huang","skillIndex":1,"uniEquipId":"uniequip_002_huang"}}],"yanMembers":1}
+# Subtest: §20.15 screenFieldId: the field on screen
+    # Subtest: prep: the own board (null) unless a teammate is scouted
+    ok 1 - prep: the own board (null) unless a teammate is scouted
+      ---
+      duration_ms: 2.606
+      type: 'test'
+      ...
+    # Subtest: battle: the watched field, else the battle the view shows (the auto-observed one of an eliminated player), else home
+    ok 2 - battle: the watched field, else the battle the view shows (the auto-observed one of an eliminated player), else home
+      ---
+      duration_ms: 0.3261
+      type: 'test'
+      ...
+    # Subtest: SETTLE: the field the last battle left on screen
+    ok 3 - SETTLE: the field the last battle left on screen
+      ---
+      duration_ms: 0.2748
+      type: 'test'
+      ...
+    1..3
+ok 40 - §20.15 screenFieldId: the field on screen
+  ---
+  duration_ms: 4.6752
+  type: 'suite'
+  ...
+# Subtest: §20.15 bondOwnerId: whose bonds the strip shows
+    # Subtest: own board / own battle → yourself
+    ok 1 - own board / own battle → yourself
+      ---
+      duration_ms: 1.2614
+      type: 'test'
+      ...
+    # Subtest: prep scouting, a teammate's battle after the own one, an eliminated player's auto-observed field → that teammate
+    ok 2 - prep scouting, a teammate's battle after the own one, an eliminated player's auto-observed field → that teammate
+      ---
+      duration_ms: 0.791
+      type: 'test'
+      ...
+    # Subtest: an unknown field owner falls back to yourself
+    ok 3 - an unknown field owner falls back to yourself
+      ---
+      duration_ms: 0.6049
+      type: 'test'
+      ...
+    # Subtest: 联防 helper: the ‹ › half → the player on it ("你自己" → yours, "👁 name" → theirs); 全景 → yours
+    ok 4 - 联防 helper: the ‹ › half → the player on it ("你自己" → yours, "👁 name" → theirs); 全景 → yours
+      ---
+      duration_ms: 0.7932
+      type: 'test'
+      ...
+    # Subtest: 联防 observer (a leaker, not on the field): a half → its helper; 全景 → helper 1 (two helpers) / the lone helper (one) — never yours
+    ok 5 - 联防 observer (a leaker, not on the field): a half → its helper; 全景 → helper 1 (two helpers) / the lone helper (one) — never yours
+      ---
+      duration_ms: 1.0773
+      type: 'test'
+      ...
+    # Subtest: Final Assault pair: the partner's half → the partner; own half / 全景 → yours; an eliminated spectator on 全景 → the picked / first player
+    ok 6 - Final Assault pair: the partner's half → the partner; own half / 全景 → yours; an eliminated spectator on 全景 → the picked / first player
+      ---
+      duration_ms: 0.7647
+      type: 'test'
+      ...
+    # Subtest: a lone player's boss field watched by an eliminated player → that player
+    ok 7 - a lone player's boss field watched by an eliminated player → that player
+      ---
+      duration_ms: 0.5133
+      type: 'test'
+      ...
+    1..7
+ok 41 - §20.15 bondOwnerId: whose bonds the strip shows
+  ---
+  duration_ms: 7.0539
+  type: 'suite'
+  ...
+# Subtest: §20.15 the picked teammate and the camera half
+    # Subtest: watchedPlayer: the row tapped while that watch is on screen, else null
+    ok 1 - watchedPlayer: the row tapped while that watch is on screen, else null
+      ---
+      duration_ms: 1.4301
+      type: 'test'
+      ...
+    # Subtest: playerLayer: the ‹ › half of a picked player on a two-half field; null for a normal / lone field or a stranger
+    ok 2 - playerLayer: the ‹ › half of a picked player on a two-half field; null for a normal / lone field or a stranger
+      ---
+      duration_ms: 0.822
+      type: 'test'
+      ...
+    1..2
+ok 42 - §20.15 the picked teammate and the camera half
+  ---
+  duration_ms: 2.5326
+  type: 'suite'
+  ...
+# Subtest: §20.15 screenStrip: the game screen's state → whose bonds (every watch situation)
+    # Subtest: prep: the own board, then the scouted teammate (前往查看), back home → own again
+    ok 1 - prep: the own board, then the scouted teammate (前往查看), back home → own again
+      ---
+      duration_ms: 4.3904
+      type: 'test'
+      ...
+    # Subtest: own battle over → a teammate's battle watched; an eliminated player's auto-observed normal field
+    ok 2 - own battle over → a teammate's battle watched; an eliminated player's auto-observed normal field
+      ---
+      duration_ms: 0.7055
+      type: 'test'
+      ...
+    # Subtest: 联防 leaker auto-observing (全景): helper 1, tagged — not the leaker's own bonds
+    ok 3 - 联防 leaker auto-observing (全景): helper 1, tagged — not the leaker's own bonds
+      ---
+      duration_ms: 0.4201
+      type: 'test'
+      ...
+    # Subtest: 联防 leaker taps a helper's avatar (前往查看 → watching 'u'): that helper, with or without the ‹ › pill
+    ok 4 - 联防 leaker taps a helper's avatar (前往查看 → watching 'u'): that helper, with or without the ‹ › pill
+      ---
+      duration_ms: 1.3785
+      type: 'test'
+      ...
+    # Subtest: 联防 helper: 全景 / own half → own; the partner's half → the partner
+    ok 5 - 联防 helper: 全景 / own half → own; the partner's half → the partner
+      ---
+      duration_ms: 0.4176
+      type: 'test'
+      ...
+    # Subtest: Final Assault, eliminated spectator: auto-observed pair 全景 → the first player; a picked player → them; the lone field → its player
+    ok 6 - Final Assault, eliminated spectator: auto-observed pair 全景 → the first player; a picked player → them; the lone field → its player
+      ---
+      duration_ms: 0.3894
+      type: 'test'
+      ...
+    # Subtest: live layers only in the battle phases and SETTLE (prep shows the views)
+    ok 7 - live layers only in the battle phases and SETTLE (prep shows the views)
+      ---
+      duration_ms: 0.4234
+      type: 'test'
+      ...
+    1..7
+ok 43 - §20.15 screenStrip: the game screen's state → whose bonds (every watch situation)
+  ---
+  duration_ms: 8.6458
+  type: 'suite'
+  ...
+# Subtest: §20.15 the ‹ › pill of a shared field watched with 前往查看 (ui/combatHud.js)
+    # Subtest: observing + halves: the ‹ › pill (the picked player's half) with 返回战场 — no separate observing pill
+    ok 1 - observing + halves: the ‹ › pill (the picked player's half) with 返回战场 — no separate observing pill
+      ---
+      duration_ms: 10.293
+      type: 'test'
+      ...
+    # Subtest: observing a normal field: the "👁 name" pill + 返回战场; a helper's own pill has no 返回战场
+    ok 2 - observing a normal field: the "👁 name" pill + 返回战场; a helper's own pill has no 返回战场
+      ---
+      duration_ms: 6.6072
+      type: 'test'
+      ...
+    1..2
+ok 44 - §20.15 the ‹ › pill of a shared field watched with 前往查看 (ui/combatHud.js)
+  ---
+  duration_ms: 17.3792
+  type: 'suite'
+  ...
+# Subtest: §20.15 the bonds: views + live layers
+    # Subtest: ownerBonds: your m.private list, a teammate's m.public list
+    ok 1 - ownerBonds: your m.private list, a teammate's m.public list
+      ---
+      duration_ms: 0.7196
+      type: 'test'
+      ...
+    # Subtest: withLiveLayers: the battle's absolute counts lift the view's, never lower them, never past 999; a new bond joins
+    ok 2 - withLiveLayers: the battle's absolute counts lift the view's, never lower them, never past 999; a new bond joins
+      ---
+      duration_ms: 0.4255
+      type: 'test'
+      ...
+    # Subtest: stripView / playerBonds: the owner, the name (null for yourself) and the list with the owner's live layers
+    ok 3 - stripView / playerBonds: the owner, the name (null for yourself) and the list with the owner's live layers
+      ---
+      duration_ms: 0.6243
+      type: 'test'
+      ...
+    # Subtest: ownerBoard: the teammate's operators on the field on screen feed the popup's member list; a scout's bench goes to hand / temp
+    ok 4 - ownerBoard: the teammate's operators on the field on screen feed the popup's member list; a scout's bench goes to hand / temp
+      ---
+      duration_ms: 0.5537
+      type: 'test'
+      ...
+    # Subtest: GitHub \#385: a scouted bench counts in the popup's 成员 header as in the player's own (hand for 远见 / 奇迹 / 投资人, temp never)
+    ok 5 - GitHub \#385: a scouted bench counts in the popup's 成员 header as in the player's own (hand for 远见 / 奇迹 / 投资人, temp never)
+      ---
+      duration_ms: 12.6801
+      type: 'test'
+      ...
+    # Subtest: ownerBoard: under client-side combat the battle on screen's operators join (the runner's meta predates their deploy)
+    ok 6 - ownerBoard: under client-side combat the battle on screen's operators join (the runner's meta predates their deploy)
+      ---
+      duration_ms: 2.1121
+      type: 'test'
+      ...
+    1..6
+ok 45 - §20.15 the bonds: views + live layers
+  ---
+  duration_ms: 17.6113
+  type: 'suite'
+  ...
+# Subtest: §20.15 the strip and the popup say whose bonds they show
+    # Subtest: a teammate's strip: the amber "👁 name" tag, data-owner, aria-label; your own: none
+    ok 1 - a teammate's strip: the amber "👁 name" tag, data-owner, aria-label; your own: none
+      ---
+      duration_ms: 3.2702
+      type: 'test'
+      ...
+    # Subtest: a teammate without bonds: "name 尚未激活盟约" with the tag
+    ok 2 - a teammate without bonds: "name 尚未激活盟约" with the tag
+      ---
+      duration_ms: 0.8453
+      type: 'test'
+      ...
+    # Subtest: the popup of a teammate's bond: "👁 name 的盟约", their count / layers, members from their board
+    ok 3 - the popup of a teammate's bond: "👁 name 的盟约", their count / layers, members from their board
+      ---
+      duration_ms: 4.139
+      type: 'test'
+      ...
+    1..3
+ok 46 - §20.15 the strip and the popup say whose bonds they show
+  ---
+  duration_ms: 8.6502
+  type: 'suite'
+  ...
+# Subtest: §20.15 wiring: the game screen feeds the strip, the popup and the detail card from screenStrip (no viewer data for a teammate)
+ok 47 - §20.15 wiring: the game screen feeds the strip, the popup and the detail card from screenStrip (no viewer data for a teammate)
+  ---
+  duration_ms: 65.0084
+  type: 'test'
+  ...
+# Subtest: §20.15 the popup of a card's bond chip: the UNIT owner's bond (a shared field shows both halves' units)
+    # Subtest: detailBondOwner: a unit → its owner (a known player); your piece → yours; a member card → the popup's player; else the strip's
+    ok 1 - detailBondOwner: a unit → its owner (a known player); your piece → yours; a member card → the popup's player; else the strip's
+      ---
+      duration_ms: 0.6548
+      type: 'test'
+      ...
+    # Subtest: toggleBond: the same bond of the same player closes; another player's or another bond switches
+    ok 2 - toggleBond: the same bond of the same player closes; another player's or another bond switches
+      ---
+      duration_ms: 0.7972
+      type: 'test'
+      ...
+    # Subtest: popupView: the partner's bond (entry + live layers, name, their operators as members), never the viewer's
+    ok 3 - popupView: the partner's bond (entry + live layers, name, their operators as members), never the viewer's
+      ---
+      duration_ms: 2.0642
+      type: 'test'
+      ...
+    # Subtest: popupView: your own bond (m.private entry with thresholds, your pieces, no name); a bond not listed → no entry; nothing open → null
+    ok 4 - popupView: your own bond (m.private entry with thresholds, your pieces, no name); a bond not listed → no entry; nothing open → null
+      ---
+      duration_ms: 0.6001
+      type: 'test'
+      ...
+    # Subtest: the reported case end to end: on 全景 the strip is yours, the partner's unit chip opens the PARTNER's popup — and back
+    ok 5 - the reported case end to end: on 全景 the strip is yours, the partner's unit chip opens the PARTNER's popup — and back
+      ---
+      duration_ms: 0.6896
+      type: 'test'
+      ...
+    1..5
+ok 48 - §20.15 the popup of a card's bond chip: the UNIT owner's bond (a shared field shows both halves' units)
+  ---
+  duration_ms: 5.3623
+  type: 'suite'
+  ...
+1..48
+# tests 75
+# suites 8
+# pass 75
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 75177.7117

@@ -1,0 +1,78 @@
+{
+  "rows": [
+    {
+      "id": "chess_x_weishu_rc1_op_063_a",
+      "first": {
+        "eligible": true,
+        "locked": [
+          2,
+          3
+        ],
+        "permanentGains": 2
+      },
+      "second": {
+        "eligible": true,
+        "locked": [
+          2,
+          3
+        ],
+        "permanentGains": 4
+      },
+      "inactive": {
+        "eligible": false,
+        "locked": [
+          2,
+          3
+        ],
+        "permanentGains": 4
+      },
+      "restored": {
+        "eligible": true,
+        "locked": [
+          2,
+          3
+        ],
+        "permanentGains": 6
+      },
+      "persistedRound2": 6,
+      "initialNextMatch": 0
+    },
+    {
+      "id": "chess_x_weishu_rc1_op_063_b",
+      "first": {
+        "eligible": true,
+        "locked": [
+          2,
+          3
+        ],
+        "permanentGains": 2
+      },
+      "second": {
+        "eligible": true,
+        "locked": [
+          2,
+          3
+        ],
+        "permanentGains": 4
+      },
+      "inactive": {
+        "eligible": false,
+        "locked": [
+          2,
+          3
+        ],
+        "permanentGains": 4
+      },
+      "restored": {
+        "eligible": true,
+        "locked": [
+          2,
+          3
+        ],
+        "permanentGains": 6
+      },
+      "persistedRound2": 6,
+      "initialNextMatch": 0
+    }
+  ]
+}

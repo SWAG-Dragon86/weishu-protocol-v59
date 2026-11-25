@@ -6,7 +6,11 @@ import { spawnSync } from 'node:child_process';
 import { engine, root, prepareRc1 } from './prepare-v59-rc1.mjs';
 import { rcDigest } from '../src/v59-rc1-data.mjs';
 
-const [mode,...args]=process.argv.slice(2);
+const [mode,...commandArgs]=process.argv.slice(2);
+const auditArg=commandArgs.find(arg=>arg.startsWith('--rc2-policy='));
+const rc2Policy=auditArg?.split('=')[1];
+assert.ok(!auditArg || (mode==='natural' && ['fixed','transition'].includes(rc2Policy)));
+const args=commandArgs.filter(arg=>arg!==auditArg);
 assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','verify'].includes(mode),
   'Choose prepare, natural, routes, marginal, browser, browser-combat or verify');
 function readManifest() {
@@ -49,6 +53,23 @@ if (mode==='prepare') {
       .replace("bossPairs = null;","bossPairs = null;\n  match.bossId = 'boss_5';")
       .replace("approvalScope: mode === 'formal' ?","rc1Digest:rosterData.config.weishuRC1.digest, approvalScope: mode === 'formal' ?");
     assert.ok(code.includes("const adaptiveData = getData();"));
+    if (rc2Policy) {
+      code="import { observeRc2Economy, useRc2Transition, pickRc2Support } from './v59-rc2-economy.mjs';\n"+
+        "const rc2Profile="+JSON.stringify(rc2Policy)+";\n"+code
+        .replace("const readFunds = observeRc1Funds(match);","const readFunds = observeRc1Funds(match);\n    const readShopAudit = observeRc2Economy(match,rc2Profile);")
+        .replace("moneyLedger:readFunds(),","moneyLedger:readFunds(), rc2ShopAudit:readShopAudit(),")
+        .replace("  const shouldLevel = efficient", "  const transition = useRc2Transition(rc2Profile,roster);\n  const shouldLevel = efficient")
+        .replace("  if (shouldLevel && (!bridge || player.deployCount >= Math.min(2, player.deployCap)) &&",
+          "  if (shouldLevel && (!bridge || player.deployCount >= Math.min(transition && round < 15 ? 3 : 2, player.deployCap)) &&")
+        .replace("      if (!target) break;","      if (!target && transition) target=pickRc2Support(player,roster,piece=>choosePlacement(match,player,piece,coverage),held);\n      if (!target) break;")
+        .replace("    if (!reuse || roster.chosen.length !== 8 || countGoldens(player, roster) !== 8) return;",
+          "    if (!reuse || roster.chosen.length !== 8 || (!transition && countGoldens(player, roster) !== 8)) return;")
+        .replace("if (policy === 'mature-bridge-adaptive-layout' && round <= 14 && player.deployCount >= 2)",
+          "if (policy === 'mature-bridge-adaptive-layout' && (round <= 14 || transition) && player.deployCount >= 2)")
+        .replace("          shop(match, player", "          const prepStart=performance.now();\n          shop(match, player")
+        .replace("          const routeId = researchChoices", "          actions.push({type:'prep-compute',wallMs:performance.now()-prepStart});\n          const routeId = researchChoices");
+      assert.ok(code.includes('rc2ShopAudit:readShopAudit()'));
+    }
   }
   if(mode==='routes' || mode==='marginal') {
     code=code.replace("const regulation = loadData(versionDataDir('act3autochess@V3_1'), { expected:[] });",

@@ -1,0 +1,24 @@
+{
+  "archive": "卫戍协议_V5.9_RC1_下一阶段验证工程.zip",
+  "archiveSha256": "dc491743d036e166c6596b79f450e7dd7e392ab23139f1e57f8dffd8c4f642ca",
+  "records": {
+    "naturalRuns": 12,
+    "seatRecords": 48,
+    "routePairsOriginal": 704,
+    "routePairsSelected": 528,
+    "bossTrials": 60,
+    "permanentIntervals": 1702
+  },
+  "files": [
+    "./project/reports/v59-rc1-next/admission.json",
+    "./project/reports/v59-rc1-next/growth-and-route-summary.json",
+    "./project/results/v59-combat-matrix-JIVO7X/rc1-marginal.json",
+    "./project/results/v59-combat-matrix-VY6W3U/route-endurance.json",
+    "./project/results/v59-combat-matrix-VY6W3U/route-acceptance.json",
+    "./project/results/v59-combat-matrix-VY6W3U/route-conditions.json",
+    "./project/reports/v59-rc1-next/boss-matrix.json",
+    "./project/reports/v59-rc1-next/runtime-check.json",
+    "./project/reports/v59-rc1-next/runtime-diff.json",
+    "./project/scripts/run-v59-native-paired.mjs"
+  ]
+}

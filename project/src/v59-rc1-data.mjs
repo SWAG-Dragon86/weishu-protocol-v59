@@ -20,7 +20,17 @@ function read(name) {
 export const operators = read('operators_122_reference_rc.json').operators;
 export const covenants = read('covenants_11_recommended_rc.json').covenants;
 export const routes = read('routes_22_recommended_rc.json').routes;
-export const rcLocks = read('approval_and_mechanism_locks.json');
+// The RC1 digest names the audited input. Keep the historical bytes and expose
+// the corrected rule text separately so archived Match evidence still resolves.
+const lockName='approval_and_mechanism_locks.json';
+const historicalLock=fs.readFileSync(new URL('../rc2/rc1-mechanism-locks-archived.json',import.meta.url));
+digest.update(lockName).update(historicalLock);
+export const rcLocks=JSON.parse(fs.readFileSync(new URL('../rc1/'+lockName,import.meta.url)));
+const expectedLocks=JSON.parse(historicalLock);
+const rosaNote=expectedLocks.historicallyConfirmedMechanisms.indexOf('乌萨斯皇帝国度场域位置与继承不变；早露S3仅战斗内临时层数');
+assert.ok(rosaNote>=0);
+expectedLocks.historicallyConfirmedMechanisms[rosaNote]='乌萨斯皇帝国度场域位置与继承不变；早露S3按不同锁定目标永久叠层，同次去重，跨回合保留';
+assert.deepEqual(rcLocks,expectedLocks,'Only the documented Rosa rule text may differ from audited RC1');
 export const rcDigest = digest.digest('hex');
 export const levels = [200,300,1001,1600,2200,3000,10000];
 const statFields = { hp:'maxHp',atk:'atk',def:'def',res:'res',block:'blockCnt',cost:'cost' };

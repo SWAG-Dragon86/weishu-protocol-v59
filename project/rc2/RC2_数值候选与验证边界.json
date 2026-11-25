@@ -1,0 +1,191 @@
+{
+  "status": "PROPOSED_ISOLATED_EXPERIMENT_NOT_APPLIED_NOT_FORMAL",
+  "baselineCommit": "b14c360",
+  "rc1Digest": "8246410630d2f4371ace8b4f3cb3b7401b498f465ddb7fcc53867dc4f8919e62",
+  "unitTimeReferenceGameSeconds": 90,
+  "referenceRelativeDpsGain": 0.03333333333333333,
+  "referenceIsDesignHeuristic": true,
+  "source": "uploaded b14c360 archive, existing native logs, no new Battle run",
+  "keepOriginalToLayer200": true,
+  "bondTrials": [
+    {
+      "bondId": "lateranoShip",
+      "name": "拉特兰",
+      "controlSlope": 0.00718,
+      "testSlopes": [
+        0.0105,
+        0.0141
+      ],
+      "status": "ISOLATED_TRIAL_ONLY",
+      "reason": "条件候选，仅1成熟席，两个场景零增量，先修正攻击/弹药离散测试",
+      "matureRate90": 30.03524740801591,
+      "proxyFraction": 0.016954574632756677
+    },
+    {
+      "bondId": "yanShip",
+      "name": "炎",
+      "controlSlope": 0.009,
+      "testSlopes": [
+        0.0135,
+        0.0182
+      ],
+      "status": "ISOLATED_TRIAL_ONLY",
+      "reason": "优先测试；3成熟席，四场景均正但偏低；保留人间百艺与灼燃独立规则",
+      "matureRate90": 8.8895300962529,
+      "proxyFraction": 0.016511535898231074
+    },
+    {
+      "bondId": "kjeragShip",
+      "name": "谢拉格",
+      "controlSlope": 0.0102,
+      "testSlopes": [
+        0.0082,
+        0.0072
+      ],
+      "status": "ISOLATED_TRIAL_ONLY",
+      "reason": "仅主盟约；2个可计算场景，1成熟席；永冻已批准不动",
+      "matureRate90": 21.842719906524167,
+      "proxyFraction": 0.04706212926066192
+    },
+    {
+      "bondId": "victoriaShip",
+      "name": "维多利亚",
+      "controlSlope": 0.008,
+      "testSlopes": [],
+      "status": "HOLD",
+      "reason": "不改；0成熟席，合法构筑失败优先；六成员样本只有1席，不以全样本低速率加倍率",
+      "matureRate90": null,
+      "proxyFraction": null
+    },
+    {
+      "bondId": "sargonShip",
+      "name": "萨尔贡",
+      "controlSlope": 0.22,
+      "testSlopes": [],
+      "status": "HOLD",
+      "reason": "不改；60秒窗口持续时长已饱和，记录技能叠攻速覆盖率和更长周期",
+      "matureRate90": 16.8996079768195,
+      "proxyFraction": 0.0
+    },
+    {
+      "bondId": "egirShip",
+      "name": "阿戈尔",
+      "controlSlope": 0.0033,
+      "testSlopes": [],
+      "status": "HOLD",
+      "reason": "不改；最大生命效用未测，实际Boss水月占比高，排查乘算、吞噬和装备",
+      "matureRate90": 36.19351151953838,
+      "proxyFraction": 0.01868962286447488
+    },
+    {
+      "bondId": "siracusaShip",
+      "name": "叙拉古",
+      "controlSlope": 31.1,
+      "testSlopes": [
+        15.317286652078772,
+        8.0
+      ],
+      "status": "ISOLATED_TRIAL_ONLY",
+      "reason": "优先隔离斜率扫描；现有替代15.317仍然偏高，不可假设线性；不动既定血债机制",
+      "matureRate90": 41.246521981079574,
+      "proxyFraction": 0.1542875865594708
+    },
+    {
+      "bondId": "kazimierzShip",
+      "name": "卡西米尔",
+      "controlSlope": 0.01,
+      "testSlopes": [],
+      "status": "HOLD",
+      "reason": "不改；部署后攻击上限饱和或未达，先记录实际加成与冠军攻击时窗",
+      "matureRate90": 11.192070170778676,
+      "proxyFraction": 0.0
+    },
+    {
+      "bondId": "lethaniaShip",
+      "name": "莱塔尼亚",
+      "controlSlope": 0.00625,
+      "testSlopes": [
+        0.0073
+      ],
+      "status": "ISOLATED_TRIAL_ONLY",
+      "reason": "小幅条件候选；1成熟席，先补种子",
+      "matureRate90": 21.61915457094986,
+      "proxyFraction": 0.028581031403822243
+    },
+    {
+      "bondId": "iberiaShip",
+      "name": "伊比利亚",
+      "controlSlope": 0.000312,
+      "testSlopes": [
+        0.0004,
+        0.000434
+      ],
+      "status": "ISOLATED_TRIAL_ONLY",
+      "reason": "优先测试；7成熟席，四场景正收益，主盟约与猎潮路线分别测试",
+      "matureRate90": 16.86760874000676,
+      "proxyFraction": 0.023987294955343765
+    },
+    {
+      "bondId": "ursusShip",
+      "name": "乌萨斯",
+      "controlSlope": 0.00416,
+      "testSlopes": [],
+      "status": "HOLD",
+      "reason": "维持0.00416；成熟归一约3.01%，接近参考目标，战功仍须独立计",
+      "matureRate90": 23.87344814007085,
+      "proxyFraction": 0.030092573671586822
+    }
+  ],
+  "routeTrials": [
+    {
+      "route": "legacy_rule_014",
+      "name": "灼燃",
+      "controlEmberBase": 8000,
+      "candidateEmberBases": [
+        10000,
+        11500
+      ],
+      "perLayer": 5,
+      "onlyIfActualEngineFieldMatches": true,
+      "reason": "真实Boss单席165883-133804=32079差距；10次余烬结算下，增加3500每跳的名义增量35000；实际受抗性/存活影响。标准夹具差距更大，需用八人口验证。保持转化曲线/18%/10秒/永久取消炎佑不变。"
+    },
+    {
+      "route": "legacy_rule_017",
+      "name": "破冰",
+      "controlBase": 38,
+      "controlPerLayer": 0.27,
+      "candidateCurves": [
+        {
+          "base": 38,
+          "slope200To300": 0.62,
+          "at300": 100,
+          "slopeAbove300": 0.27,
+          "formula": "38+0.62*min(L-200,100)+0.27*max(L-300,0)"
+        },
+        {
+          "base": 38,
+          "slope200To300": 0.77,
+          "at300": 115,
+          "slopeAbove300": 0.27,
+          "formula": "38+0.77*min(L-200,100)+0.27*max(L-300,0)"
+        }
+      ],
+      "reason": "真实单席实际Boss增量86431.95 vs 永冻130007.85；假定事件数及触发攻击力不变，300层系数约97.77持平，约112.42领先15%。先比较100与115，200层锚点不变，高层需实测。 300层之后暂保留0.27成长斜率，避免在未经验证的高层把成长整体提高2-3倍；仅L>=200。"
+    }
+  ],
+  "routeHold": [
+    "legacy_rule_016",
+    "legacy_rule_019",
+    "legacy_rule_030",
+    "legacy_rule_031",
+    "all other routes pending valid scenario evidence"
+  ],
+  "locks": [
+    "早露S3同一次释放不同目标永久叠层；同次重复不计；跨回合保留",
+    "永冻30000+125*(L-200)，无单笔封顶",
+    "Boss单笔30万取消机制禁止恢复",
+    "原190项与10个V5.0锁不动",
+    "保留历史全部机制、无额外伤害递归"
+  ],
+  "note": "所有试验保持RC1对照；不可直接批量落正式值。没有新原生运行；DPS模型仅局部敏感度近似。"
+}

@@ -1,0 +1,73 @@
+{
+  "scope": "CONTROLLED_ROSA_BATTLE_RECONNECT",
+  "passed": true,
+  "events": [
+    {
+      "type": "native-settle-and-visible-layers",
+      "firstRoom": "ZWWJ",
+      "start": [
+        {
+          "phase": "PREP",
+          "round": 2,
+          "layers": 0,
+          "text": "乌\n0\n乌萨斯\n3/6"
+        },
+        {
+          "phase": "PREP",
+          "round": 2,
+          "layers": 0,
+          "text": "乌\n0\n乌萨斯\n3/6"
+        }
+      ],
+      "after": [
+        {
+          "phase": "PREP",
+          "round": 3,
+          "layers": 4,
+          "text": "乌\n4\n乌萨斯\n3/6"
+        },
+        {
+          "phase": "PREP",
+          "round": 3,
+          "layers": 4,
+          "text": "乌\n4\n乌萨斯\n3/6"
+        }
+      ]
+    },
+    {
+      "type": "reconnect",
+      "restored": [
+        {
+          "phase": "PREP",
+          "round": 3,
+          "layers": 4,
+          "text": "乌\n4\n乌萨斯\n3/6"
+        },
+        {
+          "phase": "PREP",
+          "round": 3,
+          "layers": 4,
+          "text": "乌\n4\n乌萨斯\n3/6"
+        }
+      ]
+    },
+    {
+      "type": "new-match-initialization",
+      "secondRoom": "EKHQ",
+      "fresh": [
+        {
+          "phase": "PREP",
+          "round": 2,
+          "layers": 0,
+          "text": "乌\n0\n乌萨斯\n3/6"
+        },
+        {
+          "phase": "PREP",
+          "round": 2,
+          "layers": 0,
+          "text": "乌\n0\n乌萨斯\n3/6"
+        }
+      ]
+    }
+  ]
+}

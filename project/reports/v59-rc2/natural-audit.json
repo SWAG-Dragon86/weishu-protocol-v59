@@ -1,0 +1,7142 @@
+{
+  "results": {
+    "fixed": {
+      "runs": 12,
+      "r50": 11,
+      "fourMature": 1,
+      "victoryResearch": 1,
+      "majors": {
+        "维多利亚": {
+          "observed": 5,
+          "eightElite": 0,
+          "fullyAdmitted": 0
+        },
+        "卡西米尔": {
+          "observed": 3,
+          "eightElite": 0,
+          "fullyAdmitted": 0
+        },
+        "谢拉格": {
+          "observed": 3,
+          "eightElite": 1,
+          "fullyAdmitted": 1
+        }
+      }
+    },
+    "transition": {
+      "runs": 12,
+      "r50": 11,
+      "fourMature": 5,
+      "victoryResearch": 4,
+      "majors": {
+        "维多利亚": {
+          "observed": 5,
+          "eightElite": 2,
+          "fullyAdmitted": 2
+        },
+        "卡西米尔": {
+          "observed": 3,
+          "eightElite": 2,
+          "fullyAdmitted": 2
+        },
+        "谢拉格": {
+          "observed": 3,
+          "eightElite": 2,
+          "fullyAdmitted": 2
+        }
+      }
+    }
+  },
+  "forEachSeat": [
+    {
+      "profile": "fixed",
+      "group": "A",
+      "seed": 20261124,
+      "player": "p_0",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": false,
+      "elimination": 11,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 40,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 5,
+      "rolls": 39,
+      "r7r15": {
+        "rolls": 28,
+        "targetOffers": 10,
+        "claims": 7,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 55819.46156389999,
+            "leaks": 22
+          },
+          {
+            "round": 8,
+            "damage": 73961.35000880004,
+            "leaks": 12
+          },
+          {
+            "round": 9,
+            "damage": 77422.82308000002,
+            "leaks": 15
+          },
+          {
+            "round": 10,
+            "damage": 247429.1755432493,
+            "leaks": 2
+          },
+          {
+            "round": 11,
+            "damage": 204134.48447999993,
+            "leaks": 9
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_3_11_a",
+          "name": "雪猎",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 5,
+          "liquidOfferCount": 3,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_3_14_a",
+          "name": "初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_aurora_a",
+          "name": "极光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 6,
+          "earliestOffer": 5,
+          "liquidOfferCount": 6,
+          "shopTier": 3,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_char_4_13_a",
+          "name": "灵知",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 8,
+          "liquidOfferCount": 3,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_4_22_a",
+          "name": "银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_5_14_a",
+          "name": "凛御银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_02_a",
+          "name": "圣聆初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 5,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_6_19_a",
+          "name": "锏",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 6,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "fixed",
+      "group": "A",
+      "seed": 20261124,
+      "player": "p_2",
+      "major": "卡西米尔",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 7,
+      "equipment": 16,
+      "layers": 411,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 591,
+      "r7r15": {
+        "rolls": 64,
+        "targetOffers": 18,
+        "claims": 17,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 93673.14000000007,
+            "leaks": 17
+          },
+          {
+            "round": 8,
+            "damage": 117561.1999999994,
+            "leaks": 4
+          },
+          {
+            "round": 9,
+            "damage": 174976.4159999993,
+            "leaks": 4
+          },
+          {
+            "round": 10,
+            "damage": 120983.8897,
+            "leaks": 10
+          },
+          {
+            "round": 11,
+            "damage": 137389.80519999907,
+            "leaks": 20
+          },
+          {
+            "round": 12,
+            "damage": 585130.4978999954,
+            "leaks": 9
+          },
+          {
+            "round": 13,
+            "damage": 600956.3208633414,
+            "leaks": 21
+          },
+          {
+            "round": 15,
+            "damage": 871533.7465666678,
+            "leaks": 12
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_4_20_a",
+          "name": "远牙",
+          "normalCopies": 0,
+          "eliteCopies": 1,
+          "offerCount": 26,
+          "earliestOffer": 11,
+          "liquidOfferCount": 26,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "fixed",
+      "group": "A",
+      "seed": 20261126,
+      "player": "p_0",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 810,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 582,
+      "r7r15": {
+        "rolls": 61,
+        "targetOffers": 18,
+        "claims": 11,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 61056.00000000004,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 151649.28000000014,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 146313.21599999984,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 298598.40000000066,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 458952.337113213,
+            "leaks": 3
+          },
+          {
+            "round": 12,
+            "damage": 643448.3931007979,
+            "leaks": 6
+          },
+          {
+            "round": 13,
+            "damage": 727489.1156368087,
+            "leaks": 12
+          },
+          {
+            "round": 15,
+            "damage": 770661.7152001997,
+            "leaks": 10
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "fixed",
+      "group": "A",
+      "seed": 20261126,
+      "player": "p_2",
+      "major": "卡西米尔",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 3,
+      "equipment": 6,
+      "layers": 487,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 589,
+      "r7r15": {
+        "rolls": 64,
+        "targetOffers": 21,
+        "claims": 13,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 76031.99999999999,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 128040.38159999998,
+            "leaks": 4
+          },
+          {
+            "round": 9,
+            "damage": 146313.21600000013,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 263182.1039999996,
+            "leaks": 2
+          },
+          {
+            "round": 11,
+            "damage": 215902.22167733376,
+            "leaks": 7
+          },
+          {
+            "round": 12,
+            "damage": 320985.8098840015,
+            "leaks": 33
+          },
+          {
+            "round": 13,
+            "damage": 545223.5207779938,
+            "leaks": 25
+          },
+          {
+            "round": 15,
+            "damage": 546754.7319759969,
+            "leaks": 22
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_2_12_a",
+          "name": "砾",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 18,
+          "earliestOffer": 8,
+          "liquidOfferCount": 18,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_18_a",
+          "name": "灰毫",
+          "normalCopies": 1,
+          "eliteCopies": 1,
+          "offerCount": 20,
+          "earliestOffer": 13,
+          "liquidOfferCount": 20,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_5_19_a",
+          "name": "玛恩纳",
+          "normalCopies": 0,
+          "eliteCopies": 1,
+          "offerCount": 31,
+          "earliestOffer": 14,
+          "liquidOfferCount": 31,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_20_a",
+          "name": "远牙",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 23,
+          "earliestOffer": 12,
+          "liquidOfferCount": 23,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_19_a",
+          "name": "焰尾",
+          "normalCopies": 0,
+          "eliteCopies": 1,
+          "offerCount": 10,
+          "earliestOffer": 14,
+          "liquidOfferCount": 10,
+          "shopTier": 5,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "fixed",
+      "group": "A",
+      "seed": 20261127,
+      "player": "p_2",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 6,
+      "equipment": 12,
+      "layers": 1038,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "ITEM_LEDGER",
+        "ELITE_MERGE_LEDGER",
+        "SKILL_MODULE_LOADOUT"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 591,
+      "r7r15": {
+        "rolls": 67,
+        "targetOffers": 23,
+        "claims": 15,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 108088.00000000015,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 171258.88612540025,
+            "leaks": 5
+          },
+          {
+            "round": 9,
+            "damage": 216791.03999999916,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 213650.5448321362,
+            "leaks": 6
+          },
+          {
+            "round": 11,
+            "damage": 156847.13254560065,
+            "leaks": 11
+          },
+          {
+            "round": 12,
+            "damage": 158867.66016680025,
+            "leaks": 29
+          },
+          {
+            "round": 13,
+            "damage": 347032.2757499991,
+            "leaks": 26
+          },
+          {
+            "round": 15,
+            "damage": 415184.59089919785,
+            "leaks": 22
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 15,
+          "earliestOffer": 13,
+          "liquidOfferCount": 15,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 1,
+          "offerCount": 22,
+          "earliestOffer": 12,
+          "liquidOfferCount": 22,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "fixed",
+      "group": "A",
+      "seed": 20261134,
+      "player": "p_0",
+      "major": "谢拉格",
+      "r50": 14,
+      "alive": false,
+      "elimination": 11,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 22,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 5,
+      "rolls": 42,
+      "r7r15": {
+        "rolls": 29,
+        "targetOffers": 6,
+        "claims": 5,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 118290.25619999983,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 83010.10714000015,
+            "leaks": 12
+          },
+          {
+            "round": 9,
+            "damage": 77388.86399999999,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 190811.9934804988,
+            "leaks": 6
+          },
+          {
+            "round": 11,
+            "damage": 280869.13504094956,
+            "leaks": 6
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_3_11_a",
+          "name": "雪猎",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 8,
+          "liquidOfferCount": 3,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_3_14_a",
+          "name": "初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 6,
+          "liquidOfferCount": 3,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_aurora_a",
+          "name": "极光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 3,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_13_a",
+          "name": "灵知",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_22_a",
+          "name": "银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_5_14_a",
+          "name": "凛御银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_02_a",
+          "name": "圣聆初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_19_a",
+          "name": "锏",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 6,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "fixed",
+      "group": "A",
+      "seed": 20261134,
+      "player": "p_2",
+      "major": "卡西米尔",
+      "r50": 14,
+      "alive": false,
+      "elimination": 12,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 49,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 5,
+      "rolls": 38,
+      "r7r15": {
+        "rolls": 29,
+        "targetOffers": 8,
+        "claims": 7,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 122506.66666666634,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 103565.51200000008,
+            "leaks": 6
+          },
+          {
+            "round": 9,
+            "damage": 77388.86399999993,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 163150.89251666627,
+            "leaks": 8
+          },
+          {
+            "round": 11,
+            "damage": 203330.99553499962,
+            "leaks": 9
+          },
+          {
+            "round": 12,
+            "damage": 114251.54047999976,
+            "leaks": 37
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_1_19_a",
+          "name": "野鬃",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 1,
+          "liquidOfferCount": 4,
+          "shopTier": 1,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_2_12_a",
+          "name": "砾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 11,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_18_a",
+          "name": "灰毫",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 6,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_038_a",
+          "name": "历阵锐枪芬",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 6,
+          "liquidOfferCount": 3,
+          "shopTier": 3,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_3_12_a",
+          "name": "瑕光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_5_19_a",
+          "name": "玛恩纳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 9,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_20_a",
+          "name": "远牙",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 12,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_19_a",
+          "name": "焰尾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "fixed",
+      "group": "B",
+      "seed": 20261126,
+      "player": "p_3",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 1,
+      "equipment": 2,
+      "layers": 322,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 603,
+      "r7r15": {
+        "rolls": 67,
+        "targetOffers": 26,
+        "claims": 3,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 63359.99999999987,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 132710.40000000023,
+            "leaks": 2
+          },
+          {
+            "round": 9,
+            "damage": 146313.21600000001,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 141574.26600000006,
+            "leaks": 9
+          },
+          {
+            "round": 11,
+            "damage": 215435.46471666687,
+            "leaks": 15
+          },
+          {
+            "round": 12,
+            "damage": 79367.08644999992,
+            "leaks": 40
+          },
+          {
+            "round": 13,
+            "damage": 83024.82975000024,
+            "leaks": 37
+          },
+          {
+            "round": 15,
+            "damage": 159384.56511700022,
+            "leaks": 36
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 28,
+          "earliestOffer": 10,
+          "liquidOfferCount": 28,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 19,
+          "earliestOffer": 17,
+          "liquidOfferCount": 19,
+          "shopTier": 2,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 28,
+          "earliestOffer": 6,
+          "liquidOfferCount": 28,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 29,
+          "earliestOffer": 6,
+          "liquidOfferCount": 29,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 27,
+          "earliestOffer": 8,
+          "liquidOfferCount": 27,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 30,
+          "earliestOffer": 10,
+          "liquidOfferCount": 30,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 24,
+          "earliestOffer": 8,
+          "liquidOfferCount": 24,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        }
+      ]
+    },
+    {
+      "profile": "fixed",
+      "group": "B",
+      "seed": 20261127,
+      "player": "p_3",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 132,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE",
+        "ITEM_LEDGER",
+        "ELITE_MERGE_LEDGER",
+        "SKILL_MODULE_LOADOUT",
+        "ROUTE_BATTLE_EVENT"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 609,
+      "r7r15": {
+        "rolls": 69,
+        "targetOffers": 29,
+        "claims": 5,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 109439.99999999988,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 187287.58229000005,
+            "leaks": 1
+          },
+          {
+            "round": 9,
+            "damage": 216791.04,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 242267.94580999957,
+            "leaks": 4
+          },
+          {
+            "round": 11,
+            "damage": 279804.0757636676,
+            "leaks": 8
+          },
+          {
+            "round": 12,
+            "damage": 230432.80639000036,
+            "leaks": 25
+          },
+          {
+            "round": 13,
+            "damage": 425555.6321408,
+            "leaks": 24
+          },
+          {
+            "round": 15,
+            "damage": 455528.96018499957,
+            "leaks": 22
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 19,
+          "earliestOffer": 13,
+          "liquidOfferCount": 19,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 31,
+          "earliestOffer": 5,
+          "liquidOfferCount": 31,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 21,
+          "earliestOffer": 6,
+          "liquidOfferCount": 21,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 27,
+          "earliestOffer": 7,
+          "liquidOfferCount": 27,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 8
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 33,
+          "earliestOffer": 5,
+          "liquidOfferCount": 33,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 27,
+          "earliestOffer": 8,
+          "liquidOfferCount": 27,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 6
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 22,
+          "earliestOffer": 9,
+          "liquidOfferCount": 22,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 25,
+          "earliestOffer": 7,
+          "liquidOfferCount": 25,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 4
+        }
+      ]
+    },
+    {
+      "profile": "fixed",
+      "group": "B",
+      "seed": 20261134,
+      "player": "p_3",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 1,
+      "equipment": 2,
+      "layers": 143,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE",
+        "ITEM_LEDGER",
+        "ELITE_MERGE_LEDGER",
+        "SKILL_MODULE_LOADOUT",
+        "ROUTE_BATTLE_EVENT"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 603,
+      "r7r15": {
+        "rolls": 69,
+        "targetOffers": 25,
+        "claims": 4,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 116939.66666666661,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 89345.71599999985,
+            "leaks": 10
+          },
+          {
+            "round": 9,
+            "damage": 77383.86399999991,
+            "leaks": 2
+          },
+          {
+            "round": 10,
+            "damage": 115610.52041666572,
+            "leaks": 10
+          },
+          {
+            "round": 11,
+            "damage": 124356.65245833332,
+            "leaks": 18
+          },
+          {
+            "round": 12,
+            "damage": 42313.764749999944,
+            "leaks": 44
+          },
+          {
+            "round": 13,
+            "damage": 151094.309,
+            "leaks": 35
+          },
+          {
+            "round": 15,
+            "damage": 238148.40053000033,
+            "leaks": 33
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 33,
+          "earliestOffer": 6,
+          "liquidOfferCount": 33,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 32,
+          "earliestOffer": 10,
+          "liquidOfferCount": 32,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 21,
+          "earliestOffer": 3,
+          "liquidOfferCount": 21,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 33,
+          "earliestOffer": 5,
+          "liquidOfferCount": 33,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 27,
+          "earliestOffer": 16,
+          "liquidOfferCount": 27,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 31,
+          "earliestOffer": 10,
+          "liquidOfferCount": 31,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 32,
+          "earliestOffer": 8,
+          "liquidOfferCount": 32,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        }
+      ]
+    },
+    {
+      "profile": "fixed",
+      "group": "C",
+      "seed": 20261126,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": false,
+      "elimination": 15,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 31,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 73,
+      "r7r15": {
+        "rolls": 61,
+        "targetOffers": 23,
+        "claims": 9,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 61055.99999999987,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 110324.88568140028,
+            "leaks": 7
+          },
+          {
+            "round": 9,
+            "damage": 146313.21600000028,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 138064.31232755992,
+            "leaks": 15
+          },
+          {
+            "round": 11,
+            "damage": 177154.79960166683,
+            "leaks": 22
+          },
+          {
+            "round": 12,
+            "damage": 118866.49279000015,
+            "leaks": 39
+          },
+          {
+            "round": 13,
+            "damage": 153611.60986330002,
+            "leaks": 33
+          },
+          {
+            "round": 15,
+            "damage": 306403.6386467125,
+            "leaks": 31
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 2,
+          "liquidOfferCount": 4,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 14,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 3,
+          "liquidOfferCount": 4,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 6,
+          "earliestOffer": 4,
+          "liquidOfferCount": 6,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 7,
+          "liquidOfferCount": 3,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 10,
+          "liquidOfferCount": 4,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 6,
+          "earliestOffer": 10,
+          "liquidOfferCount": 6,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 6
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 15,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "A",
+      "seed": 20261124,
+      "player": "p_0",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 1059,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 587,
+      "r7r15": {
+        "rolls": 62,
+        "targetOffers": 17,
+        "claims": 14,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 74407.17650000006,
+            "leaks": 14
+          },
+          {
+            "round": 8,
+            "damage": 151649.28000000014,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 200226.81600000022,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 267591.9999999988,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 289441.3824000001,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 653572.1232000003,
+            "leaks": 0
+          },
+          {
+            "round": 13,
+            "damage": 1095670.141666674,
+            "leaks": 0
+          },
+          {
+            "round": 15,
+            "damage": 1069263.4750000066,
+            "leaks": 0
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "A",
+      "seed": 20261124,
+      "player": "p_2",
+      "major": "卡西米尔",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 679,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 578,
+      "r7r15": {
+        "rolls": 63,
+        "targetOffers": 18,
+        "claims": 15,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 115159.27599999959,
+            "leaks": 11
+          },
+          {
+            "round": 8,
+            "damage": 126670.91391999964,
+            "leaks": 3
+          },
+          {
+            "round": 9,
+            "damage": 191615.2109106692,
+            "leaks": 1
+          },
+          {
+            "round": 10,
+            "damage": 107464.9743663671,
+            "leaks": 11
+          },
+          {
+            "round": 11,
+            "damage": 110658.4531307763,
+            "leaks": 20
+          },
+          {
+            "round": 12,
+            "damage": 255142.2193843688,
+            "leaks": 26
+          },
+          {
+            "round": 13,
+            "damage": 120861.13050567212,
+            "leaks": 39
+          },
+          {
+            "round": 15,
+            "damage": 507465.4201849861,
+            "leaks": 18
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "A",
+      "seed": 20261126,
+      "player": "p_0",
+      "major": "谢拉格",
+      "r50": 16,
+      "alive": false,
+      "elimination": 12,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 45,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 42,
+      "r7r15": {
+        "rolls": 33,
+        "targetOffers": 7,
+        "claims": 6,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 43496.03999999994,
+            "leaks": 13
+          },
+          {
+            "round": 8,
+            "damage": 151649.28000000012,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 117678.64300000007,
+            "leaks": 4
+          },
+          {
+            "round": 10,
+            "damage": 185185.91913040014,
+            "leaks": 4
+          },
+          {
+            "round": 11,
+            "damage": 167996.59946158284,
+            "leaks": 13
+          },
+          {
+            "round": 12,
+            "damage": 200194.97734096355,
+            "leaks": 34
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_3_11_a",
+          "name": "雪猎",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 5,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_3_14_a",
+          "name": "初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 6,
+          "liquidOfferCount": 4,
+          "shopTier": 3,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_aurora_a",
+          "name": "极光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 10,
+          "liquidOfferCount": 2,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_13_a",
+          "name": "灵知",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_22_a",
+          "name": "银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 8,
+          "liquidOfferCount": 3,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_5_14_a",
+          "name": "凛御银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_02_a",
+          "name": "圣聆初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_19_a",
+          "name": "锏",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 6,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "A",
+      "seed": 20261126,
+      "player": "p_2",
+      "major": "卡西米尔",
+      "r50": 16,
+      "alive": true,
+      "elimination": null,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 163,
+      "admission": false,
+      "failures": [
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 97,
+      "r7r15": {
+        "rolls": 65,
+        "targetOffers": 26,
+        "claims": 15,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 57790.49999999998,
+            "leaks": 11
+          },
+          {
+            "round": 8,
+            "damage": 151649.27999999985,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 146313.21599999993,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 270562.8061966853,
+            "leaks": 1
+          },
+          {
+            "round": 11,
+            "damage": 342058.972128067,
+            "leaks": 5
+          },
+          {
+            "round": 12,
+            "damage": 464382.5341699269,
+            "leaks": 21
+          },
+          {
+            "round": 13,
+            "damage": 566224.4144573696,
+            "leaks": 17
+          },
+          {
+            "round": 15,
+            "damage": 873011.4504702605,
+            "leaks": 2
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_1_19_a",
+          "name": "野鬃",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 5,
+          "earliestOffer": 1,
+          "liquidOfferCount": 5,
+          "shopTier": 1,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_12_a",
+          "name": "砾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 10,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_18_a",
+          "name": "灰毫",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 7,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_038_a",
+          "name": "历阵锐枪芬",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 7,
+          "earliestOffer": 8,
+          "liquidOfferCount": 7,
+          "shopTier": 3,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 6
+        },
+        {
+          "id": "chess_char_3_12_a",
+          "name": "瑕光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 7,
+          "earliestOffer": 8,
+          "liquidOfferCount": 7,
+          "shopTier": 3,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_5_19_a",
+          "name": "玛恩纳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 7,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_20_a",
+          "name": "远牙",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 8,
+          "earliestOffer": 7,
+          "liquidOfferCount": 8,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 7
+        },
+        {
+          "id": "chess_char_4_19_a",
+          "name": "焰尾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 11,
+          "liquidOfferCount": 2,
+          "shopTier": 5,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "A",
+      "seed": 20261127,
+      "player": "p_2",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 172,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE",
+        "ITEM_LEDGER",
+        "ELITE_MERGE_LEDGER",
+        "SKILL_MODULE_LOADOUT",
+        "ROUTE_BATTLE_EVENT"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 606,
+      "r7r15": {
+        "rolls": 66,
+        "targetOffers": 18,
+        "claims": 8,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 108048.00000000003,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 184729.82653729964,
+            "leaks": 3
+          },
+          {
+            "round": 9,
+            "damage": 195966.4613376,
+            "leaks": 4
+          },
+          {
+            "round": 10,
+            "damage": 311794.21200000047,
+            "leaks": 2
+          },
+          {
+            "round": 11,
+            "damage": 215403.37564376742,
+            "leaks": 11
+          },
+          {
+            "round": 12,
+            "damage": 251018.53248900195,
+            "leaks": 28
+          },
+          {
+            "round": 13,
+            "damage": 368261.43819039967,
+            "leaks": 28
+          },
+          {
+            "round": 15,
+            "damage": 486015.41720400186,
+            "leaks": 24
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 21,
+          "earliestOffer": 5,
+          "liquidOfferCount": 21,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 29,
+          "earliestOffer": 5,
+          "liquidOfferCount": 29,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 34,
+          "earliestOffer": 7,
+          "liquidOfferCount": 34,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 37,
+          "earliestOffer": 8,
+          "liquidOfferCount": 37,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 24,
+          "earliestOffer": 10,
+          "liquidOfferCount": 24,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 27,
+          "earliestOffer": 8,
+          "liquidOfferCount": 27,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 24,
+          "earliestOffer": 14,
+          "liquidOfferCount": 24,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 27,
+          "earliestOffer": 11,
+          "liquidOfferCount": 27,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "A",
+      "seed": 20261134,
+      "player": "p_0",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 1110,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 583,
+      "r7r15": {
+        "rolls": 58,
+        "targetOffers": 17,
+        "claims": 13,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 120589.33333333317,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 128136.39663999983,
+            "leaks": 5
+          },
+          {
+            "round": 9,
+            "damage": 77388.86400000003,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 276369.66666666535,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 531789.2053333339,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 656491.6003399995,
+            "leaks": 15
+          },
+          {
+            "round": 13,
+            "damage": 954559.4849999984,
+            "leaks": 0
+          },
+          {
+            "round": 15,
+            "damage": 954559.4849999987,
+            "leaks": 0
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "A",
+      "seed": 20261134,
+      "player": "p_2",
+      "major": "卡西米尔",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 1105,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 590,
+      "r7r15": {
+        "rolls": 65,
+        "targetOffers": 19,
+        "claims": 12,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 99307.10188333361,
+            "leaks": 4
+          },
+          {
+            "round": 8,
+            "damage": 120400.41700000002,
+            "leaks": 8
+          },
+          {
+            "round": 9,
+            "damage": 77388.86399999994,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 145236.90058333214,
+            "leaks": 10
+          },
+          {
+            "round": 11,
+            "damage": 161735.96615,
+            "leaks": 9
+          },
+          {
+            "round": 12,
+            "damage": 154862.34900000002,
+            "leaks": 32
+          },
+          {
+            "round": 13,
+            "damage": 792124.9030000039,
+            "leaks": 10
+          },
+          {
+            "round": 15,
+            "damage": 710337.3031515406,
+            "leaks": 14
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "B",
+      "seed": 20261126,
+      "player": "p_3",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": false,
+      "elimination": 15,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 93,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 78,
+      "r7r15": {
+        "rolls": 67,
+        "targetOffers": 20,
+        "claims": 13,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 63360.000000000124,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 151649.27999999997,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 146313.21600000025,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 190697.2349999997,
+            "leaks": 4
+          },
+          {
+            "round": 11,
+            "damage": 268012.2441333342,
+            "leaks": 7
+          },
+          {
+            "round": 12,
+            "damage": 215848.1827999993,
+            "leaks": 40
+          },
+          {
+            "round": 13,
+            "damage": 199669.7305500009,
+            "leaks": 32
+          },
+          {
+            "round": 15,
+            "damage": 338483.0559664498,
+            "leaks": 29
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 10,
+          "liquidOfferCount": 2,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 7,
+          "earliestOffer": 6,
+          "liquidOfferCount": 7,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 6
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 15,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 5,
+          "earliestOffer": 8,
+          "liquidOfferCount": 5,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 6,
+          "liquidOfferCount": 4,
+          "shopTier": 3,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 13,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 13,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 15,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "B",
+      "seed": 20261127,
+      "player": "p_3",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 1366,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 592,
+      "r7r15": {
+        "rolls": 68,
+        "targetOffers": 21,
+        "claims": 8,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 109359.9999999999,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 158340.22394000014,
+            "leaks": 5
+          },
+          {
+            "round": 9,
+            "damage": 131099.81252500004,
+            "leaks": 10
+          },
+          {
+            "round": 10,
+            "damage": 241988.7671000004,
+            "leaks": 10
+          },
+          {
+            "round": 11,
+            "damage": 163846.9414833333,
+            "leaks": 11
+          },
+          {
+            "round": 12,
+            "damage": 168296.71222999983,
+            "leaks": 29
+          },
+          {
+            "round": 13,
+            "damage": 391422.58549999894,
+            "leaks": 24
+          },
+          {
+            "round": 15,
+            "damage": 328369.2606820006,
+            "leaks": 24
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "B",
+      "seed": 20261134,
+      "player": "p_3",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 1,
+      "equipment": 2,
+      "layers": 235,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE",
+        "ITEM_LEDGER",
+        "ELITE_MERGE_LEDGER",
+        "SKILL_MODULE_LOADOUT",
+        "ROUTE_BATTLE_EVENT"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 604,
+      "r7r15": {
+        "rolls": 67,
+        "targetOffers": 19,
+        "claims": 4,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 118419.35547583335,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 121919.96580000015,
+            "leaks": 4
+          },
+          {
+            "round": 9,
+            "damage": 77388.86400000002,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 187667.6992016656,
+            "leaks": 8
+          },
+          {
+            "round": 11,
+            "damage": 141075.00603833358,
+            "leaks": 15
+          },
+          {
+            "round": 12,
+            "damage": 142150.92797000008,
+            "leaks": 33
+          },
+          {
+            "round": 13,
+            "damage": 348608.04230000026,
+            "leaks": 28
+          },
+          {
+            "round": 15,
+            "damage": 388267.2215668087,
+            "leaks": 27
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 28,
+          "earliestOffer": 3,
+          "liquidOfferCount": 28,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 34,
+          "earliestOffer": 10,
+          "liquidOfferCount": 34,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 21,
+          "earliestOffer": 14,
+          "liquidOfferCount": 21,
+          "shopTier": 2,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 30,
+          "earliestOffer": 5,
+          "liquidOfferCount": 30,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 26,
+          "earliestOffer": 9,
+          "liquidOfferCount": 26,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 24,
+          "earliestOffer": 11,
+          "liquidOfferCount": 24,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 30,
+          "earliestOffer": 16,
+          "liquidOfferCount": 30,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "C",
+      "seed": 20261126,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 1566,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 593,
+      "r7r15": {
+        "rolls": 63,
+        "targetOffers": 22,
+        "claims": 12,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 61055.99999999992,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 151628.2335063998,
+            "leaks": 1
+          },
+          {
+            "round": 9,
+            "damage": 146313.21600000007,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 249744.96532499953,
+            "leaks": 2
+          },
+          {
+            "round": 11,
+            "damage": 374877.1829558671,
+            "leaks": 7
+          },
+          {
+            "round": 12,
+            "damage": 164011.14439549984,
+            "leaks": 39
+          },
+          {
+            "round": 13,
+            "damage": 307506.10191950004,
+            "leaks": 34
+          },
+          {
+            "round": 15,
+            "damage": 185425.12081434016,
+            "leaks": 34
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261125,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": false,
+      "elimination": 15,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 50,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 72,
+      "r7r15": {
+        "rolls": 59,
+        "targetOffers": 23,
+        "claims": 15,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 23882.956757445307,
+            "leaks": 19
+          },
+          {
+            "round": 8,
+            "damage": 87645.94510714732,
+            "leaks": 9
+          },
+          {
+            "round": 9,
+            "damage": 131011.4402484253,
+            "leaks": 8
+          },
+          {
+            "round": 10,
+            "damage": 66419.2797460835,
+            "leaks": 18
+          },
+          {
+            "round": 11,
+            "damage": 87150.4178182512,
+            "leaks": 20
+          },
+          {
+            "round": 12,
+            "damage": 173812.08413287613,
+            "leaks": 27
+          },
+          {
+            "round": 13,
+            "damage": 118687.30898683511,
+            "leaks": 33
+          },
+          {
+            "round": 15,
+            "damage": 383538.05144591193,
+            "leaks": 28
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 7,
+          "liquidOfferCount": 4,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 5,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 5,
+          "earliestOffer": 5,
+          "liquidOfferCount": 5,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 7,
+          "earliestOffer": 6,
+          "liquidOfferCount": 7,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 8,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 11,
+          "liquidOfferCount": 4,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 8,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261125,
+      "player": "p_2",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": false,
+      "elimination": 13,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 50,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 56,
+      "r7r15": {
+        "rolls": 40,
+        "targetOffers": 10,
+        "claims": 9,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 67087.70639999997,
+            "leaks": 9
+          },
+          {
+            "round": 8,
+            "damage": 117363.59449999992,
+            "leaks": 8
+          },
+          {
+            "round": 9,
+            "damage": 176174.53712399997,
+            "leaks": 4
+          },
+          {
+            "round": 10,
+            "damage": 165122.47772080015,
+            "leaks": 8
+          },
+          {
+            "round": 11,
+            "damage": 305372.23139879986,
+            "leaks": 7
+          },
+          {
+            "round": 12,
+            "damage": 187280.08729761688,
+            "leaks": 27
+          },
+          {
+            "round": 13,
+            "damage": 678048.6049345005,
+            "leaks": 19
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_3_11_a",
+          "name": "雪猎",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 6,
+          "liquidOfferCount": 4,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_3_14_a",
+          "name": "初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 3,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_x_weishu_aurora_a",
+          "name": "极光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 8,
+          "liquidOfferCount": 1,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_13_a",
+          "name": "灵知",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 9,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_22_a",
+          "name": "银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 7,
+          "liquidOfferCount": 3,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_5_14_a",
+          "name": "凛御银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_02_a",
+          "name": "圣聆初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 13,
+          "liquidOfferCount": 1,
+          "shopTier": 5,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_6_19_a",
+          "name": "锏",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 6,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261128,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": false,
+      "elimination": 15,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 54,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 73,
+      "r7r15": {
+        "rolls": 63,
+        "targetOffers": 23,
+        "claims": 10,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 131337.5999999999,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 62387.99999999995,
+            "leaks": 2
+          },
+          {
+            "round": 9,
+            "damage": 78122.267505,
+            "leaks": 3
+          },
+          {
+            "round": 10,
+            "damage": 88947.07999999997,
+            "leaks": 7
+          },
+          {
+            "round": 11,
+            "damage": 87319.85880000002,
+            "leaks": 16
+          },
+          {
+            "round": 12,
+            "damage": 240636.0748425001,
+            "leaks": 37
+          },
+          {
+            "round": 13,
+            "damage": 24749.659910599985,
+            "leaks": 20
+          },
+          {
+            "round": 15,
+            "damage": 23867.513753999985,
+            "leaks": 21
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 5,
+          "earliestOffer": 2,
+          "liquidOfferCount": 5,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 6,
+          "earliestOffer": 6,
+          "liquidOfferCount": 6,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 8,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 6,
+          "liquidOfferCount": 4,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 8,
+          "liquidOfferCount": 3,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 8,
+          "liquidOfferCount": 3,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 13,
+          "liquidOfferCount": 3,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 11,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 2
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261128,
+      "player": "p_2",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 319,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 587,
+      "r7r15": {
+        "rolls": 65,
+        "targetOffers": 18,
+        "claims": 12,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 110559.26999999981,
+            "leaks": 5
+          },
+          {
+            "round": 8,
+            "damage": 62403.99999999997,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 179159.04000000012,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 89009.08000000005,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 229920.76799999995,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 663485.5892499996,
+            "leaks": 0
+          },
+          {
+            "round": 13,
+            "damage": 341692.16400000005,
+            "leaks": 0
+          },
+          {
+            "round": 15,
+            "damage": 280605.1769024441,
+            "leaks": 6
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261129,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": false,
+      "elimination": 15,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 118,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 71,
+      "r7r15": {
+        "rolls": 61,
+        "targetOffers": 20,
+        "claims": 13,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 100117.33333333321,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 233841.5999999999,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 128633.6129570001,
+            "leaks": 11
+          },
+          {
+            "round": 10,
+            "damage": 390072.5449999995,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 281104.4810799992,
+            "leaks": 4
+          },
+          {
+            "round": 12,
+            "damage": 40366.333931999965,
+            "leaks": 47
+          },
+          {
+            "round": 13,
+            "damage": 45335.80172599998,
+            "leaks": 53
+          },
+          {
+            "round": 15,
+            "damage": 135715.152269704,
+            "leaks": 42
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 5,
+          "earliestOffer": 6,
+          "liquidOfferCount": 5,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 5,
+          "earliestOffer": 6,
+          "liquidOfferCount": 5,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 5,
+          "earliestOffer": 4,
+          "liquidOfferCount": 5,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 9,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 14,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 14,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 11,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261129,
+      "player": "p_2",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 336,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 586,
+      "r7r15": {
+        "rolls": 60,
+        "targetOffers": 21,
+        "claims": 16,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 106030.46999999996,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 178808.82731468888,
+            "leaks": 3
+          },
+          {
+            "round": 9,
+            "damage": 267714.48430021084,
+            "leaks": 2
+          },
+          {
+            "round": 10,
+            "damage": 388760.95999999973,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 322485.24799999996,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 196900.86486160007,
+            "leaks": 29
+          },
+          {
+            "round": 13,
+            "damage": 174370.17592199997,
+            "leaks": 37
+          },
+          {
+            "round": 15,
+            "damage": 546848.9802248,
+            "leaks": 0
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261130,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 14,
+      "alive": true,
+      "elimination": null,
+      "elites": 1,
+      "equipment": 0,
+      "layers": 139,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 58,
+      "r7r15": {
+        "rolls": 47,
+        "targetOffers": 14,
+        "claims": 7,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 47749.73297499998,
+            "leaks": 1
+          },
+          {
+            "round": 8,
+            "damage": 98324.23745999995,
+            "leaks": 2
+          },
+          {
+            "round": 9,
+            "damage": 82398.2934499999,
+            "leaks": 9
+          },
+          {
+            "round": 10,
+            "damage": 81353.07999999997,
+            "leaks": 2
+          },
+          {
+            "round": 11,
+            "damage": 172163.27995500018,
+            "leaks": 17
+          },
+          {
+            "round": 12,
+            "damage": 227939.91220449927,
+            "leaks": 26
+          },
+          {
+            "round": 13,
+            "damage": 122686.38930350021,
+            "leaks": 38
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 9,
+          "liquidOfferCount": 2,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 4,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 10,
+          "liquidOfferCount": 4,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 6,
+          "liquidOfferCount": 3,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 10,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261130,
+      "player": "p_1",
+      "major": "卡西米尔",
+      "r50": 14,
+      "alive": false,
+      "elimination": 12,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 59,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 41,
+      "r7r15": {
+        "rolls": 28,
+        "targetOffers": 10,
+        "claims": 9,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 46713.59999999997,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 93636.77967999992,
+            "leaks": 3
+          },
+          {
+            "round": 9,
+            "damage": 39774.15703999996,
+            "leaks": 16
+          },
+          {
+            "round": 10,
+            "damage": 83680.99999999994,
+            "leaks": 1
+          },
+          {
+            "round": 11,
+            "damage": 313889.5477599999,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 619525.2326699964,
+            "leaks": 15
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_1_19_a",
+          "name": "野鬃",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 4,
+          "liquidOfferCount": 2,
+          "shopTier": 1,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_12_a",
+          "name": "砾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 8,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_18_a",
+          "name": "灰毫",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 8,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_038_a",
+          "name": "历阵锐枪芬",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 3,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_3_12_a",
+          "name": "瑕光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 6,
+          "liquidOfferCount": 3,
+          "shopTier": 3,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_5_19_a",
+          "name": "玛恩纳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 9,
+          "liquidOfferCount": 3,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_4_20_a",
+          "name": "远牙",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_19_a",
+          "name": "焰尾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 5,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261130,
+      "player": "p_2",
+      "major": "谢拉格",
+      "r50": 14,
+      "alive": false,
+      "elimination": 13,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 30,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 55,
+      "r7r15": {
+        "rolls": 44,
+        "targetOffers": 11,
+        "claims": 8,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 50975.999999999985,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 74964.69499999998,
+            "leaks": 6
+          },
+          {
+            "round": 9,
+            "damage": 119038.31800000012,
+            "leaks": 1
+          },
+          {
+            "round": 10,
+            "damage": 86658.89097999992,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 305436.0480000001,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 281469.2764199998,
+            "leaks": 25
+          },
+          {
+            "round": 13,
+            "damage": 312027.7944140748,
+            "leaks": 23
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_3_11_a",
+          "name": "雪猎",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 6,
+          "liquidOfferCount": 4,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_3_14_a",
+          "name": "初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 6,
+          "liquidOfferCount": 4,
+          "shopTier": 3,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_aurora_a",
+          "name": "极光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 3,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_13_a",
+          "name": "灵知",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 9,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_22_a",
+          "name": "银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 11,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_5_14_a",
+          "name": "凛御银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 10,
+          "liquidOfferCount": 2,
+          "shopTier": 5,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_6_02_a",
+          "name": "圣聆初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_19_a",
+          "name": "锏",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 13,
+          "liquidOfferCount": 1,
+          "shopTier": 6,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261131,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 174,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE",
+        "ITEM_LEDGER",
+        "ELITE_MERGE_LEDGER",
+        "SKILL_MODULE_LOADOUT",
+        "ROUTE_BATTLE_EVENT"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 603,
+      "r7r15": {
+        "rolls": 65,
+        "targetOffers": 25,
+        "claims": 6,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 63821.39999999999,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 161531.520000001,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 120999.00000000023,
+            "leaks": 2
+          },
+          {
+            "round": 10,
+            "damage": 132715.70045674947,
+            "leaks": 9
+          },
+          {
+            "round": 11,
+            "damage": 141915.94818980014,
+            "leaks": 17
+          },
+          {
+            "round": 12,
+            "damage": 185777.27830149967,
+            "leaks": 27
+          },
+          {
+            "round": 13,
+            "damage": 199917.45555760054,
+            "leaks": 32
+          },
+          {
+            "round": 15,
+            "damage": 228690.6858999997,
+            "leaks": 32
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 22,
+          "earliestOffer": 8,
+          "liquidOfferCount": 22,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 29,
+          "earliestOffer": 6,
+          "liquidOfferCount": 29,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 25,
+          "earliestOffer": 4,
+          "liquidOfferCount": 25,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 22,
+          "earliestOffer": 5,
+          "liquidOfferCount": 22,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 35,
+          "earliestOffer": 5,
+          "liquidOfferCount": 35,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 30,
+          "earliestOffer": 8,
+          "liquidOfferCount": 30,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 30,
+          "earliestOffer": 11,
+          "liquidOfferCount": 30,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 6
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 23,
+          "earliestOffer": 15,
+          "liquidOfferCount": 23,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 2
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261131,
+      "player": "p_1",
+      "major": "卡西米尔",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 1101,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 584,
+      "r7r15": {
+        "rolls": 55,
+        "targetOffers": 24,
+        "claims": 15,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 62719.39999999995,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 136442.16592000023,
+            "leaks": 1
+          },
+          {
+            "round": 9,
+            "damage": 94440.09599999999,
+            "leaks": 1
+          },
+          {
+            "round": 10,
+            "damage": 343648.75700000033,
+            "leaks": 2
+          },
+          {
+            "round": 11,
+            "damage": 219405.73439999955,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 530933.5220999965,
+            "leaks": 18
+          },
+          {
+            "round": 13,
+            "damage": 905312.9038000006,
+            "leaks": 17
+          },
+          {
+            "round": 15,
+            "damage": 849886.1060632853,
+            "leaks": 17
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261131,
+      "player": "p_2",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 261,
+      "admission": false,
+      "failures": [
+        "NATURAL_ACTIVE_300"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 588,
+      "r7r15": {
+        "rolls": 65,
+        "targetOffers": 18,
+        "claims": 10,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 61520.00000000001,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 163094.7199999999,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 97189.74400000002,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 373313.98056053754,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 220167.9344000001,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 976299.063500001,
+            "leaks": 0
+          },
+          {
+            "round": 13,
+            "damage": 1406985.1251225555,
+            "leaks": 0
+          },
+          {
+            "round": 15,
+            "damage": 1397201.044159523,
+            "leaks": 0
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261132,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 348,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE",
+        "ITEM_LEDGER",
+        "ELITE_MERGE_LEDGER",
+        "SKILL_MODULE_LOADOUT",
+        "ROUTE_BATTLE_EVENT"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 599,
+      "r7r15": {
+        "rolls": 63,
+        "targetOffers": 30,
+        "claims": 3,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 109603.2415733332,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 147089.28000000017,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 170851.27999999982,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 145987.0920000001,
+            "leaks": 4
+          },
+          {
+            "round": 11,
+            "damage": 174508.44009333322,
+            "leaks": 11
+          },
+          {
+            "round": 12,
+            "damage": 243917.8738300003,
+            "leaks": 24
+          },
+          {
+            "round": 13,
+            "damage": 200674.7336809996,
+            "leaks": 33
+          },
+          {
+            "round": 15,
+            "damage": 182427.38639499995,
+            "leaks": 34
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 25,
+          "earliestOffer": 2,
+          "liquidOfferCount": 25,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 26,
+          "earliestOffer": 13,
+          "liquidOfferCount": 26,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 24,
+          "earliestOffer": 5,
+          "liquidOfferCount": 24,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 25,
+          "earliestOffer": 12,
+          "liquidOfferCount": 25,
+          "shopTier": 2,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 7
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 37,
+          "earliestOffer": 8,
+          "liquidOfferCount": 37,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 34,
+          "earliestOffer": 8,
+          "liquidOfferCount": 34,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 23,
+          "earliestOffer": 10,
+          "liquidOfferCount": 23,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 24,
+          "earliestOffer": 10,
+          "liquidOfferCount": 24,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 4
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261132,
+      "player": "p_1",
+      "major": "卡西米尔",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 717,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 583,
+      "r7r15": {
+        "rolls": 59,
+        "targetOffers": 28,
+        "claims": 17,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 119528.34966666666,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 147449.28,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 170916.28000000006,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 156778.5600000002,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 355606.8824999995,
+            "leaks": 3
+          },
+          {
+            "round": 12,
+            "damage": 444007.8627599989,
+            "leaks": 13
+          },
+          {
+            "round": 13,
+            "damage": 704489.5409255989,
+            "leaks": 13
+          },
+          {
+            "round": 15,
+            "damage": 882308.8040000021,
+            "leaks": 0
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "D",
+      "seed": 20261132,
+      "player": "p_2",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 211,
+      "admission": false,
+      "failures": [
+        "NATURAL_ACTIVE_300"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 576,
+      "r7r15": {
+        "rolls": 58,
+        "targetOffers": 17,
+        "claims": 13,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 113583.3,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 147310.85983999996,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 187255.53172000014,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 158580.78489600017,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 416887.15000000014,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 675713.8624999995,
+            "leaks": 0
+          },
+          {
+            "round": 13,
+            "damage": 667294.030302498,
+            "leaks": 13
+          },
+          {
+            "round": 15,
+            "damage": 887090.4040000003,
+            "leaks": 0
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261125,
+      "player": "p_1",
+      "major": "维多利亚",
+      "r50": 13,
+      "alive": false,
+      "elimination": 10,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 27,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 5,
+      "rolls": 29,
+      "r7r15": {
+        "rolls": 18,
+        "targetOffers": 7,
+        "claims": 5,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 27483.365103202515,
+            "leaks": 19
+          },
+          {
+            "round": 8,
+            "damage": 78426.20942500996,
+            "leaks": 10
+          },
+          {
+            "round": 9,
+            "damage": 60118.04995040005,
+            "leaks": 12
+          },
+          {
+            "round": 10,
+            "damage": 66929.77197209996,
+            "leaks": 18
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 1,
+          "liquidOfferCount": 4,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 6,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 8,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 10,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 6,
+          "liquidOfferCount": 3,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 10,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261125,
+      "player": "p_3",
+      "major": "谢拉格",
+      "r50": 13,
+      "alive": false,
+      "elimination": 11,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 40,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 5,
+      "rolls": 43,
+      "r7r15": {
+        "rolls": 29,
+        "targetOffers": 4,
+        "claims": 4,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 119849.7272000001,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 111202.15567199998,
+            "leaks": 9
+          },
+          {
+            "round": 9,
+            "damage": 190032.01189000058,
+            "leaks": 8
+          },
+          {
+            "round": 10,
+            "damage": 138434.1198565,
+            "leaks": 10
+          },
+          {
+            "round": 11,
+            "damage": 117170.09876499999,
+            "leaks": 17
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_3_11_a",
+          "name": "雪猎",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 7,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_3_14_a",
+          "name": "初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 6,
+          "liquidOfferCount": 1,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_x_weishu_aurora_a",
+          "name": "极光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 3,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_13_a",
+          "name": "灵知",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 9,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_22_a",
+          "name": "银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 10,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_5_14_a",
+          "name": "凛御银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_02_a",
+          "name": "圣聆初雪",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_19_a",
+          "name": "锏",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 6,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261128,
+      "player": "p_1",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": false,
+      "elimination": 18,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 102,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 125,
+      "r7r15": {
+        "rolls": 63,
+        "targetOffers": 28,
+        "claims": 7,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 85127.4366666664,
+            "leaks": 15
+          },
+          {
+            "round": 8,
+            "damage": 62364.00000000015,
+            "leaks": 1
+          },
+          {
+            "round": 9,
+            "damage": 94691.99999999999,
+            "leaks": 3
+          },
+          {
+            "round": 10,
+            "damage": 87322.67999999996,
+            "leaks": 8
+          },
+          {
+            "round": 11,
+            "damage": 81376.21040000008,
+            "leaks": 17
+          },
+          {
+            "round": 12,
+            "damage": 130752.31755000023,
+            "leaks": 41
+          },
+          {
+            "round": 13,
+            "damage": 24365.793750000048,
+            "leaks": 21
+          },
+          {
+            "round": 15,
+            "damage": 10287.704000000005,
+            "leaks": 22
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 10,
+          "earliestOffer": 1,
+          "liquidOfferCount": 10,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 6
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 9,
+          "earliestOffer": 8,
+          "liquidOfferCount": 9,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 6
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 6,
+          "earliestOffer": 7,
+          "liquidOfferCount": 6,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 6,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 7,
+          "earliestOffer": 8,
+          "liquidOfferCount": 7,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 10,
+          "earliestOffer": 10,
+          "liquidOfferCount": 10,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 7,
+          "earliestOffer": 15,
+          "liquidOfferCount": 7,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 11,
+          "liquidOfferCount": 3,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261128,
+      "player": "p_3",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 213,
+      "admission": false,
+      "failures": [
+        "NATURAL_ACTIVE_300"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 603,
+      "r7r15": {
+        "rolls": 71,
+        "targetOffers": 30,
+        "claims": 14,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 139865.14642583308,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 62404.00000000002,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 179159.04,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 89009.07999999999,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 202350.6285056001,
+            "leaks": 5
+          },
+          {
+            "round": 12,
+            "damage": 663485.58925,
+            "leaks": 0
+          },
+          {
+            "round": 13,
+            "damage": 254428.01978520007,
+            "leaks": 7
+          },
+          {
+            "round": 15,
+            "damage": 341692.164,
+            "leaks": 0
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261129,
+      "player": "p_1",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": false,
+      "elimination": 15,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 53,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 78,
+      "r7r15": {
+        "rolls": 66,
+        "targetOffers": 28,
+        "claims": 9,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 97903.44539583314,
+            "leaks": 3
+          },
+          {
+            "round": 8,
+            "damage": 238921.60000000053,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 294108.14825999975,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 318707.67970000085,
+            "leaks": 3
+          },
+          {
+            "round": 11,
+            "damage": 320405.24799999944,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 16452.1414,
+            "leaks": 52
+          },
+          {
+            "round": 13,
+            "damage": 19191.25622,
+            "leaks": 55
+          },
+          {
+            "round": 15,
+            "damage": 41497.250130479995,
+            "leaks": 52
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 8,
+          "liquidOfferCount": 2,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 4,
+          "liquidOfferCount": 4,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 6,
+          "earliestOffer": 8,
+          "liquidOfferCount": 6,
+          "shopTier": 2,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 6
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 10,
+          "liquidOfferCount": 3,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 6,
+          "earliestOffer": 6,
+          "liquidOfferCount": 6,
+          "shopTier": 3,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 8,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 12,
+          "liquidOfferCount": 3,
+          "shopTier": 4,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 6,
+          "earliestOffer": 10,
+          "liquidOfferCount": 6,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 6
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261129,
+      "player": "p_3",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 283,
+      "admission": false,
+      "failures": [
+        "NATURAL_ACTIVE_300"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 582,
+      "r7r15": {
+        "rolls": 58,
+        "targetOffers": 21,
+        "claims": 13,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 103658.66666666628,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 207270.78209999978,
+            "leaks": 2
+          },
+          {
+            "round": 9,
+            "damage": 277139.1039999998,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 316320.8332087499,
+            "leaks": 3
+          },
+          {
+            "round": 11,
+            "damage": 319070.0480000013,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 252261.44749120006,
+            "leaks": 22
+          },
+          {
+            "round": 13,
+            "damage": 173195.73914000005,
+            "leaks": 37
+          },
+          {
+            "round": 15,
+            "damage": 249855.92719560087,
+            "leaks": 33
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261130,
+      "player": "p_1",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": false,
+      "elimination": 12,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 16,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 48,
+      "r7r15": {
+        "rolls": 36,
+        "targetOffers": 3,
+        "claims": 2,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 43648.18298499995,
+            "leaks": 3
+          },
+          {
+            "round": 8,
+            "damage": 59413.52744000007,
+            "leaks": 7
+          },
+          {
+            "round": 9,
+            "damage": 38691.537000000004,
+            "leaks": 16
+          },
+          {
+            "round": 10,
+            "damage": 74558.50500000008,
+            "leaks": 8
+          },
+          {
+            "round": 11,
+            "damage": 123094.10828700033,
+            "leaks": 22
+          },
+          {
+            "round": 12,
+            "damage": 158814.07895000032,
+            "leaks": 29
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 1,
+          "liquidOfferCount": 1,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 5,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 2,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 6,
+          "liquidOfferCount": 4,
+          "shopTier": 3,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261130,
+      "player": "p_2",
+      "major": "卡西米尔",
+      "r50": 50,
+      "alive": false,
+      "elimination": 12,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 67,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 38,
+      "r7r15": {
+        "rolls": 26,
+        "targetOffers": 9,
+        "claims": 8,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 50485.99999999995,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 105838.5976700001,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 142964.28800000012,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 83702.07999999999,
+            "leaks": 2
+          },
+          {
+            "round": 11,
+            "damage": 253035.010772757,
+            "leaks": 6
+          },
+          {
+            "round": 12,
+            "damage": 501562.7789358172,
+            "leaks": 18
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_1_19_a",
+          "name": "野鬃",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 5,
+          "liquidOfferCount": 3,
+          "shopTier": 1,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_12_a",
+          "name": "砾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 2,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_2_18_a",
+          "name": "灰毫",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 10,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_038_a",
+          "name": "历阵锐枪芬",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 3,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_3_12_a",
+          "name": "瑕光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 6,
+          "liquidOfferCount": 2,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_5_19_a",
+          "name": "玛恩纳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 8,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_20_a",
+          "name": "远牙",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 8,
+          "liquidOfferCount": 4,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_char_4_19_a",
+          "name": "焰尾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261130,
+      "player": "p_3",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 934,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 586,
+      "r7r15": {
+        "rolls": 65,
+        "targetOffers": 24,
+        "claims": 19,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 51884.668302083315,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 71461.84041096436,
+            "leaks": 7
+          },
+          {
+            "round": 9,
+            "damage": 57982.48512953457,
+            "leaks": 15
+          },
+          {
+            "round": 10,
+            "damage": 83200.1759999999,
+            "leaks": 1
+          },
+          {
+            "round": 11,
+            "damage": 199108.69629249958,
+            "leaks": 15
+          },
+          {
+            "round": 12,
+            "damage": 185497.39332250002,
+            "leaks": 25
+          },
+          {
+            "round": 13,
+            "damage": 327253.8245175992,
+            "leaks": 24
+          },
+          {
+            "round": 15,
+            "damage": 1387372.4097207256,
+            "leaks": 0
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261131,
+      "player": "p_1",
+      "major": "维多利亚",
+      "r50": 14,
+      "alive": true,
+      "elimination": null,
+      "elites": 1,
+      "equipment": 0,
+      "layers": 77,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 60,
+      "r7r15": {
+        "rolls": 45,
+        "targetOffers": 13,
+        "claims": 8,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 66651.40000000004,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 154251.51999999984,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 96265.43999999999,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 236013.7895066996,
+            "leaks": 7
+          },
+          {
+            "round": 11,
+            "damage": 147826.4445267197,
+            "leaks": 13
+          },
+          {
+            "round": 12,
+            "damage": 202682.48886939956,
+            "leaks": 27
+          },
+          {
+            "round": 13,
+            "damage": 235635.26161879985,
+            "leaks": 34
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 11,
+          "liquidOfferCount": 2,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 6,
+          "liquidOfferCount": 3,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 6,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 6,
+          "liquidOfferCount": 3,
+          "shopTier": 3,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 11,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 13,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 8,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261131,
+      "player": "p_2",
+      "major": "卡西米尔",
+      "r50": 14,
+      "alive": false,
+      "elimination": 13,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 44,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 51,
+      "r7r15": {
+        "rolls": 37,
+        "targetOffers": 15,
+        "claims": 11,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 64207.39999999997,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 161942.40800000002,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 94171.6,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 271649.0067527116,
+            "leaks": 6
+          },
+          {
+            "round": 11,
+            "damage": 210229.47581211416,
+            "leaks": 3
+          },
+          {
+            "round": 12,
+            "damage": 730546.33790214,
+            "leaks": 13
+          },
+          {
+            "round": 13,
+            "damage": 832703.6485896684,
+            "leaks": 22
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_1_19_a",
+          "name": "野鬃",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 1,
+          "liquidOfferCount": 2,
+          "shopTier": 1,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_2_12_a",
+          "name": "砾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 13,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_18_a",
+          "name": "灰毫",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 6,
+          "earliestOffer": 6,
+          "liquidOfferCount": 6,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 5
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_038_a",
+          "name": "历阵锐枪芬",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 11,
+          "liquidOfferCount": 1,
+          "shopTier": 3,
+          "nativeWeight": 24,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_3_12_a",
+          "name": "瑕光",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 8,
+          "liquidOfferCount": 2,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_5_19_a",
+          "name": "玛恩纳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 8,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_20_a",
+          "name": "远牙",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 8,
+          "liquidOfferCount": 4,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 4
+        },
+        {
+          "id": "chess_char_4_19_a",
+          "name": "焰尾",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261131,
+      "player": "p_3",
+      "major": "谢拉格",
+      "r50": 14,
+      "alive": true,
+      "elimination": null,
+      "elites": 1,
+      "equipment": 0,
+      "layers": 24,
+      "admission": false,
+      "failures": [
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 69,
+      "r7r15": {
+        "rolls": 58,
+        "targetOffers": 10,
+        "claims": 8,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 64659.20000000004,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 162138.9580000004,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 135777.7199999999,
+            "leaks": 18
+          },
+          {
+            "round": 10,
+            "damage": 288900.23252181144,
+            "leaks": 5
+          },
+          {
+            "round": 11,
+            "damage": 220630.33439999918,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 346623.96324200276,
+            "leaks": 22
+          },
+          {
+            "round": 13,
+            "damage": 441606.69883900275,
+            "leaks": 25
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_char_3_11_a",
+          "name": "雪猎",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 8,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_3_14_a",
+          "name": "初雪",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 7,
+          "liquidOfferCount": 2,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_13_a",
+          "name": "灵知",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 8,
+          "liquidOfferCount": 1,
+          "shopTier": 4,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_4_22_a",
+          "name": "银灰",
+          "normalCopies": 2,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 10,
+          "liquidOfferCount": 2,
+          "shopTier": 4,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_5_14_a",
+          "name": "凛御银灰",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 5,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_6_02_a",
+          "name": "圣聆初雪",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 14,
+          "liquidOfferCount": 1,
+          "shopTier": 5,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_6_19_a",
+          "name": "锏",
+          "normalCopies": 1,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 6,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261132,
+      "player": "p_1",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 1487,
+      "admission": false,
+      "failures": [
+        "ITEM_LEDGER"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 596,
+      "r7r15": {
+        "rolls": 63,
+        "targetOffers": 24,
+        "claims": 8,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 116774.01090000001,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 146289.28000000032,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 124822.73829999997,
+            "leaks": 9
+          },
+          {
+            "round": 10,
+            "damage": 145886.10416000037,
+            "leaks": 4
+          },
+          {
+            "round": 11,
+            "damage": 258549.54684999996,
+            "leaks": 8
+          },
+          {
+            "round": 12,
+            "damage": 199659.26188499978,
+            "leaks": 26
+          },
+          {
+            "round": 13,
+            "damage": 213480.9088819987,
+            "leaks": 31
+          },
+          {
+            "round": 15,
+            "damage": 438849.8231359998,
+            "leaks": 23
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261132,
+      "player": "p_2",
+      "major": "卡西米尔",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 674,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 579,
+      "r7r15": {
+        "rolls": 56,
+        "targetOffers": 18,
+        "claims": 14,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 109541.33333333307,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 146689.27999999988,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 170339.27999999974,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 131500.28975999999,
+            "leaks": 7
+          },
+          {
+            "round": 11,
+            "damage": 299982.8559000001,
+            "leaks": 7
+          },
+          {
+            "round": 12,
+            "damage": 390463.3464999999,
+            "leaks": 17
+          },
+          {
+            "round": 13,
+            "damage": 464460.323936775,
+            "leaks": 24
+          },
+          {
+            "round": 15,
+            "damage": 871173.6919999996,
+            "leaks": 3
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "E",
+      "seed": 20261132,
+      "player": "p_3",
+      "major": "谢拉格",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 409,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 586,
+      "r7r15": {
+        "rolls": 62,
+        "targetOffers": 16,
+        "claims": 10,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 110672.26666666658,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 146609.68000000017,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 195632.28000000003,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 154206.1600000001,
+            "leaks": 0
+          },
+          {
+            "round": 11,
+            "damage": 420420.7620000006,
+            "leaks": 0
+          },
+          {
+            "round": 12,
+            "damage": 675789.8624999997,
+            "leaks": 0
+          },
+          {
+            "round": 13,
+            "damage": 874028.8040000013,
+            "leaks": 0
+          },
+          {
+            "round": 15,
+            "damage": 874788.8040000004,
+            "leaks": 0
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "G",
+      "seed": 20261126,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": false,
+      "elimination": 13,
+      "elites": 0,
+      "equipment": 0,
+      "layers": 57,
+      "admission": false,
+      "failures": [
+        "NOT_ALIVE",
+        "EIGHT_DEPLOYED",
+        "EIGHT_TARGET_ELITES",
+        "SIXTEEN_RECEIPTED_ITEMS",
+        "NATURAL_ACTIVE_300",
+        "NATIVE_ROUTE_CHOICE"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 46,
+      "r7r15": {
+        "rolls": 35,
+        "targetOffers": 12,
+        "claims": 10,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 61055.99999999997,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 151649.28000000014,
+            "leaks": 0
+          },
+          {
+            "round": 9,
+            "damage": 146313.21600000001,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 205345.39764249983,
+            "leaks": 4
+          },
+          {
+            "round": 11,
+            "damage": 227673.05765893403,
+            "leaks": 18
+          },
+          {
+            "round": 12,
+            "damage": 130466.5579487005,
+            "leaks": 42
+          },
+          {
+            "round": 13,
+            "damage": 259310.45226387243,
+            "leaks": 34
+          }
+        ]
+      },
+      "missing": [
+        {
+          "id": "chess_x_weishu_rc1_op_005_a",
+          "name": "慕斯",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 2,
+          "liquidOfferCount": 2,
+          "shopTier": 1,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "name": "Miss.Christine",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 2,
+          "earliestOffer": 10,
+          "liquidOfferCount": 2,
+          "shopTier": 2,
+          "nativeWeight": 24,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_2_10_a",
+          "name": "洛洛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 1,
+          "earliestOffer": 7,
+          "liquidOfferCount": 1,
+          "shopTier": 2,
+          "successfulPurchases": 1,
+          "failedBuy": [],
+          "earlyOffers": 1
+        },
+        {
+          "id": "chess_char_2_05_a",
+          "name": "哈洛德",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 4,
+          "earliestOffer": 5,
+          "liquidOfferCount": 4,
+          "shopTier": 2,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 2
+        },
+        {
+          "id": "chess_char_4_11_a",
+          "name": "凯瑟琳",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 8,
+          "liquidOfferCount": 3,
+          "shopTier": 3,
+          "successfulPurchases": 2,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "name": "涤火杰西卡",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        },
+        {
+          "id": "chess_char_4_07_a",
+          "name": "风笛",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 3,
+          "earliestOffer": 10,
+          "liquidOfferCount": 3,
+          "shopTier": 4,
+          "successfulPurchases": 3,
+          "failedBuy": [],
+          "earlyOffers": 3
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_072_a",
+          "name": "白铁",
+          "normalCopies": 0,
+          "eliteCopies": 0,
+          "offerCount": 0,
+          "earliestOffer": null,
+          "liquidOfferCount": 0,
+          "shopTier": 4,
+          "nativeWeight": 24,
+          "successfulPurchases": 0,
+          "failedBuy": [],
+          "earlyOffers": 0
+        }
+      ]
+    },
+    {
+      "profile": "transition",
+      "group": "G",
+      "seed": 20261127,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 1746,
+      "admission": false,
+      "failures": [
+        "ITEM_LEDGER"
+      ],
+      "lateShopLevel": 6,
+      "rolls": 595,
+      "r7r15": {
+        "rolls": 66,
+        "targetOffers": 27,
+        "claims": 14,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 105881.91999999991,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 177812.89159999904,
+            "leaks": 3
+          },
+          {
+            "round": 9,
+            "damage": 200601.1947023999,
+            "leaks": 3
+          },
+          {
+            "round": 10,
+            "damage": 290693.3629388,
+            "leaks": 8
+          },
+          {
+            "round": 11,
+            "damage": 403130.62289399916,
+            "leaks": 1
+          },
+          {
+            "round": 12,
+            "damage": 279064.7724299612,
+            "leaks": 27
+          },
+          {
+            "round": 13,
+            "damage": 526100.4884309979,
+            "leaks": 21
+          },
+          {
+            "round": 15,
+            "damage": 641595.6896774981,
+            "leaks": 14
+          }
+        ]
+      },
+      "missing": []
+    },
+    {
+      "profile": "transition",
+      "group": "G",
+      "seed": 20261134,
+      "player": "p_0",
+      "major": "维多利亚",
+      "r50": 50,
+      "alive": true,
+      "elimination": null,
+      "elites": 8,
+      "equipment": 16,
+      "layers": 1417,
+      "admission": true,
+      "failures": [],
+      "lateShopLevel": 6,
+      "rolls": 585,
+      "r7r15": {
+        "rolls": 60,
+        "targetOffers": 23,
+        "claims": 16,
+        "fullBenchRolls": 0,
+        "combat": [
+          {
+            "round": 7,
+            "damage": 116394.66666666658,
+            "leaks": 0
+          },
+          {
+            "round": 8,
+            "damage": 139139.18399999978,
+            "leaks": 1
+          },
+          {
+            "round": 9,
+            "damage": 77388.86399999999,
+            "leaks": 0
+          },
+          {
+            "round": 10,
+            "damage": 282316.18356666376,
+            "leaks": 2
+          },
+          {
+            "round": 11,
+            "damage": 300873.83397166687,
+            "leaks": 10
+          },
+          {
+            "round": 12,
+            "damage": 131367.27747999996,
+            "leaks": 35
+          },
+          {
+            "round": 13,
+            "damage": 591371.4736200024,
+            "leaks": 20
+          },
+          {
+            "round": 15,
+            "damage": 815940.7802276033,
+            "leaks": 10
+          }
+        ]
+      },
+      "missing": []
+    }
+  ]
+}

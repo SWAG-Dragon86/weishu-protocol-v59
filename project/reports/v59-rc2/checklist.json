@@ -1,0 +1,149 @@
+{
+  "scope": "RC2_RESEARCH_ONLY",
+  "nativeFormalAccepted": 0,
+  "totals": {
+    "PASS_REUSED": 11,
+    "PASS_NEW": 8,
+    "PARTIAL": 2
+  },
+  "checklist": [
+    {
+      "id": "R01",
+      "status": "PASS_REUSED",
+      "evidence": "../v59-rc1-next/runtime-check.json"
+    },
+    {
+      "id": "R02",
+      "status": "PASS_NEW",
+      "evidence": "rosa-native.json"
+    },
+    {
+      "id": "R03",
+      "status": "PASS_REUSED",
+      "evidence": "../v59-rc1-next/runtime-check.json"
+    },
+    {
+      "id": "R04",
+      "status": "PASS_NEW",
+      "evidence": "rosa-browser.json"
+    },
+    {
+      "id": "R05",
+      "status": "PASS_REUSED",
+      "evidence": "../v59-rc1-next/runtime-check.json"
+    },
+    {
+      "id": "R06",
+      "status": "PASS_NEW",
+      "evidence": "rosa-browser.json"
+    },
+    {
+      "id": "R07",
+      "status": "PASS_NEW",
+      "evidence": [
+        "rosa-native.json",
+        "rosa-browser.json"
+      ]
+    },
+    {
+      "id": "R08",
+      "status": "PASS_NEW",
+      "evidence": "rosa-native.json"
+    },
+    {
+      "id": "G01",
+      "status": "PASS_REUSED",
+      "evidence": "../v59-rc1-next/admission.json"
+    },
+    {
+      "id": "G02",
+      "status": "PARTIAL",
+      "evidence": "natural-audit.json",
+      "remaining": "5/12 同种子过渡局四席完整，仍有逐席缺口"
+    },
+    {
+      "id": "G03",
+      "status": "PASS_REUSED",
+      "evidence": "../v59-rc1-next/admission.json"
+    },
+    {
+      "id": "S01",
+      "status": "PARTIAL",
+      "evidence": "phase-growth.json",
+      "remaining": [
+        {
+          "id": "lateranoShip",
+          "name": "拉特兰",
+          "seeds": [
+            20261126,
+            20261127
+          ]
+        },
+        {
+          "id": "ursusShip",
+          "name": "乌萨斯",
+          "seeds": [
+            20261124,
+            20261127,
+            20261134
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "status": "PASS_NEW",
+      "evidence": "mechanisms-native.json"
+    },
+    {
+      "id": "S03",
+      "status": "PASS_NEW",
+      "evidence": "mechanisms-native.json"
+    },
+    {
+      "id": "S04",
+      "status": "PASS_NEW",
+      "evidence": "mechanisms-native.json"
+    },
+    {
+      "id": "P01",
+      "status": "PASS_REUSED",
+      "evidence": "../../results/v59-combat-matrix-VY6W3U/route-endurance.json"
+    },
+    {
+      "id": "P02",
+      "status": "PASS_REUSED",
+      "evidence": [
+        "../v59-rc1-next/admission.json",
+        "boss-native.json"
+      ]
+    },
+    {
+      "id": "P03",
+      "status": "PASS_REUSED",
+      "evidence": "../v59-rc1-next/eternal-attribution.json"
+    },
+    {
+      "id": "P04",
+      "status": "PASS_REUSED",
+      "evidence": "../v59-rc1-next/boss-matrix.json"
+    },
+    {
+      "id": "N01",
+      "status": "PASS_REUSED",
+      "evidence": [
+        "../v59-rc1-next/README.md",
+        "rosa-browser.json"
+      ]
+    },
+    {
+      "id": "A01",
+      "status": "PASS_REUSED",
+      "evidence": [
+        "old-formal-verification.log",
+        "locked-ssot.log",
+        "../../results/v59-formal-20261127/acceptance.json"
+      ]
+    }
+  ]
+}

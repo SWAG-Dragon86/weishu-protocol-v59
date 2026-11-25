@@ -1,0 +1,22 @@
+﻿ID,当前证据状态,理由
+R01,PASS,runtime-check.json rosa: 两形态各2目标+2
+R02,NOT_RUN,不同次释放同一目标缺独立证据
+R03,PASS,runtime-check.json 跨R2仍+2，包含技能结束后保留
+R04,NOT_RUN,服务端跨R2+2已证实，但该项完整要求的显示、存储与效果一致缺早露专属证据；仅补客户端专项
+R05,PASS,README 同次持续复查仍+2；依据已有技能去重探针
+R06,NOT_RUN,一般重连通过，未找到早露专属永久层数重连证据
+R07,NOT_RUN,缺早露专属新局清零和存档对照
+R08,NOT_RUN,缺早露专属合法条件失效恢复对照
+G01,PASS,admission.json 12局逐席缺口
+G02,FAIL,12局仅1满足四席全精锐16装备及其他技术准入；现有日志不能审计未购报价
+G03,PASS,admission.json 包含全部12局
+S01,FAIL,11盟约有速率，但拉特兰、谢拉格、卡西米尔、莱塔尼亚不足4种子；成熟维多利亚0席
+S02,NOT_RUN,route-conditions 有合法吞噬；完整牺牲/复活净效用未闭合
+S03,NOT_RUN,route-conditions 有合法战功；跨战生命周期未闭合
+S04,NOT_RUN,有冠军事件但攻击窗口与实际贡献未闭合
+P01,PASS,route-endurance 704对、要求层数、22路线触发；只代表覆盖非平衡
+P02,PASS,自然与标准化分别记录，300层boss_5标准化削血超过25%；不代表正式验收
+P03,PASS,eternal-attribution 3000/10000永冻破冰实扣；不等于无限层形式化证明
+P04,PASS,boss-matrix 60场十Boss账本；只代表覆盖非全通关
+N01,PASS,README及browser报告一般联机重连通过
+A01,PASS,old-formal-verification.log、locked-ssot.log；RC1正式0

@@ -1,0 +1,359 @@
+TAP version 13
+# Subtest: 规程·序列Ⅰ bonds
+    # Subtest: five reused ids dispatch by effectId; 拉特兰 is not in the season
+    ok 1 - five reused ids dispatch by effectId; 拉特兰 is not in the season
+      ---
+      duration_ms: 544.3785
+      type: 'test'
+      ...
+    # Subtest: spawnOperator fields a chess and refuses a taken, down, or out-of-rect tile
+    ok 2 - spawnOperator fields a chess and refuses a taken, down, or out-of-rect tile
+      ---
+      duration_ms: 83.1936
+      type: 'test'
+      ...
+    # Subtest: contentInfo.handPieces lists chess only, with bonds and position
+    ok 3 - contentInfo.handPieces lists chess only, with bonds and position
+      ---
+      duration_ms: 2.057
+      type: 'test'
+      ...
+    # Subtest: 谢拉格不融冰 pays every 100 layers and no-ops without the reward key
+    ok 4 - 谢拉格不融冰 pays every 100 layers and no-ops without the reward key
+      ---
+      duration_ms: 11.7883
+      type: 'test'
+      ...
+    # Subtest: 炎_2: ATK ratio, element at 6, burst-lock rate; no 炎佑
+    ok 5 - 炎_2: ATK ratio, element at 6, burst-lock rate; no 炎佑
+      ---
+      duration_ms: 46.1396
+      type: 'test'
+      ...
+    # Subtest: 炎 swapped back to bondeffect_yan spawns 炎佑 at 6
+    ok 6 - 炎 swapped back to bondeffect_yan spawns 炎佑 at 6
+      ---
+      duration_ms: 14.4417
+      type: 'test'
+      ...
+    # Subtest: 萨尔贡_2: ASPD on skill, slow in range, magic pulses
+    ok 7 - 萨尔贡_2: ASPD on skill, slow in range, magic pulses
+      ---
+      duration_ms: 60.5386
+      type: 'test'
+      ...
+    # Subtest: 萨尔贡 swapped to bondeffect_sargon keeps the 盟约 ASPD buff and no tile slow
+    ok 8 - 萨尔贡 swapped to bondeffect_sargon keeps the 盟约 ASPD buff and no tile slow
+      ---
+      duration_ms: 10.1943
+      type: 'test'
+      ...
+    # Subtest: 谢拉格_2: damage mul, cold bonus, giant at start, no wind; ice is the grant test
+    ok 9 - 谢拉格_2: damage mul, cold bonus, giant at start, no wind; ice is the grant test
+      ---
+      duration_ms: 62.3865
+      type: 'test'
+      ...
+    # Subtest: 谢拉格 swapped to bondeffect_kjerag blows the cold wind and summons no giant
+    ok 10 - 谢拉格 swapped to bondeffect_kjerag blows the cold wind and summons no giant
+      ---
+      duration_ms: 45.5641
+      type: 'test'
+      ...
+    # Subtest: 谢拉格 giant scales by floor(layers / stackStep)
+    ok 11 - 谢拉格 giant scales by floor(layers / stackStep)
+      ---
+      duration_ms: 3.286
+      type: 'test'
+      ...
+    # Subtest: 叙拉古_2: ASPD on deploy, a random abnormal at 6, true pulse around two abnormals
+    ok 12 - 叙拉古_2: ASPD on deploy, a random abnormal at 6, true pulse around two abnormals
+      ---
+      duration_ms: 26.986
+      type: 'test'
+      ...
+    # Subtest: 叙拉古 swapped to bondeffect_siracusa deploys in stealth and has no abnormal pulse
+    ok 13 - 叙拉古 swapped to bondeffect_siracusa deploys in stealth and has no abnormal pulse
+      ---
+      duration_ms: 12.7423
+      type: 'test'
+      ...
+    # Subtest: 卡西米尔_2: ATK per deploy, true damage in the window, melee bench switch
+    ok 14 - 卡西米尔_2: ATK per deploy, true damage in the window, melee bench switch
+      ---
+      duration_ms: 5.4061
+      type: 'test'
+      ...
+    # Subtest: 卡西米尔 bench switch skips a ranged piece
+    ok 15 - 卡西米尔 bench switch skips a ranged piece
+      ---
+      duration_ms: 3.0191
+      type: 'test'
+      ...
+    # Subtest: 卡西米尔 swapped to bondeffect_kazimierz has no bench switch
+    ok 16 - 卡西米尔 swapped to bondeffect_kazimierz has no bench switch
+      ---
+      duration_ms: 2.9834
+      type: 'test'
+      ...
+    # Subtest: 维多利亚 盟约: an item adds ATK and dealt damage; 维多利亚_2 shares the item and skips the ATK weight
+    ok 17 - 维多利亚 盟约: an item adds ATK and dealt damage; 维多利亚_2 shares the item and skips the ATK weight
+      ---
+      duration_ms: 14.9213
+      type: 'test'
+      ...
+    # Subtest: 阿戈尔 redeploys at 6 and stays down at 5; 阿戈尔_2 switches from the bench instead
+    ok 18 - 阿戈尔 redeploys at 6 and stays down at 5; 阿戈尔_2 switches from the bench instead
+      ---
+      duration_ms: 15.9916
+      type: 'test'
+      ...
+    # Subtest: 乌萨斯: standing stats, damage cut and bleed, temp layers, block arts at 6
+    ok 19 - 乌萨斯: standing stats, damage cut and bleed, temp layers, block arts at 6
+      ---
+      duration_ms: 14.7512
+      type: 'test'
+      ...
+    # Subtest: 伊比利亚: slow, DoT, per-source interval, splash
+    ok 20 - 伊比利亚: slow, DoT, per-source interval, splash
+      ---
+      duration_ms: 14.7058
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: no opening summon; a killed enemy summons an owned note at its death tile center
+    ok 21 - 莱塔尼亚: no opening summon; a killed enemy summons an owned note at its death tile center
+      ---
+      duration_ms: 36.4101
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: own operator deaths summon only at six; partial damage and teammate deaths do not
+    ok 22 - 莱塔尼亚: own operator deaths summon only at six; partial damage and teammate deaths do not
+      ---
+      duration_ms: 7.7572
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: a death on a real non-deployable road tile spawns at that tile center
+    ok 23 - 莱塔尼亚: a death on a real non-deployable road tile spawns at that tile center
+      ---
+      duration_ms: 15.6282
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: several notes can share a real occupied tile without replacing its operator
+    ok 24 - 莱塔尼亚: several notes can share a real occupied tile without replacing its operator
+      ---
+      duration_ms: 4.4597
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: a note prioritizes attackable enemies on its birth tile over global target priority
+    ok 25 - 莱塔尼亚: a note prioritizes attackable enemies on its birth tile over global target priority
+      ---
+      duration_ms: 7.4675
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: a note assigns one unblocked birth-tile enemy and can attack another already blocked at full capacity
+    ok 26 - 莱塔尼亚: a note assigns one unblocked birth-tile enemy and can attack another already blocked at full capacity
+      ---
+      duration_ms: 15.5997
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: a note exits birth-tile priority when local targets leave range and does not re-enter
+    ok 27 - 莱塔尼亚: a note exits birth-tile priority when local targets leave range and does not re-enter
+      ---
+      duration_ms: 34.4263
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: a same-tile corner target outside real radius is not forced; chorus keeps global targeting
+    ok 28 - 莱塔尼亚: a same-tile corner target outside real radius is not forced; chorus keeps global targeting
+      ---
+      duration_ms: 12.6384
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: note and chorus cross allied operators and attack one enemy blocked by an operator
+    ok 29 - 莱塔尼亚: note and chorus cross allied operators and attack one enemy blocked by an operator
+      ---
+      duration_ms: 19.5345
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: both summon kinds spawn at death tile centers on every active normal regulation stage
+    ok 30 - 莱塔尼亚: both summon kinds spawn at death tile centers on every active normal regulation stage
+      ---
+      duration_ms: 73.0991
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: twenty same-point summons keep their operator tile and run against many enemies
+    ok 31 - 莱塔尼亚: twenty same-point summons keep their operator tile and run against many enemies
+      ---
+      duration_ms: 248.0729
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: in an empty field each summon returns to its own current tile center, then retargets
+    ok 32 - 莱塔尼亚: in an empty field each summon returns to its own current tile center, then retargets
+      ---
+      duration_ms: 31.1453
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: alive summon caps are 10 at three and 20 at six
+    ok 33 - 莱塔尼亚: alive summon caps are 10 at three and 20 at six
+      ---
+      duration_ms: 74.6136
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: a note has arts melee attacks and respects stun/noMove while pursuing
+    ok 34 - 莱塔尼亚: a note has arts melee attacks and respects stun/noMove while pursuing
+      ---
+      duration_ms: 10.726
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: a chorus advances at range, attacks with arts, and holds its ranged position
+    ok 35 - 莱塔尼亚: a chorus advances at range, attacks with arts, and holds its ranged position
+      ---
+      duration_ms: 6.3745
+      type: 'test'
+      ...
+    # Subtest: 莱塔尼亚: melee pursuit routes around terrain crates, then reselects after target death
+    ok 36 - 莱塔尼亚: melee pursuit routes around terrain crates, then reselects after target death
+      ---
+      duration_ms: 10.2244
+      type: 'test'
+      ...
+    # Subtest: 聚合: stacked heals, element recovery, shelter is the strongest not the sum
+    ok 37 - 聚合: stacked heals, element recovery, shelter is the strongest not the sum
+      ---
+      duration_ms: 9.657
+      type: 'test'
+      ...
+    # Subtest: 奥术 rider arts, RES floor at 3, stealth stripped in range
+    ok 38 - 奥术 rider arts, RES floor at 3, stealth stripped in range
+      ---
+      duration_ms: 14.1694
+      type: 'test'
+      ...
+    # Subtest: 精准 迅捷 灵巧 坚守 助力 use the season blackboards
+    ok 39 - 精准 迅捷 灵巧 坚守 助力 use the season blackboards
+      ---
+      duration_ms: 20.4941
+      type: 'test'
+      ...
+    # Subtest: 助力 prep adds layers; 远见 prices; 奇迹 forces the shop tier
+    ok 40 - 助力 prep adds layers; 远见 prices; 奇迹 forces the shop tier
+      ---
+      duration_ms: 7.0598
+      type: 'test'
+      ...
+    # Subtest: 突袭 jumps onto the buff; 不屈 redeploys before 卡西米尔 can switch
+    ok 41 - 突袭 jumps onto the buff; 不屈 redeploys before 卡西米尔 can switch
+      ---
+      duration_ms: 20.6491
+      type: 'test'
+      ...
+    # Subtest: 协防 reduces phys and arts, not true; 独行 and 绝技 buff the season numbers
+    ok 42 - 协防 reduces phys and arts, not true; 独行 and 绝技 buff the season numbers
+      ---
+      duration_ms: 8.416
+      type: 'test'
+      ...
+    # Subtest: 投资人 and 调和 have no battle installer and a battle with them still runs
+    ok 43 - 投资人 and 调和 have no battle installer and a battle with them still runs
+      ---
+      duration_ms: 3.579
+      type: 'test'
+      ...
+    1..43
+ok 1 - 规程·序列Ⅰ bonds
+  ---
+  duration_ms: 1693.2028
+  type: 'suite'
+  ...
+# Subtest: 乌尔比安 S3: the 【移动】 and the 【返回】 are free redeploys — deploy effects fire, the return empties the SP first, no exit
+ok 2 - 乌尔比安 S3: the 【移动】 and the 【返回】 are free redeploys — deploy effects fire, the return empties the SP first, no exit
+  ---
+  duration_ms: 230.9663
+  type: 'test'
+  ...
+# Subtest: 乌尔比安 S3: the 【移动】 and the 【返回】 clear his element injuries and an element burst's lock (\#903)
+ok 3 - 乌尔比安 S3: the 【移动】 and the 【返回】 clear his element injuries and an element burst's lock (\#903)
+  ---
+  duration_ms: 39.475
+  type: 'test'
+  ...
+# Subtest: 乌尔比安 S3 with 不屈 at 100 %: the moves roll nothing (a 【移动】 is no exit); a knock-out still does
+ok 4 - 乌尔比安 S3 with 不屈 at 100 %: the moves roll nothing (a 【移动】 is no exit); a knock-out still does
+  ---
+  duration_ms: 41.5304
+  type: 'test'
+  ...
+# Subtest: 乌尔比安 S3: the 阿戈尔 devour gains stay through the 【移动】 and the 【返回】 (owner's deviation, DESIGN §22.3)
+ok 5 - 乌尔比安 S3: the 阿戈尔 devour gains stay through the 【移动】 and the 【返回】 (owner's deviation, DESIGN §22.3)
+  ---
+  duration_ms: 78.0362
+  type: 'test'
+  ...
+# Subtest: 乌尔比安 S3 while he blocks: the 【移动】 still happens, where he stands — a new deployment, no marker, no 【返回】 (\#903)
+ok 6 - 乌尔比安 S3 while he blocks: the 【移动】 still happens, where he stands — a new deployment, no marker, no 【返回】 (\#903)
+  ---
+  duration_ms: 20.7049
+  type: 'test'
+  ...
+# Subtest: 乌尔比安 S3: no legal tile where the anchor fell (nor one beyond it) — the 【移动】 happens where he stands (\#903)
+ok 7 - 乌尔比安 S3: no legal tile where the anchor fell (nor one beyond it) — the 【移动】 happens where he stands (\#903)
+  ---
+  duration_ms: 36.6684
+  type: 'test'
+  ...
+# Subtest: 从不混淆的方向 fallback: a kit that only places the marker — the owner comes back by a 【移动】 with its SP emptied
+ok 8 - 从不混淆的方向 fallback: a kit that only places the marker — the owner comes back by a 【移动】 with its SP emptied
+  ---
+  duration_ms: 5.8495
+  type: 'test'
+  ...
+# Subtest: 乌尔比安 S3 out and back: a 替身 stays up, 不屈 and the 阿戈尔 revive do not spend, the knock-out count stays 0
+ok 9 - 乌尔比安 S3 out and back: a 替身 stays up, 不屈 and the 阿戈尔 revive do not spend, the knock-out count stays 0
+  ---
+  duration_ms: 121.746
+  type: 'test'
+  ...
+# Subtest: a 【移动】 fires each deploy effect once: 卡西米尔 +20 % per move, 叙拉古 refreshes without doubling, 大帝 stacks once
+ok 10 - a 【移动】 fires each deploy effect once: 卡西米尔 +20 % per move, 叙拉古 refreshes without doubling, 大帝 stacks once
+  ---
+  duration_ms: 72.1047
+  type: 'test'
+  ...
+# Subtest: Battle.moveRedeploy: refused like relocate (nothing changes); 气流 follows the tile change instead of sticking (devices.js)
+ok 11 - Battle.moveRedeploy: refused like relocate (nothing changes); 气流 follows the tile change instead of sticking (devices.js)
+  ---
+  duration_ms: 7.2516
+  type: 'test'
+  ...
+# Subtest: item 2 — 铃兰 S3 狐火渺然: ACTIVE_RANGE on its y-8; casts with an enemy 3 tiles ahead (outside her own range), not 4
+ok 12 - item 2 — 铃兰 S3 狐火渺然: ACTIVE_RANGE on its y-8; casts with an enemy 3 tiles ahead (outside her own range), not 4
+  ---
+  duration_ms: 123.3653
+  type: 'test'
+  ...
+# Subtest: item 16.1 — a 突袭 玛恩纳 (变形同构体 + 突袭手雷): no jump while an enemy stays in his range ("若范围内没有敌人"); at once when none is
+ok 13 - item 16.1 — a 突袭 玛恩纳 (变形同构体 + 突袭手雷): no jump while an enemy stays in his range ("若范围内没有敌人"); at once when none is
+  ---
+  duration_ms: 121.6201
+  type: 'test'
+  ...
+# Subtest: item 16.4 — 归溟幽灵鲨 devoured by an 阿戈尔 (normal, 联防, boss): her 替身 at full HP, never knocked out
+ok 14 - item 16.4 — 归溟幽灵鲨 devoured by an 阿戈尔 (normal, 联防, boss): her 替身 at full HP, never knocked out
+  ---
+  duration_ms: 79.889
+  type: 'test'
+  ...
+# Subtest: item 46 — 荒芜拉普兰德 S3: no attack of her own while her drones are out (they hit), attacks again after; 叙拉古 6 = PRTS's 0.139 % pseudo-random
+ok 15 - item 46 — 荒芜拉普兰德 S3: no attack of her own while her drones are out (they hit), attacks again after; 叙拉古 6 = PRTS's 0.139 % pseudo-random
+  ---
+  duration_ms: 279.2083
+  type: 'test'
+  ...
+1..15
+# tests 57
+# suites 1
+# pass 57
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10371.8121

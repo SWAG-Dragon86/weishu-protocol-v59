@@ -48,6 +48,8 @@ function coreBonds() {
     ["num(bb.base_max_atk_when_born, 0) + num(bb.max_atk_when_born_per_stack, 0) * S.bondLayers(battle, pid, 'kazimierzShip')",
       "rc1Scale(battle, 'kazimierzShip', num(bb.base_max_atk_when_born, 0), num(bb.max_atk_when_born_per_stack, 0), S.bondLayers(battle, pid, 'kazimierzShip'))"],
     ['if (version) reg.installExtra(battle);','if (version || battle.data.raw.config?.weishuRC1) reg.installExtra(battle);'],
+    ["battle.emit('weishuDevourInheritance', { playerId: pid, mods });",
+      "battle.emit('weishuDevourInheritance', { playerId: pid, unit: m, targets: mine, mods });"],
   ]);
   patched('server/sim/content/bonds/regulation.js',[
     ['const num = S.num;','const num = S.num;\n'+scaleHelper],
@@ -101,7 +103,9 @@ function researchRoutes() {
     ["    const amount = candidate.base + (bond.layers - 200) * candidate.perLayer;",
       `    const L = bond.layers, n = L - 200;
     const tail = candidate.tail;
-    const amount = tail && L > tail.afterLayer ? tail.valueAt3000 + tail.slopeAbove3000 * (L - tail.afterLayer)
+    const segment = route === shatter ? candidate.rc2Slope200To300 : undefined;
+    const amount = segment !== undefined ? candidate.base + Math.min(n,100) * segment + Math.max(n-100,0) * candidate.perLayer
+      : tail && L > tail.afterLayer ? tail.valueAt3000 + tail.slopeAbove3000 * (L - tail.afterLayer)
       : candidate.base + n * candidate.perLayer + (candidate.quadratic ?? 0) * n * n;`],
     ["    freezes.set(target, { owner, buff, nextPulse: old?.nextPulse ?? this.time + 1 });",
       `    const credit = battle.data.raw.config?.weishuRC1
@@ -162,7 +166,7 @@ function researchRoutes() {
           }
           if (scope.coefficient(bond)) {
             const layers = scope.player.bonds[bond].layers;
-            routeDamage(battle, scope, bond, actor, target, 8000 + 5 * (layers - 200), 'true', 'rc1-ember');
+            routeDamage(battle, scope, bond, actor, target, (rc1.extras.rc2EmberBase ?? 8000) + 5 * (layers - 200), 'true', 'rc1-ember');
             scope.record(bond,'emberTicks');
           }
         }, { owner:target });
@@ -209,10 +213,32 @@ export function prepareRc1({reportName='v59-rc1'} = {}) {
       "  enemy_9026_acltm: '莱塔尼亚乐章 is driven by the covenant summon (regulation.js)',\n"+
       "  enemy_9012_acloon: '炎佑 is a bond summon (bonds.js)',"],
   ]);
+  patched('test/e2e/fastServer.mjs',[
+    ["  class FastMatch extends Match {",
+      `  const rosaProbe = process.env.SP_RC2_ROSA_PROBE === '1';
+  const probeModule = rosaProbe ? await import('../helpers/battleHarness.js') : null;
+  class FastMatch extends Match {
+    newBattle(opts, options) {
+      const battle = super.newBattle(opts, options);
+      if (!rosaProbe || !this.test || this.round !== 2 || opts.kind !== 'normal') return battle;
+      battle.after(1, () => {
+        const rosa = battle.allyUnits.find(u => u.alive && u.deployed && u.def.charId === 'char_197_poca');
+        if (!rosa) return;
+        const def = probeModule.enemyRec({ key:'rc2_rosa_controlled_target', hp:5000000, atk:0, speed:0, mass:6 });
+        for (const key of [...rosa.rangeKeys].slice(-2)) {
+          const pos = [Math.floor(key / battle.grid.cols), key % battle.grid.cols];
+          battle.spawnEnemy(def.key, { def, pos });
+        }
+        if (rosa.skill.active) rosa.skill.end('rc2-controlled-recast');
+        rosa.skill.activate('rc2-controlled-rosa', { free:true });
+      });
+      return battle;
+    }`],
+  ]);
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
     'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js','server/sim/content/enemies.js',
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
-    'server/match/weishuV57.mjs'];
+    'server/match/weishuV57.mjs','test/e2e/fastServer.mjs'];
   const sha256=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex')]));
   const result={scope:'RC1_CANDIDATE',pin,rcDigest,sha256,counts:{operators:changes.length,covenants:covenants.length,routes:routes.length},conflicts};
   fs.writeFileSync(stamp,JSON.stringify(result,null,2)+'\n');
@@ -227,5 +253,6 @@ export function prepareRc1({reportName='v59-rc1'} = {}) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
-  console.log(JSON.stringify(prepareRc1(process.argv.includes('--next')?{reportName:'v59-rc1-next'}:{})));
+  const reportName=process.argv.includes('--rc2')?'v59-rc2':process.argv.includes('--next')?'v59-rc1-next':'v59-rc1';
+  console.log(JSON.stringify(prepareRc1({reportName})));
 }

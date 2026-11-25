@@ -1,0 +1,17 @@
+PASS C:\Users\30912\Desktop\丹麦\卫戍协议_V5.9_RC1\project\scripts\check-v59-rc2-evidence.mjs
+PASS C:\Users\30912\Desktop\丹麦\卫戍协议_V5.9_RC1\project\scripts\check-v59-rc2-rosa.mjs
+PASS C:\Users\30912\Desktop\丹麦\卫戍协议_V5.9_RC1\project\scripts\report-v59-rc2-calibration.mjs
+PASS C:\Users\30912\Desktop\丹麦\卫戍协议_V5.9_RC1\project\scripts\report-v59-rc2.mjs
+PASS C:\Users\30912\Desktop\丹麦\卫戍协议_V5.9_RC1\project\scripts\run-v59-rc2-battle.mjs
+PASS C:\Users\30912\Desktop\丹麦\卫戍协议_V5.9_RC1\project\scripts\run-v59-rc2-boss.mjs
+PASS C:\Users\30912\Desktop\丹麦\卫戍协议_V5.9_RC1\project\scripts\run-v59-rc2-rosa-browser.mjs
+PASS C:\Users\30912\Desktop\丹麦\卫戍协议_V5.9_RC1\project\scripts\v59-rc2-economy.mjs
+PASS scripts/prepare-v59-rc1.mjs
+PASS scripts/run-v59-rc1.mjs
+PASS scripts/report-v59-rc1.mjs
+PASS src/v59-rc1-data.mjs
+warning: in the working copy of 'project/rc1/approval_and_mechanism_locks.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/prepare-v59-rc1.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/report-v59-rc1.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/run-v59-rc1.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/src/v59-rc1-data.mjs', LF will be replaced by CRLF the next time Git touches it

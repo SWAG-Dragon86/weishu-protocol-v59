@@ -6,7 +6,8 @@ import { covenants, rcDigest } from '../src/v59-rc1-data.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const next = process.argv.includes('--next');
-const output = path.join(root, 'reports', next ? 'v59-rc1-next' : 'v59-rc1');
+const rc2 = process.argv.includes('--rc2');
+const output = path.join(root, 'reports', rc2 ? 'v59-rc2' : next ? 'v59-rc1-next' : 'v59-rc1');
 const results = path.join(root, 'results');
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (file, value) => fs.writeFileSync(path.join(output, file), JSON.stringify(value, null, 2) + '\n');
@@ -101,9 +102,12 @@ function reportBoss(boss) {
 
 const runs = [];
 const rates = new Map(covenants.map(row => [row.bondId, []]));
-const available = fs.readdirSync(results).filter(name => (next ? /^v59-rc1-next-[ABC]$/ :
+const available = fs.readdirSync(results).filter(name => (rc2 ? /^v59-rc2-(?:fixed-[ABC]|transition-[A-E])$/ : next ? /^v59-rc1-next-[ABC]$/ :
   /^v59-rc1-(?:natural-final-[ABC]|exact-300-final)-locked$/).test(name));
-assert.equal(available.length, next ? 3 : 4, 'Required natural cohorts are missing');
+assert.equal(available.length, rc2 ? 8 : next ? 3 : 4, 'Required natural cohorts are missing');
+const supplemental = rc2 ? ['F','G'].map(group => `v59-rc2-transition-${group}`).filter(name =>
+  fs.existsSync(path.join(results,name,'summary.json'))) : [];
+available.push(...supplemental);
 for (const entry of available) {
   const groupDir = path.join(results, entry);
   const summaryFile = path.join(groupDir, 'summary.json');
@@ -154,7 +158,7 @@ for (const entry of available) {
     }
   }
 }
-assert.equal(runs.length, next ? 12 : 13, 'Four seeds per natural cohort are required');
+assert.equal(runs.length, rc2 ? 36 + 3 * supplemental.length : next ? 12 : 13, 'Required natural run count');
 
 const matrices = fs.readdirSync(results).filter(name => name.startsWith('v59-combat-matrix-')).map(name => {
   const dir = path.join(results, name);
