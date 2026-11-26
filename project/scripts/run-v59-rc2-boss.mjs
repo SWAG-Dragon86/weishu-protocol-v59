@@ -1,10 +1,15 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { getData } from '../运行环境/v59-rc1-engine/server/data.js';
-import { makeMatch } from '../运行环境/v59-rc1-engine/test/match/harness.js';
-import { GameData } from '../运行环境/v59-rc1-engine/server/match/gamedata.js';
-import { aggregateMods } from '../运行环境/v59-rc1-engine/server/sim/buffs.js';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { engine, candidateDigest } from './prepare-v59-rc1.mjs';
 import { measureBattle } from '../src/v59-battle-measurement.mjs';
+
+const engineImport=file=>import(pathToFileURL(path.join(engine,file)));
+const [{getData},{makeMatch},{GameData},{aggregateMods}]=await Promise.all([
+  engineImport('server/data.js'),engineImport('test/match/harness.js'),
+  engineImport('server/match/gamedata.js'),engineImport('server/sim/buffs.js'),
+]);
 
 const data=getData(), gd=new GameData(data,'mode_multi_abyss');
 const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url),'utf8'));
@@ -21,10 +26,10 @@ const mizukiSlot=mizuki.uid;
 const isMizuki=unit=>unit?.def?.charId===char;
 const close=(a,b)=>assert.ok(Math.abs(a-b)<.05,`${a} != ${b}`);
 
-function variant({name,roster=fixture,edit,editBattle,expectedRoute,replaceNumeric,mainOnly}){
+function variant({name,roster=fixture,edit,editBattle,expectedRoute,replaceNumeric,mainOnly,seed=20261124}){
   const bundle=replaceNumeric?{...data,config:{...data.config,weishuRC1:{...data.config.weishuRC1,
     routes:{...data.config.weishuRC1.routes,...replaceNumeric}}}}:data;
-  const h=makeMatch({data:bundle,mode:'coop',difficulty:'ABYSS',humans:4,bots:0,seed:20261124,
+  const h=makeMatch({data:bundle,mode:'coop',difficulty:'ABYSS',humans:4,bots:0,seed,
     fake:false,clientCombat:false,instant:true,captureFrames:false});
   const m=h.m;
   try{
@@ -110,6 +115,53 @@ function adjustMizuki(seats,change){
   change(u);
 }
 
+function finalBossCases(){
+  const admission=read('../reports/v59-rc2-final/admission.json');
+  assert.equal(admission.candidateDigest,candidateDigest);
+  assert.equal(data.config.weishuRC1.candidateDigest,candidateDigest);
+  const cases=[];
+  const group=process.argv.find(arg=>arg.startsWith('--final-group='))?.split('=')[1];
+  assert.ok(group===undefined||/^[A-Z]$/.test(group));
+  const runs=group?admission.runs.filter(row=>row.source.startsWith(`results/v59-rc2-final-${group}/`)):admission.runs;
+  assert.ok(runs.length>0);
+  const qualified=runs.filter(row=>row.technicallyAdmitted);
+  const routeOrigins=[...qualified,...runs.filter(row=>!row.technicallyAdmitted&&row.boss?.pool===12000000)];
+  const compare=(ledger,source,opts)=>{
+    const roster=inputsOf(ledger);
+    const mainOnly=new Map(ledger.receipts.map(row=>[row.player,row.majorLayerBondId]));
+    const fate=variant({...opts,roster,mainOnly,seed:ledger.seed});
+    cases.push({source,seed:ledger.seed,layers:300,naturalLayers:roster.map(row=>({player:row.playerId,
+      main:mainOnly.get(row.playerId),layers:row.bonds[mainOnly.get(row.playerId)]?.layers})),
+      ...fate});
+  };
+  for(const row of qualified){
+    compare(read('../'+row.source),row.source,{name:'natural-roster-exact-300'});
+  }
+  for(const [major,id,alt] of [['炎','legacy_rule_014','legacy_rule_015'],['谢拉格','legacy_rule_017','legacy_rule_016']]){
+    const row=routeOrigins.find(row=>row.seats.some(seat=>seat.major===major&&!seat.failures.length));
+    if(!row)continue;
+    const ledger=read('../'+row.source),seat=ledger.receipts.find(r=>r.major===major);
+    const list=major==='炎'?[[id,null],...['martial','forge','harvest'].map(blessing=>[alt,blessing])]:[[id,null],[alt,null]];
+    for(const [routeId,blessing] of list){
+      compare(ledger,row.source,{name:blessing?`${routeId}-${blessing}`:routeId,expectedRoute:routeId,edit:seats=>{
+        const p=seats.find(player=>player.playerId===seat.player);
+        const bondId=seat.majorLayerBondId;
+        p.weishuResearchRoutes=[{bondId,routeId,...(blessing?{blessing,members:p.bonds[bondId].count}:{})}];
+      }});
+      if(blessing){
+        const caseResult=cases.at(-1);
+        const stats=caseResult.results.find(r=>r.seats.includes(seat.player)).routeStats?.[seat.player]?.[routeId];
+        assert.ok(stats?.blessed>=8,'Boss comparison omitted the chosen blessing');
+      }
+    }
+  }
+  fs.writeFileSync(new URL(`../reports/v59-rc2-final/boss-exact-300${group?'-'+group:''}.json`,import.meta.url),
+    JSON.stringify({scope:'EXACT_300_RESEARCH_ONLY',candidateDigest,cases})+'\n');
+  console.log(JSON.stringify(cases.map(c=>[c.name,c.seed,c.damage,c.seconds])));
+}
+
+if(candidateDigest){finalBossCases();process.exit(0);}
+
 const trials=[variant({name:'mizuki-full-gear-control'})];
 trials.push(variant({name:'mizuki-normalize-main-only',
   mainOnly:new Map(natural.receipts.map(row=>[row.player,row.majorLayerBondId]))}));
@@ -162,7 +214,8 @@ for(const id of wanted){
   if(id==='yanShip'){
     trials.push({...variant({name:'ember-real-boss-human-artistry',roster,expectedRoute:'legacy_rule_015',edit:seats=>{
       edit(seats);
-      seats.find(row=>row.playerId===seat.player).weishuResearchRoutes[0].routeId='legacy_rule_015';
+      const p=seats.find(row=>row.playerId===seat.player);
+      p.weishuResearchRoutes=[{bondId:id,routeId:'legacy_rule_015',blessing:'martial',members:p.bonds[id].count}];
     }}),origin:file});
     for(const value of candidate.routeTrials.find(x=>x.route===route).candidateEmberBases){
       const base=data.config.weishuRC1.routes[route];

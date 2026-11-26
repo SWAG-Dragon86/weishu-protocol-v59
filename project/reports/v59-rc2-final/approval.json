@@ -1,0 +1,18 @@
+{
+  "scope": "RC2_FINAL_RESEARCH_CANDIDATE",
+  "candidateConfig": "../../rc2/final-candidate.json",
+  "candidateDigest": "f37f30c72e1e40825f31f647d9372800969ea7ada3345a4fc1a59170356e28da",
+  "digestMethod": "SHA-256 of UTF-8 JSON.stringify(JSON.parse(candidateConfig))",
+  "formalAccepted": 0,
+  "approvedIds": [],
+  "items": [
+    {"id":"rc2.bond.yan.slopeAfter200","object":"炎","previous":0.009,"candidate":0.0135,"unit":"攻击加成量/层","decision":"PENDING","recommendation":"RECOMMEND","evidence":"marginal-native.json","reason":"四环境成熟速率局部增益 2.19% → 2.81%"},
+    {"id":"rc2.bond.victoria.slopeAfter200","object":"维多利亚","previous":0.008,"candidate":0.002,"unit":"伤害倍率/层","decision":"PENDING","recommendation":"RECOMMEND","evidence":"marginal-native.json","reason":"四环境成熟速率局部增益 10.52% → 3.15%，重锤和炮击函数沿用原规则"},
+    {"id":"rc2.bond.siracusa.raidDamageAfter200","object":"叙拉古突袭","previous":31.1,"candidate":8,"unit":"真伤/层","decision":"PENDING","recommendation":"RECOMMEND_TOGETHER","requires":["rc2.bond.siracusa.deploymentAspdAfter200"],"evidence":"marginal-native.json","reason":"只调真伤仍偏高，配合攻速使四环境成熟速率局部增益 14.42% → 2.25%"},
+    {"id":"rc2.bond.siracusa.deploymentAspdAfter200","object":"叙拉古部署攻速","previous":0.8,"candidate":0.15,"unit":"攻速/层","decision":"PENDING","recommendation":"RECOMMEND_TOGETHER","requires":["rc2.bond.siracusa.raidDamageAfter200"],"evidence":"marginal-native.json","reason":"200 层锚定 185 攻速，维持原 3% 触发与隐匿时长"},
+    {"id":"rc2.bond.lethania.slopeAfter200","object":"莱塔尼亚","previous":0.00625,"candidate":0.002,"unit":"攻击加成量/层","decision":"PENDING","recommendation":"KEEP_RESEARCH","evidence":"native-directional.json","reason":"四环境局部增益仍为 6.51%，小节／乐章的生成概率和深沉回响是独立来源"},
+    {"id":"rc2.route.shatter.multiplierAt300","object":"破冰","previous":65,"candidate":80,"unit":"倍率","decision":"PENDING","recommendation":"RECOMMEND","fixedBoundaries":{"at200":38,"slope200To300":0.42,"slopeAbove300":0.27},"evidence":"boss-exact-300.json","reason":"A/20261124 触发 27 次，归因破冰 444.37 万，队伍扣血 1018.89 万，对照永冻 944.14 万"},
+    {"id":"rc2.route.scorch.emberBaseAt200","object":"灼燃余烬","previous":8000,"candidate":2000,"unit":"元素生命伤害/秒","decision":"PENDING","recommendation":"KEEP_RESEARCH","evidence":"boss-exact-300.json","reason":"同一自然阵容实测略高于武道，受控 Boss 的持续 DPS 明显低于武道。保留每层加 5、10 秒、18% 元素脆弱"},
+    {"id":"rc2.route.scorch.cooldownConversionRatio","object":"灼燃爆发冷却转化","previous":{"at300":8,"appliedTo":"旧实现按已接受填条量转化，在冷却中返回零"},"candidate":1,"unit":"生命伤害/预计元素损伤","decision":"PENDING","recommendation":"KEEP_RESEARCH","evidence":"native-directional.json","reason":"1:1 通过填条、触发溢出、冷却转化和余烬伤害类型的原生验证，数值强度仍依赖环境"}
+  ]
+}

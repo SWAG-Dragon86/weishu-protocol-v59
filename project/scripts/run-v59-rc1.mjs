@@ -3,19 +3,20 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
-import { engine, root, prepareRc1 } from './prepare-v59-rc1.mjs';
+import { engine, engineFolder, candidateDigest, root, prepareRc1 } from './prepare-v59-rc1.mjs';
 import { rcDigest } from '../src/v59-rc1-data.mjs';
 
 const [mode,...commandArgs]=process.argv.slice(2);
 const auditArg=commandArgs.find(arg=>arg.startsWith('--rc2-policy='));
 const rc2Policy=auditArg?.split('=')[1];
 assert.ok(!auditArg || (mode==='natural' && ['fixed','transition'].includes(rc2Policy)));
-const args=commandArgs.filter(arg=>arg!==auditArg);
+const args=commandArgs.filter(arg=>arg!==auditArg && arg!=='--rc2-final');
 assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','verify'].includes(mode),
   'Choose prepare, natural, routes, marginal, browser, browser-combat or verify');
 function readManifest() {
   const built=JSON.parse(fs.readFileSync(path.join(engine,'rc1-build.json'),'utf8'));
   assert.equal(built.rcDigest,rcDigest,'Rebuild after changes to RC1 source data');
+  assert.equal(built.candidateDigest??null,candidateDigest,'Build the requested numeric profile before running it');
   for(const [file,hash] of Object.entries(built.sha256)) {
     assert.equal(createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex'),hash,file);
   }
@@ -30,7 +31,7 @@ if (mode==='prepare') {
   const manifest=readManifest();
   const files={natural:'run-v59-native-paired.mjs',routes:'run-v59-combat-matrix.mjs',marginal:'run-v59-combat-matrix.mjs',
     browser:'run-v59-browser-coop.mjs','browser-combat':'run-v59-final-browser.mjs'};
-  const relative='运行环境/v59-rc1-engine';
+  const relative='运行环境/'+engineFolder;
   const parent=path.join(root,'scripts');
   let code=fs.readFileSync(path.join(parent,files[mode]),'utf8').replaceAll('\r\n','\n')
     .replaceAll('../Stronghold-Protocol/', '../'+relative+'/').replaceAll("path.join(root, 'Stronghold-Protocol')","path.join(root,'"+relative+"')");
@@ -47,15 +48,28 @@ if (mode==='prepare') {
       .replace("if (mode) {","assert.ok(!mode,'Use the independent RC1 admission report. The 190-field acceptance belongs to V5.9.');\nif (mode) {")
       .replace("    harness.start();","    const readFunds = observeRc1Funds(match);\n    harness.start();")
       .replace("natural = { seed, policy, executionPassed: true,",
-        "natural = { seed, policy, executionPassed: true, moneyLedger:readFunds(), rc1Digest:rosterData.config.weishuRC1.digest,")
+        "natural = { seed, policy, executionPassed: true, moneyLedger:readFunds(), rc1Digest:rosterData.config.weishuRC1.digest, candidateDigest:rosterData.config.weishuRC1.candidateDigest??null,")
       .replace("previewBoss(match, seats, receipts.map(row => row.admission), normalize);",
         "previewBoss(match, seats, receipts.map(row => row.admission), normalize, abyssBossProfile(rosterData,'boss_5',14));")
       .replace("bossPairs = null;","bossPairs = null;\n  match.bossId = 'boss_5';")
-      .replace("approvalScope: mode === 'formal' ?","rc1Digest:rosterData.config.weishuRC1.digest, approvalScope: mode === 'formal' ?");
+      .replace("approvalScope: mode === 'formal' ?","rc1Digest:rosterData.config.weishuRC1.digest, candidateDigest:rosterData.config.weishuRC1.candidateDigest??null, approvalScope: mode === 'formal' ?");
+    if(candidateDigest)code=code
+      .replace("const outcome = match.handle(id, { t: 'g.weishu.route', routeId });",
+        "const outcome = match.handle(id, { t: 'g.weishu.route', routeId, ...(routeId==='legacy_rule_015'?{blessing:'martial'}:{}) });")
+      .replace("      const replacements = [...player.board.entries()].filter(([, onField]) => onField.kind === 'chess' && !isTargetElite(onField));",
+        `      const canReplaceDuplicate = countGoldens(player, roster) === 8;
+      const represented = new Set();
+      const replacements = [...player.board.entries()].filter(([, onField]) => {
+        if (onField.kind !== 'chess') return false;
+        if (!isTargetElite(onField)) return true;
+        if (canReplaceDuplicate && represented.has(onField.id)) return true;
+        represented.add(onField.id);
+        return false;
+      });`);
     assert.ok(code.includes("const adaptiveData = getData();"));
     if (rc2Policy) {
       code="import { observeRc2Economy, useRc2Transition, pickRc2Support } from './v59-rc2-economy.mjs';\n"+
-        "const rc2Profile="+JSON.stringify(rc2Policy)+";\n"+code
+        "const rc2Profile="+JSON.stringify(candidateDigest&&rc2Policy==='transition'?'transition-final':rc2Policy)+";\n"+code
         .replace("const readFunds = observeRc1Funds(match);","const readFunds = observeRc1Funds(match);\n    const readShopAudit = observeRc2Economy(match,rc2Profile);")
         .replace("moneyLedger:readFunds(),","moneyLedger:readFunds(), rc2ShopAudit:readShopAudit(),")
         .replace("  const shouldLevel = efficient", "  const transition = useRc2Transition(rc2Profile,roster);\n  const shouldLevel = efficient")

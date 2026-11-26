@@ -1,0 +1,150 @@
+{
+  "scope": "CONTROLLED_BATTLE_BOUNDARY",
+  "candidateDigest": "f37f30c72e1e40825f31f647d9372800969ea7ada3345a4fc1a59170356e28da",
+  "rows": [
+    {
+      "blessing": "martial",
+      "observed": [
+        {
+          "count": 8,
+          "mods": {
+            "dmgDealtMul": 1.1945545
+          },
+          "counters": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 10
+          }
+        },
+        {
+          "count": 9,
+          "mods": {
+            "dmgDealtMul": 1.1945545,
+            "aspd": 15.564359999999999
+          },
+          "counters": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 10
+          }
+        }
+      ]
+    },
+    {
+      "blessing": "forge",
+      "observed": [
+        {
+          "count": 8,
+          "mods": {
+            "defPct": 0.1945545
+          },
+          "counters": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 10
+          }
+        },
+        {
+          "count": 9,
+          "mods": {
+            "defPct": 0.1945545,
+            "dmgTakenMul": 0.8832673
+          },
+          "counters": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 10
+          }
+        }
+      ]
+    },
+    {
+      "blessing": "harvest",
+      "observed": [
+        {
+          "count": 8,
+          "mods": {
+            "hpRegenRatio": 0.01167327
+          },
+          "counters": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 10
+          }
+        },
+        {
+          "count": 9,
+          "mods": {
+            "hpRegenRatio": 0.02334654,
+            "resFlat": 3.112872
+          },
+          "counters": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 10
+          }
+        }
+      ]
+    }
+  ]
+}

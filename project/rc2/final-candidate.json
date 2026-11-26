@@ -1,0 +1,15 @@
+{
+  "status": "RESEARCH_CANDIDATE_PENDING_APPROVAL",
+  "baselineCommit": "9d8773a79d57b0e0d17b6f5e58a2906b4b134de7",
+  "anchorLayer": 200,
+  "bonds": {
+    "yanShip": {"slope": 0.0135},
+    "victoriaShip": {"slope": 0.002},
+    "siracusaShip": {"slope": 8, "attackSpeedSlope": 0.15},
+    "lethaniaShip": {"slope": 0.002}
+  },
+  "routes": {
+    "legacy_rule_017": {"rc2Slope200To300": 0.42},
+    "legacy_rule_014": {"emberBase": 2000, "cooldownConversionRatio": 1}
+  }
+}

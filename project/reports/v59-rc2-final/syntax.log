@@ -1,0 +1,26 @@
+warning: in the working copy of 'project/scripts/prepare-v59-rc1.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/report-v59-rc1.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/run-v59-rc1.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/run-v59-rc2-battle.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/run-v59-rc2-boss.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/start-v59-rc1-server.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/v59-rc2-economy.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/src/v59-rc1-data.mjs', LF will be replaced by CRLF the next time Git touches it
+PASS scripts/prepare-v59-rc1.mjs
+PASS scripts/report-v59-rc1.mjs
+PASS scripts/run-v59-rc1.mjs
+PASS scripts/run-v59-rc2-battle.mjs
+PASS scripts/run-v59-rc2-boss.mjs
+PASS scripts/start-v59-rc1-server.mjs
+PASS scripts/v59-rc2-economy.mjs
+PASS src/v59-rc1-data.mjs
+PASS scripts/check-v59-rc2-final.mjs
+PASS scripts/report-v59-rc2-final-marginal.mjs
+warning: in the working copy of 'project/scripts/prepare-v59-rc1.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/report-v59-rc1.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/run-v59-rc1.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/run-v59-rc2-battle.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/run-v59-rc2-boss.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/start-v59-rc1-server.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/scripts/v59-rc2-economy.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'project/src/v59-rc1-data.mjs', LF will be replaced by CRLF the next time Git touches it

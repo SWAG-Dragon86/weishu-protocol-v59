@@ -7,7 +7,12 @@ import { buildRc1Data, rcDigest, covenants, routes, levels, rcRouteValue } from 
 import { auditSSOT } from '../src/ssot.mjs';
 
 export const root=fileURLToPath(new URL('../',import.meta.url));
-export const engine=path.join(root,'运行环境','v59-rc1-engine');
+const finalCandidate=process.env.WEISHU_RC2_FINAL==='1'||process.argv.includes('--rc2-final');
+export const engineFolder=finalCandidate?'v59-rc2-final-engine':'v59-rc1-engine';
+export const engine=path.join(root,'运行环境',engineFolder);
+export const reportFolder=finalCandidate?'v59-rc2-final':'v59-rc1';
+const finalProfile=finalCandidate?JSON.parse(fs.readFileSync(path.join(root,'rc2','final-candidate.json'))):null;
+export const candidateDigest=finalProfile?createHash('sha256').update(JSON.stringify(finalProfile)).digest('hex'):null;
 const source=path.join(root,'Stronghold-Protocol');
 const stamp=path.join(engine,'rc1-build.json');
 const pin='55f528e9fc4872388360ee85e13eca8594856204';
@@ -18,8 +23,8 @@ function replace(text,old,next) {
 }
 
 const scaleHelper=`
-function rc1Scale(battle, bondId, base, oldSlope, layers) {
-  const slope = battle.data.raw.config?.weishuRC1?.bonds?.[bondId]?.slope;
+function rc1Scale(battle, bondId, base, oldSlope, layers, field = 'slope') {
+  const slope = battle.data.raw.config?.weishuRC1?.bonds?.[bondId]?.[field];
   return layers <= 200 || slope == null ? base + oldSlope * layers
     : base + 200 * oldSlope + (layers - 200) * slope;
 }
@@ -45,6 +50,8 @@ function coreBonds() {
       "rc1Scale(battle, 'egirShip', num(bb.base_max_hp, 0), num(bb.max_hp_per_stack, 0), S.bondLayers(battle, pid, 'egirShip'))"],
     ["num(bb.base_damage, 0) + num(bb.damage_per_stack, 0) * S.bondLayers(battle, pid, 'siracusaShip')",
       "rc1Scale(battle, 'siracusaShip', num(bb.base_damage, 0), num(bb.damage_per_stack, 0), S.bondLayers(battle, pid, 'siracusaShip'))"],
+    ["num(bb.base_attack_speed, 0) + num(bb.attack_speed_per_stack, 0) * L",
+      "rc1Scale(battle, 'siracusaShip', num(bb.base_attack_speed, 0), num(bb.attack_speed_per_stack, 0), L, 'attackSpeedSlope')"],
     ["num(bb.base_max_atk_when_born, 0) + num(bb.max_atk_when_born_per_stack, 0) * S.bondLayers(battle, pid, 'kazimierzShip')",
       "rc1Scale(battle, 'kazimierzShip', num(bb.base_max_atk_when_born, 0), num(bb.max_atk_when_born_per_stack, 0), S.bondLayers(battle, pid, 'kazimierzShip'))"],
     ['if (version) reg.installExtra(battle);','if (version || battle.data.raw.config?.weishuRC1) reg.installExtra(battle);'],
@@ -83,6 +90,11 @@ function coreBonds() {
 
 function researchRoutes() {
   patched('server/sim/weishuResearchEvolution.js',[
+    ["const isDirect = dmg =>", "import { burstLocked, elementIntake } from './attack/element.js';\n\nconst isDirect = dmg =>"],
+    ["function routeDamage(battle, scope, bond, credit, target, amount, type, category)",
+      "function routeDamage(battle, scope, bond, credit, target, amount, type, category, element)"],
+    ["target, amount, type,\n    canDodge: false, tags: [`custom:evolution:${category}`, 'addition']",
+      "target, amount, type, ...(element ? { element } : {}),\n    canDodge: false, tags: [`custom:evolution:${category}`, 'addition']"],
     ["  const isEcho = unit => unit?.def.raw?.weishuResearchCard && unit.def.charId === 'char_x_weishu_echo';",
       "  const isEcho = unit => unit?.def.raw?.weishuResearchCard && (unit.def.charId === 'char_x_weishu_echo' || unit.def.raw.weishuRc1Echo);"],
     ["  battle.on('deploy', ({ unit }) => { if (isEcho(unit)) updateEcho(unit); });",
@@ -143,6 +155,7 @@ function researchRoutes() {
     ["  legacy_rule_014(battle, scope, bond) {\n    battle.on('damageApplied'",
       `  legacy_rule_014(battle, scope, bond) {
     const rc1 = battle.data.raw.config?.weishuRC1?.routes?.legacy_rule_014;
+    const corrected = rc1?.cooldownConversionRatio !== undefined;
     if (rc1?.extras) {
       const ember = new WeakMap();
       const fragility = rc1.extras.cooldownElementalFragilityPct / 100;
@@ -166,7 +179,9 @@ function researchRoutes() {
           }
           if (scope.coefficient(bond)) {
             const layers = scope.player.bonds[bond].layers;
-            routeDamage(battle, scope, bond, actor, target, (rc1.extras.rc2EmberBase ?? 8000) + 5 * (layers - 200), 'true', 'rc1-ember');
+            const base = rc1.emberBase ?? rc1.extras.rc2EmberBase ?? 8000;
+            routeDamage(battle, scope, bond, actor, target, base + 5 * (layers - 200),
+              corrected ? 'elemental' : 'true', 'rc1-ember', corrected ? 'burn' : undefined);
             scope.record(bond,'emberTicks');
           }
         }, { owner:target });
@@ -174,8 +189,17 @@ function researchRoutes() {
     }
     battle.on('damageApplied'`],
     ["      battle.dealElementDamage({ source: null, credit: source, target, element: 'burn',\n        amount: source.s.atk * value, tags: ['custom:evolution:scorch'] });",
-      `      const gauge=battle.dealElementDamage({ source:null, credit:source, target, element:'burn',
-        amount:source.s.atk*value, tags:['custom:evolution:scorch'] });
+      `      const attempt = source.s.atk * value;
+      const locked = corrected && burstLocked(target);
+      const remaining = corrected ? Math.max(0, target.gaugeMax - target.elem.burn) : 0;
+      const gauge = locked ? 0 : battle.dealElementDamage({ source:null, credit:source, target, element:'burn',
+        amount:attempt, tags:['custom:evolution:scorch'] });
+      if (corrected) {
+        const converted = locked ? attempt * elementIntake(target) :
+          burstLocked(target) ? Math.max(0, gauge - remaining) : 0;
+        routeDamage(battle, scope, bond, source, target, converted * rc1.cooldownConversionRatio,
+          'elemental', 'rc1-scorch', 'burn');
+      } else
       if (rc1?.extras && gauge > 0 && target.alive && openHp(target)) {
         const levels=Object.keys(rc1.extras.directHitElementalToHpConversion).map(Number).sort((a,b)=>a-b);
         const values=rc1.extras.directHitElementalToHpConversion;
@@ -188,11 +212,17 @@ function researchRoutes() {
   ]);
 }
 
-export function prepareRc1({reportName='v59-rc1'} = {}) {
+export function prepareRc1({reportName=reportFolder} = {}) {
   const reports=path.join(root,'reports',reportName);
   assert.ok(auditSSOT(root).ok);
   assert.equal(fs.readFileSync(path.join(source,'.yoshu-source-revision'),'utf8').trim(),pin);
   const {data,changes,conflicts}=buildRc1Data(root);
+  const balance=data.config.weishuRC1;
+  if(finalProfile){
+    for(const [id,fields] of Object.entries(finalProfile.bonds))Object.assign(balance.bonds[id],fields);
+    for(const [id,fields] of Object.entries(finalProfile.routes))Object.assign(balance.routes[id],fields);
+    balance.candidateDigest=candidateDigest;
+  }
   fs.mkdirSync(reports,{recursive:true});
   fs.cpSync(source,engine,{recursive:true,filter:file=>!(path.basename(file)==='node_modules')});
   if (!fs.existsSync(path.join(engine,'node_modules'))) {
@@ -240,19 +270,21 @@ export function prepareRc1({reportName='v59-rc1'} = {}) {
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
     'server/match/weishuV57.mjs','test/e2e/fastServer.mjs'];
   const sha256=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex')]));
-  const result={scope:'RC1_CANDIDATE',pin,rcDigest,sha256,counts:{operators:changes.length,covenants:covenants.length,routes:routes.length},conflicts};
+  const result={scope:finalProfile?finalProfile.status:'RC1_CANDIDATE',pin,rcDigest,candidateDigest,
+    sha256,counts:{operators:changes.length,covenants:covenants.length,routes:routes.length},conflicts};
   fs.writeFileSync(stamp,JSON.stringify(result,null,2)+'\n');
   fs.writeFileSync(path.join(reports,'runtime-diff.json'),JSON.stringify({...result,operators:changes,
     bonds:covenants.map(b=>({id:b.bondId,name:b.covenant,field:b.feature,oldBase:b.oldBase,
-      oldSlope:b.oldSlope,newSlope:b.recommendedSlope,
+      oldSlope:b.oldSlope,newSlope:balance.bonds[b.bondId].slope,
       before:Object.fromEntries(levels.map(L=>[L,b.oldAt200+(L-200)*b.oldSlope])),
-      after:Object.fromEntries(levels.map(L=>[L,b.oldAt200+(L-200)*b.recommendedSlope]))})),
+      after:Object.fromEntries(levels.map(L=>[L,b.oldAt200+(L-200)*balance.bonds[b.bondId].slope]))})),
     routes:routes.map(r=>({id:r.routeId,oldBase:r.originalResearchBase,oldSlope:r.originalResearchSlope,
-      levels:Object.fromEntries(levels.map(L=>[L,rcRouteValue(data.config.weishuRC1.routes[r.routeId],L)]))}))},null,2)+'\n');
+      levels:Object.fromEntries(levels.map(L=>[L,rcRouteValue(balance.routes[r.routeId],L)]))})),
+    ...(finalProfile?{overrides:finalProfile}:{})},null,2)+'\n');
   return result;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
-  const reportName=process.argv.includes('--rc2')?'v59-rc2':process.argv.includes('--next')?'v59-rc1-next':'v59-rc1';
+  const reportName=finalProfile?reportFolder:process.argv.includes('--rc2')?'v59-rc2':process.argv.includes('--next')?'v59-rc1-next':reportFolder;
   console.log(JSON.stringify(prepareRc1({reportName})));
 }

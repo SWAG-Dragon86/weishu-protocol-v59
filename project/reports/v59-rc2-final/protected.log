@@ -1,0 +1,18 @@
+{"scope":"RESEARCH_CANDIDATE_PENDING_APPROVAL","pin":"55f528e9fc4872388360ee85e13eca8594856204","rcDigest":"8246410630d2f4371ace8b4f3cb3b7401b498f465ddb7fcc53867dc4f8919e62","candidateDigest":"f37f30c72e1e40825f31f647d9372800969ea7ada3345a4fc1a59170356e28da","sha256":{"data/config.json":"fb0ad7cac4ddb980b5e2fd9469087fc6f5a03ef7c3ef64be015e429a92b4940d","data/chess.json":"aa485646a4299cb50a2192499db4f4415ab0a19ff7d2d2111f5c1e7eefc3326d","data/bonds.json":"43b79cf7d14d87cd72eafc6e73cb418fee6e79ff49a53487e87c30523344f026","data/garrisons.json":"9e17d7a46be354e6be96982b8d74b691cc767e5f3a9edeba5c44bba0a918353a","data/effects.json":"85ab8924988a995691c0d54306536822c66b3ead826d9820406240ae0d8d829a","data/tokens.json":"f0a69385f5209c1a5d380d57afbad8f1184bdb488a8af969dc351ae9829a5800","data/enemies.json":"4b1f090ea5f55da0962fb4db800b04f41a0de5f46f01947ae920c6f2b45d5d5f","data/bands.json":"112025191b015f55935d917ab4ac51b0d26c6c802fd6f30535f9aecee3c5535a","server/sim/attack/health.js":"eb63598ed06ee9209d50b65b153f0bd35b1c03d3fc077ff5dde40610d9c34ebe","server/sim/content/enemies.js":"28df1f0b53ccc16e8ae431b8dc34c4fc4bfc3d8bd2422fa38a7c1a6490384a8e","server/sim/weishuResearchEvolution.js":"83f82cc400153788cfa7080d00e82111a9e50f26aecb8f342e4f2e66cb677dd3","server/sim/content/bonds/core.js":"de7f42abb2a4c38d20b490bb036bdd210f51fae7e48f9699a53a34735abc2399","server/sim/content/bonds/regulation.js":"460c0b6ca677c20b0ff99ab01b2aafdcb893e7e1e9f0146a56f197967aad0d8f","server/match/weishuV57.mjs":"5139f493fcd127315d5511d5a0dc6bdd4bcd8d9123dcf54e80174c170932e07e","test/e2e/fastServer.mjs":"56bc69281a65fecae7f43b485aff1e5af8f44f95e316f4738f7b67872d3af902"},"counts":{"operators":122,"covenants":11,"routes":22},"conflicts":[{"id":"op_063","field":"pocaDistinctTargetsLayerLifetime","requested":"本场临时层数","kept":"正常战斗结算永久层数","reason":"用户先前确认同次技能按不同敌人叠永久层。同次不重复计数，沿用原生结算。"},{"id":"op_095","field":"native-loadout","resolution":"固定期次缺此卡。从客户端表导入守护者S2与GUA-Y，深沉回响沿用既有研究成长。盾保留现有8秒研究持续时间。"}]}
+{
+  "ok": true,
+  "errors": [],
+  "counts": {
+    "cards": 122,
+    "major": 11,
+    "minor": 16,
+    "routes": 22,
+    "memberships": 122,
+    "sourceMechanisms": 96,
+    "tierConfirmed": 18,
+    "panelVerified": 34,
+    "eliteApproved": 0
+  }
+}
+{"mode":"verify","packageId":"package.v59.seed-20261127.first-boss","digest":"fd4d0c6f4da87ca5bd41e2455d74828f5b35ad6e67c465369837254737339c19","classifications":{"已获历史数值批准":0,"已恢复历史决定":0,"有研究支持的候选":184,"重要平衡风险":6,"缺有效证据":0},"boss":"boss_5","poolHp":12000000,"formalBossTrials":0}
+Protected file bytes matched for 20 records

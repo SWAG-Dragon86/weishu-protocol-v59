@@ -47,6 +47,9 @@ function routeCurve(row) {
 export function rcRouteValue(curve,L) {
   const n = L-200;
   if (n < 0) return 0;
+  if(curve.rc2Slope200To300!==undefined){
+    return curve.base+Math.min(n,100)*curve.rc2Slope200To300+Math.max(n-100,0)*curve.perLayer;
+  }
   if (curve.tail && L > curve.tail.afterLayer) {
     return curve.tail.valueAt3000+curve.tail.slopeAbove3000*(L-curve.tail.afterLayer);
   }

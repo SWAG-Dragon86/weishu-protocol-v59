@@ -35,7 +35,8 @@ export function observeRc2Economy(match, profile) {
 }
 
 export function useRc2Transition(profile, roster) {
-  return profile.startsWith('transition') && targetMajors.has(roster.major);
+  return profile.startsWith('transition') && (targetMajors.has(roster.major) ||
+    (profile==='transition-final' && ['拉特兰','乌萨斯'].includes(roster.major)));
 }
 
 export function pickRc2Support(player, roster, placement, held) {

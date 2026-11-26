@@ -1,11 +1,16 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { getData } from '../运行环境/v59-rc1-engine/server/data.js';
-import { setGameData } from '../运行环境/v59-rc1-engine/server/sim/content/support/index.js';
-import { makeBattle, enemyRec } from '../运行环境/v59-rc1-engine/test/helpers/battleHarness.js';
-import { GameData } from '../运行环境/v59-rc1-engine/server/match/gamedata.js';
+import { pathToFileURL, fileURLToPath } from 'node:url';
+import path from 'node:path';
 import { measureBattle } from '../src/v59-battle-measurement.mjs';
 import { rcDigest } from '../src/v59-rc1-data.mjs';
+import { candidateDigest, engine } from './prepare-v59-rc1.mjs';
+
+const engineImport=file=>import(pathToFileURL(path.join(engine,file)));
+const [{getData},{setGameData},{makeBattle,enemyRec},{GameData}]=await Promise.all([
+  engineImport('server/data.js'),engineImport('server/sim/content/support/index.js'),
+  engineImport('test/helpers/battleHarness.js'),engineImport('server/match/gamedata.js'),
+]);
 
 const read=name=>JSON.parse(fs.readFileSync(new URL(name,import.meta.url),'utf8'));
 const report=new URL('../reports/v59-rc2/',import.meta.url);
@@ -23,22 +28,24 @@ const scenarios=[
 const tiles=[[9,6],[10,6],[11,6],[12,6],[9,5],[10,5],[11,5],[12,5]];
 const near=(x,y)=>assert.ok(Math.abs(x-y)<=1e-6*Math.max(1,Math.abs(x),Math.abs(y)),`${x} != ${y}`);
 
-function unitsOf(bondId){
+function unitsOf(bondId,count=8){
   const identities=new Set();
   const candidates=Object.values(data.chess).filter(row=>row.weishuRC1Id&&!row.isGolden&&row.visible&&
     row.bonds.includes(bondId)&&gd.poolCopies(row.chessId)>0&&gd.mergeCount(row.chessId)>1&&
     data.chess[gd.goldenIdOf(row.chessId)]?.isGolden)
     .sort((a,b)=>a.tier-b.tier||a.chessId.localeCompare(b.chessId));
-  const selected=candidates.filter(row=>identities.size<8&&!identities.has(row.charId)&&identities.add(row.charId));
-  assert.equal(selected.length,8,bondId+' needs eight distinct originally obtainable identities');
-  return selected.map((row,i)=>({uid:i+1,kind:'chess',chessId:gd.goldenIdOf(row.chessId),
-    row:tiles[i][0],col:tiles[i][1],dir:'RIGHT',items:gear.slice()}));
+  const selected=candidates.filter(row=>identities.size<count&&!identities.has(row.charId)&&identities.add(row.charId));
+  assert.equal(selected.length,count,bondId+' needs distinct originally obtainable identities');
+  return selected.map((row,i)=>{
+    const [tileRow,col]=tiles[i]??[13,6];
+    return {uid:i+1,kind:'chess',chessId:gd.goldenIdOf(row.chessId),row:tileRow,col,dir:'RIGHT',items:gear.slice()};
+  });
 }
 
-function trial({bundle=data,units,bondId,layers,route,scenario,seconds=60,setup}) {
+function trial({bundle=data,units,bondId,layers,route,blessing,scenario,seconds=60,setup}) {
   setGameData(bundle);
-  const players=[{playerId:'p1',units,bonds:{[bondId]:{active:true,count:8,tier:3,layers}},
-    ...(route?{weishuResearchRoutes:[{bondId,routeId:route}]}:{})}];
+  const players=[{playerId:'p1',units,bonds:{[bondId]:{active:true,count:units.length,tier:3,layers}},
+    ...(route?{weishuResearchRoutes:[{bondId,routeId:route,...(blessing?{blessing,members:units.length}:{})}]}:{})}];
   const h=makeBattle({data:bundle,players,seed:217,autoFinish:false,recordEvents:false,hooks:[],
     kind:scenario.boss?'boss':'normal',timeLimit:seconds,flags:{layerGainsEnabled:false,bondLayerCap:Number.MAX_SAFE_INTEGER}});
   const measured=measureBattle(h.b), hpLedger={}, observed=[], times={}, nativeHits={}, devotion=[], lifecycle=[];
@@ -96,6 +103,7 @@ function trial({bundle=data,units,bondId,layers,route,scenario,seconds=60,setup}
   assert.equal(h.b.errorCount+measuredBattle.nestedExtra,0);
   assert.ok(enemies.every(enemy=>enemy.hp>0),'High-HP sensitivity run reached the cap');
   const operators=h.b.allyUnits.filter(u=>u.kind==='op').map(u=>({uid:u.uid,id:u.defId,alive:u.alive,atk:u.s.atk,
+    def:u.s.def,maxHp:u.s.maxHp,aspd:u.s.aspd,
     interval:u.s.interval,skill:u.skill?.id,module:u.def.loadout?.moduleId,attackCount:u.stats.attacks,
     damage:u.stats.dmg,healing:u.stats.heal,taken:u.stats.taken}));
   return {...measuredBattle,operators,observed,buffs,devotion,times,hpLedger,nativeHits,lifecycle,championDamage,
@@ -176,7 +184,8 @@ function routeMatrix(){
   const shatter=proposal.routeTrials.find(row=>row.route==='legacy_rule_017');
   near(base.routes[shatter.route].base,shatter.controlBase);near(base.routes[shatter.route].perLayer,shatter.controlPerLayer);
   const installed=fs.readFileSync(new URL('../运行环境/v59-rc1-engine/server/sim/weishuResearchEvolution.js',import.meta.url),'utf8');
-  assert.ok(installed.includes(`(rc1.extras.rc2EmberBase ?? ${ember.controlEmberBase}) + ${ember.perLayer} *`));
+  assert.ok(installed.includes(`rc2EmberBase ?? ${ember.controlEmberBase}`) &&
+    installed.includes(`+ ${ember.perLayer} * (layers - 200)`));
   const yanUnits=unitsOf('yanShip'), kjeragUnits=unitsOf('kjeragShip'), rows=[];
   for(const layers of checkpoints){
     for(const scenario of scenarios){
@@ -185,7 +194,7 @@ function routeMatrix(){
       const variants=ember.candidateEmberBases.map(value=>({value,result:trial({...yan,bundle:withRoutePatch(ember.route,
         {extras:{...base.routes[ember.route].extras,rc2EmberBase:value}})})}));
       rows.push({route:ember.route,name:ember.name,layers,scenario:scenario.id,control,variants,
-        comparison:trial({...yan,route:'legacy_rule_015'})});
+        comparison:trial({...yan,route:'legacy_rule_015',blessing:'martial'})});
     }
     const ice={units:kjeragUnits,bondId:'kjeragShip',layers,scenario:scenarios[3],route:shatter.route,setup:statusStimulus('freeze')};
     const control=trial(ice);
@@ -220,11 +229,16 @@ function calibrateGrowth(){
   });
 }
 
-const mode=process.argv[2];
-const runners={slopes:slopeMatrix,routes:routeMatrix,mechanisms:mechanismTrials,calibrate:calibrateGrowth};
-assert.ok(Object.hasOwn(runners,mode));
-try {
-  const rows=runners[mode]();
-  fs.writeFileSync(new URL(mode+'-native.json',report),JSON.stringify({scope:'RC2_ISOLATED_NOT_FORMAL',digest:rcDigest,rows})+'\n');
-  console.log(mode,rows.length);
-} finally {setGameData(null);}
+export { trial, unitsOf, scenarios, statusStimulus, enemyRec, data, setGameData };
+
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+  assert.equal(candidateDigest,null,'Use check-v59-rc2-final.mjs for the final candidate');
+  const mode=process.argv[2];
+  const runners={slopes:slopeMatrix,routes:routeMatrix,mechanisms:mechanismTrials,calibrate:calibrateGrowth};
+  assert.ok(Object.hasOwn(runners,mode));
+  try {
+    const rows=runners[mode]();
+    fs.writeFileSync(new URL(mode+'-native.json',report),JSON.stringify({scope:'RC2_ISOLATED_NOT_FORMAL',digest:rcDigest,rows})+'\n');
+    console.log(mode,rows.length);
+  } finally {setGameData(null);}
+}
