@@ -90,11 +90,14 @@ function trackNativeFrames() {
     const app = globalThis.__SP__;
     if (!app?.net || globalThis.__nativeSnapshots) return;
     const state = globalThis.__nativeSnapshots = { frames:[], fields:[] };
+    const awaitingInitialSnapshot = new Set();
     app.net.on('m.field', field => {
       if (field.units?.length) state.fields.push({ fieldId:field.fieldId, units:field.units });
+      awaitingInitialSnapshot.add(field.fieldId);
     });
     app.net.on('b.snap', frame => {
-      state.frames.push({ gt:frame.gt, fieldId:frame.fieldId, units:frame.units, ammo:frame.ammo ?? [],
+      state.frames.push({ initial:awaitingInitialSnapshot.delete(frame.fieldId),
+        gt:frame.gt, fieldId:frame.fieldId, units:frame.units, ammo:frame.ammo ?? [],
         wolves:frame.wolves ?? [], layers:frame.layers ?? [], boss:frame.boss });
       if (state.frames.length > 800) state.frames.shift();
     });
@@ -155,14 +158,15 @@ async function checkCombatStateReconnect() {
         .some(row => row.major === '拉特兰' && row.layers >= layers && row.chosen?.id === 'legacy_rule_012'),snapshotLayers);
     }
     let matched;
-    // A reconnect can get an immediate snapshot between broadcasts. Compare the next shared frame.
+    // m.field is followed by a private snapshot. The other Boss field may already have
+    // changed the shared HP at the same game time, so compare only broadcast frames.
     for (let attempt = 0; !matched && attempt < 50; attempt++) {
       const sample = await client.page.evaluate(mask => globalThis.__nativeSnapshots.frames.filter(frame =>
-        frame.ammo.length && frame.wolves.length && frame.layers.length && frame.boss?.hp < frame.boss?.max &&
+        !frame.initial && frame.ammo.length && frame.wolves.length && frame.layers.length && frame.boss?.hp < frame.boss?.max &&
         frame.units.some(unit => (unit[7] & mask) !== 0)).slice(-24),UF.SHIELD);
       const keys = sample.map(row => ({ gt:row.gt,fieldId:row.fieldId }));
       const expected = await witness.page.evaluate(keys => globalThis.__nativeSnapshots.frames.filter(frame =>
-        keys.some(other => other.gt === frame.gt && other.fieldId === frame.fieldId)),keys);
+        !frame.initial && keys.some(other => other.gt === frame.gt && other.fieldId === frame.fieldId)),keys);
       for (const frame of expected) {
         const actual = sample.find(row => row.gt === frame.gt && row.fieldId === frame.fieldId);
         assert.deepEqual(actual,frame);

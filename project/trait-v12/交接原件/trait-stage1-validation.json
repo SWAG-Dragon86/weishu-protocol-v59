@@ -1,0 +1,1527 @@
+{
+  "scope": "ISOLATED_STAGE1_RESEARCH",
+  "archiveBaseline": "9d8773a (reported in uploaded archive, no .git)",
+  "target": "3e4a4a7 (not available in archive)",
+  "forms": 246,
+  "traitChanged": [
+    "幽灵鲨",
+    "慕斯",
+    "拉普兰德",
+    "安哲拉",
+    "折光",
+    "泡泡",
+    "洛洛",
+    "矩",
+    "莎草",
+    "蓝毒",
+    "送葬人",
+    "Miss.Christine",
+    "隐现",
+    "小满",
+    "瑰盐",
+    "忍冬",
+    "能天使",
+    "新约能天使",
+    "菲莱",
+    "森蚺",
+    "涤火杰西卡",
+    "号角",
+    "引星棘刺",
+    "贝洛内",
+    "荒芜拉普兰德",
+    "灵知",
+    "阿斯卡纶",
+    "安洁莉娜",
+    "星熊",
+    "银灰",
+    "斯卡蒂",
+    "海霓",
+    "凯瑟琳",
+    "佩佩",
+    "薇薇安娜",
+    "缪尔赛思"
+  ],
+  "checks": [
+    {
+      "name": "源数据、旧面板及技能保护",
+      "status": "PASS",
+      "evidence": {
+        "unchangedForms": 244,
+        "baseUnchanged": true,
+        "routeConfigUnchanged": true
+      }
+    },
+    {
+      "name": "缪尔赛思原版身份、双形态、卡池及同构体",
+      "status": "PASS",
+      "evidence": {
+        "forms": [
+          {
+            "id": "chess_char_6_11_a",
+            "quantity": 1,
+            "item": "chess_item_6_09_e_a"
+          },
+          {
+            "id": "chess_char_6_11_b",
+            "quantity": 2,
+            "item": "chess_item_6_09_e_a"
+          }
+        ],
+        "poolCopies": 10
+      }
+    },
+    {
+      "name": "原版协防实际Buff：普通、精锐、非协防",
+      "status": "PASS",
+      "evidence": [
+        {
+          "taken": {
+            "physTakenMul": 0.8,
+            "artsTakenMul": 0.8
+          },
+          "damage": 1.2
+        },
+        {
+          "taken": {
+            "physTakenMul": 0.8,
+            "artsTakenMul": 0.8
+          },
+          "damage": 1.4
+        },
+        {
+          "taken": {
+            "physTakenMul": 0.8,
+            "artsTakenMul": 0.8
+          },
+          "damage": 1
+        }
+      ]
+    },
+    {
+      "name": "灵知和阿斯卡纶实际SP被动",
+      "status": "PASS",
+      "evidence": [
+        {
+          "n": "灵知",
+          "e": false,
+          "sp": 0.15,
+          "actualRecovery": 1.15
+        },
+        {
+          "n": "灵知",
+          "e": true,
+          "sp": 0.3,
+          "actualRecovery": 1.3
+        },
+        {
+          "n": "阿斯卡纶",
+          "e": false,
+          "sp": 0.15,
+          "actualRecovery": 1.15
+        },
+        {
+          "n": "阿斯卡纶",
+          "e": true,
+          "sp": 0.3,
+          "actualRecovery": 1.3
+        }
+      ]
+    },
+    {
+      "name": "佩佩原生状态进入、共享去重、刷新不重复",
+      "status": "PASS",
+      "evidence": {
+        "indomShip": 2,
+        "sargonShip": 2,
+        "emptyShip": 2
+      }
+    },
+    {
+      "name": "薇薇安娜实际技能触发共享盟约",
+      "status": "PASS",
+      "evidence": {
+        "arcaneShip": 2,
+        "lethaniaShip": 2
+      }
+    },
+    {
+      "name": "凯瑟琳奇数回合原生handler单元测试（受控装备池）",
+      "status": "PASS",
+      "evidence": [
+        {
+          "e": false,
+          "round": 1,
+          "granted": 1
+        },
+        {
+          "e": false,
+          "round": 2,
+          "granted": 0
+        },
+        {
+          "e": false,
+          "round": 15,
+          "granted": 1
+        },
+        {
+          "e": false,
+          "round": 16,
+          "granted": 0
+        },
+        {
+          "e": false,
+          "round": 17,
+          "granted": 1
+        },
+        {
+          "e": false,
+          "round": 18,
+          "granted": 0
+        },
+        {
+          "e": false,
+          "round": 49,
+          "granted": 1
+        },
+        {
+          "e": false,
+          "round": 50,
+          "granted": 0
+        },
+        {
+          "e": false,
+          "round": 10001,
+          "granted": 1
+        },
+        {
+          "e": true,
+          "round": 1,
+          "granted": 2
+        },
+        {
+          "e": true,
+          "round": 2,
+          "granted": 0
+        },
+        {
+          "e": true,
+          "round": 15,
+          "granted": 2
+        },
+        {
+          "e": true,
+          "round": 16,
+          "granted": 0
+        },
+        {
+          "e": true,
+          "round": 17,
+          "granted": 2
+        },
+        {
+          "e": true,
+          "round": 18,
+          "granted": 0
+        },
+        {
+          "e": true,
+          "round": 49,
+          "granted": 2
+        },
+        {
+          "e": true,
+          "round": 50,
+          "granted": 0
+        },
+        {
+          "e": true,
+          "round": 10001,
+          "granted": 2
+        }
+      ]
+    },
+    {
+      "name": "投资人原生dispatcher单元测试（控制输入）",
+      "status": "PASS",
+      "evidence": [
+        {
+          "layers": 0,
+          "repeats": 2
+        },
+        {
+          "layers": 99,
+          "repeats": 2
+        },
+        {
+          "layers": 100,
+          "repeats": 2
+        },
+        {
+          "layers": 10000,
+          "repeats": 2
+        }
+      ]
+    },
+    {
+      "name": "明确保留的原特性未替换",
+      "status": "PASS",
+      "evidence": [
+        "早露",
+        "砾",
+        "瑕光",
+        "初雪",
+        "圣聆初雪",
+        "复奏",
+        "塔露拉",
+        "冻河",
+        "哈洛德",
+        "维伊",
+        "折桠",
+        "焰影苇草",
+        "烈夏",
+        "史尔特尔",
+        "焰尾"
+      ]
+    }
+  ],
+  "smoke": [
+    {
+      "id": "op_014",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_014",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_012",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_012",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_004",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_004",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_046",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_046",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_008",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_008",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_003",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_003",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_011",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_011",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_009",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_009",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_013",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_013",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_031",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_031",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_020",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_020",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_016",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_016",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_029",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_029",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_002",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_002",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_022",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_022",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_023",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_023",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_028",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_028",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_007",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_007",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_006",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_006",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_024",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_024",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_050",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_050",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_041",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_041",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_052",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_052",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_045",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_045",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_032",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_032",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_047",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_047",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_051",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_051",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_036",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_036",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_040",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_040",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_034",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_034",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_049",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_049",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_048",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_048",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_058",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_058",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_076",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_076",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_080",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_080",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_066",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_066",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_035",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_035",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_094",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_094",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_070",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_070",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_064",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_064",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_096",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_096",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_078",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_078",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_079",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_079",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_073",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_073",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_037",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_037",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_088",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_088",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_099",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_099",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_116",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_116",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_083",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_083",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_108",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_108",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_087",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_087",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_104",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_104",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_111",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_111",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_061",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_061",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_086",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_086",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_112",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_112",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_090",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_090",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_071",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_071",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_059",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_059",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_091",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_091",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_121",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_121",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_089",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_089",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_057",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_057",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_115",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_115",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_060",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_060",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_084",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_084",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_098",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_098",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_117",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_117",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_109",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_109",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_123",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_123",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_113",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_113",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_067",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_067",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_056",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_056",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_119",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_119",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_120",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_120",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_122",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_122",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_097",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_097",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_043",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_043",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_001",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_001",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_005",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_005",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_010",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_010",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_015",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_015",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_017",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_017",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_018",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_018",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_019",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_019",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_021",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_021",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_025",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_025",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_026",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_026",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_027",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_027",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_030",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_030",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_033",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_033",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_038",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_038",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_039",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_039",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_042",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_042",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_044",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_044",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_053",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_053",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_054",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_054",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_055",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_055",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_062",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_062",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_063",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_063",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_065",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_065",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_068",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_068",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_069",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_069",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_072",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_072",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_074",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_074",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_075",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_075",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_077",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_077",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_081",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_081",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_082",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_082",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_085",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_085",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_092",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_092",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_093",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_093",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_095",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_095",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_100",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_100",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_101",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_101",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_102",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_102",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_103",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_103",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_105",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_105",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_106",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_106",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_107",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_107",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_110",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_110",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_114",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_114",
+      "form": "elite",
+      "status": "PASS"
+    },
+    {
+      "id": "op_118",
+      "form": "normal",
+      "status": "PASS"
+    },
+    {
+      "id": "op_118",
+      "form": "elite",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "targetedPass": 9,
+    "targetedFail": 0,
+    "smokePass": 246,
+    "smokeFail": 0,
+    "traitChanged": 36
+  }
+}

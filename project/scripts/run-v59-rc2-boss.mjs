@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { engine, candidateDigest } from './prepare-v59-rc1.mjs';
+import { engine, candidateDigest, traitDigest } from './prepare-v59-rc1.mjs';
 import { measureBattle } from '../src/v59-battle-measurement.mjs';
 
 const engineImport=file=>import(pathToFileURL(path.join(engine,file)));
@@ -116,13 +116,15 @@ function adjustMizuki(seats,change){
 }
 
 function finalBossCases(){
-  const admission=read('../reports/v59-rc2-final/admission.json');
+  const reportFolder=traitDigest?'v59-trait-v12':'v59-rc2-final';
+  const admission=read(`../reports/${reportFolder}/admission.json`);
   assert.equal(admission.candidateDigest,candidateDigest);
+  if(traitDigest)assert.equal(admission.traitDigest,traitDigest);
   assert.equal(data.config.weishuRC1.candidateDigest,candidateDigest);
   const cases=[];
   const group=process.argv.find(arg=>arg.startsWith('--final-group='))?.split('=')[1];
   assert.ok(group===undefined||/^[A-Z]$/.test(group));
-  const runs=group?admission.runs.filter(row=>row.source.startsWith(`results/v59-rc2-final-${group}/`)):admission.runs;
+  const runs=group?admission.runs.filter(row=>row.source.startsWith(`results/${reportFolder}-${group}/`)):admission.runs;
   assert.ok(runs.length>0);
   const qualified=runs.filter(row=>row.technicallyAdmitted);
   const routeOrigins=[...qualified,...runs.filter(row=>!row.technicallyAdmitted&&row.boss?.pool===12000000)];
@@ -155,8 +157,8 @@ function finalBossCases(){
       }
     }
   }
-  fs.writeFileSync(new URL(`../reports/v59-rc2-final/boss-exact-300${group?'-'+group:''}.json`,import.meta.url),
-    JSON.stringify({scope:'EXACT_300_RESEARCH_ONLY',candidateDigest,cases})+'\n');
+  fs.writeFileSync(new URL(`../reports/${reportFolder}/boss-exact-300${group?'-'+group:''}.json`,import.meta.url),
+    JSON.stringify({scope:'EXACT_300_RESEARCH_ONLY',candidateDigest,...(traitDigest?{traitDigest}:{}),cases})+'\n');
   console.log(JSON.stringify(cases.map(c=>[c.name,c.seed,c.damage,c.seconds])));
 }
 

@@ -1,0 +1,6669 @@
+[
+  {
+    "id": "op_001",
+    "name": "地灵",
+    "tier": 1,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_001_a",
+        "bondsBefore": [
+          "miraShip",
+          "visiShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_001_garrison_25_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_001_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+2（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_001_b",
+        "bondsBefore": [
+          "miraShip",
+          "visiShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_001_garrison_25_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_001_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+4（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时自身所属有效盟约各+2，无需激活",
+      "elite": "获得时自身所属有效盟约各+4，无需激活",
+      "note": "原地灵获得特性"
+    }
+  },
+  {
+    "id": "op_002",
+    "name": "幽灵鲨",
+    "tier": 1,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_07_a",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_46_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_002_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>阿戈尔层数+2（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_07_b",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_46_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_002_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>阿戈尔层数+4（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时阿戈尔+2，无需激活",
+      "elite": "获得时阿戈尔+4，无需激活",
+      "note": "原被击倒叠层移交乌尔比安，获得型采用一本基准"
+    }
+  },
+  {
+    "id": "op_003",
+    "name": "德克萨斯",
+    "tier": 1,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_1_08_a",
+        "bondsBefore": [
+          "soloShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "soloShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_120_a"
+        ],
+        "garrisonAfter": [
+          "garrison_120_a"
+        ],
+        "descriptionAfter": [
+          "<售出时>获得1次免费刷新"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_1_08_b",
+        "bondsBefore": [
+          "soloShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "soloShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_120_b"
+        ],
+        "garrisonAfter": [
+          "garrison_120_b"
+        ],
+        "descriptionAfter": [
+          "<售出时>获得2次免费刷新"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "售出时获得1次免费刷新",
+      "elite": "售出时获得2次免费刷新",
+      "note": "原经济特例"
+    }
+  },
+  {
+    "id": "op_004",
+    "name": "惊蛰",
+    "tier": 1,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_1_03_a",
+        "bondsBefore": [
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_30_a"
+        ],
+        "garrisonAfter": [
+          "garrison_30_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得等于当前调度中心等级的【炎】层数（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_1_03_b",
+        "bondsBefore": [
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_30_b"
+        ],
+        "garrisonAfter": [
+          "garrison_30_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得等于两倍的当前调度中心等级的【炎】层数（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时炎+当前调度中心等级，无需激活",
+      "elite": "获得时炎+当前调度中心等级×2，无需激活",
+      "note": "保留原获得型并承接录武官高本获得层的定位；奇迹部分由录武官新特性保留"
+    }
+  },
+  {
+    "id": "op_005",
+    "name": "慕斯",
+    "tier": 1,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_005_a",
+        "bondsBefore": [
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_005_garrison_80_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_005_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>维多利亚层数+2（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_005_b",
+        "bondsBefore": [
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_005_garrison_80_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_005_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>维多利亚层数+4（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时维多利亚+2，无需激活",
+      "elite": "获得时维多利亚+4，无需激活",
+      "note": "旧回合叠层被替换为获得型；三本凯瑟琳仍保留装备职责，本稿不重复给层。"
+    }
+  },
+  {
+    "id": "op_006",
+    "name": "折桠",
+    "tier": 1,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_17_a",
+        "bondsBefore": [
+          "steadShip",
+          "soloShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "soloShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_69_a"
+        ],
+        "garrisonAfter": [
+          "garrison_69_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使已激活的【坚守】层数+4"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_17_b",
+        "bondsBefore": [
+          "steadShip",
+          "soloShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "soloShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_69_b"
+        ],
+        "garrisonAfter": [
+          "garrison_69_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使已激活的【坚守】层数+8"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "<休整期结束时>使已激活的【坚守】层数+4",
+      "elite": "<休整期结束时>使已激活的【坚守】层数+8",
+      "note": "Q4保留原坚守回合结算。"
+    }
+  },
+  {
+    "id": "op_007",
+    "name": "拉普兰德",
+    "tier": 1,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_16_a",
+        "bondsBefore": [
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_123_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_007_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>叙拉古层数+2（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_16_b",
+        "bondsBefore": [
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_123_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_007_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>叙拉古层数+4（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时叙拉古+2，无需激活",
+      "elite": "获得时叙拉古+4，无需激活",
+      "note": "原首次刷新叠层移至忍冬"
+    }
+  },
+  {
+    "id": "op_008",
+    "name": "普罗旺斯",
+    "tier": 1,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_1_07_a",
+        "bondsBefore": [
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_113_a"
+        ],
+        "garrisonAfter": [
+          "garrison_113_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得1次免费刷新"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_1_07_b",
+        "bondsBefore": [
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_113_b"
+        ],
+        "garrisonAfter": [
+          "garrison_113_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得2次免费刷新"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时获得1次免费刷新",
+      "elite": "获得时获得2次免费刷新",
+      "note": "历史明确不得删除经济效果"
+    }
+  },
+  {
+    "id": "op_009",
+    "name": "深靛",
+    "tier": 1,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_1_17_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "preciShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "preciShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_25_a"
+        ],
+        "garrisonAfter": [
+          "garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+2（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_1_17_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "preciShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "preciShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_25_b"
+        ],
+        "garrisonAfter": [
+          "garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+4（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时自身所属有效盟约各+2，无需激活",
+      "elite": "获得时自身所属有效盟约各+4，无需激活",
+      "note": "原获得特性"
+    }
+  },
+  {
+    "id": "op_010",
+    "name": "烈夏",
+    "tier": 1,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_010_a",
+        "bondsBefore": [
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_010_garrison_13_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_010_garrison_13_a"
+        ],
+        "descriptionAfter": [
+          "<战斗开始时>使已激活的【乌萨斯】临时层数+4"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_010_b",
+        "bondsBefore": [
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_010_garrison_13_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_010_garrison_13_b"
+        ],
+        "descriptionAfter": [
+          "<战斗开始时>使已激活的【乌萨斯】临时层数+8"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "<战斗开始时>使已激活的【乌萨斯】临时层数+4",
+      "elite": "<战斗开始时>使已激活的【乌萨斯】临时层数+8",
+      "note": "Q14接收者未批准，先保留原临时叠层以免旧机制丢失。"
+    }
+  },
+  {
+    "id": "op_011",
+    "name": "艾丝黛尔",
+    "tier": 1,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_1_12_a",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_25_a"
+        ],
+        "garrisonAfter": [
+          "garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+2（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_1_12_b",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_25_b"
+        ],
+        "garrisonAfter": [
+          "garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+4（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时自身所属有效盟约各+2，无需激活",
+      "elite": "获得时自身所属有效盟约各+4，无需激活",
+      "note": "原获得特性"
+    }
+  },
+  {
+    "id": "op_012",
+    "name": "角峰",
+    "tier": 1,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_1_02_a",
+        "bondsBefore": [
+          "steadShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_25_a"
+        ],
+        "garrisonAfter": [
+          "garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+2（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_1_02_b",
+        "bondsBefore": [
+          "steadShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_25_b"
+        ],
+        "garrisonAfter": [
+          "garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+4（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时自身所属有效盟约各+2，无需激活",
+      "elite": "获得时自身所属有效盟约各+4，无需激活",
+      "note": "原获得特性；灵知旧获得型合并由角峰、雪猎承接，不额外相加"
+    }
+  },
+  {
+    "id": "op_013",
+    "name": "野鬃",
+    "tier": 1,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_1_19_a",
+        "bondsBefore": [
+          "swiftShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_25_a"
+        ],
+        "garrisonAfter": [
+          "garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+2（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_1_19_b",
+        "bondsBefore": [
+          "swiftShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_25_b"
+        ],
+        "garrisonAfter": [
+          "garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+4（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时自身所属有效盟约各+2，无需激活",
+      "elite": "获得时自身所属有效盟约各+4，无需激活",
+      "note": "原获得特性"
+    }
+  },
+  {
+    "id": "op_014",
+    "name": "隐现",
+    "tier": 1,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_1_01_a",
+        "bondsBefore": [
+          "swiftShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_16_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_014_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+2（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_1_01_b",
+        "bondsBefore": [
+          "swiftShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_16_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_014_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+4（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时自身所属有效盟约各+2，无需激活",
+      "elite": "获得时自身所属有效盟约各+4，无需激活",
+      "note": "旧拉特兰攻速交给新约能天使"
+    }
+  },
+  {
+    "id": "op_015",
+    "name": "Miss.Christine",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_015_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_015_garrison_82_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_015_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>维多利亚、奥术层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_015_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_015_garrison_82_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_015_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>维多利亚、奥术层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时维多利亚、奥术各+4，无需激活",
+      "elite": "获得时维多利亚、奥术各+8，无需激活",
+      "note": "原回合叠层改获得型；旧稳定收益不再并行"
+    }
+  },
+  {
+    "id": "op_016",
+    "name": "哈洛德",
+    "tier": 2,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_05_a",
+        "bondsBefore": [
+          "kjeragShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "kjeragShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_09_a",
+          "garrison_03_a"
+        ],
+        "garrisonAfter": [
+          "garrison_09_a",
+          "garrison_03_a"
+        ],
+        "descriptionAfter": [
+          "攻击力和生命值+20%；核心盟约每叠加3层，本干员攻击力和生命值+1%",
+          "攻击力和生命值+20%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_05_b",
+        "bondsBefore": [
+          "kjeragShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "kjeragShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_09_b",
+          "garrison_03_b"
+        ],
+        "garrisonAfter": [
+          "garrison_09_b",
+          "garrison_03_b"
+        ],
+        "descriptionAfter": [
+          "攻击力和生命值+40%；核心盟约每叠加3层，本干员攻击力和生命值+2%",
+          "攻击力和生命值+40%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "攻击力和生命值+20%；核心盟约每叠加3层，本干员攻击力和生命值+1%；攻击力和生命值+20%",
+      "elite": "攻击力和生命值+40%；核心盟约每叠加3层，本干员攻击力和生命值+2%；攻击力和生命值+40%",
+      "note": "Q1保留治疗特例。"
+    }
+  },
+  {
+    "id": "op_017",
+    "name": "复奏",
+    "tier": 2,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_017_a",
+        "bondsBefore": [
+          "miraShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_017_garrison_05_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_017_garrison_05_a"
+        ],
+        "descriptionAfter": [
+          "<刷新时>若为本回合首次主动刷新，使已激活的【莱塔尼亚】【叙拉古】层数+2（此干员在整备区也生效）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_017_b",
+        "bondsBefore": [
+          "miraShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_017_garrison_05_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_017_garrison_05_b"
+        ],
+        "descriptionAfter": [
+          "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数+4（此干员在整备区也生效）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "每回合首次主动刷新时，已激活莱塔尼亚、叙拉古各+2，整备区有效",
+      "elite": "每回合首次主动刷新时，已激活莱塔尼亚、叙拉古各+4，整备区有效",
+      "note": "Q2：原特性留在复奏，取消迁往忍冬。"
+    }
+  },
+  {
+    "id": "op_018",
+    "name": "奥斯塔",
+    "tier": 2,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_018_a",
+        "bondsBefore": [
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_018_garrison_73_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_018_garrison_73_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得一次免费刷新"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_018_b",
+        "bondsBefore": [
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_018_garrison_73_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_018_garrison_73_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得两次免费刷新"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时获得1次免费刷新",
+      "elite": "获得时获得2次免费刷新",
+      "note": "保留原经济型，未增加叠层"
+    }
+  },
+  {
+    "id": "op_019",
+    "name": "安哲拉",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_019_a",
+        "bondsBefore": [
+          "deputShip",
+          "egirShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "egirShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_019_garrison_66_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_019_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>阿戈尔、伊比利亚、助力层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_019_b",
+        "bondsBefore": [
+          "deputShip",
+          "egirShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "egirShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_019_garrison_66_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_019_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>阿戈尔、伊比利亚、助力层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时阿戈尔、伊比利亚、助力各+4，无需激活",
+      "elite": "获得时阿戈尔、伊比利亚、助力各+8，无需激活",
+      "note": "原击倒叠层迁移乌尔比安；双大盟约归属不变"
+    }
+  },
+  {
+    "id": "op_020",
+    "name": "小满",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_04_a",
+        "bondsBefore": [
+          "skillfulShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_31_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_020_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_04_b",
+        "bondsBefore": [
+          "skillfulShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_31_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_020_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时自身所属有效盟约各+4，无需激活",
+      "elite": "获得时自身所属有效盟约各+8，无需激活",
+      "note": "原回合获得计数由录武官承接；不再重复计数"
+    }
+  },
+  {
+    "id": "op_021",
+    "name": "折光",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_021_a",
+        "bondsBefore": [
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_021_garrison_205_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_021_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>莱塔尼亚层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_021_b",
+        "bondsBefore": [
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_021_garrison_205_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_021_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>莱塔尼亚层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时莱塔尼亚+4，无需激活",
+      "elite": "获得时莱塔尼亚+8，无需激活",
+      "note": "旧回合特性改为获得型；三本车尔尼装备职责优先，旧层不再自动叠加。"
+    }
+  },
+  {
+    "id": "op_022",
+    "name": "泡泡",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_08_a",
+        "bondsBefore": [
+          "steadShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_15_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_022_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>萨尔贡、坚守层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_08_b",
+        "bondsBefore": [
+          "steadShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_15_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_022_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>萨尔贡、坚守层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时萨尔贡、坚守各+4，无需激活",
+      "elite": "获得时萨尔贡、坚守各+8，无需激活",
+      "note": "旧防御成长暂不另行迁移；真言保留输出成长，不叠加防御。"
+    }
+  },
+  {
+    "id": "op_023",
+    "name": "洛洛",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_10_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_91_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_023_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>维多利亚、奥术层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_10_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_91_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_023_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>维多利亚、奥术层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时维多利亚、奥术各+4，无需激活",
+      "elite": "获得时维多利亚、奥术各+8，无需激活",
+      "note": "洛洛定制品成套迁移涤火杰西卡"
+    }
+  },
+  {
+    "id": "op_024",
+    "name": "灰毫",
+    "tier": 2,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_18_a",
+        "bondsBefore": [
+          "steadShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_105_a"
+        ],
+        "garrisonAfter": [
+          "garrison_105_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>当前激活且层数最多的盟约层数+3"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_18_b",
+        "bondsBefore": [
+          "steadShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_105_b"
+        ],
+        "garrisonAfter": [
+          "garrison_105_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>当前激活且层数最多的盟约层数+6"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时当前激活且层数最多的盟约+3",
+      "elite": "获得时当前激活且层数最多的盟约+6",
+      "note": "沿用原灰毫；并列按原引擎"
+    }
+  },
+  {
+    "id": "op_025",
+    "name": "瑰盐",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_025_a",
+        "bondsBefore": [
+          "docShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "docShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_025_garrison_219_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_025_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_025_b",
+        "bondsBefore": [
+          "docShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "docShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_025_garrison_219_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_025_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时自身所属有效盟约各+4，无需激活",
+      "elite": "获得时自身所属有效盟约各+8，无需激活",
+      "note": "旧伊比利亚攻击成长交引星棘刺；docShip名称依正式小盟约配置核对"
+    }
+  },
+  {
+    "id": "op_026",
+    "name": "真理",
+    "tier": 2,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_026_a",
+        "bondsBefore": [
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_026_garrison_18_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_026_garrison_18_a"
+        ],
+        "descriptionAfter": [
+          "购买价格为1"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_026_b",
+        "bondsBefore": [
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_026_garrison_18_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_026_garrison_18_b"
+        ],
+        "descriptionAfter": [
+          "购买价格为1"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "购买价格1",
+      "elite": "购买价格1",
+      "note": "明确价格特例，禁止还原为3"
+    }
+  },
+  {
+    "id": "op_027",
+    "name": "矩",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_027_a",
+        "bondsBefore": [
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_027_garrison_35_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_027_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>炎层数+6（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_027_b",
+        "bondsBefore": [
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_027_garrison_35_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_027_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>炎层数+12（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时炎+6，无需激活",
+      "elite": "获得时炎+12，无需激活",
+      "note": "承接录武官旧6/12炎，替换原随本数成长；旧奇迹留在录武官"
+    }
+  },
+  {
+    "id": "op_028",
+    "name": "砾",
+    "tier": 2,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_12_a",
+        "bondsBefore": [
+          "indomShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_75_a",
+          "garrison_143_a"
+        ],
+        "garrisonAfter": [
+          "garrison_75_a",
+          "garrison_143_a"
+        ],
+        "descriptionAfter": [
+          "<部署时>使已激活的【卡西米尔】层数+1\n<被击倒时>使已激活的【不屈】层数+2",
+          "<部署时>使已激活的【卡西米尔】层数+1"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_12_b",
+        "bondsBefore": [
+          "indomShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_75_b",
+          "garrison_143_b"
+        ],
+        "garrisonAfter": [
+          "garrison_75_b",
+          "garrison_143_b"
+        ],
+        "descriptionAfter": [
+          "<部署时>使已激活的【卡西米尔】层数+2\n<被击倒时>使已激活的【不屈】层数+4",
+          "<部署时>使已激活的【卡西米尔】层数+2"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "部署时已激活卡西米尔+1；自身被击倒时已激活不屈+2",
+      "elite": "部署时已激活卡西米尔+2；自身被击倒时已激活不屈+4",
+      "note": "恢复旧驻防两种事件及原数值；部署父/子记录不重复注册，按原生实际触发核验。二本角色专属例外。"
+    }
+  },
+  {
+    "id": "op_029",
+    "name": "莎草",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_06_a",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_42_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_029_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>萨尔贡层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_06_b",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_42_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_029_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>萨尔贡层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时萨尔贡+4，无需激活",
+      "elite": "获得时萨尔贡+8，无需激活",
+      "note": "旧首次技能叠层由百炼嘉维尔同轴吸收，不另加一次触发"
+    }
+  },
+  {
+    "id": "op_030",
+    "name": "蓝毒",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_030_a",
+        "bondsBefore": [
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_030_garrison_26_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_030_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>伊比利亚层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_030_b",
+        "bondsBefore": [
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_030_garrison_26_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_030_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>伊比利亚层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时伊比利亚+4，无需激活",
+      "elite": "获得时伊比利亚+8，无需激活",
+      "note": "旧高倍率攻击成长与瑰盐方案合并交引星棘刺，避免两个攻击成长乘区叠乘"
+    }
+  },
+  {
+    "id": "op_031",
+    "name": "送葬人",
+    "tier": 2,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_2_01_a",
+        "bondsBefore": [
+          "preciShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_138_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_031_a_new_garrison_25_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>拉特兰、精准层数+4（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_2_01_b",
+        "bondsBefore": [
+          "preciShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_138_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_031_b_new_garrison_25_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>拉特兰、精准层数+8（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时拉特兰、精准各+4，无需激活",
+      "elite": "获得时拉特兰、精准各+8，无需激活",
+      "note": "旧首次击倒由圣约送葬人的战斗成长轴承接，不再额外给其击倒层"
+    }
+  },
+  {
+    "id": "op_032",
+    "name": "雪猎",
+    "tier": 2,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_11_a",
+        "bondsBefore": [
+          "preciShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_111_a"
+        ],
+        "garrisonAfter": [
+          "garrison_111_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+5（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_11_b",
+        "bondsBefore": [
+          "preciShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_111_b"
+        ],
+        "garrisonAfter": [
+          "garrison_111_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>自身所属盟约层数+10（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时自身所属有效盟约各+5，无需激活",
+      "elite": "获得时自身所属有效盟约各+10，无需激活",
+      "note": "灵知旧获得型由本卡保留，不再叠加第二份"
+    }
+  },
+  {
+    "id": "op_033",
+    "name": "乌啾",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_033_a",
+        "bondsBefore": [
+          "docShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "docShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_033_garrison_21_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_033_garrison_21_a"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>场上每有一名【乌萨斯】干员，转化1层【乌萨斯】临时层数为固定层数"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_033_b",
+        "bondsBefore": [
+          "docShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "docShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_033_garrison_21_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_033_garrison_21_b"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>场上每有一名【乌萨斯】干员，转化2层【乌萨斯】临时层数为固定层数"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "进入休整期时，每名在场乌萨斯干员将1层乌萨斯临时层转为永久层",
+      "elite": "进入休整期时，每名在场乌萨斯干员将2层乌萨斯临时层转为永久层",
+      "note": "原乌啾转换规则；不得凭空创建临时层"
+    }
+  },
+  {
+    "id": "op_034",
+    "name": "伺夜",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_19_a",
+        "bondsBefore": [
+          "miraShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_152_a",
+          "garrison_153_a",
+          "garrison_01_a"
+        ],
+        "garrisonAfter": [
+          "garrison_152_a",
+          "garrison_153_a",
+          "garrison_01_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>造成的伤害变为弱点伤害（基于敌人的防御力和法术抗性变换物理和法术伤害），前3次击倒敌人时使已激活的【叙拉古】层数+2、【奇迹】层数+1",
+          "【152】<战斗中>造成的伤害变为弱点伤害（基于敌人的防御力和法术抗性变换物理和法术伤害），前3次击倒敌人时使已激活的【叙拉古】层数+2、【奇迹】层数+1",
+          "<战斗中>造成的伤害变为弱点伤害（基于敌人的防御力和法术抗性变换物理和法术伤害）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_19_b",
+        "bondsBefore": [
+          "miraShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_152_b",
+          "garrison_153_b",
+          "garrison_01_b"
+        ],
+        "garrisonAfter": [
+          "garrison_152_b",
+          "garrison_153_b",
+          "garrison_01_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>造成的伤害变为弱点伤害（基于敌人的防御力和法术抗性变换物理和法术伤害），前3次击倒敌人时使已激活的【叙拉古】层数+4、【奇迹】层数+2",
+          "【152】<战斗中>造成的伤害变为弱点伤害（基于敌人的防御力和法术抗性变换物理和法术伤害），前3次击倒敌人时使已激活的【叙拉古】层数+4、【奇迹】层数+2",
+          "<战斗中>造成的伤害变为弱点伤害（基于敌人的防御力和法术抗性变换物理和法术伤害）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "造成弱点伤害，按原规则选物理或法术；休整期结束时已激活叙拉古+3、奇迹+2",
+      "elite": "造成弱点伤害，按原规则选物理或法术；休整期结束时已激活叙拉古+6、奇迹+4",
+      "note": "弱点伤害是本角色保留部分；旧前3次击倒迁移斥罪"
+    }
+  },
+  {
+    "id": "op_035",
+    "name": "凯瑟琳",
+    "tier": 3,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_11_a",
+        "bondsBefore": [
+          "skillfulShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_127_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_035_a_odd_garrison_127_a"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>若当前为奇数回合，获得1件随机装备"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_11_b",
+        "bondsBefore": [
+          "skillfulShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_127_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_035_b_odd_garrison_127_b"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>若当前为奇数回合，获得2件随机装备"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "所有奇数回合进入休整期时，若在场，获得1件随机普通装备",
+      "elite": "同条件获得2件随机普通装备",
+      "note": "每个正奇数回合发放，原普通装备池。"
+    }
+  },
+  {
+    "id": "op_036",
+    "name": "初雪",
+    "tier": 3,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_14_a",
+        "bondsBefore": [
+          "visiShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_28_a"
+        ],
+        "garrisonAfter": [
+          "garrison_28_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>每当范围内1名敌人进入冻结时，有50%概率使已激活的【谢拉格】层数+1"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_14_b",
+        "bondsBefore": [
+          "visiShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_28_b"
+        ],
+        "garrisonAfter": [
+          "garrison_28_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>每当范围内1名敌人进入冻结时，有50%概率使已激活的【谢拉格】层数+2"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "范围内每有1名敌人进入冻结时，50%概率使已激活谢拉格+1",
+      "elite": "范围内每有1名敌人进入冻结时，50%概率使已激活谢拉格+2",
+      "note": "恢复原冻结叠层；维持原范围及状态事件口径。三本角色专属例外。"
+    }
+  },
+  {
+    "id": "op_037",
+    "name": "卡涅利安",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_24_a",
+        "bondsBefore": [
+          "deputShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_49_a"
+        ],
+        "garrisonAfter": [
+          "garrison_49_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得1件“迅捷作战粮”"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_24_b",
+        "bondsBefore": [
+          "deputShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_49_b"
+        ],
+        "garrisonAfter": [
+          "garrison_49_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得2件“迅捷作战粮”"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时获得1件迅捷作战粮",
+      "elite": "获得时获得2件迅捷作战粮",
+      "note": "原装备来源，保持三本"
+    }
+  },
+  {
+    "id": "op_038",
+    "name": "历阵锐枪芬",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_038_a",
+        "bondsBefore": [
+          "visiShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_038_garrison_170_a",
+          "garrison_rc1_op_038_garrison_171_a",
+          "garrison_rc1_op_038_garrison_223_a",
+          "garrison_rc1_op_038_garrison_224_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_038_garrison_170_a",
+          "garrison_rc1_op_038_garrison_171_a",
+          "garrison_rc1_op_038_garrison_223_a",
+          "garrison_rc1_op_038_garrison_224_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>被击倒时召唤整备区的一名【卡西米尔】干员（优先选择最右侧）上场，并使整备区干员的当前再部署时间-30%",
+          "整备区干员的当前再部署时间-30%",
+          "<战斗中>被击倒时召唤整备区的一名【卡西米尔】干员（优先选择最右侧）上场",
+          "召唤整备区的一名【卡西米尔】干员（优先选择最右侧）上场"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_038_b",
+        "bondsBefore": [
+          "visiShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_038_garrison_170_b",
+          "garrison_rc1_op_038_garrison_171_b",
+          "garrison_rc1_op_038_garrison_223_b",
+          "garrison_rc1_op_038_garrison_224_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_038_garrison_170_b",
+          "garrison_rc1_op_038_garrison_171_b",
+          "garrison_rc1_op_038_garrison_223_b",
+          "garrison_rc1_op_038_garrison_224_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>被击倒时召唤整备区的一名【卡西米尔】干员（优先选择最右侧）上场，并使整备区干员的当前再部署时间-60%",
+          "整备区干员的当前再部署时间-60%",
+          "<战斗中>被击倒时召唤整备区的一名【卡西米尔】干员（优先选择最右侧）上场",
+          "召唤整备区的一名【卡西米尔】干员（优先选择最右侧）上场"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "被击倒时按原规则召唤整备区最右侧可用卡西米尔干员；整备区当前再部署时间-30%",
+      "elite": "同普通召唤机制；整备区当前再部署时间-60%",
+      "note": "保留专属召唤，不改技能、部署费用或选择顺序"
+    }
+  },
+  {
+    "id": "op_039",
+    "name": "奥尔佳",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_039_a",
+        "bondsBefore": [
+          "skillfulShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_039_garrison_22_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_039_garrison_22_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得一件乌萨斯呼吸器"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_039_b",
+        "bondsBefore": [
+          "skillfulShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_039_garrison_22_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_039_garrison_22_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得两件乌萨斯呼吸器"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时获得1件乌萨斯呼吸器",
+      "elite": "获得时获得2件乌萨斯呼吸器",
+      "note": "装备职责优先；折桠旧坚守回合叠层不叠加本卡，暂挂待分配"
+    }
+  },
+  {
+    "id": "op_040",
+    "name": "忍冬",
+    "tier": 3,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_18_a",
+        "bondsBefore": [
+          "swiftShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_71_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_040_a_move_garrison_123_a"
+        ],
+        "descriptionAfter": [
+          "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】层数+4，此干员在整备区时也有效"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_18_b",
+        "bondsBefore": [
+          "swiftShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_71_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_040_b_move_garrison_123_b"
+        ],
+        "descriptionAfter": [
+          "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】层数+8，此干员在整备区时也有效"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "每回合首次主动刷新时，已激活叙拉古+4，整备区有效",
+      "elite": "每回合首次主动刷新时，已激活叙拉古+8，整备区有效",
+      "note": "仅承接拉普兰德的原刷新特性候选；取消复奏来源及莱塔尼亚额外层；仍为独立设计候选。"
+    }
+  },
+  {
+    "id": "op_041",
+    "name": "斯卡蒂",
+    "tier": 3,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_05_a",
+        "bondsBefore": [
+          "steadShip",
+          "raidShip",
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "raidShip",
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_38_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_041_a_new_garrison_69_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使已激活的【阿戈尔】【坚守】【突袭】层数+3"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_05_b",
+        "bondsBefore": [
+          "steadShip",
+          "raidShip",
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "raidShip",
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_38_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_041_b_new_garrison_69_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使已激活的【阿戈尔】【坚守】【突袭】层数+6"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时，已激活阿戈尔、坚守、突袭各+3",
+      "elite": "休整期结束时，已激活阿戈尔、坚守、突袭各+6",
+      "note": "原击倒层迁移乌尔比安成长轴，三本改稳定结算；无额外击倒层"
+    }
+  },
+  {
+    "id": "op_042",
+    "name": "旅骨",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_042_a",
+        "bondsBefore": [
+          "preciShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_042_garrison_28_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_042_garrison_28_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格的层数"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_042_b",
+        "bondsBefore": [
+          "preciShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_042_garrison_28_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_042_garrison_28_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格2倍的层数"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时，为自身及身前一格干员的已激活盟约分别增加等于各自售价的层数",
+      "elite": "休整期结束时，为自身及身前一格干员的已激活盟约分别增加等于各自售价两倍的层数",
+      "note": "沿用原位置和售价计算"
+    }
+  },
+  {
+    "id": "op_043",
+    "name": "极光",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_aurora_a",
+        "bondsBefore": [
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_27_a"
+        ],
+        "garrisonAfter": [
+          "garrison_27_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>每当范围内1名敌人进入冻结时，回复数次1.5%最大生命值"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_aurora_b",
+        "bondsBefore": [
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_27_b"
+        ],
+        "garrisonAfter": [
+          "garrison_27_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>每当范围内1名敌人进入冻结时，回复数次2.5%最大生命值"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "范围内敌人进入冻结时，按原实现回复数次1.5%最大生命值",
+      "elite": "范围内敌人进入冻结时，按原实现回复数次2.5%最大生命值",
+      "note": "保留与冻结紧密相关自回复；次数与虚拟冻结识别保持现有合法机制"
+    }
+  },
+  {
+    "id": "op_044",
+    "name": "海沫",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_044_a",
+        "bondsBefore": [
+          "indomShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_044_garrison_27_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_044_garrison_27_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>自身售出价格+1（自身售出价格至多为4）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_044_b",
+        "bondsBefore": [
+          "indomShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_044_garrison_27_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_044_garrison_27_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>自身售出价格+2（自身售出价格至多为8）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时售价+1，最多4",
+      "elite": "休整期结束时售价+2，最多8",
+      "note": "原海沫价格成长，仍使用现有经济合法性限制"
+    }
+  },
+  {
+    "id": "op_045",
+    "name": "海霓",
+    "tier": 3,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_09_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_131_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_045_a_new_garrison_69_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使已激活的【阿戈尔】【奥术】层数+3"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_09_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_131_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_045_b_new_garrison_69_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使已激活的【阿戈尔】【奥术】层数+6"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时已激活阿戈尔、奥术各+3",
+      "elite": "休整期结束时已激活阿戈尔、奥术各+6",
+      "note": "原首次击倒由乌尔比安承担主要高速击倒成长，不额外相加"
+    }
+  },
+  {
+    "id": "op_046",
+    "name": "深巡",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_1_04_a",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_18_a"
+        ],
+        "garrisonAfter": [
+          "garrison_18_a"
+        ],
+        "descriptionAfter": [
+          "攻击海怪敌人时攻击力提升至150%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_1_04_b",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_18_b"
+        ],
+        "garrisonAfter": [
+          "garrison_18_b"
+        ],
+        "descriptionAfter": [
+          "攻击海怪敌人时攻击力提升至200%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "攻击海怪敌人时攻击力提升至150%",
+      "elite": "攻击海怪敌人时攻击力提升至200%",
+      "note": "原种族特攻；非全体敌人加成"
+    }
+  },
+  {
+    "id": "op_047",
+    "name": "瑕光",
+    "tier": 3,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_12_a",
+        "bondsBefore": [
+          "raidShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_106_a"
+        ],
+        "garrisonAfter": [
+          "garrison_106_a"
+        ],
+        "descriptionAfter": [
+          "<部署时>使自身已激活的盟约层数+4（每场作战至多12层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_12_b",
+        "bondsBefore": [
+          "raidShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_106_b"
+        ],
+        "garrisonAfter": [
+          "garrison_106_b"
+        ],
+        "descriptionAfter": [
+          "<部署时>使自身已激活的盟约层数+8（每场作战至多24层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "部署时使自身已激活盟约各+4，每场至多12层（沿用原生计数口径）",
+      "elite": "部署时使自身已激活盟约各+8，每场至多24层（沿用原生计数口径）",
+      "note": "恢复原部署特性和原上限；三本角色专属例外。"
+    }
+  },
+  {
+    "id": "op_048",
+    "name": "空弦",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_21_a",
+        "bondsBefore": [
+          "skillfulShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_150_a"
+        ],
+        "garrisonAfter": [
+          "garrison_150_a"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>使自身及身前一格干员的已激活盟约分别各层数+3"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_21_b",
+        "bondsBefore": [
+          "skillfulShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_150_b"
+        ],
+        "garrisonAfter": [
+          "garrison_150_b"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>使自身及身前一格干员的已激活盟约分别各层数+6"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "进入休整期时，自身与身前一格干员已激活盟约各+3",
+      "elite": "进入休整期时，自身与身前一格干员已激活盟约各+6",
+      "note": "原空弦"
+    }
+  },
+  {
+    "id": "op_049",
+    "name": "耶拉",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_20_a",
+        "bondsBefore": [
+          "deputShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_92_a"
+        ],
+        "garrisonAfter": [
+          "garrison_92_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得1件“谢拉格不融冰”"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_20_b",
+        "bondsBefore": [
+          "deputShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_92_b"
+        ],
+        "garrisonAfter": [
+          "garrison_92_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得2件“谢拉格不融冰”"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时获得1件谢拉格不融冰",
+      "elite": "获得时获得2件谢拉格不融冰",
+      "note": "原装备来源"
+    }
+  },
+  {
+    "id": "op_050",
+    "name": "能天使",
+    "tier": 3,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_01_a",
+        "bondsBefore": [
+          "miraShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_26_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_050_a_move_garrison_32_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>使下个休整期额外获得2资金"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_01_b",
+        "bondsBefore": [
+          "miraShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_26_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_050_b_move_garrison_32_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>使下个休整期额外获得4资金"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时下个休整期额外获得2资金",
+      "elite": "获得时下个休整期额外获得4资金",
+      "note": "承接新约能天使原资金特性，替换原1/2；需验证收益与合成事件"
+    }
+  },
+  {
+    "id": "op_051",
+    "name": "至简",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_13_a",
+        "bondsBefore": [
+          "skillfulShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_13_a"
+        ],
+        "garrisonAfter": [
+          "garrison_13_a"
+        ],
+        "descriptionAfter": [
+          "购买价格为1"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_13_b",
+        "bondsBefore": [
+          "skillfulShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_13_b"
+        ],
+        "garrisonAfter": [
+          "garrison_13_b"
+        ],
+        "descriptionAfter": [
+          "购买价格为1"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "购买价格1",
+      "elite": "购买价格1",
+      "note": "原至简固定低价特例"
+    }
+  },
+  {
+    "id": "op_052",
+    "name": "菲莱",
+    "tier": 3,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_3_06_a",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_43_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_052_a_move_garrison_rc1_op_065_garrison_49_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得1件“迅捷作战粮”"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_3_06_b",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_43_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_052_b_move_garrison_rc1_op_065_garrison_49_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得2件“迅捷作战粮”"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时获得1件迅捷作战粮",
+      "elite": "获得时获得2件迅捷作战粮",
+      "note": "承接森蚺装备；旧技能+6/+12由百炼嘉维尔保留其更高档同轴能力，不额外叠加"
+    }
+  },
+  {
+    "id": "op_053",
+    "name": "见行者",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_053_a",
+        "bondsBefore": [
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_053_garrison_47_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_053_garrison_47_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使自身及身后一格干员的已激活盟约分别各层数+3"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_053_b",
+        "bondsBefore": [
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_053_garrison_47_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_053_garrison_47_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使自身及身后一格干员的已激活盟约分别各层数+6"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时，自身及身后一格干员已激活盟约各+3",
+      "elite": "休整期结束时，自身及身后一格干员已激活盟约各+6",
+      "note": "历史见行者身后叠层与S2保留"
+    }
+  },
+  {
+    "id": "op_054",
+    "name": "车尔尼",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_054_a",
+        "bondsBefore": [
+          "steadShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_054_garrison_210_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_054_garrison_210_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得一件“莱塔尼亚小鼓”"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_054_b",
+        "bondsBefore": [
+          "steadShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_054_garrison_210_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_054_garrison_210_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得两件“莱塔尼亚小鼓”"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时获得1件莱塔尼亚小鼓",
+      "elite": "获得时获得2件莱塔尼亚小鼓",
+      "note": "原装备职责优先；折光旧回合收益不额外叠加此卡"
+    }
+  },
+  {
+    "id": "op_055",
+    "name": "风絮",
+    "tier": 3,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_055_a",
+        "bondsBefore": [
+          "docShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "docShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_055_garrison_36_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_055_garrison_36_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>本回合每获得过一名干员(已获得{showtag_value_1}名)，使已激活的【炎】【聚合】层数+2（每回合至多叠加16层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_055_b",
+        "bondsBefore": [
+          "docShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "docShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_055_garrison_36_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_055_garrison_36_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>本回合每获得过一名干员(已获得{showtag_value_1}名)，使已激活的【炎】【聚合】层数+4（每回合至多叠加32层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时每获得过1名干员，已激活炎、聚合各+2，每回合各最多16",
+      "elite": "休整期结束时每获得过1名干员，已激活炎、聚合各+4，每回合各最多32",
+      "note": "原风絮；承接夕的获得计数成长定位，夕的奥术部分不与聚合合并"
+    }
+  },
+  {
+    "id": "op_056",
+    "name": "仇白",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_15_a",
+        "bondsBefore": [
+          "raidShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_101_a"
+        ],
+        "garrisonAfter": [
+          "garrison_101_a"
+        ],
+        "descriptionAfter": [
+          "【炎】【突袭】每叠加3层，本干员攻击束缚和停顿状态的敌人造成的伤害提升1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_15_b",
+        "bondsBefore": [
+          "raidShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_101_b"
+        ],
+        "garrisonAfter": [
+          "garrison_101_b"
+        ],
+        "descriptionAfter": [
+          "【炎】【突袭】每叠加3层，本干员攻击束缚和停顿状态的敌人造成的伤害提升2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "炎、突袭每叠加3层，对束缚或停顿敌人的伤害提高1%",
+      "elite": "炎、突袭每叠加3层，对束缚或停顿敌人的伤害提高2%",
+      "note": "原仇白专属条件，不改"
+    }
+  },
+  {
+    "id": "op_057",
+    "name": "余",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_03_a",
+        "bondsBefore": [
+          "steadShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_37_a"
+        ],
+        "garrisonAfter": [
+          "garrison_37_a"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>若同一行有3名干员，随机获得1名当前人数最多盟约的干员"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_03_b",
+        "bondsBefore": [
+          "steadShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_37_b"
+        ],
+        "garrisonAfter": [
+          "garrison_37_b"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>随机获得1名当前人数最多盟约的干员"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "进入休整期时，同一行有3名干员则随机获得1名当前人数最多盟约的干员",
+      "elite": "进入休整期时随机获得1名当前人数最多盟约的干员",
+      "note": "原非装备经济特性；四本特殊例外，若不允许再迁移"
+    }
+  },
+  {
+    "id": "op_058",
+    "name": "信仰搅拌机",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_01_a",
+        "bondsBefore": [
+          "steadShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_14_a"
+        ],
+        "garrisonAfter": [
+          "garrison_14_a"
+        ],
+        "descriptionAfter": [
+          "【拉特兰】【坚守】每叠加3层，本干员防御力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_01_b",
+        "bondsBefore": [
+          "steadShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_14_b"
+        ],
+        "garrisonAfter": [
+          "garrison_14_b"
+        ],
+        "descriptionAfter": [
+          "【拉特兰】【坚守】每叠加3层，本干员防御力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "拉特兰、坚守每叠加3层，自身防御力+1%",
+      "elite": "拉特兰、坚守每叠加3层，自身防御力+2%",
+      "note": "原信仰搅拌机，属于三本以上自身属性许可"
+    }
+  },
+  {
+    "id": "op_059",
+    "name": "安洁莉娜",
+    "tier": 4,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_20_a",
+        "bondsBefore": [
+          "miraShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_147_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_059_a_new_garrison_128_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，使已激活的【叙拉古】层数+3（每场至多12层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_20_b",
+        "bondsBefore": [
+          "miraShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_147_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_059_b_new_garrison_128_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，使已激活的【叙拉古】层数+6（每场至多24层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "每次成功开启技能时，已激活叙拉古+3，每场最多12",
+      "elite": "每次成功开启技能时，已激活叙拉古+6，每场最多24",
+      "note": "旧刷新收益迁移忍冬、按三本降档，不同时结算"
+    }
+  },
+  {
+    "id": "op_060",
+    "name": "异客",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_05_a",
+        "bondsBefore": [
+          "swiftShip",
+          "preciShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "preciShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_100_a"
+        ],
+        "garrisonAfter": [
+          "garrison_100_a"
+        ],
+        "descriptionAfter": [
+          "【萨尔贡】【迅捷】【精准】每叠加3层，本干员攻击力+2%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_05_b",
+        "bondsBefore": [
+          "swiftShip",
+          "preciShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "preciShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_100_b"
+        ],
+        "garrisonAfter": [
+          "garrison_100_b"
+        ],
+        "descriptionAfter": [
+          "【萨尔贡】【迅捷】【精准】每叠加3层，本干员攻击力+4%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "萨尔贡、迅捷、精准每叠加3层，自身攻击力+2%",
+      "elite": "萨尔贡、迅捷、精准每叠加3层，自身攻击力+4%",
+      "note": "原异客；四本允许自属性，后续重点复核高层"
+    }
+  },
+  {
+    "id": "op_061",
+    "name": "归溟幽灵鲨",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_13_a",
+        "bondsBefore": [
+          "indomShip",
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_40_a"
+        ],
+        "garrisonAfter": [
+          "garrison_40_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>自身被击倒或替身与本体进行切换时，使已激活的【阿戈尔】层数+5、【不屈】层数+5"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_13_b",
+        "bondsBefore": [
+          "indomShip",
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_40_b"
+        ],
+        "garrisonAfter": [
+          "garrison_40_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>自身被击倒或替身与本体进行切换时，使已激活的【阿戈尔】层数+10、【不屈】层数+10"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身被击倒或替身与本体切换时，已激活阿戈尔、不屈各+5",
+      "elite": "自身被击倒或替身与本体切换时，已激活阿戈尔、不屈各+10",
+      "note": "历史专属事件；原生复活优先、每个合法切换事件去重"
+    }
+  },
+  {
+    "id": "op_062",
+    "name": "斥罪",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_062_a",
+        "bondsBefore": [
+          "indomShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_062_garrison_90_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_062_garrison_90_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【叙拉古】【不屈】每叠加3层，本干员攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_062_b",
+        "bondsBefore": [
+          "indomShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_062_garrison_90_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_062_garrison_90_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【叙拉古】【不屈】每叠加3层，本干员攻击力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "前3次击倒敌人时，已激活叙拉古+2、奇迹+1",
+      "elite": "前3次击倒敌人时，已激活叙拉古+4、奇迹+2",
+      "note": "承接伺夜原击倒层；旧攻击成长交荒芜拉普兰德"
+    }
+  },
+  {
+    "id": "op_063",
+    "name": "早露",
+    "tier": 4,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_063_a",
+        "bondsBefore": [
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "ursusShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_063_b",
+        "bondsBefore": [
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "ursusShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      }
+    ],
+    "plan": {
+      "normal": "每次S3锁定不同敌人时每目标乌萨斯永久+1；同次释放同目标仅1次",
+      "elite": "每次S3锁定不同敌人时每目标乌萨斯永久+1；同次释放同目标仅1次",
+      "note": "依据本轮普通精锐各2个不同目标+2的已验证规则；跨回合、重连保留，新局清零"
+    }
+  },
+  {
+    "id": "op_064",
+    "name": "星熊",
+    "tier": 4,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_17_a",
+        "bondsBefore": [
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_65_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_064_a_new_garrison_128_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，使已激活的【炎】层数+4（每场至多16层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_17_b",
+        "bondsBefore": [
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_65_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_064_b_new_garrison_128_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，使已激活的【炎】层数+8（每场至多32层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "每次开启技能时，已激活炎+4，每场最多16",
+      "elite": "每次开启技能时，已激活炎+8，每场最多32",
+      "note": "旧获得+8/+16改由低本炎获得轴承担定位（不原数叠加）；此处新增技能成长候选。"
+    }
+  },
+  {
+    "id": "op_065",
+    "name": "森蚺",
+    "tier": 4,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_065_a",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_065_garrison_49_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_065_a_move_garrison_94_a"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>获得1件“盟约之币”或“萨尔贡浓茶”，有小概率发现“黄沙罗盘”"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_065_b",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_065_garrison_49_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_065_b_move_garrison_94_b"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>获得2件“盟约之币”或“萨尔贡浓茶”，有概率发现“黄沙罗盘”"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "在场进入休整期时，获得1件盟约之币或萨尔贡浓茶，有小概率发现黄沙罗盘",
+      "elite": "在场进入休整期时，获得2件盟约之币或萨尔贡浓茶，有概率发现黄沙罗盘",
+      "note": "原佩佩装备池及概率、回合条件整体迁移；旧作战粮迁移菲莱"
+    }
+  },
+  {
+    "id": "op_066",
+    "name": "水月",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_09_a",
+        "bondsBefore": [
+          "skillfulShip",
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_07_a"
+        ],
+        "garrisonAfter": [
+          "garrison_07_a"
+        ],
+        "descriptionAfter": [
+          "【阿戈尔】每叠加3层，本干员攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_09_b",
+        "bondsBefore": [
+          "skillfulShip",
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_07_b"
+        ],
+        "garrisonAfter": [
+          "garrison_07_b"
+        ],
+        "descriptionAfter": [
+          "【阿戈尔】每叠加3层，本干员攻击力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "阿戈尔每叠加3层，自身攻击力+1%；原范围减速随层成长机制保持",
+      "elite": "阿戈尔每叠加3层，自身攻击力+2%；原范围减速随层成长机制保持",
+      "note": "不改变水月本体及减速；既有高输出尚需组合复测"
+    }
+  },
+  {
+    "id": "op_067",
+    "name": "流明",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_14_a",
+        "bondsBefore": [
+          "deputShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_57_a"
+        ],
+        "garrisonAfter": [
+          "garrison_57_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>整备区中每名干员所在的已激活盟约分别层数+2"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_14_b",
+        "bondsBefore": [
+          "deputShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_57_b"
+        ],
+        "garrisonAfter": [
+          "garrison_57_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>整备区中每名干员所在的已激活盟约分别层数+4"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "每次成功开启技能时，已激活伊比利亚、助力各+3，每场各最多12",
+      "elite": "每次成功开启技能时，已激活伊比利亚、助力各+6，每场各最多24",
+      "note": "原整备区结算停用候选；棘刺保留现有高收益回合结算，暂不叠加第二种结算。"
+    }
+  },
+  {
+    "id": "op_068",
+    "name": "涤火杰西卡",
+    "tier": 4,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_068_a",
+        "bondsBefore": [
+          "steadShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_068_garrison_83_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_068_a_move_garrison_91_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>随机制造1件洛洛的定制品"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_068_b",
+        "bondsBefore": [
+          "steadShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_068_garrison_83_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_068_b_move_garrison_91_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>随机制造2件洛洛的定制品"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时随机制造1件洛洛的定制品",
+      "elite": "获得时随机制造2件洛洛的定制品",
+      "note": "承接洛洛旧装备池；旧装备持有者叠层交号角"
+    }
+  },
+  {
+    "id": "op_069",
+    "name": "温蒂",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_069_a",
+        "bondsBefore": [
+          "steadShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_069_garrison_30_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_069_garrison_30_a"
+        ],
+        "descriptionAfter": [
+          "售出价格为3"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_069_b",
+        "bondsBefore": [
+          "steadShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "steadShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_069_garrison_30_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_069_garrison_30_b"
+        ],
+        "descriptionAfter": [
+          "售出价格为6"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "售价3",
+      "elite": "售价6",
+      "note": "原温蒂经济特例，四本允许装备/战斗成长之外是否保留特例待确认"
+    }
+  },
+  {
+    "id": "op_070",
+    "name": "灵知",
+    "tier": 4,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_13_a",
+        "bondsBefore": [
+          "skillfulShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_111_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_070_a_new_garrison_08_a"
+        ],
+        "descriptionAfter": [
+          "技力自然恢复速度+0.15/秒"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_13_b",
+        "bondsBefore": [
+          "skillfulShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "skillfulShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_111_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_070_b_new_garrison_08_b"
+        ],
+        "descriptionAfter": [
+          "技力自然恢复速度+0.3/秒"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身自然技力恢复速度+0.15/秒",
+      "elite": "自身自然技力恢复速度+0.30/秒",
+      "note": "用户确定少量SP提升方向，数值为候选；原获得型由雪猎/角峰承接"
+    }
+  },
+  {
+    "id": "op_071",
+    "name": "玛恩纳",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_19_a",
+        "bondsBefore": [
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_115_a"
+        ],
+        "garrisonAfter": [
+          "garrison_115_a"
+        ],
+        "descriptionAfter": [
+          "【卡西米尔】每叠加5层，本干员部署后100秒内基础攻击力+10、基础生命值+50"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_19_b",
+        "bondsBefore": [
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_115_b"
+        ],
+        "garrisonAfter": [
+          "garrison_115_b"
+        ],
+        "descriptionAfter": [
+          "【卡西米尔】每叠加5层，本干员部署后100秒内基础攻击力+20、基础生命值+100"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "卡西米尔每叠加5层，部署后100秒内基础攻击力+10、基础生命值+50",
+      "elite": "卡西米尔每叠加5层，部署后100秒内基础攻击力+20、基础生命值+100",
+      "note": "原玛恩纳，保留部署时限；四本可自属性"
+    }
+  },
+  {
+    "id": "op_072",
+    "name": "白铁",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_072_a",
+        "bondsBefore": [
+          "deputShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_072_garrison_84_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_072_garrison_84_a"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>使自身携带的装备变为精锐版本"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_072_b",
+        "bondsBefore": [
+          "deputShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_072_garrison_84_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_072_garrison_84_b"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>使自身携带的装备变为精锐版本"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "进入休整期时，使自身携带的装备变为精锐版本",
+      "elite": "进入休整期时，使自身携带的装备变为精锐版本",
+      "note": "历史白铁装备升级，沿用原装备合法性，不额外赠送"
+    }
+  },
+  {
+    "id": "op_073",
+    "name": "百炼嘉维尔",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_23_a",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip",
+          "emptyShip"
+        ],
+        "garrisonBefore": [
+          "garrison_128_a"
+        ],
+        "garrisonAfter": [
+          "garrison_128_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，使已激活的【萨尔贡】层数+9"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_23_b",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip",
+          "emptyShip"
+        ],
+        "garrisonBefore": [
+          "garrison_128_b"
+        ],
+        "garrisonAfter": [
+          "garrison_128_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，使已激活的【萨尔贡】层数+18"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "每次开启技能时，已激活萨尔贡+9",
+      "elite": "每次开启技能时，已激活萨尔贡+18",
+      "note": "保留原百炼嘉维尔；兼任莎草、菲莱技能成长轴，不重复叠加；罗德岛取消，协防原版效果。"
+    }
+  },
+  {
+    "id": "op_074",
+    "name": "维伊",
+    "tier": 4,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_074_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_074_garrison_24_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_074_garrison_24_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【乌萨斯】每叠加2层，本干员攻击速度+1"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_074_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_074_garrison_24_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_074_garrison_24_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【乌萨斯】每叠加1层，本干员攻击速度+1"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "<战斗中>【乌萨斯】每叠加2层，本干员攻击速度+1",
+      "elite": "<战斗中>【乌萨斯】每叠加1层，本干员攻击速度+1",
+      "note": "Q14未批准，保留原攻速；不引入临时/永久技能叠层。"
+    }
+  },
+  {
+    "id": "op_075",
+    "name": "艾雅法拉",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_075_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_075_garrison_09_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_075_garrison_09_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【莱塔尼亚】【奥术】每叠加2层，本干员技力自然回复速度+0.02/秒，攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_075_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_075_garrison_09_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_075_garrison_09_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【莱塔尼亚】【奥术】每叠加1层，本干员技力自然回复速度+0.02/秒，攻击力+1%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "莱塔尼亚、奥术每叠加2层，自身自然技力+0.02/秒、攻击力+1%",
+      "elite": "莱塔尼亚、奥术每叠加1层，自身自然技力+0.02/秒、攻击力+1%",
+      "note": "保留原艾雅法拉；组合上限与实际技能频率必须复测"
+    }
+  },
+  {
+    "id": "op_076",
+    "name": "莫斯提马",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_02_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_22_a"
+        ],
+        "garrisonAfter": [
+          "garrison_22_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>自身周围4格的干员每消耗6发弹药，使已激活的【拉特兰】层数+1"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_02_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_22_b"
+        ],
+        "garrisonAfter": [
+          "garrison_22_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>自身周围4格的干员每消耗6发弹药，使已激活的【拉特兰】层数+2"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身周围4格干员每消耗6发弹药，已激活拉特兰+1",
+      "elite": "自身周围4格干员每消耗6发弹药，已激活拉特兰+2",
+      "note": "原莫斯提马弹药事件，四本战斗型例外"
+    }
+  },
+  {
+    "id": "op_077",
+    "name": "赫拉格",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_077_a",
+        "bondsBefore": [
+          "raidShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_077_garrison_16_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_077_garrison_16_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>部署时使已激活的【乌萨斯】【突袭】层数+4（每场战斗至多叠加12层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_077_b",
+        "bondsBefore": [
+          "raidShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_077_garrison_16_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_077_garrison_16_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>部署时使已激活的【乌萨斯】【突袭】层数+8（每场战斗至多叠加24层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "部署时已激活乌萨斯、突袭各+4，每场各最多12",
+      "elite": "部署时已激活乌萨斯、突袭各+8，每场各最多24",
+      "note": "原赫拉格部署成长，符合战斗事件"
+    }
+  },
+  {
+    "id": "op_078",
+    "name": "远牙",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_20_a",
+        "bondsBefore": [
+          "preciShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_148_a"
+        ],
+        "garrisonAfter": [
+          "garrison_148_a"
+        ],
+        "descriptionAfter": [
+          "<战斗开始时>使同一行最右边一名干员获得特质“<部署时>使已激活的【卡西米尔】【精准】层数+4（每场作战至多24层）”"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_20_b",
+        "bondsBefore": [
+          "preciShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_148_b"
+        ],
+        "garrisonAfter": [
+          "garrison_148_b"
+        ],
+        "descriptionAfter": [
+          "<战斗开始时>使同一行最右边一名干员获得特质“<部署时>使已激活的【卡西米尔】【精准】层数+8（每场作战至多48层）”"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "战斗开始时使同一行最右侧一名干员获得：部署时已激活卡西米尔、精准各+4，每场各最多24",
+      "elite": "同普通目标；部署时各+8，每场各最多48",
+      "note": "原远牙授予特质，不递归授予"
+    }
+  },
+  {
+    "id": "op_079",
+    "name": "银灰",
+    "tier": 4,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_22_a",
+        "bondsBefore": [
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_28_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_079_a_new_garrison_128_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，使已激活的【谢拉格】层数+4（每场至多16层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_22_b",
+        "bondsBefore": [
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_28_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_079_b_new_garrison_128_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，使已激活的【谢拉格】层数+8（每场至多32层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "每次成功开启技能时，已激活谢拉格+4，每场最多16",
+      "elite": "每次成功开启技能时，已激活谢拉格+8，每场最多32",
+      "note": "V1技能叠层候选暂保留；不再将旧冻结叠层转给圣聆初雪。自身冻结技能行为不改。"
+    }
+  },
+  {
+    "id": "op_080",
+    "name": "风笛",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_07_a",
+        "bondsBefore": [
+          "visiShip",
+          "indomShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_50_a"
+        ],
+        "garrisonAfter": [
+          "garrison_50_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>前3次击倒敌人时，使已激活的【维多利亚】【远见】【不屈】层数+2"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_07_b",
+        "bondsBefore": [
+          "visiShip",
+          "indomShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_50_b"
+        ],
+        "garrisonAfter": [
+          "garrison_50_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>前3次击倒敌人时，使已激活的【维多利亚】【远见】【不屈】层数+4"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "前3次击倒敌人时，已激活维多利亚、不屈各+2",
+      "elite": "前3次击倒敌人时，已激活维多利亚、不屈各+4",
+      "note": "保留当前击倒型，远见旧标签冲突统一核对，不自动恢复已删除小盟约；不恢复远见。"
+    }
+  },
+  {
+    "id": "op_081",
+    "name": "黑键",
+    "tier": 4,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_081_a",
+        "bondsBefore": [
+          "preciShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_081_garrison_08_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_081_garrison_08_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+1（每回合至多叠加8层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_081_b",
+        "bondsBefore": [
+          "preciShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_081_garrison_08_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_081_garrison_08_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+2（每回合至多叠加16层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "攻击范围内每击倒1敌人，已激活莱塔尼亚、精准各+1，每回合各最多8",
+      "elite": "攻击范围内每击倒1敌人，已激活莱塔尼亚、精准各+2，每回合各最多16",
+      "note": "原黑键，四本战斗事件例外"
+    }
+  },
+  {
+    "id": "op_082",
+    "name": "Mon3tr",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_082_a",
+        "bondsBefore": [
+          "emptyShip"
+        ],
+        "bondsAfter": [
+          "emptyShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_082_garrison_153_a",
+          "garrison_rc1_op_082_garrison_157_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_082_garrison_153_a",
+          "garrison_rc1_op_082_garrison_157_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>周围八格干员每场战斗的叠层上限+30%",
+          "<战斗中>周围八格干员每场战斗的叠层上限+30%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_082_b",
+        "bondsBefore": [
+          "emptyShip"
+        ],
+        "bondsAfter": [
+          "emptyShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_082_garrison_153_b",
+          "garrison_rc1_op_082_garrison_157_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_082_garrison_153_b",
+          "garrison_rc1_op_082_garrison_157_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>周围八格干员每场战斗的叠层上限+60%",
+          "<战斗中>周围八格干员每场战斗的叠层上限+60%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "周围八格每名友方干员每场首次有效叠层额外复制该次合法层数1次",
+      "elite": "同普通；每名友方每场前2次有效叠层各额外复制1次",
+      "note": "历史新机制取代旧叠层上限+30/60%；精锐前2次为新候选，禁止连锁复制"
+    }
+  },
+  {
+    "id": "op_083",
+    "name": "乌尔比安",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_05_a",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_12_a"
+        ],
+        "garrisonAfter": [
+          "garrison_12_a"
+        ],
+        "descriptionAfter": [
+          "【阿戈尔】每叠加2层，本干员攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_05_b",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_12_b"
+        ],
+        "garrisonAfter": [
+          "garrison_12_b"
+        ],
+        "descriptionAfter": [
+          "【阿戈尔】每叠加2层，本干员攻击力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身被击倒或自身击倒单位时，已激活阿戈尔+3，每场最多24；不对同一次死亡重复记账",
+      "elite": "自身被击倒或自身击倒单位时，已激活阿戈尔+6，每场最多48；同普通去重",
+      "note": "承接幽灵鲨、安哲拉击倒成长，替换原攻击成长；旧攻击属性暂不叠加给其他终端。"
+    }
+  },
+  {
+    "id": "op_084",
+    "name": "佩佩",
+    "tier": 5,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_06_a",
+        "bondsBefore": [
+          "indomShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_94_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_084_a_new_garrison_128_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>自身攻击范围内敌人或友方进入睡眠或眩晕时，自身及身后一格干员的已激活盟约各+2，每场每盟约最多24"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_06_b",
+        "bondsBefore": [
+          "indomShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "indomShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_94_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_084_b_new_garrison_128_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>同普通触发，已激活盟约各+4，每场每盟约最多48"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身攻击范围内敌人或友方进入睡眠或眩晕时，自身及身后一格干员的已激活盟约各+2，每场每盟约最多24",
+      "elite": "同普通触发，已激活盟约各+4，每场每盟约最多48",
+      "note": "历史佩佩睡眠/眩晕轴；装备池迁移森蚺。数值、范围和共享盟约重复计数待确认"
+    }
+  },
+  {
+    "id": "op_085",
+    "name": "冻河",
+    "tier": 5,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_085_a",
+        "bondsBefore": [
+          "swiftShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_085_garrison_190_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_085_garrison_190_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+1（每场战斗至多叠加16层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_085_b",
+        "bondsBefore": [
+          "swiftShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_085_garrison_190_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_085_garrison_190_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+2（每场战斗至多叠加32层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "攻击范围内每击倒1敌人，已激活乌萨斯、迅捷各+1，每场各最多16",
+      "elite": "攻击范围内每击倒1敌人，已激活乌萨斯、迅捷各+2，每场各最多32",
+      "note": "保留原范围内击倒叠层，不接收塔露拉临时层增幅。"
+    }
+  },
+  {
+    "id": "op_086",
+    "name": "凛御银灰",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_14_a",
+        "bondsBefore": [
+          "investShip",
+          "swiftShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_14_b",
+        "bondsBefore": [
+          "investShip",
+          "swiftShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      }
+    ],
+    "plan": {
+      "normal": "身前一格符合谢拉格或灵巧的干员，每次有效叠层额外获得原结算层数的50%（向下取整，至少1）",
+      "elite": "同一目标每次有效叠层额外获得原结算层数的100%",
+      "note": "历史定点叠层强化，当前驻防列表为空；比例候选，不恢复旧上限特性"
+    }
+  },
+  {
+    "id": "op_087",
+    "name": "号角",
+    "tier": 5,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_08_a",
+        "bondsBefore": [
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_61_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_087_a_move_garrison_rc1_op_068_garrison_83_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>场上每有一名携带装备的干员，使已激活的【维多利亚】【坚守】层数+2"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_08_b",
+        "bondsBefore": [
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_61_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_087_b_move_garrison_rc1_op_068_garrison_83_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>场上每有一名携带装备的干员，使已激活的【维多利亚】【坚守】层数+4"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时，每名场上携带装备的干员使已激活维多利亚、坚守各+2",
+      "elite": "休整期结束时，每名场上携带装备的干员使已激活维多利亚、坚守各+4",
+      "note": "承接涤火杰西卡原装备持有者计数；旧按不同阶增长与维娜同轴，不额外叠加"
+    }
+  },
+  {
+    "id": "op_088",
+    "name": "圣约送葬人",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_01_a",
+        "bondsBefore": [
+          "visiShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_23_a",
+          "garrison_55_a"
+        ],
+        "garrisonAfter": [
+          "garrison_23_a",
+          "garrison_55_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>自身每消耗7发子弹，使已激活的【拉特兰】层数+7、【远见】层数+3（每场战斗分别至多触发7次）",
+          "【23】<战斗中>自身每消耗7发子弹，使已激活的【拉特兰】层数+7、【远见】层数+3（【远见】每场战斗至多21层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_01_b",
+        "bondsBefore": [
+          "visiShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_23_b",
+          "garrison_55_b"
+        ],
+        "garrisonAfter": [
+          "garrison_23_b",
+          "garrison_55_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>自身每消耗7发子弹，使已激活的【拉特兰】层数+14、【远见】层数+6（每场战斗至多触发7次）",
+          "【23】<战斗中>自身每消耗7发子弹，使已激活的【拉特兰】层数+14、【远见】层数+6（【远见】每场战斗至多42层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身每消耗7发弹药，已激活拉特兰+7；采用当前实际触发上限",
+      "elite": "自身每消耗7发弹药，已激活拉特兰+14；采用当前实际触发上限",
+      "note": "原圣约送葬人；不同版本描述对拉特兰7次上限不一致，需按运行时检查，蕾缪安旧弹药能力不叠加；不恢复远见。"
+    }
+  },
+  {
+    "id": "op_089",
+    "name": "圣聆初雪",
+    "tier": 5,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_02_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_05_a"
+        ],
+        "garrisonAfter": [
+          "garrison_05_a"
+        ],
+        "descriptionAfter": [
+          "【谢拉格】【奥术】每叠加3层，本干员攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_02_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "kjeragShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "kjeragShip"
+        ],
+        "garrisonBefore": [
+          "garrison_05_b"
+        ],
+        "garrisonAfter": [
+          "garrison_05_b"
+        ],
+        "descriptionAfter": [
+          "【谢拉格】【奥术】每叠加3层，本干员攻击力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "谢拉格、奥术每叠加3层，自身攻击力+1%",
+      "elite": "谢拉格、奥术每叠加3层，自身攻击力+2%",
+      "note": "恢复原攻击成长（用户称圣灵初雪）；撤销冻结叠层接收方案，沿用原双盟约计算口径。"
+    }
+  },
+  {
+    "id": "op_090",
+    "name": "山",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_17_a",
+        "bondsBefore": [
+          "investShip"
+        ],
+        "bondsAfter": [
+          "investShip"
+        ],
+        "garrisonBefore": [
+          "garrison_34_a"
+        ],
+        "garrisonAfter": [
+          "garrison_34_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>本回合每获得过1名干员，使已激活的【投资人】层数+1"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_17_b",
+        "bondsBefore": [
+          "investShip"
+        ],
+        "bondsAfter": [
+          "investShip"
+        ],
+        "garrisonBefore": [
+          "garrison_34_b"
+        ],
+        "garrisonAfter": [
+          "garrison_34_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>本回合每获得过1名干员，使已激活的【投资人】层数+2"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "一人激活投资人；获得时特性额外执行一次，不递归；休整期结束每获得1名干员投资人+1",
+      "elite": "同普通，回合结算每获得1名干员投资人+2",
+      "note": "不沿用100层第三次触发；保留弱点机制。"
+    }
+  },
+  {
+    "id": "op_091",
+    "name": "录武官",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_23_a",
+        "bondsBefore": [
+          "miraShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_156_a"
+        ],
+        "garrisonAfter": [
+          "garrison_156_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>【炎】层数+6、【奇迹】层数+3（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_23_b",
+        "bondsBefore": [
+          "miraShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_156_b"
+        ],
+        "garrisonAfter": [
+          "garrison_156_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>【炎】层数+12、【奇迹】层数+6（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时，本回合每获得1名干员使已激活炎+3、奇迹+1，各最多18/6",
+      "elite": "同普通触发，炎+6、奇迹+2，各最多36/12",
+      "note": "承接小满回合获得计数；原获得层交矩；5本高收益候选"
+    }
+  },
+  {
+    "id": "op_092",
+    "name": "怒潮凛冬",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_092_a",
+        "bondsBefore": [
+          "miraShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_092_garrison_189_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_092_garrison_189_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【乌萨斯】【奇迹】每叠加10层，本干员技力自然回复速度+0.1/秒，攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_092_b",
+        "bondsBefore": [
+          "miraShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_092_garrison_189_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_092_garrison_189_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【乌萨斯】【奇迹】每叠加10层，本干员技力自然回复速度+0.2/秒，攻击力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "乌萨斯、奇迹每叠加10层，自身自然技力+0.1/秒、攻击力+1%",
+      "elite": "乌萨斯、奇迹每叠加10层，自身自然技力+0.2/秒、攻击力+2%",
+      "note": "原怒潮凛冬，五本允许属性；不与塔露拉旧临时增幅一起赋予"
+    }
+  },
+  {
+    "id": "op_093",
+    "name": "棘刺",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_093_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_093_garrison_32_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_093_garrison_32_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格的层数（每回合至多叠加12层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_093_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_093_garrison_32_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_093_garrison_32_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加24层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时，已激活伊比利亚增加在场所有干员售价之和，最多12",
+      "elite": "同普通，增加售价之和×2，最多24",
+      "note": "原棘刺；流明原整备区层暂不叠加，保留原回合上限"
+    }
+  },
+  {
+    "id": "op_094",
+    "name": "歌蕾蒂娅",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_12_a",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_39_a"
+        ],
+        "garrisonAfter": [
+          "garrison_39_a"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>若同一行有3名干员，获得1个斯卡蒂、幽灵鲨或深巡"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_12_b",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_39_b"
+        ],
+        "garrisonAfter": [
+          "garrison_39_b"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>若同一行有3名干员，获得1个斯卡蒂、幽灵鲨或深巡，重复2次"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "进入休整期时，若同一行有3名干员，获得1名斯卡蒂、幽灵鲨或深巡（按原池）",
+      "elite": "同普通条件，执行2次",
+      "note": "原歌蕾蒂娅合法经济供应；通过低本获得事件辅助成长，不生成无库存来源"
+    }
+  },
+  {
+    "id": "op_095",
+    "name": "深律",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_095_a",
+        "bondsBefore": [
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_095_b",
+        "bondsBefore": [
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      }
+    ],
+    "plan": {
+      "normal": "原深沉回响生命/防御成长、治疗及法盾保留；每次成功开启技能使已激活莱塔尼亚+4，每场最多20",
+      "elite": "保留精锐对应原机制；每次技能+8，每场最多40",
+      "note": "深律空驻防并不代表无专属机制；新增高速技能候选与原技能事件分开"
+    }
+  },
+  {
+    "id": "op_096",
+    "name": "焰尾",
+    "tier": 5,
+    "status": "PENDING_RECEIVER_KEEP_ORIGINAL",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_4_19_a",
+        "bondsBefore": [
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_149_a"
+        ],
+        "garrisonAfter": [
+          "garrison_149_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得1个野鬃或灰毫，小概率获得远牙"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_4_19_b",
+        "bondsBefore": [
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_149_b"
+        ],
+        "garrisonAfter": [
+          "garrison_149_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得2个野鬃或灰毫，小概率获得远牙"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身每次部署使已激活卡西米尔+6，每场最多36",
+      "elite": "自身每次部署使已激活卡西米尔+12，每场最多72",
+      "note": "V1高速部署轴暂留为独立候选；砾、瑕光恢复后撤销由砾迁来的不屈被击倒叠层候选。旧获取低阶干员特性去向仍待Q4确认。；目标方向已批准，旧机制接收者待定，实施阶段暂留原机制。"
+    }
+  },
+  {
+    "id": "op_097",
+    "name": "纯烬艾雅法拉",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_20_a",
+        "bondsBefore": [
+          "deputShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_140_a"
+        ],
+        "garrisonAfter": [
+          "garrison_140_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，当前已激活且层数最多的盟约层数+3"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_20_b",
+        "bondsBefore": [
+          "deputShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "deputShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_140_b"
+        ],
+        "garrisonAfter": [
+          "garrison_140_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，当前已激活且层数最多的盟约层数+6"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "每次成功开启技能时，当前激活且层数最多的盟约+3；同一行每名在场干员额外+1，每场合计最多30",
+      "elite": "每次技能+6、每名额外+2，每场合计最多60",
+      "note": "融合塑心原同排技能叠层与纯烬艾雅法拉原触发；同次只结算一次，并列按原规则"
+    }
+  },
+  {
+    "id": "op_098",
+    "name": "维娜·维多利亚",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_07_a",
+        "bondsBefore": [
+          "miraShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_53_a",
+          "garrison_54_a"
+        ],
+        "garrisonAfter": [
+          "garrison_53_a",
+          "garrison_54_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>场上每有1名不同阶的【维多利亚】/【奇迹】干员使已激活的【维多利亚】层数+3/【奇迹】层数+2",
+          "<休整期结束时>场上每有1名不同阶的【维多利亚】/【奇迹】干员使已激活的【维多利亚】层数+3/【奇迹】层数+2"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_07_b",
+        "bondsBefore": [
+          "miraShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "miraShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_53_b",
+          "garrison_54_b"
+        ],
+        "garrisonAfter": [
+          "garrison_53_b",
+          "garrison_54_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>场上每有1名不同阶的【维多利亚】/【奇迹】干员使已激活的【维多利亚】层数+6/【奇迹】层数+4",
+          "<休整期结束时>场上每有1名不同阶的【维多利亚】/【奇迹】干员使已激活的【维多利亚】层数+6/【奇迹】层数+4"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "休整期结束时，每种不同阶的在场维多利亚干员使已激活维多利亚+3；每种不同阶的在场奇迹干员使已激活奇迹+2",
+      "elite": "同普通，分别+6、+4",
+      "note": "原维娜按阶级去重；号角旧同轴不额外加算"
+    }
+  },
+  {
+    "id": "op_099",
+    "name": "缇缇",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_02_a",
+        "bondsBefore": [
+          "preciShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_125_a"
+        ],
+        "garrisonAfter": [
+          "garrison_125_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>每当范围内有敌人或干员进入沉睡或晕眩时，使已激活的【萨尔贡】【精准】层数+1（每场战斗至多24层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_02_b",
+        "bondsBefore": [
+          "preciShip",
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_125_b"
+        ],
+        "garrisonAfter": [
+          "garrison_125_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>每当范围内有敌人或干员进入沉睡或晕眩时，使已激活的【萨尔贡】【精准】层数+2（每场战斗至多48层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "范围内敌人或友方进入睡眠或眩晕时，已激活萨尔贡、精准各+1，每场各最多24",
+      "elite": "同普通触发，各+2，每场各最多48",
+      "note": "原缇缇，与佩佩位置不同；各自独立合法事件，不递归"
+    }
+  },
+  {
+    "id": "op_100",
+    "name": "老鲤",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_100_a",
+        "bondsBefore": [
+          "investShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_100_garrison_40_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_100_garrison_40_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_100_b",
+        "bondsBefore": [
+          "investShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_100_garrison_40_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_100_garrison_40_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "原商道生威效果保留；炎每叠加3层，自身攻击力+1%",
+      "elite": "原商道生威精锐效果保留；炎每叠加3层，自身攻击力+2%",
+      "note": "依据历史不得恢复投资人，清理旧驻防的投资人计入需核验标签；不改原技能"
+    }
+  },
+  {
+    "id": "op_101",
+    "name": "艾丽妮",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_101_a",
+        "bondsBefore": [
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_101_garrison_167_a",
+          "garrison_rc1_op_101_garrison_169_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_101_garrison_167_a",
+          "garrison_rc1_op_101_garrison_169_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>周围12格每有一名敌人被击倒自身回复3点技力",
+          null
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_101_b",
+        "bondsBefore": [
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_101_garrison_167_b",
+          "garrison_rc1_op_101_garrison_169_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_101_garrison_167_b",
+          "garrison_rc1_op_101_garrison_169_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>周围12格每有一名敌人被击倒自身回复6点技力",
+          null
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "周围12格每击倒1名敌人，自身回复3点技力",
+      "elite": "同普通触发，回复6点技力",
+      "note": "原艾丽妮高频SP成长；含未显示的原关联子特性，完整保留不盲删"
+    }
+  },
+  {
+    "id": "op_102",
+    "name": "薇薇安娜",
+    "tier": 5,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_102_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "kazimierzShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "kazimierzShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_102_garrison_152_a",
+          "garrison_rc1_op_102_garrison_156_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_102_a_new_garrison_128_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>其他友方每次释放技能，若与自身共享至少一个已激活盟约，则每个共享盟约+2，每场每盟约最多28"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_102_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "kazimierzShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "kazimierzShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_102_garrison_152_b",
+          "garrison_rc1_op_102_garrison_156_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_102_b_new_garrison_128_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>同普通，+4，每场每盟约最多56"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "其他友方每次释放技能，若与自身共享至少一个已激活盟约，则每个共享盟约+2，每场每盟约最多28",
+      "elite": "同普通，+4，每场每盟约最多56",
+      "note": "历史技能共鸣替换旧上限+7/14，数值候选；单次技能每盟约只记一次"
+    }
+  },
+  {
+    "id": "op_103",
+    "name": "贝洛内",
+    "tier": 5,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_103_a",
+        "bondsBefore": [
+          "raidShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_103_garrison_78_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_103_a_move_garrison_118_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>击倒敌人时，使已激活的【叙拉古】层数+2\n将荒芜拉普兰德合成为精锐即可在战斗中使所有【叙拉古】干员获得该效果"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_103_b",
+        "bondsBefore": [
+          "raidShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_103_garrison_78_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_103_b_move_garrison_118_b"
+        ],
+        "descriptionAfter": [
+          "<战斗开始时>使所有【叙拉古】干员获得特质“击倒敌人时，使已激活的【叙拉古】层数+2”"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身击倒敌人时，已激活叙拉古+2，沿用原荒芜拉普兰德普通上限",
+      "elite": "在场所有叙拉古干员击倒敌人时，已激活叙拉古+2，沿用原荒芜拉普兰德精锐授予与上限",
+      "note": "将荒芜拉普兰德群体击倒叠层完整成套迁移；原贝洛内攻击成长交六本荒芜拉普兰德（不叠乘）"
+    }
+  },
+  {
+    "id": "op_104",
+    "name": "铃兰",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_10_a",
+        "bondsBefore": [
+          "emptyShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "emptyShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_60_a"
+        ],
+        "garrisonAfter": [
+          "garrison_60_a"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>触发身前一格的其他干员的“获得时”类效果"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_10_b",
+        "bondsBefore": [
+          "emptyShip",
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "emptyShip",
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_60_b"
+        ],
+        "garrisonAfter": [
+          "garrison_60_b"
+        ],
+        "descriptionAfter": [
+          "<进入休整期时>触发身前两格的其他干员的“获得时”类效果"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "进入休整期时，触发身前一格其他干员的获得时类效果",
+      "elite": "进入休整期时，触发身前两格其他干员的获得时类效果",
+      "note": "Q9允许间接装备获取；来源归目标卡，不递归。"
+    }
+  },
+  {
+    "id": "op_105",
+    "name": "阿斯卡纶",
+    "tier": 5,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_105_a",
+        "bondsBefore": [
+          "emptyShip"
+        ],
+        "bondsAfter": [
+          "emptyShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [
+          "trait12_op_105_a_new_garrison_08_a"
+        ],
+        "descriptionAfter": [
+          "技力自然恢复速度+0.15/秒"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_105_b",
+        "bondsBefore": [
+          "emptyShip"
+        ],
+        "bondsAfter": [
+          "emptyShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [
+          "trait12_op_105_b_new_garrison_08_b"
+        ],
+        "descriptionAfter": [
+          "技力自然恢复速度+0.3/秒"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身自然技力恢复速度+0.15/秒",
+      "elite": "自身自然技力恢复速度+0.30/秒",
+      "note": "Q10：取消驻防叠层，改为与灵知同方向的技能回转；不改外部冻结装备联动、盟约归属或技能本身。；罗德岛取消，协防原版效果。"
+    }
+  },
+  {
+    "id": "op_106",
+    "name": "黍",
+    "tier": 5,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_106_a",
+        "bondsBefore": [
+          "visiShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_106_garrison_202_a",
+          "garrison_rc1_op_106_garrison_216_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_106_garrison_202_a",
+          "garrison_rc1_op_106_garrison_216_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>【炎】层数+8，【远见】层数+4",
+          "<获得时>【远见】层数+4"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_106_b",
+        "bondsBefore": [
+          "visiShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_106_garrison_202_b",
+          "garrison_rc1_op_106_garrison_216_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_106_garrison_202_b",
+          "garrison_rc1_op_106_garrison_216_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>【炎】层数+16，【远见】层数+8",
+          "<获得时>【远见】层数+8"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "每场战斗中，其他友方干员成功开启技能时，若其属于炎，则已激活炎+1，每场最多24",
+      "elite": "同普通，炎+2，每场最多48",
+      "note": "旧获得层转低本炎体系；不把黍治疗技能改为虚假技能次数；旧远见字段按有效标签处理"
+    }
+  },
+  {
+    "id": "op_107",
+    "name": "克莱门莎",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_107_a",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_107_garrison_65_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_107_garrison_65_a"
+        ],
+        "descriptionAfter": [
+          "<战斗开始时>【阿戈尔】盟约每叠加20层，使场上所有敌人侵蚀损伤冷却恢复速度+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_107_b",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_107_garrison_65_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_107_garrison_65_b"
+        ],
+        "descriptionAfter": [
+          "<战斗开始时>【阿戈尔】盟约每叠加10层，使场上所有敌人侵蚀损伤冷却恢复速度+1%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "战斗开始时，阿戈尔每20层使场上敌人侵蚀损伤冷却恢复速度+1%",
+      "elite": "战斗开始时，阿戈尔每10层使场上敌人侵蚀损伤冷却恢复速度+1%",
+      "note": "原克莱门莎团队终端，暂不合并乌尔比安攻击成长"
+    }
+  },
+  {
+    "id": "op_108",
+    "name": "史尔特尔",
+    "tier": 6,
+    "status": "PENDING_RECEIVER_KEEP_ORIGINAL",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_07_a",
+        "bondsBefore": [
+          "raidShip",
+          "arcaneShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "arcaneShip"
+        ],
+        "garrisonBefore": [
+          "garrison_107_a"
+        ],
+        "garrisonAfter": [
+          "garrison_107_a"
+        ],
+        "descriptionAfter": [
+          "<部署时>使已激活的【突袭】层数+8（每场作战至多50层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_07_b",
+        "bondsBefore": [
+          "raidShip",
+          "arcaneShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "arcaneShip"
+        ],
+        "garrisonBefore": [
+          "garrison_107_b"
+        ],
+        "garrisonAfter": [
+          "garrison_107_b"
+        ],
+        "descriptionAfter": [
+          "<部署时>使已激活的【突袭】层数+16（每场作战至多100层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身每次部署后15秒内，突袭每叠加5层，自身直接伤害+1%",
+      "elite": "同普通，+2%",
+      "note": "原部署突袭叠层暂挂（Q11），此处六本终端候选；原技能和已定不屈定位保留。；目标方向已批准，旧机制接收者待定，实施阶段暂留原机制。"
+    }
+  },
+  {
+    "id": "op_109",
+    "name": "塑心",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_09_a",
+        "bondsBefore": [
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_90_a"
+        ],
+        "garrisonAfter": [
+          "garrison_90_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，同一行每有1名干员，当前已激活且层数最多的盟约层数+1（每场作战至多10层）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_09_b",
+        "bondsBefore": [
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_90_b"
+        ],
+        "garrisonAfter": [
+          "garrison_90_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>开启技能时，同一行每有1名干员，当前已激活且层数最多的盟约层数+2（每场作战至多20层）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "自身技能期间，同一行友方干员造成的直接伤害+10%，已激活拉特兰每20层额外+1个百分点",
+      "elite": "同普通，基础+20%，每20层额外+2个百分点",
+      "note": "原技能同排叠层迁移纯烬艾雅法拉；新辅助终端候选，测试叠加与同一来源刷新"
+    }
+  },
+  {
+    "id": "op_110",
+    "name": "塔露拉",
+    "tier": 6,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_110_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "emptyShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "emptyShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_110_garrison_23_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_110_garrison_23_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【乌萨斯】盟约获得强化：击倒单位时叠加的临时层数提升至4层；在场6名不同【乌萨斯】干员时，提升至6层"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_110_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "emptyShip",
+          "ursusShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "emptyShip",
+          "ursusShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_110_garrison_23_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_110_garrison_23_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【乌萨斯】盟约获得强化：击倒单位时叠加的临时层数提升至6层；在场6名不同【乌萨斯】干员时，提升至8层"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "战斗中乌萨斯击倒单位时获得的临时层数提升至4；在场6名不同乌萨斯干员时提升至6",
+      "elite": "战斗中乌萨斯击倒单位时获得的临时层数提升至6；在场6名不同乌萨斯干员时提升至8",
+      "note": "Q12：恢复原乌萨斯临时层强化，作为六本团队增伤终端；取消迁往冻河，不叠加V1新增攻速/减伤。"
+    }
+  },
+  {
+    "id": "op_111",
+    "name": "夕",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_12_a",
+        "bondsBefore": [
+          "arcaneShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_119_a"
+        ],
+        "garrisonAfter": [
+          "garrison_119_a"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>当前休整期每获得过一名干员，使已激活的【炎】【奥术】层数+2"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_12_b",
+        "bondsBefore": [
+          "arcaneShip",
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "arcaneShip",
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_119_b"
+        ],
+        "garrisonAfter": [
+          "garrison_119_b"
+        ],
+        "descriptionAfter": [
+          "<休整期结束时>当前休整期每获得过一名干员，使已激活的【炎】【奥术】层数+4"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "炎、奥术每叠加5层，自身攻击力+1%；自身召唤物获得等量驻防攻击增益一次",
+      "elite": "同普通，每5层+2%",
+      "note": "原获得计数移交三本/五本炎成长轴；召唤物只加一次，不重复继承主人增益；待测技能召唤来源"
+    }
+  },
+  {
+    "id": "op_112",
+    "name": "引星棘刺",
+    "tier": 6,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_15_a",
+        "bondsBefore": [
+          "swiftShip",
+          "miraShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "miraShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_79_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_112_a_move_garrison_rc1_op_025_garrison_219_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【伊比利亚】每叠加3层，本干员攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_15_b",
+        "bondsBefore": [
+          "swiftShip",
+          "miraShip",
+          "iberiaShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "miraShip",
+          "iberiaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_79_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_112_b_move_garrison_rc1_op_025_garrison_219_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【伊比利亚】每叠加3层，本干员攻击力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "伊比利亚每叠加3层，自身攻击力+1%",
+      "elite": "伊比利亚每叠加3层，自身攻击力+2%",
+      "note": "承接瑰盐原攻击成长，蓝毒更高档暂不并用；旧前方回合层数由旅骨稳定轴承担，不额外叠加"
+    }
+  },
+  {
+    "id": "op_113",
+    "name": "新约能天使",
+    "tier": 6,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_13_a",
+        "bondsBefore": [
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_32_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_113_a_move_garrison_16_a"
+        ],
+        "descriptionAfter": [
+          "【拉特兰】每叠加5层，本干员攻击速度+1"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_13_b",
+        "bondsBefore": [
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_32_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_113_b_move_garrison_16_b"
+        ],
+        "descriptionAfter": [
+          "【拉特兰】每叠加5层，本干员攻击速度+2"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "拉特兰每叠加5层，自身攻击速度+1",
+      "elite": "拉特兰每叠加5层，自身攻击速度+2",
+      "note": "承接隐现攻速，原下回合资金给能天使；技能、弹药和模组不改"
+    }
+  },
+  {
+    "id": "op_114",
+    "name": "止颂",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_114_a",
+        "bondsBefore": [
+          "emptyShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "emptyShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_114_b",
+        "bondsBefore": [
+          "emptyShip",
+          "lethaniaShip"
+        ],
+        "bondsAfter": [
+          "emptyShip",
+          "lethaniaShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      }
+    ],
+    "plan": {
+      "normal": "莱塔尼亚每叠加5层，自身攻击力+1%；技能期间受到伤害降低15%",
+      "elite": "同普通，每5层+2%；技能期间受到伤害降低25%",
+      "note": "原无驻防，新增无畏者单体终端；不替换技能固有免控等机制"
+    }
+  },
+  {
+    "id": "op_115",
+    "name": "浊心斯卡蒂",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_04_a",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_84_a"
+        ],
+        "garrisonAfter": [
+          "garrison_84_a"
+        ],
+        "descriptionAfter": [
+          "【阿戈尔】每叠加10层，本干员每秒回复50生命，自然技力回复速度+0.15/秒"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_04_b",
+        "bondsBefore": [
+          "egirShip"
+        ],
+        "bondsAfter": [
+          "egirShip"
+        ],
+        "garrisonBefore": [
+          "garrison_84_b"
+        ],
+        "garrisonAfter": [
+          "garrison_84_b"
+        ],
+        "descriptionAfter": [
+          "【阿戈尔】每叠加10层，本干员每秒回复100生命，自然技力回复速度+0.3/秒"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "阿戈尔每叠加10层，自身每秒回复50生命、自然技力恢复速度+0.15/秒",
+      "elite": "阿戈尔每叠加10层，自身每秒回复100生命、自然技力恢复速度+0.30/秒",
+      "note": "原浊心斯卡蒂辅助终端，保持治疗与技能作用"
+    }
+  },
+  {
+    "id": "op_116",
+    "name": "烛煌",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_5_03_a",
+        "bondsBefore": [
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_35_a"
+        ],
+        "garrisonAfter": [
+          "garrison_35_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>【炎】【维多利亚】层数+5（无需激活盟约）"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_5_03_b",
+        "bondsBefore": [
+          "yanShip"
+        ],
+        "bondsAfter": [
+          "yanShip"
+        ],
+        "garrisonBefore": [
+          "garrison_35_b"
+        ],
+        "garrisonAfter": [
+          "garrison_35_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>【炎】【维多利亚】层数+10（无需激活盟约）"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "炎每叠加5层，自身攻击力+1%、防御力+1%",
+      "elite": "炎每叠加5层，自身攻击力+2%、防御力+2%",
+      "note": "旧炎/维多利亚双盟约获得层改由低本炎与维多利亚获得轴承担定位，原特性不原数叠加；维多利亚归属不改。"
+    }
+  },
+  {
+    "id": "op_117",
+    "name": "焰影苇草",
+    "tier": 6,
+    "status": "PRESERVED_CHECKED",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_08_a",
+        "bondsBefore": [
+          "preciShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_11_a"
+        ],
+        "garrisonAfter": [
+          "garrison_11_a"
+        ],
+        "descriptionAfter": [
+          "【维多利亚】每叠加3层，本干员攻击速度+1"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_08_b",
+        "bondsBefore": [
+          "preciShip",
+          "victoriaShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "victoriaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_11_b"
+        ],
+        "garrisonAfter": [
+          "garrison_11_b"
+        ],
+        "descriptionAfter": [
+          "【维多利亚】每叠加3层，本干员攻击速度+2"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "【维多利亚】每叠加3层，本干员攻击速度+1",
+      "elite": "【维多利亚】每叠加3层，本干员攻击速度+2",
+      "note": "Q1不承接哈洛德，保留原攻速。"
+    }
+  },
+  {
+    "id": "op_118",
+    "name": "真言",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_x_weishu_rc1_op_118_a",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_118_garrison_48_a"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_118_garrison_48_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【萨尔贡】每叠加5层，本干员攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_x_weishu_rc1_op_118_b",
+        "bondsBefore": [
+          "sargonShip"
+        ],
+        "bondsAfter": [
+          "sargonShip"
+        ],
+        "garrisonBefore": [
+          "garrison_rc1_op_118_garrison_48_b"
+        ],
+        "garrisonAfter": [
+          "garrison_rc1_op_118_garrison_48_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【萨尔贡】每叠加5层，本干员攻击力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "萨尔贡每叠加5层，自身攻击力+1%",
+      "elite": "萨尔贡每叠加5层，自身攻击力+2%",
+      "note": "原真言输出终端；泡泡防御成长暂不额外叠加"
+    }
+  },
+  {
+    "id": "op_119",
+    "name": "耀骑士临光",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_17_a",
+        "bondsBefore": [
+          "raidShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_145_a",
+          "garrison_144_a",
+          "garrison_159_a",
+          "garrison_160_a"
+        ],
+        "garrisonAfter": [
+          "garrison_145_a",
+          "garrison_144_a",
+          "garrison_159_a",
+          "garrison_160_a"
+        ],
+        "descriptionAfter": [
+          "<战斗开始时>使自身和身前一格干员获得特质“【卡西米尔】每叠加3层，本干员再部署时间-1.5%，攻击速度+0.5”",
+          "【145】【卡西米尔】每叠加3层，本干员再部署时间-1.5%，攻击速度+0.5",
+          "【145】【卡西米尔】每叠加3层，本干员攻击速度+0.5",
+          "【145】<战斗开始时>使自身和身前一格干员获得特质“【卡西米尔】每叠加3层，攻击速度+0.5”"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_17_b",
+        "bondsBefore": [
+          "raidShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "raidShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [
+          "garrison_145_b",
+          "garrison_144_b",
+          "garrison_159_b",
+          "garrison_160_b"
+        ],
+        "garrisonAfter": [
+          "garrison_145_b",
+          "garrison_144_b",
+          "garrison_159_b",
+          "garrison_160_b"
+        ],
+        "descriptionAfter": [
+          "<战斗开始时>使自身和身前一格干员获得特质“【卡西米尔】每叠加3层，本干员再部署时间-3%，攻击速度+1”",
+          "【卡西米尔】每叠加3层，本干员再部署时间-3%，攻击速度+1",
+          "【145】【卡西米尔】每叠加3层，本干员攻击速度+1",
+          "【145】<战斗开始时>使自身和身前一格干员获得特质“【卡西米尔】每叠加3层，攻击速度+1”"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "战斗开始时，自身和身前一格干员获得：卡西米尔每叠加3层，再部署时间-1.5%、攻速+0.5",
+      "elite": "同普通目标，每3层再部署时间-3%、攻速+1",
+      "note": "原耀骑士临光，遵守引擎原再部署下限和防重复授予，不新增负时间"
+    }
+  },
+  {
+    "id": "op_120",
+    "name": "荒芜拉普兰德",
+    "tier": 6,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_18_a",
+        "bondsBefore": [
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_118_a"
+        ],
+        "garrisonAfter": [
+          "trait12_op_120_a_move_garrison_rc1_op_103_garrison_78_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+1%"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_18_b",
+        "bondsBefore": [
+          "siracusaShip"
+        ],
+        "bondsAfter": [
+          "siracusaShip"
+        ],
+        "garrisonBefore": [
+          "garrison_118_b"
+        ],
+        "garrisonAfter": [
+          "trait12_op_120_b_move_garrison_rc1_op_103_garrison_78_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+2%"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "叙拉古、突袭每叠加3层，自身攻击力+1%（贝洛内原特性完整转移）",
+      "elite": "叙拉古、突袭每叠加3层，自身攻击力+2%",
+      "note": "完整互换，保留原叙拉古与突袭读取；不叠乘。"
+    }
+  },
+  {
+    "id": "op_121",
+    "name": "蕾缪安",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_01_a",
+        "bondsBefore": [
+          "preciShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_24_a"
+        ],
+        "garrisonAfter": [
+          "garrison_24_a"
+        ],
+        "descriptionAfter": [
+          "<战斗中>自身每消耗10发子弹，若同一行有3名干员，使已激活的【拉特兰】【精准】层数+2"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_01_b",
+        "bondsBefore": [
+          "preciShip",
+          "lateranoShip"
+        ],
+        "bondsAfter": [
+          "preciShip",
+          "lateranoShip"
+        ],
+        "garrisonBefore": [
+          "garrison_24_b"
+        ],
+        "garrisonAfter": [
+          "garrison_24_b"
+        ],
+        "descriptionAfter": [
+          "<战斗中>自身每消耗10发子弹，若同一行有3名干员，使已激活的【拉特兰】【精准】层数+4"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "拉特兰每叠加5层，自身直接技能伤害+1%",
+      "elite": "拉特兰每叠加5层，自身直接技能伤害+2%",
+      "note": "旧弹药叠层由五本圣约送葬人承接定位；本卡改技能终端；原弹药消耗逻辑不变"
+    }
+  },
+  {
+    "id": "op_122",
+    "name": "锏",
+    "tier": 6,
+    "status": "RETAINED_PENDING_FULL_AUDIT",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_19_a",
+        "bondsBefore": [
+          "swiftShip",
+          "kjeragShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "kjeragShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_19_b",
+        "bondsBefore": [
+          "swiftShip",
+          "kjeragShip",
+          "kazimierzShip"
+        ],
+        "bondsAfter": [
+          "swiftShip",
+          "kjeragShip",
+          "kazimierzShip"
+        ],
+        "garrisonBefore": [],
+        "garrisonAfter": [],
+        "descriptionAfter": []
+      }
+    ],
+    "plan": {
+      "normal": "原已确认锏按有效盟约成长的直接伤害、最后一击前施加寒冷机制完整保留",
+      "elite": "原精锐对应锏直接伤害成长及终结斩施寒完整保留",
+      "note": "不重新给予获得/部署层数；核验最终斩前寒冷顺序，不以旧实现的伤害后附寒替代定稿"
+    }
+  },
+  {
+    "id": "op_123",
+    "name": "缪尔赛思",
+    "tier": 6,
+    "status": "STAGE1_OVERLAY",
+    "forms": [
+      {
+        "elite": false,
+        "id": "chess_char_6_11_a",
+        "bondsBefore": [
+          "maniShip"
+        ],
+        "bondsAfter": [
+          "emptyShip"
+        ],
+        "garrisonBefore": [
+          "garrison_76_a"
+        ],
+        "garrisonAfter": [
+          "garrison_76_a"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得1个“变形同构体”"
+        ]
+      },
+      {
+        "elite": true,
+        "id": "chess_char_6_11_b",
+        "bondsBefore": [
+          "maniShip"
+        ],
+        "bondsAfter": [
+          "emptyShip"
+        ],
+        "garrisonBefore": [
+          "garrison_76_b"
+        ],
+        "garrisonAfter": [
+          "garrison_76_b"
+        ],
+        "descriptionAfter": [
+          "<获得时>获得2个“变形同构体”"
+        ]
+      }
+    ],
+    "plan": {
+      "normal": "获得时获得1个变形同构体",
+      "elite": "获得时获得2个变形同构体",
+      "note": "固定上游原版六本缪尔赛思 char_249_mlyss，优先采用默认版完整技能、模组和装备来源；待确定小盟约归属及该物品与自定义卡池的可用范围；罗德岛取消，协防原版效果。"
+    }
+  }
+]

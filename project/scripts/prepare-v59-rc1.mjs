@@ -5,14 +5,22 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { buildRc1Data, rcDigest, covenants, routes, levels, rcRouteValue } from '../src/v59-rc1-data.mjs';
 import { auditSSOT } from '../src/ssot.mjs';
+import { getData } from '../Stronghold-Protocol/server/data.js';
+import { applyTraitV12 } from '../trait-v12/trait-data.mjs';
+import { installTraitV12 } from '../trait-v12/native-install.mjs';
 
 export const root=fileURLToPath(new URL('../',import.meta.url));
-const finalCandidate=process.env.WEISHU_RC2_FINAL==='1'||process.argv.includes('--rc2-final');
-export const engineFolder=finalCandidate?'v59-rc2-final-engine':'v59-rc1-engine';
+export const traitRedesign=process.env.WEISHU_TRAIT_V12==='1'||process.argv.includes('--trait-v12');
+const finalCandidate=traitRedesign||process.env.WEISHU_RC2_FINAL==='1'||process.argv.includes('--rc2-final');
+export const engineFolder=traitRedesign?'v59-trait-v12-engine':finalCandidate?'v59-rc2-final-engine':'v59-rc1-engine';
 export const engine=path.join(root,'运行环境',engineFolder);
-export const reportFolder=finalCandidate?'v59-rc2-final':'v59-rc1';
+export const reportFolder=traitRedesign?'v59-trait-v12':finalCandidate?'v59-rc2-final':'v59-rc1';
 const finalProfile=finalCandidate?JSON.parse(fs.readFileSync(path.join(root,'rc2','final-candidate.json'))):null;
 export const candidateDigest=finalProfile?createHash('sha256').update(JSON.stringify(finalProfile)).digest('hex'):null;
+export const traitDigest=traitRedesign?createHash('sha256').update(candidateDigest).update([
+  'trait-data.mjs','native-install.mjs','battle-installers.mjs','交接原件/trait-overlay.mjs',
+  '交接原件/native-hooks.mjs','交接原件/trait-plan-v12.json',
+].map(name=>fs.readFileSync(path.join(root,'trait-v12',name),'utf8').replaceAll('\r\n','\n')).join('\n')).digest('hex'):null;
 const source=path.join(root,'Stronghold-Protocol');
 const stamp=path.join(engine,'rc1-build.json');
 const pin='55f528e9fc4872388360ee85e13eca8594856204';
@@ -216,19 +224,25 @@ export function prepareRc1({reportName=reportFolder} = {}) {
   const reports=path.join(root,'reports',reportName);
   assert.ok(auditSSOT(root).ok);
   assert.equal(fs.readFileSync(path.join(source,'.yoshu-source-revision'),'utf8').trim(),pin);
-  const {data,changes,conflicts}=buildRc1Data(root);
+  let {data,changes,conflicts}=buildRc1Data(root);
   const balance=data.config.weishuRC1;
   if(finalProfile){
     for(const [id,fields] of Object.entries(finalProfile.bonds))Object.assign(balance.bonds[id],fields);
     for(const [id,fields] of Object.entries(finalProfile.routes))Object.assign(balance.routes[id],fields);
     balance.candidateDigest=candidateDigest;
   }
+  if(traitRedesign){
+    const overlay=applyTraitV12(data,getData());
+    data=overlay.data;
+    data.config.weishuTraitV12.digest=traitDigest;
+    assert.deepEqual(data.config.weishuRC1,balance);
+  }
   fs.mkdirSync(reports,{recursive:true});
   fs.cpSync(source,engine,{recursive:true,filter:file=>!(path.basename(file)==='node_modules')});
   if (!fs.existsSync(path.join(engine,'node_modules'))) {
     fs.cpSync(path.join(source,'node_modules'),path.join(engine,'node_modules'),{recursive:true});
   }
-  for(const name of ['chess','garrisons','tokens','enemies','bonds','effects','bands','config']) {
+  for(const name of ['chess','garrisons','tokens','enemies','bonds','effects','bands','config',...(traitRedesign?['choices']:[])]) {
     fs.writeFileSync(path.join(engine,'data',name+'.json'),JSON.stringify(data[name])+'\n');
   }
   coreBonds();
@@ -265,13 +279,14 @@ export function prepareRc1({reportName=reportFolder} = {}) {
       return battle;
     }`],
   ]);
+  const traitFiles=traitRedesign?installTraitV12(engine):[];
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
     'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js','server/sim/content/enemies.js',
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
-    'server/match/weishuV57.mjs','test/e2e/fastServer.mjs'];
+    'server/match/weishuV57.mjs','test/e2e/fastServer.mjs',...(traitRedesign?['data/choices.json']:[]),...traitFiles];
   const sha256=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex')]));
-  const result={scope:finalProfile?finalProfile.status:'RC1_CANDIDATE',pin,rcDigest,candidateDigest,
-    sha256,counts:{operators:changes.length,covenants:covenants.length,routes:routes.length},conflicts};
+  const result={scope:traitRedesign?'TRAIT_V12_RESEARCH_ONLY':finalProfile?finalProfile.status:'RC1_CANDIDATE',pin,rcDigest,candidateDigest,traitDigest,
+    sha256,counts:{operators:changes.length+Number(traitRedesign),covenants:covenants.length,routes:routes.length},conflicts};
   fs.writeFileSync(stamp,JSON.stringify(result,null,2)+'\n');
   fs.writeFileSync(path.join(reports,'runtime-diff.json'),JSON.stringify({...result,operators:changes,
     bonds:covenants.map(b=>({id:b.bondId,name:b.covenant,field:b.feature,oldBase:b.oldBase,

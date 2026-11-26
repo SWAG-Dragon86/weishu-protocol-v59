@@ -7,15 +7,16 @@ import { covenants, rcDigest } from '../src/v59-rc1-data.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const next = process.argv.includes('--next');
 const rc2 = process.argv.includes('--rc2');
-const final = process.argv.includes('--rc2-final');
-const output = path.join(root, 'reports', final?'v59-rc2-final':rc2 ? 'v59-rc2' : next ? 'v59-rc1-next' : 'v59-rc1');
+const trait = process.argv.includes('--trait-v12');
+const final = trait || process.argv.includes('--rc2-final');
+const output = path.join(root, 'reports', trait?'v59-trait-v12':final?'v59-rc2-final':rc2 ? 'v59-rc2' : next ? 'v59-rc1-next' : 'v59-rc1');
 const results = path.join(root, 'results');
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (file, value) => fs.writeFileSync(path.join(output, file), JSON.stringify(value, null, 2) + '\n');
 const diff = read(path.join(output, 'runtime-diff.json'));
 const cohorts = final ? read(path.join(output,'cohorts.json')).groups : null;
 const finalData=final?Object.fromEntries(['chess','garrisons','items'].map(name=>[name,
-  read(path.join(root,'运行环境','v59-rc2-final-engine','data',name+'.json'))])):null;
+  read(path.join(root,'运行环境',trait?'v59-trait-v12-engine':'v59-rc2-final-engine','data',name+'.json'))])):null;
 assert.equal(diff.rcDigest, rcDigest);
 const cards = new Map(diff.operators.flatMap(row => row.forms.map(form => [form.id, form])));
 const moduleId = value => value === 'none' ? null : value ?? null;
@@ -135,8 +136,9 @@ function reportBoss(boss) {
 }
 
 const runs = [];
+const earlierTraitRuns=[];
 const rates = new Map(covenants.map(row => [row.bondId, []]));
-const available = fs.readdirSync(results).filter(name => (final ? /^v59-rc2-final-[A-Z]$/ : rc2 ? /^v59-rc2-(?:fixed-[ABC]|transition-[A-E])$/ : next ? /^v59-rc1-next-[ABC]$/ :
+const available = fs.readdirSync(results).filter(name => (trait ? /^v59-trait-v12-[A-Z]$/ : final ? /^v59-rc2-final-[A-Z]$/ : rc2 ? /^v59-rc2-(?:fixed-[ABC]|transition-[A-E])$/ : next ? /^v59-rc1-next-[ABC]$/ :
   /^v59-rc1-(?:natural-final-[ABC]|exact-300-final)-locked$/).test(name));
 if(final)assert.ok(available.length>0);
 else assert.equal(available.length, rc2 ? 8 : next ? 3 : 4, 'Required natural cohorts are missing');
@@ -150,9 +152,14 @@ for (const entry of available) {
   const summary = read(summaryFile);
   assert.equal(summary.rc1Digest, rcDigest, entry);
   if(final){assert.ok(diff.candidateDigest);assert.equal(summary.candidateDigest,diff.candidateDigest,entry);}
+  if(trait){
+    assert.ok(diff.traitDigest);
+    if(summary.traitDigest!==diff.traitDigest){earlierTraitRuns.push(entry);continue;}
+  }
   for (const file of fs.readdirSync(groupDir).filter(name => /^\d.*\.json$/.test(name))) {
     const ledger = read(path.join(groupDir, file));
     if(final)assert.equal(ledger.candidateDigest,diff.candidateDigest,file);
+    if(trait)assert.equal(ledger.traitDigest,diff.traitDigest,file);
     const boss = ledger.bossPreview;
     const seats = reportRows(ledger, boss?.fields ? boss : null);
     const bossResult = reportBoss(boss);
@@ -204,7 +211,8 @@ if(final){
   const combinedCoverage=Object.fromEntries(historic.growth.map(row=>[row.name,[...new Set([
     ...row.transition.mature.seeds,...mature[row.name],
   ])].sort()]));
-  const report={scope:'RC2_FINAL_RESEARCH_ONLY',rc1Digest:rcDigest,candidateDigest:diff.candidateDigest,formalAccepted:0,
+  const report={scope:trait?'TRAIT_V12_RESEARCH_ONLY':'RC2_FINAL_RESEARCH_ONLY',rc1Digest:rcDigest,candidateDigest:diff.candidateDigest,
+    ...(trait?{traitDigest:diff.traitDigest,excludedEarlierProfiles:earlierTraitRuns}:{}),formalAccepted:0,
     counts:{runs:primary.length,observationReruns:runs.length-primary.length,r50:primary.filter(run=>run.reached===50).length,
       naturalAdmitted:primary.filter(run=>run.technicallyAdmitted).length,bossResearchPass:primary.filter(run=>run.technicalBossPassed).length},
     matureR50Seeds:mature,coverageWithPriorMatureSeedEvidence:combinedCoverage,runs};

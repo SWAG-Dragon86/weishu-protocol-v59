@@ -1,0 +1,312 @@
+{
+  "scope": "CONTROLLED_NATIVE_PROBES",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "candidateDigest": "f37f30c72e1e40825f31f647d9372800969ea7ada3345a4fc1a59170356e28da",
+  "results": [
+    {
+      "name": "settled layers, grouped independent bonds, clamp, cancellation and no recursive copies",
+      "passed": true,
+      "evidence": [
+        {
+          "elite": false,
+          "accepted": 15,
+          "trace": [
+            [
+              1,
+              "kjeragShip",
+              2,
+              "trait-v12:copy"
+            ],
+            [
+              2,
+              "kjeragShip",
+              1,
+              "trait-v12:copy"
+            ],
+            [
+              3,
+              "kjeragShip",
+              2,
+              "reduce"
+            ],
+            [
+              1,
+              "yanShip",
+              2,
+              "trait-v12:copy"
+            ],
+            [
+              2,
+              "yanShip",
+              1,
+              "trait-v12:copy"
+            ],
+            [
+              3,
+              "yanShip",
+              2,
+              "reduce"
+            ],
+            [
+              2,
+              "kjeragShip",
+              2,
+              "trait-v12:copy"
+            ],
+            [
+              3,
+              "kjeragShip",
+              4,
+              "next"
+            ],
+            [
+              3,
+              "kjeragShip",
+              2,
+              "wrong-side"
+            ],
+            [
+              3,
+              "yanShip",
+              15,
+              "clamped"
+            ]
+          ]
+        },
+        {
+          "elite": true,
+          "accepted": 14,
+          "trace": [
+            [
+              1,
+              "kjeragShip",
+              2,
+              "trait-v12:copy"
+            ],
+            [
+              2,
+              "kjeragShip",
+              2,
+              "trait-v12:copy"
+            ],
+            [
+              3,
+              "kjeragShip",
+              2,
+              "reduce"
+            ],
+            [
+              1,
+              "yanShip",
+              2,
+              "trait-v12:copy"
+            ],
+            [
+              2,
+              "yanShip",
+              2,
+              "trait-v12:copy"
+            ],
+            [
+              3,
+              "yanShip",
+              2,
+              "reduce"
+            ],
+            [
+              1,
+              "kjeragShip",
+              4,
+              "trait-v12:copy"
+            ],
+            [
+              2,
+              "kjeragShip",
+              4,
+              "trait-v12:copy"
+            ],
+            [
+              3,
+              "kjeragShip",
+              4,
+              "next"
+            ],
+            [
+              3,
+              "kjeragShip",
+              2,
+              "wrong-side"
+            ],
+            [
+              3,
+              "yanShip",
+              14,
+              "clamped"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "original cooperative damage and damage reduction remain fixed at 10000 layers",
+      "passed": true,
+      "evidence": [
+        {
+          "layers": 0,
+          "buffs": [
+            {
+              "incoming": {
+                "physTakenMul": 0.8,
+                "artsTakenMul": 0.8
+              },
+              "outgoing": 1.2
+            },
+            {
+              "incoming": {
+                "physTakenMul": 0.8,
+                "artsTakenMul": 0.8
+              },
+              "outgoing": 1.4
+            },
+            {
+              "incoming": {
+                "physTakenMul": 0.8,
+                "artsTakenMul": 0.8
+              },
+              "outgoing": 1
+            }
+          ]
+        },
+        {
+          "layers": 300,
+          "buffs": [
+            {
+              "incoming": {
+                "physTakenMul": 0.8,
+                "artsTakenMul": 0.8
+              },
+              "outgoing": 1.2
+            },
+            {
+              "incoming": {
+                "physTakenMul": 0.8,
+                "artsTakenMul": 0.8
+              },
+              "outgoing": 1.4
+            },
+            {
+              "incoming": {
+                "physTakenMul": 0.8,
+                "artsTakenMul": 0.8
+              },
+              "outgoing": 1
+            }
+          ]
+        },
+        {
+          "layers": 10000,
+          "buffs": [
+            {
+              "incoming": {
+                "physTakenMul": 0.8,
+                "artsTakenMul": 0.8
+              },
+              "outgoing": 1.2
+            },
+            {
+              "incoming": {
+                "physTakenMul": 0.8,
+                "artsTakenMul": 0.8
+              },
+              "outgoing": 1.4
+            },
+            {
+              "incoming": {
+                "physTakenMul": 0.8,
+                "artsTakenMul": 0.8
+              },
+              "outgoing": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "native stock census, paid Mlyss purchase and fusion, promotion and named award pools",
+      "passed": true,
+      "evidence": {
+        "pooled": 123,
+        "offered": 121,
+        "awarded": 47,
+        "purchases": [
+          4,
+          4,
+          4
+        ],
+        "elite": "chess_char_6_11_b",
+        "origins": [
+          "chess_item_6_09_e_a",
+          "chess_item_6_09_e_a",
+          "chess_item_6_09_e_a",
+          "chess_item_6_09_e_a"
+        ]
+      }
+    },
+    {
+      "name": "one-investor native Match activation and twice each at 0 and 150 layers",
+      "passed": true,
+      "evidence": [
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Rosa approved permanent layers on distinct targets and repeated casts",
+      "passed": true,
+      "evidence": [
+        {
+          "elite": false,
+          "trace": [
+            2,
+            4,
+            4,
+            6
+          ]
+        },
+        {
+          "elite": true,
+          "trace": [
+            2,
+            4,
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Degen direct multiplier and actual finale cold before HP settlement",
+      "passed": true,
+      "evidence": [
+        {
+          "elite": false,
+          "multiplier": 1.35,
+          "trace": [
+            "tremble",
+            "cold",
+            "hp"
+          ]
+        },
+        {
+          "elite": true,
+          "multiplier": 1.35,
+          "trace": [
+            "tremble",
+            "cold",
+            "hp"
+          ]
+        }
+      ]
+    }
+  ]
+}

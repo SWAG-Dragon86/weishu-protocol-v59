@@ -3,24 +3,25 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
-import { engine, engineFolder, candidateDigest, root, prepareRc1 } from './prepare-v59-rc1.mjs';
+import { engine, engineFolder, candidateDigest, root, prepareRc1, traitRedesign, traitDigest } from './prepare-v59-rc1.mjs';
 import { rcDigest } from '../src/v59-rc1-data.mjs';
 
 const [mode,...commandArgs]=process.argv.slice(2);
 const auditArg=commandArgs.find(arg=>arg.startsWith('--rc2-policy='));
 const rc2Policy=auditArg?.split('=')[1];
 assert.ok(!auditArg || (mode==='natural' && ['fixed','transition'].includes(rc2Policy)));
-const args=commandArgs.filter(arg=>arg!==auditArg && arg!=='--rc2-final');
+const args=commandArgs.filter(arg=>arg!==auditArg && arg!=='--rc2-final' && arg!=='--trait-v12');
 assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','verify'].includes(mode),
   'Choose prepare, natural, routes, marginal, browser, browser-combat or verify');
 function readManifest() {
   const built=JSON.parse(fs.readFileSync(path.join(engine,'rc1-build.json'),'utf8'));
   assert.equal(built.rcDigest,rcDigest,'Rebuild after changes to RC1 source data');
   assert.equal(built.candidateDigest??null,candidateDigest,'Build the requested numeric profile before running it');
+  assert.equal(built.traitDigest??null,traitDigest,'Build the requested trait profile before running it');
   for(const [file,hash] of Object.entries(built.sha256)) {
     assert.equal(createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex'),hash,file);
   }
-  assert.deepEqual(built.counts,{operators:122,covenants:11,routes:22});
+  assert.deepEqual(built.counts,{operators:traitRedesign?123:122,covenants:11,routes:22});
   return built;
 }
 if (mode==='prepare') {
@@ -48,11 +49,11 @@ if (mode==='prepare') {
       .replace("if (mode) {","assert.ok(!mode,'Use the independent RC1 admission report. The 190-field acceptance belongs to V5.9.');\nif (mode) {")
       .replace("    harness.start();","    const readFunds = observeRc1Funds(match);\n    harness.start();")
       .replace("natural = { seed, policy, executionPassed: true,",
-        "natural = { seed, policy, executionPassed: true, moneyLedger:readFunds(), rc1Digest:rosterData.config.weishuRC1.digest, candidateDigest:rosterData.config.weishuRC1.candidateDigest??null,")
+        "natural = { seed, policy, executionPassed: true, moneyLedger:readFunds(), rc1Digest:rosterData.config.weishuRC1.digest, candidateDigest:rosterData.config.weishuRC1.candidateDigest??null, traitDigest:rosterData.config.weishuTraitV12?.digest??null,")
       .replace("previewBoss(match, seats, receipts.map(row => row.admission), normalize);",
         "previewBoss(match, seats, receipts.map(row => row.admission), normalize, abyssBossProfile(rosterData,'boss_5',14));")
       .replace("bossPairs = null;","bossPairs = null;\n  match.bossId = 'boss_5';")
-      .replace("approvalScope: mode === 'formal' ?","rc1Digest:rosterData.config.weishuRC1.digest, candidateDigest:rosterData.config.weishuRC1.candidateDigest??null, approvalScope: mode === 'formal' ?");
+      .replace("approvalScope: mode === 'formal' ?","rc1Digest:rosterData.config.weishuRC1.digest, candidateDigest:rosterData.config.weishuRC1.candidateDigest??null, traitDigest:rosterData.config.weishuTraitV12?.digest??null, approvalScope: mode === 'formal' ?");
     if(candidateDigest)code=code
       .replace("const outcome = match.handle(id, { t: 'g.weishu.route', routeId });",
         "const outcome = match.handle(id, { t: 'g.weishu.route', routeId, ...(routeId==='legacy_rule_015'?{blessing:'martial'}:{}) });")
@@ -106,6 +107,8 @@ if (mode==='prepare') {
         "assert.ok(trace.pulses.length > 0, 'Missing native Eternal hits');\n"+
         "    assert.ok(trace.pulses.every(row=>!row.cancellation), 'An RC1 Eternal hit was rejected');\n"+
         "    return { route, curve, layers:bondLayers, pulse, trace, result };");
+    if(traitRedesign)code=code.replace("status:'RC1_CANDIDATE', rc1Digest:getData().config.weishuRC1.digest, seconds:60",
+      "status:'TRAIT_V12_RESEARCH_ONLY', rc1Digest:getData().config.weishuRC1.digest, traitDigest:getData().config.weishuTraitV12.digest, seconds:60");
   }
   if (mode==='routes' && args.includes('--focused-only')) {
     code="import { measureRc1Gear } from './measure-v59-rc1-marginal.mjs';\n"+code
@@ -126,10 +129,10 @@ if (mode==='prepare') {
   }
   if(mode==='browser') {
     code=code.replace("SP_ASSET_INDEX: '0', SP_STUDIO", "SP_WEISHU_V59_ROUTES:'research', SP_VERSION_DEFAULT:'act2autochess', SP_VERSIONS:'act2autochess', SP_ASSET_INDEX: '0', SP_STUDIO")
-      .replace("const report = { schema:", "const report = { rc1Digest:'"+manifest.rcDigest+"', schema:");
+      .replace("const report = { schema:", "const report = { rc1Digest:'"+manifest.rcDigest+"', traitDigest:"+JSON.stringify(traitDigest)+", schema:");
   }
   if(mode==='browser-combat') {
-    code=code.replace("const report = { pin,", "const report = { pin, rc1Digest:'"+manifest.rcDigest+"',");
+    code=code.replace("const report = { pin,", "const report = { pin, rc1Digest:'"+manifest.rcDigest+"', traitDigest:"+JSON.stringify(traitDigest)+",");
   }
   const script=path.join(parent,'.rc1-exec-'+mode+'-'+process.pid+'.mjs');
   fs.writeFileSync(script,code,{flag:'wx'});
