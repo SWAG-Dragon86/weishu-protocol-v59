@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
-import { engine, engineFolder, candidateDigest, root, prepareRc1, traitRedesign, traitDigest } from './prepare-v59-rc1.mjs';
+import { engine, engineFolder, candidateDigest, root, prepareRc1, traitRedesign, traitDigest, rc3Balance } from './prepare-v59-rc1.mjs';
 import { rcDigest } from '../src/v59-rc1-data.mjs';
 import { adaptTraitNaturalSource } from './v59-trait-natural-source.mjs';
 
@@ -11,7 +11,7 @@ const [mode,...commandArgs]=process.argv.slice(2);
 const auditArg=commandArgs.find(arg=>arg.startsWith('--rc2-policy='));
 const rc2Policy=auditArg?.split('=')[1]??(traitRedesign&&mode==='natural'?'transition':undefined);
 assert.ok(!auditArg || (mode==='natural' && ['fixed','transition'].includes(rc2Policy)));
-const args=commandArgs.filter(arg=>arg!==auditArg && arg!=='--rc2-final' && arg!=='--trait-v12');
+const args=commandArgs.filter(arg=>arg!==auditArg && !['--rc2-final','--trait-v12','--rc3-final-balance','--rc3-pilot'].includes(arg));
 assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','verify'].includes(mode),
   'Choose prepare, natural, routes, marginal, browser, browser-combat or verify');
 function readManifest() {
@@ -43,6 +43,8 @@ if (mode==='prepare') {
   code=code.replaceAll('../Stronghold-Protocol/', '../'+relative+'/')
     .replaceAll("path.join(root, 'Stronghold-Protocol')","path.join(root,'"+relative+"')");
   if(mode==='natural') {
+    if(rc3Balance)code=code.replace(/const routesById = new Map\(\[[\s\S]*?\n\]\);/,
+      "const routesById = new Map(JSON.parse(fs.readFileSync(path.join(root,'data/routes.json'),'utf8')).routes.map(r=>[r.id,r.covenant]));");
     code=code.replace("import { GameData }","import { abyssBossProfile } from '../src/v59-formal-boss.mjs';\n"+
       "import { observeRc1Funds } from '../src/v59-rc1-economy.mjs';\nimport { GameData }")
       .replace("const targets = ['谢拉格', '拉特兰', '叙拉古', '阿戈尔'];",
@@ -62,7 +64,8 @@ if (mode==='prepare') {
       .replace("approvalScope: mode === 'formal' ?","rc1Digest:rosterData.config.weishuRC1.digest, candidateDigest:rosterData.config.weishuRC1.candidateDigest??null, traitDigest:rosterData.config.weishuTraitV12?.digest??null, approvalScope: mode === 'formal' ?");
     if(candidateDigest)code=code
       .replace("const outcome = match.handle(id, { t: 'g.weishu.route', routeId });",
-        "const outcome = match.handle(id, { t: 'g.weishu.route', routeId, ...(routeId==='legacy_rule_015'?{blessing:'martial'}:{}) });")
+        "const outcome = match.handle(id, { t: 'g.weishu.route', routeId, ...(routeId==='legacy_rule_015'?{blessing:"+
+        (rc3Balance?"(process.env.WEISHU_RC3_YAN_BLESSING ?? 'martial')":"'martial'")+"}:{}) });")
       .replace("      const replacements = [...player.board.entries()].filter(([, onField]) => onField.kind === 'chess' && !isTargetElite(onField));",
         `      const canReplaceDuplicate = countGoldens(player, roster) === 8;
       const represented = new Set();
@@ -140,15 +143,16 @@ if (mode==='prepare') {
       .replace("const report = { schema:", "const report = { rc1Digest:'"+manifest.rcDigest+"', traitDigest:"+JSON.stringify(traitDigest)+", schema:");
   }
   if(mode==='browser-combat') {
-    code=code.replace("const report = { pin,", "const report = { pin, rc1Digest:'"+manifest.rcDigest+"', traitDigest:"+JSON.stringify(traitDigest)+",");
+    code=code.replace("const report = { pin,", "const report = { pin, rc1Digest:'"+manifest.rcDigest+"', candidateDigest:"+JSON.stringify(candidateDigest)+", traitDigest:"+JSON.stringify(traitDigest)+",");
   }
   const script=path.join(parent,'.rc1-exec-'+mode+'-'+process.pid+'.mjs');
   fs.writeFileSync(script,code,{flag:'wx'});
   try {
     const defaults=mode==='natural'?['--seed-list','20261124,20261126,20261127,20261134','--rounds','50','--bridge-only',
       '--mature-bridge','--reuse-gear','--adaptive-rosters','--adapt-layout','--boss-preview','--approved-loadouts']:
-      mode==='routes'&&args.includes('--role-value')?['--route-acceptance']:
-      mode==='routes'&&!args.includes('--eternal-probe')?['--route-endurance']: mode==='browser-combat'?['--snapshot-states']:[];
+      mode==='routes'&&args.includes('--role-value')?(args.includes('--route-endurance')?[]:['--route-acceptance']):
+      mode==='routes'&&!args.includes('--eternal-probe')?['--route-endurance']:
+      mode==='browser-combat'&&!args.includes('--closing-routes')?['--snapshot-states']:[];
     const run=spawnSync(process.execPath,[script,...defaults,...args],{cwd:root,stdio:'inherit'});
     if(run.error)throw run.error;
     process.exitCode=run.status ?? 1;

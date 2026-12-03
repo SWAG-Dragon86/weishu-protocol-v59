@@ -7,18 +7,21 @@ import { covenants, rcDigest } from '../src/v59-rc1-data.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const next = process.argv.includes('--next');
 const rc2 = process.argv.includes('--rc2');
-const cross = process.argv.includes('--trait-crossover');
+const rc3Pilot = process.argv.includes('--rc3-pilot');
+const rc3 = rc3Pilot || process.argv.includes('--rc3-final-balance');
+const cross = rc3 || process.argv.includes('--trait-crossover');
 const trait = cross || process.argv.includes('--trait-v12');
 const final = trait || process.argv.includes('--rc2-final');
 const traitReport = path.join(root,'reports','v59-trait-v12');
-const output = path.join(root, 'reports', cross?'v59-trait-v12-crossover':trait?'v59-trait-v12':final?'v59-rc2-final':rc2 ? 'v59-rc2' : next ? 'v59-rc1-next' : 'v59-rc1');
+const output = path.join(root, 'reports', rc3?(rc3Pilot?'v59-rc3':'v59-rc3-delivery'):cross?'v59-trait-v12-crossover':trait?'v59-trait-v12':final?'v59-rc2-final':rc2 ? 'v59-rc2' : next ? 'v59-rc1-next' : 'v59-rc1');
 const results = path.join(root, 'results');
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (file, value) => fs.writeFileSync(path.join(output, file), JSON.stringify(value, null, 2) + '\n');
-const diff = read(path.join(cross?traitReport:output, 'runtime-diff.json'));
+const diff = read(path.join(cross&&!rc3?traitReport:output, 'runtime-diff.json'));
 const cohorts = final && !cross ? read(path.join(output,'cohorts.json')).groups : null;
 const finalData=final?Object.fromEntries(['chess','garrisons','items'].map(name=>[name,
-  read(path.join(root,'运行环境',trait?'v59-trait-v12-engine':'v59-rc2-final-engine','data',name+'.json'))])):null;
+  read(path.join(root,'运行环境',rc3?(rc3Pilot?'v59-rc3-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
+    trait?'v59-trait-v12-engine':'v59-rc2-final-engine','data',name+'.json'))])):null;
 assert.equal(diff.rcDigest, rcDigest);
 const cards = new Map(diff.operators.flatMap(row => row.forms.map(form => [form.id, form])));
 const moduleId = value => value === 'none' ? null : value ?? null;
@@ -157,9 +160,15 @@ const runs = [];
 const earlierTraitRuns=[];
 const rates = new Map(covenants.map(row => [row.bondId, []]));
 const crossInput = cross ? read(path.join(output,'cohorts.json')) : null;
+const freshGroup=process.argv.find(arg=>arg.startsWith('--fresh-result='))?.slice('--fresh-result='.length);
+if(freshGroup){
+  assert.ok(rc3&&/^v59-rc3-reviewed-[\w-]+$/.test(freshGroup),'Invalid RC3 verification result folder');
+  crossInput.groups[freshGroup]={};
+}
 const available = fs.readdirSync(results).filter(name => (trait ? /^v59-trait-v12-[A-Z]$/ : final ? /^v59-rc2-final-[A-Z]$/ : rc2 ? /^v59-rc2-(?:fixed-[ABC]|transition-[A-E])$/ : next ? /^v59-rc1-next-[ABC]$/ :
   /^v59-rc1-(?:natural-final-[ABC]|exact-300-final)-locked$/).test(name));
 if(cross)available.splice(0,available.length,...Object.keys(crossInput.groups));
+if(freshGroup)available.splice(0,available.length,freshGroup);
 if(final)assert.ok(available.length>0);
 else assert.equal(available.length, rc2 ? 8 : next ? 3 : 4, 'Required natural cohorts are missing');
 const supplemental = rc2 ? ['F','G'].map(group => `v59-rc2-transition-${group}`).filter(name =>
@@ -201,7 +210,7 @@ for (const entry of available) {
         expected:crossInput.groups[entry],actual:ledger.cohort.selected.map(row=>row.major)}:{}),
       ...(cohorts?.[entry.at(-1)]?.replicaOf?{replicaOf:cohorts[entry.at(-1)].replicaOf}:{}),
       native, technicallyAdmitted, minimumDamageMet:Boolean(bossResult?.thresholdMet), status:bossResult?.normalized ?
-        'EXACT_300_RESEARCH' : 'RC1_CANDIDATE', formalAccepted:false, seats, boss:bossResult,
+        'EXACT_300_RESEARCH' : rc3?'RC3_CANDIDATE':'RC1_CANDIDATE', formalAccepted:false, seats, boss:bossResult,
       technicalBossPassed:!bossResult?.normalized && technicallyAdmitted && Boolean(bossResult?.valid && bossResult.thresholdMet),
       walletChanges:wallet?.changes.length ?? 0,
       outcome:ledger.outcome });
@@ -241,7 +250,7 @@ if(cross){
       run.seats.some(seat=>seat.major===row.covenant&&!seat.failures.length)).map(run=>run.seed))].sort()]));
   const combined = Object.fromEntries(covenants.map(row=>[row.covenant,
     [...new Set([...coverage[row.covenant],...priorCoverage[row.covenant]])].sort()]));
-  write('admission.json',{scope:'V12_ROSTER_CROSSOVER_RESEARCH_ONLY',traitDigest:diff.traitDigest,
+  write(freshGroup?`admission-${freshGroup}.json`:'admission.json',{scope:rc3?'RC3_NATURAL_RESEARCH_ONLY':'V12_ROSTER_CROSSOVER_RESEARCH_ONLY',traitDigest:diff.traitDigest,
     candidateDigest:diff.candidateDigest,formalAccepted:0,coverage,priorCoverage,combined,runs});
   console.log(JSON.stringify({runs:runs.length,r50:passed.filter(row=>row.reached===50).length,
     fourAdmitted:passed.filter(row=>row.technicallyAdmitted).length,

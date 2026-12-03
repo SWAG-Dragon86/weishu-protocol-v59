@@ -13,6 +13,7 @@ process.env.SP_VERSIONS='act2autochess';
 process.env.SP_COMBAT='server';
 const { runMain }=await import(pathToFileURL(path.join(engine,'server/http/boot.js')));
 const { startServer,roomCodeFromArgv }=await import(pathToFileURL(path.join(engine,'server/index.js')));
-console.log(build.traitDigest?'[V5.9 Trait V1.2 research] '+build.traitDigest:
+console.log(build.scope==='RC3_RESEARCH_ONLY'?'[V5.9 RC3 research] '+build.candidateDigest:
+  build.traitDigest?'[V5.9 Trait V1.2 research] '+build.traitDigest:
   build.candidateDigest?'[V5.9 RC2 research] '+build.candidateDigest:'[V5.9 RC1] '+build.rcDigest);
 await runMain(()=>startServer({roomCode:roomCodeFromArgv()}));

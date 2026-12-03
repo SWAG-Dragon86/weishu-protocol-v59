@@ -647,6 +647,7 @@ function runLongRoutes({ checkpoints = layers, duration = 120, endurance = false
     }
     for (const bondLayers of checkpoints) for (const scenario of profiles) {
       const options = { scenario, bondId, bondLayers, seconds:duration, gear:equipment,bossBattle:scenario.boss,
+        allowInitialExit:roleValue&&bondId==='egirShip',
         ...(endurance ? { flags:{ layerGainsEnabled:false,weishuEternalLeaderCurve:pulseProfiles.lower } } : {}) };
       const control = runTrial(bundle, members, options);
       let trace;

@@ -89,11 +89,17 @@ function trackNativeFrames() {
   const register = () => {
     const app = globalThis.__SP__;
     if (!app?.net || globalThis.__nativeSnapshots) return;
-    const state = globalThis.__nativeSnapshots = { frames:[], fields:[] };
+    const state = globalThis.__nativeSnapshots = { frames:[], fields:[], spawns:{} };
     const awaitingInitialSnapshot = new Set();
     app.net.on('m.field', field => {
       if (field.units?.length) state.fields.push({ fieldId:field.fieldId, units:field.units });
       awaitingInitialSnapshot.add(field.fieldId);
+    });
+    app.net.on('b.ev', frame => {
+      for (const event of frame.ev ?? []) {
+        if (event[0] !== 'spawn') continue;
+        (state.spawns[frame.fieldId] ??= {})[event[1].id] = event[1];
+      }
     });
     app.net.on('b.snap', frame => {
       state.frames.push({ initial:awaitingInitialSnapshot.delete(frame.fieldId),
@@ -148,6 +154,24 @@ async function checkCombatStateReconnect() {
     frame.units.some(unit => (unit[7] & mask) !== 0));
   await Promise.all(clients.map(client => client.page.waitForFunction(hasState,{ timeout:65000 },UF.SHIELD)
     .then(value=>value.dispose())));
+  const moduleId='uniequip_003_excu2', operatorId='chess_char_5_01_b';
+  // Server-run fields announce starting units with spawn events. m.field is sent when
+  // the player requests a view or reconnects and can omit units already defeated.
+  const prepared = new Map();
+  for (const client of clients) {
+    const sightings = await client.page.evaluate((operatorId,moduleId) => {
+      const trace = globalThis.__nativeSnapshots;
+      return [...trace.fields.map(field=>[field.fieldId,field.units]),
+        ...Object.entries(trace.spawns).map(([id,units])=>[id,Object.values(units)])]
+        .flatMap(([id,units])=>units
+          .filter(unit=>unit.defId===operatorId&&unit.moduleId===moduleId&&unit.skillIndex===2&&unit.ammoSkill===true)
+          .map(unit=>[id,unit]));
+    },operatorId,moduleId);
+    for (const [field,unit] of sightings) {
+      if (!prepared.has(field)) prepared.set(field,new Map());
+      prepared.get(field).set(unit.id,unit);
+    }
+  }
   const levels = [];
   for (const [index,client] of clients.entries()) {
     const witness = clients[index ^ 1];
@@ -176,15 +200,23 @@ async function checkCombatStateReconnect() {
       if (!matched) await new Promise(resolve=>setTimeout(resolve,100));
     }
     assert.ok(matched,'No shared server broadcast after reconnect to seat ' + index);
-    const units = await client.page.evaluate(fieldId => globalThis.__nativeSnapshots.fields.find(field =>
+    const units = await client.page.evaluate(fieldId => globalThis.__nativeSnapshots.fields.findLast(field =>
       field.fieldId === fieldId)?.units ?? [],matched.fieldId);
-    assert.ok(units.some(unit => unit.defId === 'chess_char_5_01_b' && unit.moduleId === 'uniequip_003_excu2' &&
-      unit.skillIndex === 2 && unit.ammoSkill === true));
+    const before=prepared.get(matched.fieldId);
+    assert.ok(before?.size,'No server spawn or field metadata for the selected module in ' + matched.fieldId);
+    const restored=units.filter(row=>before.has(row.id));
+    for (const unit of restored) assert.deepEqual(
+      [unit.defId,unit.moduleId,unit.skillIndex,unit.ammoSkill],[operatorId,moduleId,2,true]);
+    for (const [id] of matched.ammo) {
+      if (before.has(id)) assert.ok(restored.some(unit=>unit.id===id),'Active ammo operator lost module metadata');
+    }
     assert.ok(units.some(unit => unit.kind === 'token' && unit.ownerCharId === 'char_427_vigil'));
-    levels.push({ client:index, frame:matched, module:units.find(unit => unit.defId === 'chess_char_5_01_b') });
+    levels.push({ client:index, frame:matched, module:restored[0]??null, preReconnectModules:[...before.values()] });
     step('reconnected-seat-' + index,{ field:matched.fieldId,gameTime:matched.gt });
   }
   assert.equal(new Set(levels.map(sample => sample.frame.boss.max)).size,1);
+  assert.deepEqual(new Set(levels.filter(sample=>sample.module).map(sample=>sample.frame.fieldId)),
+    new Set(levels.map(sample=>sample.frame.fieldId)),'Verify the chosen module after reconnect in each Boss field');
   step('four-combat-reconnects-recovered-ammo-shield-wolf-module-and-shared-pool',{ levels });
 }
 
@@ -289,9 +321,12 @@ async function checkClosingRoutes() {
       if (!net) return;
       clearInterval(timer);
       globalThis.__reconnectedUnitFrames = [];
+      const awaitingInitialSnapshot = new Set();
+      net.on('m.field', field => awaitingInitialSnapshot.add(field.fieldId));
       net.on('b.snap', msg => {
+        const initial=awaitingInitialSnapshot.delete(msg.fieldId);
         if (msg.boss) globalThis.__reconnectedPool = { gt:msg.gt, boss:msg.boss };
-        if (msg.weishuResearch) {
+        if (msg.weishuResearch&&!initial) {
           globalThis.__reconnectedUnitFrames.push({ gt:msg.gt, fieldId:msg.fieldId, units:msg.units,
             ammo:msg.ammo ?? [], wolves:msg.wolves ?? [], bondTimers:msg.bondTimers ?? [] });
           if (globalThis.__reconnectedUnitFrames.length > 200) globalThis.__reconnectedUnitFrames.shift();
@@ -328,18 +363,23 @@ async function checkClosingRoutes() {
   assert.deepEqual(reconnectPool.boss, poolWitness);
   step('combat-reconnect-restored-both-battle-states-and-equipment',
     { before, after, witness, reconnectPool, pools:pools.map(pool => pool.at(-1)) });
-  await wait(host, mask => globalThis.__reconnectedUnitFrames?.some(frame =>
-    frame.units?.some(unit => (unit[7] & mask) !== 0)), UF.SKILL);
-  const skillFrame = await host.page.evaluate(mask => globalThis.__reconnectedUnitFrames.find(frame =>
-    frame.units?.some(unit => (unit[7] & mask) !== 0)), UF.SKILL);
-  await wait(ursus, ({ gt, fieldId }) => globalThis.__routeFrames.some(frame =>
-    frame.gt === gt && frame.fieldId === fieldId), skillFrame);
-  const expectedFrame = await ursus.page.evaluate(({ gt, fieldId }) => {
-    const { units, ammo, wolves, bondTimers } = globalThis.__routeFrames.find(frame =>
-      frame.gt === gt && frame.fieldId === fieldId);
-    return { gt, fieldId, units, ammo, wolves, bondTimers };
-  }, skillFrame);
-  assert.deepEqual(skillFrame, expectedFrame);
+  let skillFrame;
+  for (let attempt=0; !skillFrame&&attempt<70; attempt++) {
+    const samples=await host.page.evaluate(mask=>globalThis.__reconnectedUnitFrames.filter(frame=>
+      frame.units?.some(unit=>(unit[7]&mask)!==0)).slice(-24),UF.SKILL);
+    const keys=samples.map(({gt,fieldId})=>({gt,fieldId}));
+    const expected=await ursus.page.evaluate(keys=>{
+      const same=globalThis.__routeFrames.find(frame=>keys.some(row=>row.gt===frame.gt&&row.fieldId===frame.fieldId));
+      if(!same)return null;
+      const {gt,fieldId,units,ammo,wolves,bondTimers}=same;
+      return {gt,fieldId,units,ammo,wolves,bondTimers};
+    },keys);
+    if(expected){
+      skillFrame=samples.find(row=>row.gt===expected.gt&&row.fieldId===expected.fieldId);
+      assert.deepEqual(skillFrame,expected);
+    }else await new Promise(resolve=>setTimeout(resolve,100));
+  }
+  assert.ok(skillFrame,'No shared broadcast with an active skill after reconnect');
   step('reconnected-browser-matches-server-snapshot-for-active-skills',
     { gameTime:skillFrame.gt, field:skillFrame.fieldId,
       activeSkillUnits:skillFrame.units.filter(unit => (unit[7] & UF.SKILL) !== 0).map(unit => unit[0]),

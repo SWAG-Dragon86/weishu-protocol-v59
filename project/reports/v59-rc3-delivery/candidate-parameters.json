@@ -1,0 +1,2106 @@
+{
+  "candidateDigest": "36491851da2fdd3aa39c29290c7b82e3f21576dc2b7ff2f654604e7dab1d80a5",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "profile": {
+    "status": "RESEARCH_CANDIDATE_PENDING_TECHNICAL_VALIDATION",
+    "baselineCommit": "16d236439da03a5e9350b5aa14d3d274271a1ed3",
+    "bonds": {
+      "lateranoShip": {
+        "longSlope": 0.0055
+      },
+      "yanShip": {
+        "anchorDelta": 0.45
+      },
+      "victoriaShip": {
+        "anchorDelta": 0.35,
+        "longSlope": 0.0016
+      },
+      "lethaniaShip": {
+        "anchorDelta": 0.45
+      },
+      "iberiaShip": {
+        "anchorDelta": 0.1
+      },
+      "ursusShip": {
+        "anchorDelta": 0.45
+      }
+    },
+    "routes": {
+      "legacy_rule_013": {
+        "anchorDelta": 0.55
+      },
+      "legacy_rule_014": {
+        "anchorDelta": 0.45
+      },
+      "legacy_rule_015": {
+        "anchorDelta": 0.15
+      },
+      "legacy_rule_018": {
+        "anchorDelta": 1.1
+      },
+      "legacy_rule_019": {
+        "anchorDelta": 38000
+      },
+      "legacy_rule_022": {
+        "anchorDelta": 1.8
+      },
+      "legacy_rule_025": {
+        "anchorDelta": 4.6
+      },
+      "legacy_rule_027": {
+        "anchorDelta": 1.1
+      },
+      "legacy_rule_028": {
+        "anchorDelta": 3.4
+      },
+      "legacy_rule_029": {
+        "anchorDelta": 0.9
+      },
+      "legacy_rule_031": {
+        "anchorDelta": 1.4
+      },
+      "legacy_rule_032": {
+        "anchorDelta": 75
+      },
+      "legacy_rule_033": {
+        "anchorDelta": 0.72
+      }
+    }
+  },
+  "changes": [
+    {
+      "id": "lateranoShip",
+      "category": "bonds",
+      "name": "拉特兰",
+      "code": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "slope": 0.00718,
+        "oldSlope": 0.015,
+        "oldBase": 0.05,
+        "field": "ammo_percent_per_stack"
+      },
+      "candidate": {
+        "slope": 0.00718,
+        "oldSlope": 0.015,
+        "oldBase": 0.05,
+        "field": "ammo_percent_per_stack",
+        "rc3": {
+          "longSlope": 0.0055
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 4.05,
+          "after": 4.05
+        },
+        {
+          "layers": 300,
+          "before": 4.768,
+          "after": 4.768
+        },
+        {
+          "layers": 1001,
+          "before": 9.801179999999999,
+          "after": 8.623499999999998
+        },
+        {
+          "layers": 1600,
+          "before": 14.102,
+          "after": 11.918
+        },
+        {
+          "layers": 2200,
+          "before": 18.41,
+          "after": 15.218
+        },
+        {
+          "layers": 3000,
+          "before": 24.154,
+          "after": 19.618
+        },
+        {
+          "layers": 10000,
+          "before": 74.414,
+          "after": 58.118
+        }
+      ],
+      "comparison": [],
+      "changed": true
+    },
+    {
+      "id": "yanShip",
+      "category": "bonds",
+      "name": "炎",
+      "code": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "slope": 0.0135,
+        "oldSlope": 0.009,
+        "oldBase": 0.23,
+        "field": "atk_per_stack"
+      },
+      "candidate": {
+        "slope": 0.0135,
+        "oldSlope": 0.009,
+        "oldBase": 0.23,
+        "field": "atk_per_stack",
+        "rc3": {
+          "anchorDelta": 0.45
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 3.03,
+          "after": 3.03
+        },
+        {
+          "layers": 300,
+          "before": 4.38,
+          "after": 4.83
+        },
+        {
+          "layers": 1001,
+          "before": 13.843499999999999,
+          "after": 14.293499999999998
+        },
+        {
+          "layers": 1600,
+          "before": 21.93,
+          "after": 22.38
+        },
+        {
+          "layers": 2200,
+          "before": 30.03,
+          "after": 30.48
+        },
+        {
+          "layers": 3000,
+          "before": 40.83,
+          "after": 41.28
+        },
+        {
+          "layers": 10000,
+          "before": 135.33,
+          "after": 135.78
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "old": 141738.36003536358,
+          "candidate": 158253.9668130111,
+          "healingBefore": 20731.175387229334,
+          "healingAfter": 19252.612000229332,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 2046443.7594311815,
+          "candidate": 2251329.7093576416,
+          "healingBefore": 22031.470552599996,
+          "healingAfter": 25282.141570199998,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "old": 112016.23163200356,
+          "candidate": 120991.6273300089,
+          "healingBefore": 20655.013050971185,
+          "healingAfter": 21593.445800634552,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "old": 1148455.4988101646,
+          "candidate": 1236964.5482007768,
+          "healingBefore": 24054.5710412752,
+          "healingAfter": 22005.3170290672,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 371571.1364065949,
+          "candidate": 398863.88071046025,
+          "healingBefore": 17617.960031946663,
+          "healingAfter": 17617.960031946663,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "old": 112016.23163200356,
+          "candidate": 120991.6273300089,
+          "healingBefore": 19625.34194502213,
+          "healingAfter": 20666.376885786132,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "old": 1372866.7312288377,
+          "candidate": 1476306.4340118505,
+          "healingBefore": 26633.447034999997,
+          "healingAfter": 25082.979970199995,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "old": 1148455.4988101646,
+          "candidate": 1236964.5482007768,
+          "healingBefore": 25966.679148866206,
+          "healingAfter": 23804.49687558591,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "victoriaShip",
+      "category": "bonds",
+      "name": "维多利亚",
+      "code": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "slope": 0.002,
+        "oldSlope": 0.008,
+        "oldBase": 1.25,
+        "field": "damage_scale_per_stack"
+      },
+      "candidate": {
+        "slope": 0.002,
+        "oldSlope": 0.008,
+        "oldBase": 1.25,
+        "field": "damage_scale_per_stack",
+        "rc3": {
+          "anchorDelta": 0.35,
+          "longSlope": 0.0016
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 2.85,
+          "after": 2.85
+        },
+        {
+          "layers": 300,
+          "before": 3.0500000000000003,
+          "after": 3.4000000000000004
+        },
+        {
+          "layers": 1001,
+          "before": 4.452,
+          "after": 4.5216
+        },
+        {
+          "layers": 1600,
+          "before": 5.65,
+          "after": 5.48
+        },
+        {
+          "layers": 2200,
+          "before": 6.85,
+          "after": 6.4399999999999995
+        },
+        {
+          "layers": 3000,
+          "before": 8.450000000000001,
+          "after": 7.7200000000000015
+        },
+        {
+          "layers": 10000,
+          "before": 22.450000000000003,
+          "after": 18.92
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261125,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 1499797.886312373,
+          "candidate": 1651623.1708112117,
+          "healingBefore": 12211.185110752,
+          "healingAfter": 12211.185110752,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261125,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 1488611.3959491383,
+          "candidate": 1672577.2345615774,
+          "healingBefore": 12211.185110752,
+          "healingAfter": 12211.185110752,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 1703849.901829848,
+          "candidate": 1906098.2547880206,
+          "healingBefore": 17443.94806779203,
+          "healingAfter": 17443.94806779203,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 1733000.3570224158,
+          "candidate": 1948621.394044891,
+          "healingBefore": 19217.42910779203,
+          "healingAfter": 18075.037357792033,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "lethaniaShip",
+      "category": "bonds",
+      "name": "莱塔尼亚",
+      "code": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "slope": 0.002,
+        "oldSlope": 0.01,
+        "oldBase": 0.3,
+        "field": "atk_per_stack"
+      },
+      "candidate": {
+        "slope": 0.002,
+        "oldSlope": 0.01,
+        "oldBase": 0.3,
+        "field": "atk_per_stack",
+        "rc3": {
+          "anchorDelta": 0.45
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 3.3,
+          "after": 3.3
+        },
+        {
+          "layers": 300,
+          "before": 3.5,
+          "after": 3.95
+        },
+        {
+          "layers": 1001,
+          "before": 4.902,
+          "after": 5.352
+        },
+        {
+          "layers": 1600,
+          "before": 6.1,
+          "after": 6.55
+        },
+        {
+          "layers": 2200,
+          "before": 7.3,
+          "after": 7.75
+        },
+        {
+          "layers": 3000,
+          "before": 8.9,
+          "after": 9.35
+        },
+        {
+          "layers": 10000,
+          "before": 22.900000000000002,
+          "after": 23.35
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 531634.1508857328,
+          "candidate": 582223.9011285156,
+          "healingBefore": 171114.95601320924,
+          "healingAfter": 196176.357963673,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 771150.8000625372,
+          "candidate": 822826.9131940324,
+          "healingBefore": 92720.25776847864,
+          "healingAfter": 94740.37550587862,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 596454.0190488826,
+          "candidate": 633408.7098067869,
+          "healingBefore": 83774.97742148182,
+          "healingAfter": 98973.06461916058,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 793466.460156545,
+          "candidate": 860367.614264315,
+          "healingBefore": 182482.90997873474,
+          "healingAfter": 206991.74588873447,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "iberiaShip",
+      "category": "bonds",
+      "name": "伊比利亚",
+      "code": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "slope": 0.000312,
+        "oldSlope": 0.0006,
+        "oldBase": 0.11,
+        "field": "dot_atk_scale_per_stack"
+      },
+      "candidate": {
+        "slope": 0.000312,
+        "oldSlope": 0.0006,
+        "oldBase": 0.11,
+        "field": "dot_atk_scale_per_stack",
+        "rc3": {
+          "anchorDelta": 0.1
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.22999999999999998,
+          "after": 0.22999999999999998
+        },
+        {
+          "layers": 300,
+          "before": 0.2612,
+          "after": 0.36119999999999997
+        },
+        {
+          "layers": 1001,
+          "before": 0.479912,
+          "after": 0.579912
+        },
+        {
+          "layers": 1600,
+          "before": 0.6668,
+          "after": 0.7667999999999999
+        },
+        {
+          "layers": 2200,
+          "before": 0.854,
+          "after": 0.954
+        },
+        {
+          "layers": 3000,
+          "before": 1.1036,
+          "after": 1.2036
+        },
+        {
+          "layers": 10000,
+          "before": 3.2876,
+          "after": 3.3876
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "old": 1461368.238582017,
+          "candidate": 1627737.172415685,
+          "healingBefore": 6984.067007999996,
+          "healingAfter": 6984.067007999996,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 617504.1632128581,
+          "candidate": 756726.4501944799,
+          "healingBefore": 6442.782519999998,
+          "healingAfter": 6442.782519999998,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "old": 915594.6319362503,
+          "candidate": 1021903.8740126714,
+          "healingBefore": 6442.782519999999,
+          "healingAfter": 6442.782519999999,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 741040.6905744076,
+          "candidate": 874450.8763629664,
+          "healingBefore": 6984.067007999997,
+          "healingAfter": 6984.067007999997,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "ursusShip",
+      "category": "bonds",
+      "name": "乌萨斯",
+      "code": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "slope": 0.00416,
+        "oldSlope": 0.0075,
+        "oldBase": 0.35,
+        "field": "atk_per_stack"
+      },
+      "candidate": {
+        "slope": 0.00416,
+        "oldSlope": 0.0075,
+        "oldBase": 0.35,
+        "field": "atk_per_stack",
+        "rc3": {
+          "anchorDelta": 0.45
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 2.85,
+          "after": 2.85
+        },
+        {
+          "layers": 300,
+          "before": 3.266,
+          "after": 3.716
+        },
+        {
+          "layers": 1001,
+          "before": 6.18216,
+          "after": 6.63216
+        },
+        {
+          "layers": 1600,
+          "before": 8.674,
+          "after": 9.123999999999999
+        },
+        {
+          "layers": 2200,
+          "before": 11.169999999999998,
+          "after": 11.619999999999997
+        },
+        {
+          "layers": 3000,
+          "before": 14.498,
+          "after": 14.947999999999999
+        },
+        {
+          "layers": 10000,
+          "before": 43.617999999999995,
+          "after": 44.068
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 947472.8707329519,
+          "candidate": 1027717.7143368907,
+          "healingBefore": 16888.053833323,
+          "healingAfter": 16748.053833323,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 716197.8302336168,
+          "candidate": 782303.228622511,
+          "healingBefore": 18651.360427707714,
+          "healingAfter": 18557.321478507714,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 716806.0185404941,
+          "candidate": 804872.176346127,
+          "healingBefore": 14485.21530340013,
+          "healingAfter": 14505.980279600126,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 656620.7637350038,
+          "candidate": 716928.3873580396,
+          "healingBefore": 14658.650726200001,
+          "healingAfter": 14645.789192200002,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_013",
+      "category": "routes",
+      "name": "终末狙击",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.15,
+        "perLayer": 0.000555556
+      },
+      "candidate": {
+        "base": 0.15,
+        "perLayer": 0.000555556,
+        "rc3": {
+          "anchorDelta": 0.55
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.15,
+          "after": 0.15
+        },
+        {
+          "layers": 300,
+          "before": 0.2055556,
+          "after": 0.7555556000000001
+        },
+        {
+          "layers": 1001,
+          "before": 0.595000356,
+          "after": 1.1450003560000002
+        },
+        {
+          "layers": 1600,
+          "before": 0.9277784,
+          "after": 1.4777784
+        },
+        {
+          "layers": 2200,
+          "before": 1.261112,
+          "after": 1.811112
+        },
+        {
+          "layers": 3000,
+          "before": 1.7055567999999999,
+          "after": 2.2555568
+        },
+        {
+          "layers": 10000,
+          "before": 5.5944488,
+          "after": 6.1444488
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_013",
+          "blessing": null,
+          "old": 1685855.7325276695,
+          "candidate": 1835626.2118509952,
+          "healingBefore": 2573.3520000000003,
+          "healingAfter": 2471.376,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_013",
+          "blessing": null,
+          "old": 2445326.538598573,
+          "candidate": 2595111.0812929645,
+          "healingBefore": 2461.4158400000006,
+          "healingAfter": 2461.4158400000006,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_014",
+      "category": "routes",
+      "name": "灼燃",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.12,
+        "perLayer": 0.00035,
+        "extras": {
+          "emberHPPerGameSec": {
+            "200": 8000,
+            "300": 8500,
+            "1001": 12005,
+            "1600": 15000,
+            "2200": 18000,
+            "3000": 22000,
+            "10000": 57000
+          },
+          "emberDurationSec": 10,
+          "cooldownElementalFragilityPct": 18,
+          "directHitElementalToHpConversion": {
+            "200": 8,
+            "300": 8,
+            "1001": 4.293184489,
+            "1600": 3.965517241,
+            "2200": 3.829268293,
+            "3000": 3.736842105,
+            "10000": 3.568527919
+          },
+          "retainElementalProc": "0.12+0.00035*(L-200) per direct effective hit",
+          "yanYouRemovedPermanently": true,
+          "extraDamageRecursionForbidden": true
+        },
+        "emberBase": 2000,
+        "cooldownConversionRatio": 1
+      },
+      "candidate": {
+        "base": 0.12,
+        "perLayer": 0.00035,
+        "extras": {
+          "emberHPPerGameSec": {
+            "200": 8000,
+            "300": 8500,
+            "1001": 12005,
+            "1600": 15000,
+            "2200": 18000,
+            "3000": 22000,
+            "10000": 57000
+          },
+          "emberDurationSec": 10,
+          "cooldownElementalFragilityPct": 18,
+          "directHitElementalToHpConversion": {
+            "200": 8,
+            "300": 8,
+            "1001": 4.293184489,
+            "1600": 3.965517241,
+            "2200": 3.829268293,
+            "3000": 3.736842105,
+            "10000": 3.568527919
+          },
+          "retainElementalProc": "0.12+0.00035*(L-200) per direct effective hit",
+          "yanYouRemovedPermanently": true,
+          "extraDamageRecursionForbidden": true
+        },
+        "emberBase": 2000,
+        "cooldownConversionRatio": 1,
+        "rc3": {
+          "anchorDelta": 0.45
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.12,
+          "after": 0.12
+        },
+        {
+          "layers": 300,
+          "before": 0.155,
+          "after": 0.605
+        },
+        {
+          "layers": 1001,
+          "before": 0.40035,
+          "after": 0.8503499999999999
+        },
+        {
+          "layers": 1600,
+          "before": 0.61,
+          "after": 1.06
+        },
+        {
+          "layers": 2200,
+          "before": 0.82,
+          "after": 1.27
+        },
+        {
+          "layers": 3000,
+          "before": 1.1,
+          "after": 1.55
+        },
+        {
+          "layers": 10000,
+          "before": 3.5500000000000003,
+          "after": 4
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 371571.1364065949,
+          "candidate": 548996.9644882474,
+          "healingBefore": 17617.960031946663,
+          "healingAfter": 15744.25084073333,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 2046443.7594311815,
+          "candidate": 2474649.6730280444,
+          "healingBefore": 22031.470552599996,
+          "healingAfter": 25043.1476502,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_015",
+      "category": "routes",
+      "name": "人间百艺",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.15,
+        "perLayer": 0.000445545
+      },
+      "candidate": {
+        "base": 0.15,
+        "perLayer": 0.000445545,
+        "rc3": {
+          "anchorDelta": 0.15
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.15,
+          "after": 0.15
+        },
+        {
+          "layers": 300,
+          "before": 0.1945545,
+          "after": 0.3445545
+        },
+        {
+          "layers": 1001,
+          "before": 0.5068815449999999,
+          "after": 0.656881545
+        },
+        {
+          "layers": 1600,
+          "before": 0.773763,
+          "after": 0.923763
+        },
+        {
+          "layers": 2200,
+          "before": 1.0410899999999998,
+          "after": 1.1910899999999998
+        },
+        {
+          "layers": 3000,
+          "before": 1.3975259999999998,
+          "after": 1.5475259999999997
+        },
+        {
+          "layers": 10000,
+          "before": 4.516341000000001,
+          "after": 4.666341000000001
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "old": 112016.23163200356,
+          "candidate": 112016.23163200356,
+          "healingBefore": 19625.34194502213,
+          "healingAfter": 18967.87370502213,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "old": 1372866.7312288377,
+          "candidate": 1530789.2540120073,
+          "healingBefore": 26633.447034999997,
+          "healingAfter": 25082.979970199995,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "old": 1148455.4988101646,
+          "candidate": 1148455.4988101646,
+          "healingBefore": 25966.679148866206,
+          "healingAfter": 26115.415059266023,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "old": 141738.36003536358,
+          "candidate": 233758.84359263815,
+          "healingBefore": 20731.175387229334,
+          "healingAfter": 21446.53262926933,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "old": 112016.23163200356,
+          "candidate": 112016.23163200356,
+          "healingBefore": 20655.013050971185,
+          "healingAfter": 20792.49139927694,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "old": 1148455.4988101646,
+          "candidate": 1148455.4988101646,
+          "healingBefore": 24054.5710412752,
+          "healingAfter": 22767.1908812752,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_018",
+      "category": "routes",
+      "name": "装备进化",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.14,
+        "perLayer": 0.000392982
+      },
+      "candidate": {
+        "base": 0.14,
+        "perLayer": 0.000392982,
+        "rc3": {
+          "anchorDelta": 1.1
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.14,
+          "after": 0.14
+        },
+        {
+          "layers": 300,
+          "before": 0.17929820000000002,
+          "after": 1.2792982000000002
+        },
+        {
+          "layers": 1001,
+          "before": 0.454778582,
+          "after": 1.554778582
+        },
+        {
+          "layers": 1600,
+          "before": 0.6901748,
+          "after": 1.7901748
+        },
+        {
+          "layers": 2200,
+          "before": 0.925964,
+          "after": 2.025964
+        },
+        {
+          "layers": 3000,
+          "before": 1.2403496,
+          "after": 2.3403496
+        },
+        {
+          "layers": 10000,
+          "before": 3.9912236,
+          "after": 5.0912236
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261131,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 2748124.9544329196,
+          "candidate": 3637271.9897345677,
+          "healingBefore": 13207.192812063999,
+          "healingAfter": 13511.775505743997,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 2843651.0987944715,
+          "candidate": 3764088.774829399,
+          "healingBefore": 17443.94806779203,
+          "healingAfter": 17443.94806779203,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 2582706.1100667324,
+          "candidate": 3405015.8755034804,
+          "healingBefore": 13724.94052818403,
+          "healingAfter": 13582.083528184026,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261125,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 2431805.259519778,
+          "candidate": 3167915.2713719886,
+          "healingBefore": 12211.185110752,
+          "healingAfter": 12211.185110752,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_019",
+      "category": "routes",
+      "name": "帝国军团",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 5500,
+        "perLayer": 5,
+        "extras": {
+          "chargePerLegalEquipHolderAttack": {
+            "200": 20,
+            "300": 24,
+            "1001": 52.04,
+            "1600": 76,
+            "2200": 100,
+            "3000": 132,
+            "10000": 412
+          },
+          "chargeThreshold": 100,
+          "radius": 2,
+          "canHitAirAndGround": true
+        }
+      },
+      "candidate": {
+        "base": 5500,
+        "perLayer": 5,
+        "extras": {
+          "chargePerLegalEquipHolderAttack": {
+            "200": 20,
+            "300": 24,
+            "1001": 52.04,
+            "1600": 76,
+            "2200": 100,
+            "3000": 132,
+            "10000": 412
+          },
+          "chargeThreshold": 100,
+          "radius": 2,
+          "canHitAirAndGround": true
+        },
+        "rc3": {
+          "anchorDelta": 38000
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 5500,
+          "after": 5500
+        },
+        {
+          "layers": 300,
+          "before": 6000,
+          "after": 44000
+        },
+        {
+          "layers": 1001,
+          "before": 9505,
+          "after": 47505
+        },
+        {
+          "layers": 1600,
+          "before": 12500,
+          "after": 50500
+        },
+        {
+          "layers": 2200,
+          "before": 15500,
+          "after": 53500
+        },
+        {
+          "layers": 3000,
+          "before": 19500,
+          "after": 57500
+        },
+        {
+          "layers": 10000,
+          "before": 54500,
+          "after": 92500
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 2759130.436896,
+          "candidate": 3226439.0931360014,
+          "healingBefore": 13724.940528184026,
+          "healingAfter": 12883.671528184004,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261125,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 2717625.219523212,
+          "candidate": 3208768.7793632112,
+          "healingBefore": 12211.185110752,
+          "healingAfter": 11584.774483551999,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261131,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 2813756.1989903823,
+          "candidate": 3281756.1989903823,
+          "healingBefore": 13207.192812063999,
+          "healingAfter": 13511.775505743997,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 2864609.383648023,
+          "candidate": 3420235.6746680196,
+          "healingBefore": 16834.29466779203,
+          "healingAfter": 16834.29466779203,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_022",
+      "category": "routes",
+      "name": "极限吞噬",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.1,
+        "perLayer": 0.000166667
+      },
+      "candidate": {
+        "base": 0.1,
+        "perLayer": 0.000166667,
+        "rc3": {
+          "anchorDelta": 1.8
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.1,
+          "after": 0.1
+        },
+        {
+          "layers": 300,
+          "before": 0.11666670000000001,
+          "after": 1.9166667
+        },
+        {
+          "layers": 1001,
+          "before": 0.233500267,
+          "after": 2.033500267
+        },
+        {
+          "layers": 1600,
+          "before": 0.3333338,
+          "after": 2.1333338
+        },
+        {
+          "layers": 2200,
+          "before": 0.433334,
+          "after": 2.233334
+        },
+        {
+          "layers": 3000,
+          "before": 0.5666676,
+          "after": 2.3666676
+        },
+        {
+          "layers": 10000,
+          "before": 1.7333366000000001,
+          "after": 3.5333366
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 209627.76496558823,
+          "candidate": 353232.68826619163,
+          "healingBefore": 59898.497164684886,
+          "healingAfter": 57061.56939300235,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261124,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 274400.54912447184,
+          "candidate": 418343.2330190316,
+          "healingBefore": 49395.69522633261,
+          "healingAfter": 49119.47051693271,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_025",
+      "category": "routes",
+      "name": "血债清算",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.22,
+        "perLayer": 0.000733333
+      },
+      "candidate": {
+        "base": 0.22,
+        "perLayer": 0.000733333,
+        "rc3": {
+          "anchorDelta": 4.6
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.22,
+          "after": 0.22
+        },
+        {
+          "layers": 300,
+          "before": 0.2933333,
+          "after": 4.8933333
+        },
+        {
+          "layers": 1001,
+          "before": 0.8073997329999999,
+          "after": 5.407399732999999
+        },
+        {
+          "layers": 1600,
+          "before": 1.2466662,
+          "after": 5.8466662
+        },
+        {
+          "layers": 2200,
+          "before": 1.686666,
+          "after": 6.286665999999999
+        },
+        {
+          "layers": 3000,
+          "before": 2.2733324,
+          "after": 6.8733324
+        },
+        {
+          "layers": 10000,
+          "before": 7.406663399999999,
+          "after": 12.006663399999999
+        }
+      ],
+      "comparison": [],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_027",
+      "category": "routes",
+      "name": "骑士誓约",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.1,
+        "perLayer": 0.000098039
+      },
+      "candidate": {
+        "base": 0.1,
+        "perLayer": 0.000098039,
+        "rc3": {
+          "anchorDelta": 1.1
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.1,
+          "after": 0.1
+        },
+        {
+          "layers": 300,
+          "before": 0.10980390000000001,
+          "after": 1.2098039
+        },
+        {
+          "layers": 1001,
+          "before": 0.178529239,
+          "after": 1.278529239
+        },
+        {
+          "layers": 1600,
+          "before": 0.2372546,
+          "after": 1.3372546
+        },
+        {
+          "layers": 2200,
+          "before": 0.296078,
+          "after": 1.3960780000000002
+        },
+        {
+          "layers": 3000,
+          "before": 0.3745092,
+          "after": 1.4745092
+        },
+        {
+          "layers": 10000,
+          "before": 1.0607822,
+          "after": 2.1607822
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261203,
+          "route": "legacy_rule_027",
+          "blessing": null,
+          "old": 1629899.4973628446,
+          "candidate": 1815407.307474304,
+          "healingBefore": 4028.6459800000002,
+          "healingAfter": 4245.455980000001,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261124,
+          "route": "legacy_rule_027",
+          "blessing": null,
+          "old": 2273965.378132561,
+          "candidate": 2360006.6992771905,
+          "healingBefore": 5846.044047088581,
+          "healingAfter": 5756.2412,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_028",
+      "category": "routes",
+      "name": "失谐禁谱",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.45,
+        "perLayer": 0.001363636
+      },
+      "candidate": {
+        "base": 0.45,
+        "perLayer": 0.001363636,
+        "rc3": {
+          "anchorDelta": 3.4
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.45,
+          "after": 0.45
+        },
+        {
+          "layers": 300,
+          "before": 0.5863636,
+          "after": 3.9863636
+        },
+        {
+          "layers": 1001,
+          "before": 1.542272436,
+          "after": 4.942272436
+        },
+        {
+          "layers": 1600,
+          "before": 2.3590904000000004,
+          "after": 5.7590904
+        },
+        {
+          "layers": 2200,
+          "before": 3.1772720000000003,
+          "after": 6.577272000000001
+        },
+        {
+          "layers": 3000,
+          "before": 4.2681808000000006,
+          "after": 7.6681808
+        },
+        {
+          "layers": 10000,
+          "before": 13.8136328,
+          "after": 17.2136328
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 531634.1508857328,
+          "candidate": 592005.2491257321,
+          "healingBefore": 171114.95601320924,
+          "healingAfter": 168706.72397450043,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 596454.0190488826,
+          "candidate": 667611.9829128813,
+          "healingBefore": 83774.97742148182,
+          "healingAfter": 88962.4977685542,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_029",
+      "category": "routes",
+      "name": "命运变奏",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.16,
+        "perLayer": 0.000484848
+      },
+      "candidate": {
+        "base": 0.16,
+        "perLayer": 0.000484848,
+        "rc3": {
+          "anchorDelta": 0.9
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.16,
+          "after": 0.16
+        },
+        {
+          "layers": 300,
+          "before": 0.2084848,
+          "after": 1.1084848
+        },
+        {
+          "layers": 1001,
+          "before": 0.548363248,
+          "after": 1.4483632480000002
+        },
+        {
+          "layers": 1600,
+          "before": 0.8387872000000001,
+          "after": 1.7387872
+        },
+        {
+          "layers": 2200,
+          "before": 1.129696,
+          "after": 2.029696
+        },
+        {
+          "layers": 3000,
+          "before": 1.5175744,
+          "after": 2.4175744
+        },
+        {
+          "layers": 10000,
+          "before": 4.9115104,
+          "after": 5.8115104
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 771150.8000625372,
+          "candidate": 1850464.5727992896,
+          "healingBefore": 92720.25776847864,
+          "healingAfter": 86882.05850865491,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 793466.460156545,
+          "candidate": 2166358.9514551237,
+          "healingBefore": 182482.90997873474,
+          "healingAfter": 236354.58911169387,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_031",
+      "category": "routes",
+      "name": "深潮蔓延",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.1,
+        "perLayer": 0.00026087
+      },
+      "candidate": {
+        "base": 0.1,
+        "perLayer": 0.00026087,
+        "rc3": {
+          "anchorDelta": 1.4
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.1,
+          "after": 0.1
+        },
+        {
+          "layers": 300,
+          "before": 0.126087,
+          "after": 1.526087
+        },
+        {
+          "layers": 1001,
+          "before": 0.30895687000000005,
+          "after": 1.70895687
+        },
+        {
+          "layers": 1600,
+          "before": 0.465218,
+          "after": 1.865218
+        },
+        {
+          "layers": 2200,
+          "before": 0.62174,
+          "after": 2.02174
+        },
+        {
+          "layers": 3000,
+          "before": 0.8304360000000001,
+          "after": 2.230436
+        },
+        {
+          "layers": 10000,
+          "before": 2.6565260000000004,
+          "after": 4.056526
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 617504.1632128581,
+          "candidate": 959413.9129735995,
+          "healingBefore": 6442.782519999998,
+          "healingAfter": 5116.263919999999,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 741040.6905744076,
+          "candidate": 1162651.6079705302,
+          "healingBefore": 6984.067007999997,
+          "healingAfter": 4720.081967999998,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_032",
+      "category": "routes",
+      "name": "帝国铁军",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 12,
+        "perLayer": 0.03
+      },
+      "candidate": {
+        "base": 12,
+        "perLayer": 0.03,
+        "rc3": {
+          "anchorDelta": 75
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 12,
+          "after": 12
+        },
+        {
+          "layers": 300,
+          "before": 15,
+          "after": 90
+        },
+        {
+          "layers": 1001,
+          "before": 36.03,
+          "after": 111.03
+        },
+        {
+          "layers": 1600,
+          "before": 54,
+          "after": 129
+        },
+        {
+          "layers": 2200,
+          "before": 72,
+          "after": 147
+        },
+        {
+          "layers": 3000,
+          "before": 96,
+          "after": 171
+        },
+        {
+          "layers": 10000,
+          "before": 306,
+          "after": 381
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 716197.8302336168,
+          "candidate": 961682.0611775946,
+          "healingBefore": 18651.360427707714,
+          "healingAfter": 14777.98142389524,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 656620.7637350038,
+          "candidate": 910573.9654169269,
+          "healingBefore": 14658.650726200001,
+          "healingAfter": 13152.761608600107,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    },
+    {
+      "id": "legacy_rule_033",
+      "category": "routes",
+      "name": "皇帝国度",
+      "code": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "parameterFile": "rc3/candidate.json",
+      "current": {
+        "base": 0.15,
+        "perLayer": 0.000394737
+      },
+      "candidate": {
+        "base": 0.15,
+        "perLayer": 0.000394737,
+        "rc3": {
+          "anchorDelta": 0.72
+        }
+      },
+      "points": [
+        {
+          "layers": 200,
+          "before": 0.15,
+          "after": 0.15
+        },
+        {
+          "layers": 300,
+          "before": 0.1894737,
+          "after": 0.9094736999999999
+        },
+        {
+          "layers": 1001,
+          "before": 0.46618433699999995,
+          "after": 1.1861843369999998
+        },
+        {
+          "layers": 1600,
+          "before": 0.7026318,
+          "after": 1.4226318
+        },
+        {
+          "layers": 2200,
+          "before": 0.939474,
+          "after": 1.659474
+        },
+        {
+          "layers": 3000,
+          "before": 1.2552636,
+          "after": 1.9752636
+        },
+        {
+          "layers": 10000,
+          "before": 4.0184226,
+          "after": 4.7384226
+        }
+      ],
+      "comparison": [
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 716806.0185404941,
+          "candidate": 969430.8520442247,
+          "healingBefore": 14485.21530340013,
+          "healingAfter": 11986.96395680013,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 947472.8707329519,
+          "candidate": 1613371.026809778,
+          "healingBefore": 16888.053833323,
+          "healingAfter": 14048.06008947834,
+          "bossSeconds": 60
+        }
+      ],
+      "changed": true
+    }
+  ],
+  "fullBonds": {
+    "lateranoShip": {
+      "slope": 0.00718,
+      "oldSlope": 0.015,
+      "oldBase": 0.05,
+      "field": "ammo_percent_per_stack",
+      "rc3": {
+        "longSlope": 0.0055
+      }
+    },
+    "yanShip": {
+      "slope": 0.0135,
+      "oldSlope": 0.009,
+      "oldBase": 0.23,
+      "field": "atk_per_stack",
+      "rc3": {
+        "anchorDelta": 0.45
+      }
+    },
+    "kjeragShip": {
+      "slope": 0.0102,
+      "oldSlope": 0.01,
+      "oldBase": 1.35,
+      "field": "ex_damage_scale_per_stack"
+    },
+    "victoriaShip": {
+      "slope": 0.002,
+      "oldSlope": 0.008,
+      "oldBase": 1.25,
+      "field": "damage_scale_per_stack",
+      "rc3": {
+        "anchorDelta": 0.35,
+        "longSlope": 0.0016
+      }
+    },
+    "sargonShip": {
+      "slope": 0.22,
+      "oldSlope": 0.22,
+      "oldBase": 5,
+      "field": "time_per_stack"
+    },
+    "egirShip": {
+      "slope": 0.0033,
+      "oldSlope": 0.01,
+      "oldBase": 0.35,
+      "field": "max_hp_per_stack"
+    },
+    "siracusaShip": {
+      "slope": 8,
+      "oldSlope": 50,
+      "oldBase": 5000,
+      "field": "damage_per_stack",
+      "attackSpeedSlope": 0.15
+    },
+    "kazimierzShip": {
+      "slope": 0.01,
+      "oldSlope": 0.01,
+      "oldBase": 0.5,
+      "field": "max_atk_when_born_per_stack"
+    },
+    "lethaniaShip": {
+      "slope": 0.002,
+      "oldSlope": 0.01,
+      "oldBase": 0.3,
+      "field": "atk_per_stack",
+      "rc3": {
+        "anchorDelta": 0.45
+      }
+    },
+    "iberiaShip": {
+      "slope": 0.000312,
+      "oldSlope": 0.0006,
+      "oldBase": 0.11,
+      "field": "dot_atk_scale_per_stack",
+      "rc3": {
+        "anchorDelta": 0.1
+      }
+    },
+    "ursusShip": {
+      "slope": 0.00416,
+      "oldSlope": 0.0075,
+      "oldBase": 0.35,
+      "field": "atk_per_stack",
+      "rc3": {
+        "anchorDelta": 0.45
+      }
+    }
+  },
+  "fullRoutes": {
+    "legacy_rule_012": {
+      "base": 0.1,
+      "perLayer": 0.00037037
+    },
+    "legacy_rule_013": {
+      "base": 0.15,
+      "perLayer": 0.000555556,
+      "rc3": {
+        "anchorDelta": 0.55
+      }
+    },
+    "legacy_rule_014": {
+      "base": 0.12,
+      "perLayer": 0.00035,
+      "extras": {
+        "emberHPPerGameSec": {
+          "200": 8000,
+          "300": 8500,
+          "1001": 12005,
+          "1600": 15000,
+          "2200": 18000,
+          "3000": 22000,
+          "10000": 57000
+        },
+        "emberDurationSec": 10,
+        "cooldownElementalFragilityPct": 18,
+        "directHitElementalToHpConversion": {
+          "200": 8,
+          "300": 8,
+          "1001": 4.293184489,
+          "1600": 3.965517241,
+          "2200": 3.829268293,
+          "3000": 3.736842105,
+          "10000": 3.568527919
+        },
+        "retainElementalProc": "0.12+0.00035*(L-200) per direct effective hit",
+        "yanYouRemovedPermanently": true,
+        "extraDamageRecursionForbidden": true
+      },
+      "emberBase": 2000,
+      "cooldownConversionRatio": 1,
+      "rc3": {
+        "anchorDelta": 0.45
+      }
+    },
+    "legacy_rule_015": {
+      "base": 0.15,
+      "perLayer": 0.000445545,
+      "rc3": {
+        "anchorDelta": 0.15
+      }
+    },
+    "legacy_rule_016": {
+      "base": 30000,
+      "perLayer": 125
+    },
+    "legacy_rule_017": {
+      "base": 38,
+      "perLayer": 0.27,
+      "rc2Slope200To300": 0.42
+    },
+    "legacy_rule_018": {
+      "base": 0.14,
+      "perLayer": 0.000392982,
+      "rc3": {
+        "anchorDelta": 1.1
+      }
+    },
+    "legacy_rule_019": {
+      "base": 5500,
+      "perLayer": 5,
+      "extras": {
+        "chargePerLegalEquipHolderAttack": {
+          "200": 20,
+          "300": 24,
+          "1001": 52.04,
+          "1600": 76,
+          "2200": 100,
+          "3000": 132,
+          "10000": 412
+        },
+        "chargeThreshold": 100,
+        "radius": 2,
+        "canHitAirAndGround": true
+      },
+      "rc3": {
+        "anchorDelta": 38000
+      }
+    },
+    "legacy_rule_020": {
+      "base": 2,
+      "perLayer": 0.002699055
+    },
+    "legacy_rule_021": {
+      "base": 0.04,
+      "perLayer": 0.000053981
+    },
+    "legacy_rule_022": {
+      "base": 0.1,
+      "perLayer": 0.000166667,
+      "rc3": {
+        "anchorDelta": 1.8
+      }
+    },
+    "legacy_rule_023": {
+      "base": 5,
+      "perLayer": 0.008333333
+    },
+    "legacy_rule_024": {
+      "base": 0.38,
+      "perLayer": 0.001266667
+    },
+    "legacy_rule_025": {
+      "base": 0.22,
+      "perLayer": 0.000733333,
+      "rc3": {
+        "anchorDelta": 4.6
+      }
+    },
+    "legacy_rule_026": {
+      "base": 0.12,
+      "perLayer": 0.000117647
+    },
+    "legacy_rule_027": {
+      "base": 0.1,
+      "perLayer": 0.000098039,
+      "rc3": {
+        "anchorDelta": 1.1
+      }
+    },
+    "legacy_rule_028": {
+      "base": 0.45,
+      "perLayer": 0.001363636,
+      "rc3": {
+        "anchorDelta": 3.4
+      }
+    },
+    "legacy_rule_029": {
+      "base": 0.16,
+      "perLayer": 0.000484848,
+      "rc3": {
+        "anchorDelta": 0.9
+      }
+    },
+    "legacy_rule_030": {
+      "base": 30,
+      "perLayer": 0.03,
+      "quadratic": 0.00026,
+      "tail": {
+        "afterLayer": 3000,
+        "valueAt3000": 2152.4,
+        "slopeAbove3000": 1.486,
+        "reason": "避免未经测试的L^2爆炸增长；继续线性无上限，不减少前期与已测到3000层的值"
+      }
+    },
+    "legacy_rule_031": {
+      "base": 0.1,
+      "perLayer": 0.00026087,
+      "rc3": {
+        "anchorDelta": 1.4
+      }
+    },
+    "legacy_rule_032": {
+      "base": 12,
+      "perLayer": 0.03,
+      "rc3": {
+        "anchorDelta": 75
+      }
+    },
+    "legacy_rule_033": {
+      "base": 0.15,
+      "perLayer": 0.000394737,
+      "rc3": {
+        "anchorDelta": 0.72
+      }
+    }
+  },
+  "evidence": "validation.json"
+}

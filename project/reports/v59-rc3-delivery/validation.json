@@ -1,0 +1,3541 @@
+{
+  "scope": "RC3_RESEARCH_ONLY",
+  "candidateDigest": "36491851da2fdd3aa39c29290c7b82e3f21576dc2b7ff2f654604e7dab1d80a5",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "formalAccepted": 0,
+  "counts": {
+    "search": 244,
+    "refinement": 104,
+    "standard": 140,
+    "history": 18,
+    "stress": 154,
+    "bosses": 10,
+    "snapshotTeam": 44,
+    "freshTeam": 38,
+    "scenarios": 704,
+    "natural": 30,
+    "naturalTechnical": 19
+  },
+  "scenariosPath": "results/v59-combat-matrix-P04gfr/route-endurance.json",
+  "technical": {
+    "singleRoutes": false,
+    "naturalFourSeats": true,
+    "tenBosses": true,
+    "highLayers": true,
+    "scenarioMatrix": true,
+    "regression": true,
+    "network": true,
+    "cleanWindows": true
+  },
+  "canAcceptAfterApproval": false,
+  "routes": [
+    {
+      "route": "legacy_rule_012",
+      "blessing": null,
+      "name": "炽天弹幕",
+      "major": "拉特兰",
+      "seeds": [
+        20261126,
+        20261127,
+        20261140,
+        20261146
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 249163.13625999168,
+      "median": 1470574.9507432105,
+      "max": 2448541.9270415734,
+      "meanDps": 23495.229019949944,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 1470574.9507432105,
+      "pairedMedianDelta": 0,
+      "meanHealing": 2486.123515,
+      "meanReceivedDamage": 14281.725585625,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-U-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 249163.13625999168,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 4,
+            "addedRounds": 42,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261126,
+          "source": "results/v59-trait-cross-U-role-layout/20261126-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 1337126.667850392,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 5,
+            "addedRounds": 45,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261146,
+          "source": "results/v59-trait-cross-E-role-layout/20261146-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1604023.233636029,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 4,
+            "addedRounds": 43,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261127,
+          "source": "results/v59-trait-cross-U-role-layout/20261127-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 2448541.9270415734,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 4,
+            "addedRounds": 44,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_013",
+      "blessing": null,
+      "name": "终末狙击",
+      "major": "拉特兰",
+      "seeds": [
+        20261126,
+        20261127,
+        20261140,
+        20261146
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 269747.36295919865,
+      "median": 1471827.067913251,
+      "max": 2595111.0812929645,
+      "meanDps": 24202.135750327772,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 1361489.9282515831,
+      "pairedMedianDelta": 110337.13966166787,
+      "meanHealing": 2041.6004200000002,
+      "meanReceivedDamage": 14695.0977065,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261127,
+          "source": "results/v59-trait-cross-U-role-layout/20261127-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 2595111.0812929645,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "casts": 11
+          }
+        },
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-U-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 269747.36295919865,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "casts": 9
+          }
+        },
+        {
+          "seed": 20261126,
+          "source": "results/v59-trait-cross-U-role-layout/20261126-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 1835626.2118509952,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "casts": 11
+          }
+        },
+        {
+          "seed": 20261146,
+          "source": "results/v59-trait-cross-E-role-layout/20261146-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1108027.9239755068,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "casts": 8
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_015",
+      "blessing": "harvest",
+      "name": "人间百艺",
+      "major": "炎",
+      "seeds": [
+        20261124,
+        20261141,
+        20261202,
+        20261203
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 120991.6273300089,
+      "median": 1018729.4795280378,
+      "max": 1236964.5482007768,
+      "meanDps": 14147.56306077859,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 923871.2851734031,
+      "pairedMedianDelta": 13230.61711975094,
+      "meanHealing": 22442.86078514055,
+      "meanReceivedDamage": 24745.97729008985,
+      "historicalCostRequired": true,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261202,
+          "source": "results/v59-trait-cross-K-role-layout/20261202-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 120991.6273300089,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 7
+          }
+        },
+        {
+          "seed": 20261203,
+          "source": "results/v59-trait-cross-K-role-layout/20261203-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1164145.823620867,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 8
+          }
+        },
+        {
+          "seed": 20261141,
+          "source": "results/v59-trait-cross-T-role-layout/20261141-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 1236964.5482007768,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 8
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-E-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 873313.1354352087,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 8
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_015",
+      "blessing": "forge",
+      "name": "人间百艺",
+      "major": "炎",
+      "seeds": [
+        20261124,
+        20261141,
+        20261202,
+        20261203
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 120991.6273300089,
+      "median": 1018729.4795280378,
+      "max": 1236964.5482007768,
+      "meanDps": 14147.56306077859,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 925377.3964086035,
+      "pairedMedianDelta": 11724.505884550512,
+      "meanHealing": 19831.590424594233,
+      "meanReceivedDamage": 22313.04272267143,
+      "historicalCostRequired": true,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261203,
+          "source": "results/v59-trait-cross-K-role-layout/20261203-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1164145.823620867,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 8
+          }
+        },
+        {
+          "seed": 20261141,
+          "source": "results/v59-trait-cross-T-role-layout/20261141-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 1236964.5482007768,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 8
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-E-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 873313.1354352087,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 8
+          }
+        },
+        {
+          "seed": 20261202,
+          "source": "results/v59-trait-cross-K-role-layout/20261202-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 120991.6273300089,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 7
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_015",
+      "blessing": "martial",
+      "name": "人间百艺",
+      "major": "炎",
+      "seeds": [
+        20261124,
+        20261141,
+        20261202,
+        20261203
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 255223.69571426138,
+      "median": 1267030.6802739138,
+      "max": 1648407.1909597684,
+      "meanDps": 18490.384363424404,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 1098284.494682936,
+      "pairedMedianDelta": 70597.39730201196,
+      "meanHealing": 22229.03806483095,
+      "meanReceivedDamage": 24257.06698888399,
+      "historicalCostRequired": true,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261141,
+          "source": "results/v59-trait-cross-T-role-layout/20261141-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 1648407.1909597684,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 8
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-E-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 1007296.5637122933,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 8
+          }
+        },
+        {
+          "seed": 20261202,
+          "source": "results/v59-trait-cross-K-role-layout/20261202-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 255223.69571426138,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 7
+          }
+        },
+        {
+          "seed": 20261203,
+          "source": "results/v59-trait-cross-K-role-layout/20261203-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1526764.7968355343,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "blessed": 8
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_014",
+      "blessing": null,
+      "name": "灼燃",
+      "major": "炎",
+      "seeds": [
+        20261124,
+        20261141,
+        20261202,
+        20261203
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 586506.1465902533,
+      "median": 1750334.2268329132,
+      "max": 2661805.6489775553,
+      "meanDps": 28120.75103847348,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 1304016.0170398103,
+      "pairedMedianDelta": 446318.2097931029,
+      "meanHealing": 20696.462135383328,
+      "meanReceivedDamage": 23354.244798649997,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-E-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 1438782.485425111,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 170,
+            "damage": 487597.6269889977,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "burnAttempts": 125,
+            "emberTicks": 49
+          }
+        },
+        {
+          "seed": 20261202,
+          "source": "results/v59-trait-cross-K-role-layout/20261202-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 586506.1465902533,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 177,
+            "damage": 479456.2157846646,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "burnAttempts": 105,
+            "emberTicks": 75
+          }
+        },
+        {
+          "seed": 20261203,
+          "source": "results/v59-trait-cross-K-role-layout/20261203-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 2061885.9682407156,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 214,
+            "damage": 642850.7871628989,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "burnAttempts": 175,
+            "emberTicks": 46
+          }
+        },
+        {
+          "seed": 20261141,
+          "source": "results/v59-trait-cross-T-role-layout/20261141-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 2661805.6489775553,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 258,
+            "damage": 774734.2124597235,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "burnAttempts": 231,
+            "emberTicks": 36
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_016",
+      "blessing": null,
+      "name": "永冻",
+      "major": "谢拉格",
+      "seeds": [
+        20261124,
+        20261130,
+        20261131,
+        20261146
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 4455968.525192273,
+      "median": 4809523.2737425435,
+      "max": 5355468.016511597,
+      "meanDps": 80960.34620495398,
+      "passed": 4,
+      "triggered": 4,
+      "triggeredAndPassed": 4,
+      "beforeMedian": 4657999.6867845375,
+      "pairedMedianDelta": 9965.647348374128,
+      "meanHealing": 12740.922351624988,
+      "meanReceivedDamage": 17098.067409375002,
+      "historicalCostRequired": false,
+      "actualHistory": [
+        20261124,
+        20261130,
+        20261131,
+        20261146
+      ],
+      "qualified": true,
+      "sources": [
+        {
+          "seed": 20261131,
+          "source": "results/v59-trait-cross-E-role-layout/20261131-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 4455968.525192273,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 2,
+            "refreshes": 48,
+            "damageHits": 41,
+            "damage": 1742500,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-E-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 5355468.016511597,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 2,
+            "refreshes": 68,
+            "damageHits": 59,
+            "damage": 2507500,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261146,
+          "source": "results/v59-trait-cross-E-role-layout/20261146-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 4517567.996742297,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 5,
+            "refreshes": 58,
+            "damageHits": 54,
+            "damage": 2295000,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261130,
+          "source": "results/v59-trait-cross-T-role-layout/20261130-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 5101478.55074279,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 3,
+            "refreshes": 60,
+            "damageHits": 47,
+            "damage": 1997500,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_017",
+      "blessing": null,
+      "name": "破冰",
+      "major": "谢拉格",
+      "seeds": [
+        20261124,
+        20261130,
+        20261131,
+        20261146
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 4448715.822231738,
+      "median": 5451039.733872961,
+      "max": 6743546.830292829,
+      "meanDps": 92059.75883446037,
+      "passed": 4,
+      "triggered": 4,
+      "triggeredAndPassed": 4,
+      "beforeMedian": 5567829.686325747,
+      "pairedMedianDelta": -116789.95245278487,
+      "meanHealing": 11976.058091358329,
+      "meanReceivedDamage": 16150.528063975004,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": true,
+      "sources": [
+        {
+          "seed": 20261130,
+          "source": "results/v59-trait-cross-T-role-layout/20261130-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 6743546.830292829,
+          "meets": true,
+          "history": false,
+          "routeEvents": {
+            "openings": 28,
+            "refreshes": 4,
+            "damageHits": 27,
+            "damage": 5032793.831999995,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261131,
+          "source": "results/v59-trait-cross-E-role-layout/20261131-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 5267390.5604261495,
+          "meets": true,
+          "history": false,
+          "routeEvents": {
+            "openings": 26,
+            "refreshes": 4,
+            "damageHits": 24,
+            "damage": 3929235.569600002,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-E-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 5634688.907319774,
+          "meets": true,
+          "history": false,
+          "routeEvents": {
+            "openings": 32,
+            "refreshes": 6,
+            "damageHits": 30,
+            "damage": 4126749.580800009,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261146,
+          "source": "results/v59-trait-cross-E-role-layout/20261146-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 4448715.822231738,
+          "meets": true,
+          "history": false,
+          "routeEvents": {
+            "openings": 26,
+            "refreshes": 5,
+            "damageHits": 24,
+            "damage": 3164569.143999993,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_018",
+      "blessing": null,
+      "name": "装备进化",
+      "major": "维多利亚",
+      "seeds": [
+        20261125,
+        20261126,
+        20261131,
+        20261140
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 3167915.2713719886,
+      "median": 3521143.932619024,
+      "max": 3764088.774829399,
+      "meanDps": 58226.216297664316,
+      "passed": 4,
+      "triggered": 4,
+      "triggeredAndPassed": 4,
+      "beforeMedian": 1697671.0502251945,
+      "pairedMedianDelta": 1896725.6630597757,
+      "meanHealing": 14187.248053118014,
+      "meanReceivedDamage": 16578.945032858017,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": true,
+      "sources": [
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-U-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 3405015.8755034804,
+          "meets": true,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "advancedEquipmentBattlers": 5
+          }
+        },
+        {
+          "seed": 20261125,
+          "source": "results/v59-trait-cross-T-role-layout/20261125-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 3167915.2713719886,
+          "meets": true,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "advancedEquipmentBattlers": 7
+          }
+        },
+        {
+          "seed": 20261131,
+          "source": "results/v59-trait-cross-S-role-layout/20261131-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 3637271.9897345677,
+          "meets": true,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "advancedEquipmentBattlers": 8
+          }
+        },
+        {
+          "seed": 20261126,
+          "source": "results/v59-trait-cross-R-role-layout/20261126-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 3764088.774829399,
+          "meets": true,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "advancedEquipmentBattlers": 7
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_019",
+      "blessing": null,
+      "name": "帝国军团",
+      "major": "维多利亚",
+      "seeds": [
+        20261125,
+        20261126,
+        20261131,
+        20261140
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 3208768.7793632112,
+      "median": 3254097.646063192,
+      "max": 3420235.6746680196,
+      "meanDps": 54738.33227565673,
+      "passed": 4,
+      "triggered": 4,
+      "triggeredAndPassed": 4,
+      "beforeMedian": 1664726.2231580298,
+      "pairedMedianDelta": 1658598.224801099,
+      "meanHealing": 13703.629046318008,
+      "meanReceivedDamage": 16269.929026058016,
+      "historicalCostRequired": false,
+      "actualHistory": [
+        20261125,
+        20261126,
+        20261131,
+        20261140
+      ],
+      "qualified": true,
+      "sources": [
+        {
+          "seed": 20261126,
+          "source": "results/v59-trait-cross-R-role-layout/20261126-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 3420235.6746680196,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 49,
+            "damage": 2052912.3383866667,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "chargeEvents": 190,
+            "chargeEarned": 4560,
+            "cannonShots": 45
+          }
+        },
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-U-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 3226439.0931360014,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 48,
+            "damage": 1992148.1634399998,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "chargeEvents": 193,
+            "chargeEarned": 4632,
+            "cannonShots": 46
+          }
+        },
+        {
+          "seed": 20261125,
+          "source": "results/v59-trait-cross-T-role-layout/20261125-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 3208768.7793632112,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 50,
+            "damage": 2085650.954936,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "chargeEvents": 194,
+            "chargeEarned": 4656,
+            "cannonShots": 46
+          }
+        },
+        {
+          "seed": 20261131,
+          "source": "results/v59-trait-cross-S-role-layout/20261131-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 3281756.1989903823,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 47,
+            "damage": 1911108.7716848,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "chargeEvents": 189,
+            "chargeEarned": 4536,
+            "cannonShots": 45
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_020",
+      "blessing": null,
+      "name": "密林血性",
+      "major": "萨尔贡",
+      "seeds": [
+        20261124,
+        20261126,
+        20261133,
+        20261141
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 1669442.7765847985,
+      "median": 2341219.780041809,
+      "max": 3138952.241019929,
+      "meanDps": 39545.14407370144,
+      "passed": 1,
+      "triggered": 4,
+      "triggeredAndPassed": 1,
+      "beforeMedian": 2341219.780041809,
+      "pairedMedianDelta": 0,
+      "meanHealing": 19069.63843101001,
+      "meanReceivedDamage": 19913.397578745018,
+      "historicalCostRequired": false,
+      "actualHistory": [
+        20261141
+      ],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261141,
+          "source": "results/v59-trait-cross-T-role-layout/20261141-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 3138952.241019929,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 54,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-R-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1669442.7765847985,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 18,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261126,
+          "source": "results/v59-trait-cross-R-role-layout/20261126-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1743871.2710992247,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 20,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261133,
+          "source": "results/v59-trait-cross-T-role-layout/20261133-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 2938568.2889843937,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 30,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_021",
+      "blessing": null,
+      "name": "沙海吞噬",
+      "major": "萨尔贡",
+      "seeds": [
+        20261124,
+        20261126,
+        20261133,
+        20261141
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 1303332.5900416207,
+      "median": 1897645.038284596,
+      "max": 2436919.520551916,
+      "meanDps": 31398.09244651137,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 1897645.038284596,
+      "pairedMedianDelta": 0,
+      "meanHealing": 12667.147824050004,
+      "meanReceivedDamage": 12675.076560612502,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261133,
+          "source": "results/v59-trait-cross-T-role-layout/20261133-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 2060357.808153998,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 46,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261141,
+          "source": "results/v59-trait-cross-T-role-layout/20261141-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 2436919.520551916,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 51,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-R-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1303332.5900416207,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 59,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261126,
+          "source": "results/v59-trait-cross-R-role-layout/20261126-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1734932.268415194,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 46,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_022",
+      "blessing": null,
+      "name": "极限吞噬",
+      "major": "阿戈尔",
+      "seeds": [
+        20261124,
+        20261137,
+        20261140,
+        20261203
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 198226.8839567285,
+      "median": 385787.9606426116,
+      "max": 764892.0599784143,
+      "meanDps": 7227.895271751525,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 245523.93258922454,
+      "pairedMedianDelta": 140264.02805338707,
+      "meanHealing": 56761.314586191074,
+      "meanReceivedDamage": 74740.92566425,
+      "historicalCostRequired": true,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261203,
+          "source": "results/v59-trait-cross-K-role-layout/20261203-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 198226.8839567285,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 4,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-F-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 353232.68826619163,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 4,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261137,
+          "source": "results/v59-trait-cross-K-role-layout/20261137-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 764892.0599784143,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 5,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-R-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 418343.2330190316,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 5,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_023",
+      "blessing": null,
+      "name": "生命演化",
+      "major": "阿戈尔",
+      "seeds": [
+        20261124,
+        20261137,
+        20261140,
+        20261203
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 599500.2589240037,
+      "median": 2142307.9710514518,
+      "max": 5873818.359730891,
+      "meanDps": 44824.727336490825,
+      "passed": 2,
+      "triggered": 4,
+      "triggeredAndPassed": 2,
+      "beforeMedian": 1963362.3408448705,
+      "pairedMedianDelta": 0,
+      "meanHealing": 168730.63299615827,
+      "meanReceivedDamage": 245252.5551058911,
+      "historicalCostRequired": true,
+      "actualHistory": [
+        20261124,
+        20261137
+      ],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-R-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 3283077.1149728224,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "growthCredits": 14
+          }
+        },
+        {
+          "seed": 20261203,
+          "source": "results/v59-trait-cross-K-role-layout/20261203-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 1001538.8271300811,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "growthCredits": 15
+          }
+        },
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-F-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 599500.2589240037,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "growthCredits": 16
+          }
+        },
+        {
+          "seed": 20261137,
+          "source": "results/v59-trait-cross-K-role-layout/20261137-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 5873818.359730891,
+          "meets": true,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "growthCredits": 13
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_024",
+      "blessing": null,
+      "name": "暗影法则",
+      "major": "叙拉古",
+      "seeds": [
+        20261124,
+        20261132,
+        20261134,
+        20261138
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 378999.26304418966,
+      "median": 519016.6807313161,
+      "max": 586446.8931049835,
+      "meanDps": 8347.831323382523,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 510800.0837484384,
+      "pairedMedianDelta": 1037.8605027385056,
+      "meanHealing": 852.7946500000065,
+      "meanReceivedDamage": 1245.7465,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261132,
+          "source": "results/v59-trait-cross-J-role-layout/20261132-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 378999.26304418966,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 13,
+            "damage": 2177.787569349981,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "ambushes": 6
+          }
+        },
+        {
+          "seed": 20261134,
+          "source": "results/v59-trait-cross-F-role-layout/20261134-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 564839.7991022337,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 14,
+            "damage": 9104.420644574597,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "ambushes": 7
+          }
+        },
+        {
+          "seed": 20261138,
+          "source": "results/v59-trait-cross-J-role-layout/20261138-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 473193.5623603985,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 7,
+            "damage": 4231.825311743343,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "ambushes": 3
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-R-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 586446.8931049835,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 10,
+            "damage": 7002.087901767942,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "ambushes": 7
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_025",
+      "blessing": null,
+      "name": "血债清算",
+      "major": "叙拉古",
+      "seeds": [
+        20261124,
+        20261132,
+        20261134,
+        20261138
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 1596903.2388976365,
+      "median": 1739323.3200289886,
+      "max": 1810513.0737625938,
+      "meanDps": 28691.9289696592,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 564669.5579751981,
+      "pairedMedianDelta": 1139038.598354917,
+      "meanHealing": 838.9154400000087,
+      "meanReceivedDamage": 1258.2465,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-R-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 1689378.4538780656,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 4,
+            "damage": 1145768.8503087997,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261132,
+          "source": "results/v59-trait-cross-J-role-layout/20261132-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 1789268.1861799117,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 15,
+            "damage": 1419676.717092373,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261134,
+          "source": "results/v59-trait-cross-F-role-layout/20261134-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 1810513.0737625938,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 3,
+            "damage": 1243622.6740753003,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261138,
+          "source": "results/v59-trait-cross-J-role-layout/20261138-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 1596903.2388976365,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 4,
+            "damage": 1178138.2411162998,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_026",
+      "blessing": null,
+      "name": "冠军之路",
+      "major": "卡西米尔",
+      "seeds": [
+        20261124,
+        20261146,
+        20261202,
+        20261203
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 1337969.649989996,
+      "median": 1675298.500389913,
+      "max": 2263675.4335185103,
+      "meanDps": 28967.675351201386,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 1675298.500389913,
+      "pairedMedianDelta": 0,
+      "meanHealing": 3604.397562500002,
+      "meanReceivedDamage": 23509.328684019507,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261202,
+          "source": "results/v59-trait-cross-K-role-layout/20261202-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 1337969.649989996,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 2,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261203,
+          "source": "results/v59-trait-cross-K-role-layout/20261203-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 1626636.33088563,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 3,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261146,
+          "source": "results/v59-trait-cross-E-role-layout/20261146-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 1723960.669894196,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 3,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        },
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-E-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 2263675.4335185103,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 3,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_027",
+      "blessing": null,
+      "name": "骑士誓约",
+      "major": "卡西米尔",
+      "seeds": [
+        20261124,
+        20261146,
+        20261202,
+        20261203
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 1376953.101024799,
+      "median": 1775518.1222474035,
+      "max": 2360006.6992771905,
+      "meanDps": 30366.650186653318,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 1672944.6450416744,
+      "pairedMedianDelta": 102573.47720572911,
+      "meanHealing": 3487.8869165000006,
+      "meanReceivedDamage": 22570.839402364505,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261124,
+          "source": "results/v59-trait-cross-E-role-layout/20261124-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 2360006.6992771905,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 307,
+            "oathPulses": 20
+          }
+        },
+        {
+          "seed": 20261202,
+          "source": "results/v59-trait-cross-K-role-layout/20261202-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 1376953.101024799,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 84,
+            "oathPulses": 13
+          }
+        },
+        {
+          "seed": 20261203,
+          "source": "results/v59-trait-cross-K-role-layout/20261203-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 1815407.307474304,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 251,
+            "oathPulses": 12
+          }
+        },
+        {
+          "seed": 20261146,
+          "source": "results/v59-trait-cross-E-role-layout/20261146-mature-bridge-adaptive-layout.json",
+          "player": "p_1",
+          "credit": 1735628.937020503,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 208,
+            "oathPulses": 9
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_028",
+      "blessing": null,
+      "name": "失谐禁谱",
+      "major": "莱塔尼亚",
+      "seeds": [
+        20261131,
+        20261132,
+        20261140,
+        20261206
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 626769.6205666196,
+      "median": 684675.0992013644,
+      "max": 778978.5017616283,
+      "meanDps": 11562.909669712402,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 564044.0849673077,
+      "pairedMedianDelta": 127836.53543283232,
+      "meanHealing": 112902.01757597225,
+      "meanReceivedDamage": 7550.506572476557,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261131,
+          "source": "results/v59-trait-cross-S-role-layout/20261131-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 778978.5017616283,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 10,
+            "damage": 118859.59193565385,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "discords": 11
+          }
+        },
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-S-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 705096.570870785,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 9,
+            "damage": 112361.30693089413,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "discords": 10
+          }
+        },
+        {
+          "seed": 20261206,
+          "source": "results/v59-trait-cross-J-role-layout/20261206-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 626769.6205666196,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 17,
+            "damage": 157008.11415570293,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "discords": 10
+          }
+        },
+        {
+          "seed": 20261132,
+          "source": "results/v59-trait-cross-J-role-layout/20261132-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 664253.6275319438,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 8,
+            "damage": 80737.23360353528,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "discords": 7
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_029",
+      "blessing": null,
+      "name": "命运变奏",
+      "major": "莱塔尼亚",
+      "seeds": [
+        20261131,
+        20261132,
+        20261140,
+        20261206
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 1968417.7915831078,
+      "median": 2147165.4468409764,
+      "max": 2575323.2148332484,
+      "meanDps": 36825.299583742955,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 782308.6301095411,
+      "pairedMedianDelta": 1394314.141606152,
+      "meanHealing": 148430.50209088085,
+      "meanReceivedDamage": 14237.306084591131,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261132,
+          "source": "results/v59-trait-cross-J-role-layout/20261132-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 2575323.2148332484,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "variations": 10
+          }
+        },
+        {
+          "seed": 20261131,
+          "source": "results/v59-trait-cross-S-role-layout/20261131-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 2288224.575274054,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "variations": 9
+          }
+        },
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-S-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1968417.7915831078,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "variations": 10
+          }
+        },
+        {
+          "seed": 20261206,
+          "source": "results/v59-trait-cross-J-role-layout/20261206-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 2006106.3184078988,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "variations": 10
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_030",
+      "blessing": null,
+      "name": "审判庭·猎潮",
+      "major": "伊比利亚",
+      "seeds": [
+        20261127,
+        20261131,
+        20261132,
+        20261138
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 536094.8092336636,
+      "median": 1118910.422215527,
+      "max": 1627737.172415685,
+      "meanDps": 18340.22010866834,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 1098367.1053458387,
+      "pairedMedianDelta": 63765.32008319534,
+      "meanHealing": 6158.634048466658,
+      "meanReceivedDamage": 6542.006127,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261131,
+          "source": "results/v59-trait-cross-E-role-layout/20261131-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 536094.8092336636,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 9,
+            "damage": 278888.0909224269,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "weakPointFinishes": 9
+          }
+        },
+        {
+          "seed": 20261138,
+          "source": "results/v59-trait-cross-J-role-layout/20261138-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 1021903.8740126714,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 10,
+            "damage": 386913.60113280476,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "weakPointFinishes": 10
+          }
+        },
+        {
+          "seed": 20261132,
+          "source": "results/v59-trait-cross-J-role-layout/20261132-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 1215916.9704183824,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 9,
+            "damage": 422588.41916224244,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "weakPointFinishes": 9
+          }
+        },
+        {
+          "seed": 20261127,
+          "source": "results/v59-trait-cross-U-role-layout/20261127-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1627737.172415685,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 11,
+            "damage": 780406.0160486395,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "weakPointFinishes": 11
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_031",
+      "blessing": null,
+      "name": "深潮蔓延",
+      "major": "伊比利亚",
+      "seeds": [
+        20261127,
+        20261131,
+        20261132,
+        20261138
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 577199.8547130339,
+      "median": 1369849.1310965,
+      "max": 1552188.803029498,
+      "meanDps": 20287.86216639805,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 667753.6547340546,
+      "pairedMedianDelta": 702095.4763624454,
+      "meanHealing": 4576.084497666658,
+      "meanReceivedDamage": 4834.494831,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261127,
+          "source": "results/v59-trait-cross-U-role-layout/20261127-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1454245.3447497748,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "dotTicks": 50,
+            "splashCasts": 30
+          }
+        },
+        {
+          "seed": 20261131,
+          "source": "results/v59-trait-cross-E-role-layout/20261131-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 577199.8547130339,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "splashCasts": 5,
+            "dotTicks": 51
+          }
+        },
+        {
+          "seed": 20261138,
+          "source": "results/v59-trait-cross-J-role-layout/20261138-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 1285452.9174432252,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "splashCasts": 24,
+            "dotTicks": 51
+          }
+        },
+        {
+          "seed": 20261132,
+          "source": "results/v59-trait-cross-J-role-layout/20261132-mature-bridge-adaptive-layout.json",
+          "player": "p_0",
+          "credit": 1552188.803029498,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "splashCasts": 25,
+            "dotTicks": 68
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_032",
+      "blessing": null,
+      "name": "帝国铁军",
+      "major": "乌萨斯",
+      "seeds": [
+        20261127,
+        20261138,
+        20261140,
+        20261206
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 682640.9475820009,
+      "median": 1024221.8844152763,
+      "max": 1316397.4975869954,
+      "meanDps": 16864.50922499812,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 686409.2969843103,
+      "pairedMedianDelta": 337812.5874309661,
+      "meanHealing": 14046.354921248876,
+      "meanReceivedDamage": 17783.18391029888,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261138,
+          "source": "results/v59-trait-cross-J-role-layout/20261138-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 1316397.4975869954,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "merit": 7
+          }
+        },
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-U-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1050089.8769771867,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "merit": 7
+          }
+        },
+        {
+          "seed": 20261206,
+          "source": "results/v59-trait-cross-J-role-layout/20261206-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 682640.9475820009,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "merit": 5
+          }
+        },
+        {
+          "seed": 20261127,
+          "source": "results/v59-trait-cross-F-role-layout/20261127-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 998353.891853366,
+          "meets": false,
+          "history": false,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "merit": 5
+          }
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_033",
+      "blessing": null,
+      "name": "皇帝国度",
+      "major": "乌萨斯",
+      "seeds": [
+        20261127,
+        20261138,
+        20261140,
+        20261206
+      ],
+      "samples": 4,
+      "seconds": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "min": 935831.1763240304,
+      "median": 1327165.3580360832,
+      "max": 1756304.2430203166,
+      "meanDps": 22276.94223090214,
+      "passed": 0,
+      "triggered": 4,
+      "triggeredAndPassed": 0,
+      "beforeMedian": 832139.444636723,
+      "pairedMedianDelta": 466928.07213222515,
+      "meanHealing": 12274.870189677964,
+      "meanReceivedDamage": 16004.951002161259,
+      "historicalCostRequired": false,
+      "actualHistory": [],
+      "qualified": false,
+      "sources": [
+        {
+          "seed": 20261127,
+          "source": "results/v59-trait-cross-F-role-layout/20261127-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1096056.860433422,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "countryStarts": 2,
+            "countryRefreshes": 7,
+            "countryBoostedHits": 113
+          }
+        },
+        {
+          "seed": 20261138,
+          "source": "results/v59-trait-cross-J-role-layout/20261138-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 1558273.8556387443,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "countryStarts": 3,
+            "countryRefreshes": 7,
+            "countryBoostedHits": 183
+          }
+        },
+        {
+          "seed": 20261140,
+          "source": "results/v59-trait-cross-U-role-layout/20261140-mature-bridge-adaptive-layout.json",
+          "player": "p_2",
+          "credit": 1756304.2430203166,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "countryStarts": 3,
+            "countryRefreshes": 8,
+            "countryBoostedHits": 219
+          }
+        },
+        {
+          "seed": 20261206,
+          "source": "results/v59-trait-cross-J-role-layout/20261206-mature-bridge-adaptive-layout.json",
+          "player": "p_3",
+          "credit": 935831.1763240304,
+          "meets": false,
+          "history": true,
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "countryStarts": 2,
+            "countryRefreshes": 8,
+            "countryBoostedHits": 109
+          }
+        }
+      ]
+    }
+  ],
+  "bossScenarios": [
+    {
+      "bossId": "boss_1",
+      "forms": [
+        "enemy_9013_acstmk"
+      ],
+      "credit": 4458074.1694489345,
+      "pool": 14400000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    },
+    {
+      "bossId": "boss_3",
+      "forms": [
+        "enemy_9021_acduml"
+      ],
+      "credit": 2519040.7292935625,
+      "pool": 16000000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    },
+    {
+      "bossId": "boss_5",
+      "forms": [
+        "enemy_2016_csphtm"
+      ],
+      "credit": 9006430.98310491,
+      "pool": 12000000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    },
+    {
+      "bossId": "boss_7",
+      "forms": [
+        "enemy_9033_acdeer"
+      ],
+      "credit": 3663888.767713584,
+      "pool": 16000000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    },
+    {
+      "bossId": "boss_9",
+      "forms": [
+        "enemy_9013_acstmk"
+      ],
+      "credit": 4542074.1694489345,
+      "pool": 15800000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    },
+    {
+      "bossId": "boss_2",
+      "forms": [
+        "enemy_9017_achunt"
+      ],
+      "credit": 4850703.381415142,
+      "pool": 12000000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    },
+    {
+      "bossId": "boss_4",
+      "forms": [
+        "enemy_1521_dslily"
+      ],
+      "credit": 2945766.0399402566,
+      "pool": 16800000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    },
+    {
+      "bossId": "boss_6",
+      "forms": [
+        "enemy_9032_aclionk"
+      ],
+      "credit": 4651653.468776939,
+      "pool": 15920000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    },
+    {
+      "bossId": "boss_8",
+      "forms": [
+        "enemy_9013_acstmk"
+      ],
+      "credit": 5322074.169449016,
+      "pool": 28800000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    },
+    {
+      "bossId": "boss_10",
+      "forms": [
+        "enemy_9013_acstmk"
+      ],
+      "credit": 5418074.169449016,
+      "pool": 30400000,
+      "seconds": 60,
+      "terrain": 0,
+      "recursion": 0
+    }
+  ],
+  "freshNatural": [
+    {
+      "source": "results/v59-rc3-delivery-paired/20261124-mature-bridge-adaptive-layout.json",
+      "seed": 20261124,
+      "expected": {
+        "intent": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261124,
+          20261126,
+          20261127
+        ],
+        "strategy": "role-layout"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-paired/20261126-mature-bridge-adaptive-layout.json",
+      "seed": 20261126,
+      "expected": {
+        "intent": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261124,
+          20261126,
+          20261127
+        ],
+        "strategy": "role-layout"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-paired/20261127-mature-bridge-adaptive-layout.json",
+      "seed": 20261127,
+      "expected": {
+        "intent": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261124,
+          20261126,
+          20261127
+        ],
+        "strategy": "role-layout"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-egir-growth/20261134-mature-bridge-adaptive-layout.json",
+      "seed": 20261134,
+      "expected": {
+        "intent": [
+          "莱塔尼亚",
+          "叙拉古",
+          "乌萨斯",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261124,
+          20261127,
+          20261134,
+          20261140
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_023"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-egir-growth/20261140-mature-bridge-adaptive-layout.json",
+      "seed": 20261140,
+      "expected": {
+        "intent": [
+          "莱塔尼亚",
+          "叙拉古",
+          "乌萨斯",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261124,
+          20261127,
+          20261134,
+          20261140
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_023"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-egir-devour/20261124-mature-bridge-adaptive-layout.json",
+      "seed": 20261124,
+      "expected": {
+        "intent": [
+          "莱塔尼亚",
+          "叙拉古",
+          "乌萨斯",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261124,
+          20261127,
+          20261134,
+          20261140
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_022"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-egir-devour/20261134-mature-bridge-adaptive-layout.json",
+      "seed": 20261134,
+      "expected": {
+        "intent": [
+          "莱塔尼亚",
+          "叙拉古",
+          "乌萨斯",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261124,
+          20261127,
+          20261134,
+          20261140
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_022"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-egir-devour/20261140-mature-bridge-adaptive-layout.json",
+      "seed": 20261140,
+      "expected": {
+        "intent": [
+          "莱塔尼亚",
+          "叙拉古",
+          "乌萨斯",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261124,
+          20261127,
+          20261134,
+          20261140
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_022"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-forge/20261146-mature-bridge-adaptive-layout.json",
+      "seed": 20261146,
+      "expected": {
+        "intent": [
+          "谢拉格",
+          "卡西米尔",
+          "拉特兰",
+          "炎"
+        ],
+        "seeds": [
+          20261124,
+          20261134,
+          20261146
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_015",
+        "blessing": "forge"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-harvest/20261146-mature-bridge-adaptive-layout.json",
+      "seed": 20261146,
+      "expected": {
+        "intent": [
+          "谢拉格",
+          "卡西米尔",
+          "拉特兰",
+          "炎"
+        ],
+        "seeds": [
+          20261124,
+          20261134,
+          20261146
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_015",
+        "blessing": "harvest"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-coverage-laterano-31/20261131-mature-bridge-adaptive-layout.json",
+      "seed": 20261131,
+      "expected": {
+        "intent": [
+          "维多利亚",
+          "拉特兰",
+          "莱塔尼亚",
+          "乌萨斯"
+        ],
+        "seeds": [
+          20261131
+        ],
+        "strategy": "role-layout"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-coverage-laterano-40/20261140-mature-bridge-adaptive-layout.json",
+      "seed": 20261140,
+      "expected": {
+        "intent": [
+          "拉特兰",
+          "炎",
+          "伊比利亚",
+          "维多利亚"
+        ],
+        "seeds": [
+          20261140
+        ],
+        "strategy": "role-layout"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-coverage-victoria/20261125-mature-bridge-adaptive-layout.json",
+      "seed": 20261125,
+      "expected": {
+        "intent": [
+          "维多利亚",
+          "萨尔贡",
+          "谢拉格",
+          "炎"
+        ],
+        "seeds": [
+          20261125
+        ],
+        "strategy": "role-layout"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-coverage-iberia/20261132-mature-bridge-adaptive-layout.json",
+      "seed": 20261132,
+      "expected": {
+        "intent": [
+          "伊比利亚",
+          "叙拉古",
+          "莱塔尼亚",
+          "乌萨斯"
+        ],
+        "seeds": [
+          20261132
+        ],
+        "strategy": "role-layout"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-coverage-kjerag/20261201-mature-bridge-adaptive-layout.json",
+      "seed": 20261201,
+      "expected": {
+        "intent": [
+          "谢拉格",
+          "卡西米尔",
+          "炎",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261201
+        ],
+        "strategy": "role-layout"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-coverage-kazimierz/20261131-mature-bridge-adaptive-layout.json",
+      "seed": 20261131,
+      "expected": {
+        "intent": [
+          "谢拉格",
+          "卡西米尔",
+          "拉特兰",
+          "炎"
+        ],
+        "seeds": [
+          20261131
+        ],
+        "strategy": "role-layout"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-coverage-devour/20261201-mature-bridge-adaptive-layout.json",
+      "seed": 20261201,
+      "expected": {
+        "intent": [
+          "谢拉格",
+          "卡西米尔",
+          "炎",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261201
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_022"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-coverage-forge/20261201-mature-bridge-adaptive-layout.json",
+      "seed": 20261201,
+      "expected": {
+        "intent": [
+          "谢拉格",
+          "卡西米尔",
+          "炎",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261201
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_015",
+        "blessing": "forge"
+      }
+    },
+    {
+      "source": "results/v59-rc3-delivery-coverage-harvest/20261201-mature-bridge-adaptive-layout.json",
+      "seed": 20261201,
+      "expected": {
+        "intent": [
+          "谢拉格",
+          "卡西米尔",
+          "炎",
+          "阿戈尔"
+        ],
+        "seeds": [
+          20261201
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_015",
+        "blessing": "harvest"
+      }
+    }
+  ]
+}

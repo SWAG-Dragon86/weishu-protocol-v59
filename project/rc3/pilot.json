@@ -1,0 +1,28 @@
+{
+  "status": "RESEARCH_CANDIDATE_PENDING_TECHNICAL_VALIDATION",
+  "baselineCommit": "16d236439da03a5e9350b5aa14d3d274271a1ed3",
+  "bonds": {
+    "lateranoShip": { "longSlope": 0.0055 },
+    "yanShip": { "anchorDelta": 0.45 },
+    "victoriaShip": { "anchorDelta": 0.35, "longSlope": 0.0016 },
+    "siracusaShip": { "anchorDelta": 600 },
+    "lethaniaShip": { "anchorDelta": 0.45 },
+    "iberiaShip": { "anchorDelta": 0.1 },
+    "ursusShip": { "anchorDelta": 0.45 }
+  },
+  "routes": {
+    "legacy_rule_013": { "anchorDelta": 0.55 },
+    "legacy_rule_014": { "anchorDelta": 0.45 },
+    "legacy_rule_015": { "anchorDelta": 0.15 },
+    "legacy_rule_018": { "anchorDelta": 0.55 },
+    "legacy_rule_019": { "anchorDelta": 26000 },
+    "legacy_rule_022": { "anchorDelta": 1.8 },
+    "legacy_rule_025": { "anchorDelta": 1.6 },
+    "legacy_rule_027": { "anchorDelta": 1.1 },
+    "legacy_rule_028": { "anchorDelta": 3.4 },
+    "legacy_rule_029": { "anchorDelta": 0.9 },
+    "legacy_rule_031": { "anchorDelta": 1.4 },
+    "legacy_rule_032": { "anchorDelta": 75 },
+    "legacy_rule_033": { "anchorDelta": 0.72 }
+  }
+}

@@ -8,16 +8,23 @@ import { auditSSOT } from '../src/ssot.mjs';
 import { getData } from '../Stronghold-Protocol/server/data.js';
 import { applyTraitV12 } from '../trait-v12/trait-data.mjs';
 import { installTraitV12 } from '../trait-v12/native-install.mjs';
+import { anchorAdjustment, validateAnchor } from '../rc3/curve.mjs';
 
 export const root=fileURLToPath(new URL('../',import.meta.url));
-export const traitRedesign=process.env.WEISHU_TRAIT_V12==='1'||process.argv.includes('--trait-v12');
+export const rc3Pilot=process.argv.includes('--rc3-pilot');
+export const rc3Balance=rc3Pilot||process.argv.includes('--rc3-final-balance');
+export const traitRedesign=rc3Balance||process.env.WEISHU_TRAIT_V12==='1'||process.argv.includes('--trait-v12');
 const finalCandidate=traitRedesign||process.env.WEISHU_RC2_FINAL==='1'||process.argv.includes('--rc2-final');
-export const engineFolder=traitRedesign?'v59-trait-v12-engine':finalCandidate?'v59-rc2-final-engine':'v59-rc1-engine';
+export const engineFolder=rc3Balance?(rc3Pilot?'v59-rc3-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
+  traitRedesign?'v59-trait-v12-engine':finalCandidate?'v59-rc2-final-engine':'v59-rc1-engine';
 export const engine=path.join(root,'运行环境',engineFolder);
-export const reportFolder=traitRedesign?'v59-trait-v12':finalCandidate?'v59-rc2-final':'v59-rc1';
+export const reportFolder=rc3Balance?(rc3Pilot?'v59-rc3':'v59-rc3-delivery'):traitRedesign?'v59-trait-v12':finalCandidate?'v59-rc2-final':'v59-rc1';
 const finalProfile=finalCandidate?JSON.parse(fs.readFileSync(path.join(root,'rc2','final-candidate.json'))):null;
-export const candidateDigest=finalProfile?createHash('sha256').update(JSON.stringify(finalProfile)).digest('hex'):null;
-export const traitDigest=traitRedesign?createHash('sha256').update(candidateDigest).update([
+const priorDigest=finalProfile?createHash('sha256').update(JSON.stringify(finalProfile)).digest('hex'):null;
+const rc3Profile=rc3Balance?JSON.parse(fs.readFileSync(path.join(root,'rc3',rc3Pilot?'pilot.json':'candidate.json'))):null;
+export const candidateDigest=rc3Balance?createHash('sha256').update(priorDigest).update(JSON.stringify(rc3Profile))
+  .update(fs.readFileSync(new URL('../rc3/curve.mjs',import.meta.url),'utf8').replaceAll('\r\n','\n')).digest('hex'):priorDigest;
+export const traitDigest=traitRedesign?createHash('sha256').update(priorDigest).update([
   'trait-data.mjs','native-install.mjs','battle-installers.mjs','交接原件/trait-overlay.mjs',
   '交接原件/native-hooks.mjs','交接原件/trait-plan-v12.json',
 ].map(name=>fs.readFileSync(path.join(root,'trait-v12',name),'utf8').replaceAll('\r\n','\n')).join('\n')).digest('hex'):null;
@@ -220,6 +227,24 @@ function researchRoutes() {
   ]);
 }
 
+function installRc3Curves() {
+  const name='server/sim/weishuRc3Curve.js';
+  const curve=fs.readFileSync(path.join(root,'rc3','curve.mjs'),'utf8').replaceAll('\r\n','\n');
+  fs.writeFileSync(path.join(engine,name),curve);
+  for(const relative of ['server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js']){
+    const file=path.join(engine,relative);
+    const body=fs.readFileSync(file,'utf8');
+    fs.writeFileSync(file,"import { bondAnchorAdjustment } from '../../weishuRc3Curve.js';\n"+
+      replace(body,'    : base + 200 * oldSlope + (layers - 200) * slope;',
+        "    : base + 200 * oldSlope + (layers - 200) * slope +\n      bondAnchorAdjustment(battle.data.raw.config.weishuRC1.bonds[bondId], layers, slope, field);"));
+  }
+  const file=path.join(engine,'server/sim/weishuResearchEvolution.js');
+  fs.writeFileSync(file,"import { anchorAdjustment } from './weishuRc3Curve.js';\n"+
+    replace(fs.readFileSync(file,'utf8'),'    return Math.min(candidate.cap ?? Infinity, amount);',
+      '    return Math.min(candidate.cap ?? Infinity, amount + anchorAdjustment(candidate, L, candidate.perLayer));'));
+  return name;
+}
+
 export function prepareRc1({reportName=reportFolder} = {}) {
   const reports=path.join(root,'reports',reportName);
   assert.ok(auditSSOT(root).ok);
@@ -230,6 +255,14 @@ export function prepareRc1({reportName=reportFolder} = {}) {
     for(const [id,fields] of Object.entries(finalProfile.bonds))Object.assign(balance.bonds[id],fields);
     for(const [id,fields] of Object.entries(finalProfile.routes))Object.assign(balance.routes[id],fields);
     balance.candidateDigest=candidateDigest;
+  }
+  if(rc3Profile){
+    for(const section of ['bonds','routes'])for(const [id,anchor] of Object.entries(rc3Profile[section])){
+      assert.ok(balance[section][id]&&id!=='legacy_rule_016'&&id!=='legacy_rule_017',id);
+      assert.ok(Object.keys(anchor).every(key=>['anchorDelta','longSlope'].includes(key)),id);
+      balance[section][id].rc3=anchor;
+      validateAnchor(balance[section][id]);
+    }
   }
   if(traitRedesign){
     const overlay=applyTraitV12(data,getData());
@@ -247,6 +280,7 @@ export function prepareRc1({reportName=reportFolder} = {}) {
   }
   coreBonds();
   researchRoutes();
+  const rc3Files=rc3Balance?[installRc3Curves()]:[];
   patched('server/sim/attack/health.js',[
     ['export function leaderHitCancelled(battle, target, amount) {',
       'export function leaderHitCancelled(battle, target, amount) {\n  if (battle.data.raw.config?.weishuRC1) return false;'],
@@ -283,19 +317,21 @@ export function prepareRc1({reportName=reportFolder} = {}) {
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
     'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js','server/sim/content/enemies.js',
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
-    'server/match/weishuV57.mjs','test/e2e/fastServer.mjs',...(traitRedesign?['data/choices.json']:[]),...traitFiles];
+    'server/match/weishuV57.mjs','test/e2e/fastServer.mjs',...(traitRedesign?['data/choices.json']:[]),...traitFiles,...rc3Files];
   const sha256=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex')]));
-  const result={scope:traitRedesign?'TRAIT_V12_RESEARCH_ONLY':finalProfile?finalProfile.status:'RC1_CANDIDATE',pin,rcDigest,candidateDigest,traitDigest,
+  const result={scope:rc3Balance?'RC3_RESEARCH_ONLY':traitRedesign?'TRAIT_V12_RESEARCH_ONLY':finalProfile?finalProfile.status:'RC1_CANDIDATE',pin,rcDigest,candidateDigest,traitDigest,
     sha256,counts:{operators:changes.length+Number(traitRedesign),covenants:covenants.length,routes:routes.length},conflicts};
   fs.writeFileSync(stamp,JSON.stringify(result,null,2)+'\n');
   fs.writeFileSync(path.join(reports,'runtime-diff.json'),JSON.stringify({...result,operators:changes,
     bonds:covenants.map(b=>({id:b.bondId,name:b.covenant,field:b.feature,oldBase:b.oldBase,
       oldSlope:b.oldSlope,newSlope:balance.bonds[b.bondId].slope,
       before:Object.fromEntries(levels.map(L=>[L,b.oldAt200+(L-200)*b.oldSlope])),
-      after:Object.fromEntries(levels.map(L=>[L,b.oldAt200+(L-200)*balance.bonds[b.bondId].slope]))})),
+      after:Object.fromEntries(levels.map(L=>[L,b.oldAt200+(L-200)*balance.bonds[b.bondId].slope+
+        anchorAdjustment(balance.bonds[b.bondId],L,balance.bonds[b.bondId].slope)]))})),
     routes:routes.map(r=>({id:r.routeId,oldBase:r.originalResearchBase,oldSlope:r.originalResearchSlope,
-      levels:Object.fromEntries(levels.map(L=>[L,rcRouteValue(balance.routes[r.routeId],L)]))})),
-    ...(finalProfile?{overrides:finalProfile}:{})},null,2)+'\n');
+      levels:Object.fromEntries(levels.map(L=>[L,rcRouteValue(balance.routes[r.routeId],L)+
+        anchorAdjustment(balance.routes[r.routeId],L,balance.routes[r.routeId].perLayer)]))})),
+    ...(finalProfile?{overrides:finalProfile}:{}),...(rc3Profile?{rc3Profile}:{})},null,2)+'\n');
   return result;
 }
 

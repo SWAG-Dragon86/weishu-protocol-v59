@@ -1,0 +1,221 @@
+{
+  "groups": {
+    "v59-rc3-delivery-paired": {
+      "intent": [
+        "维多利亚",
+        "伊比利亚",
+        "萨尔贡",
+        "阿戈尔"
+      ],
+      "seeds": [
+        20261124,
+        20261126,
+        20261127
+      ],
+      "strategy": "role-layout"
+    },
+    "v59-rc3-delivery-tier-first": {
+      "intent": [
+        "维多利亚",
+        "伊比利亚",
+        "萨尔贡",
+        "阿戈尔"
+      ],
+      "seeds": [
+        20261124,
+        20261126,
+        20261127
+      ],
+      "strategy": "tier-first"
+    },
+    "v59-rc3-delivery-egir-growth": {
+      "intent": [
+        "莱塔尼亚",
+        "叙拉古",
+        "乌萨斯",
+        "阿戈尔"
+      ],
+      "seeds": [
+        20261124,
+        20261127,
+        20261134,
+        20261140
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_023"
+    },
+    "v59-rc3-delivery-egir-devour": {
+      "intent": [
+        "莱塔尼亚",
+        "叙拉古",
+        "乌萨斯",
+        "阿戈尔"
+      ],
+      "seeds": [
+        20261124,
+        20261127,
+        20261134,
+        20261140
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_022"
+    },
+    "v59-rc3-delivery-forge": {
+      "intent": [
+        "谢拉格",
+        "卡西米尔",
+        "拉特兰",
+        "炎"
+      ],
+      "seeds": [
+        20261124,
+        20261134,
+        20261146
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_015",
+      "blessing": "forge"
+    },
+    "v59-rc3-delivery-harvest": {
+      "intent": [
+        "谢拉格",
+        "卡西米尔",
+        "拉特兰",
+        "炎"
+      ],
+      "seeds": [
+        20261124,
+        20261134,
+        20261146
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_015",
+      "blessing": "harvest"
+    },
+    "v59-rc3-delivery-coverage-laterano-31": {
+      "intent": [
+        "维多利亚",
+        "拉特兰",
+        "莱塔尼亚",
+        "乌萨斯"
+      ],
+      "seeds": [
+        20261131
+      ],
+      "strategy": "role-layout"
+    },
+    "v59-rc3-delivery-coverage-laterano-40": {
+      "intent": [
+        "拉特兰",
+        "炎",
+        "伊比利亚",
+        "维多利亚"
+      ],
+      "seeds": [
+        20261140
+      ],
+      "strategy": "role-layout"
+    },
+    "v59-rc3-delivery-coverage-laterano-26": {
+      "intent": [
+        "拉特兰",
+        "炎",
+        "伊比利亚",
+        "维多利亚"
+      ],
+      "seeds": [
+        20261126
+      ],
+      "strategy": "role-layout"
+    },
+    "v59-rc3-delivery-coverage-victoria": {
+      "intent": [
+        "维多利亚",
+        "萨尔贡",
+        "谢拉格",
+        "炎"
+      ],
+      "seeds": [
+        20261125
+      ],
+      "strategy": "role-layout"
+    },
+    "v59-rc3-delivery-coverage-iberia": {
+      "intent": [
+        "伊比利亚",
+        "叙拉古",
+        "莱塔尼亚",
+        "乌萨斯"
+      ],
+      "seeds": [
+        20261132
+      ],
+      "strategy": "role-layout"
+    },
+    "v59-rc3-delivery-coverage-kjerag": {
+      "intent": [
+        "谢拉格",
+        "卡西米尔",
+        "炎",
+        "阿戈尔"
+      ],
+      "seeds": [
+        20261201
+      ],
+      "strategy": "role-layout"
+    },
+    "v59-rc3-delivery-coverage-kazimierz": {
+      "intent": [
+        "谢拉格",
+        "卡西米尔",
+        "拉特兰",
+        "炎"
+      ],
+      "seeds": [
+        20261131
+      ],
+      "strategy": "role-layout"
+    },
+    "v59-rc3-delivery-coverage-devour": {
+      "intent": [
+        "谢拉格",
+        "卡西米尔",
+        "炎",
+        "阿戈尔"
+      ],
+      "seeds": [
+        20261201
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_022"
+    },
+    "v59-rc3-delivery-coverage-forge": {
+      "intent": [
+        "谢拉格",
+        "卡西米尔",
+        "炎",
+        "阿戈尔"
+      ],
+      "seeds": [
+        20261201
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_015",
+      "blessing": "forge"
+    },
+    "v59-rc3-delivery-coverage-harvest": {
+      "intent": [
+        "谢拉格",
+        "卡西米尔",
+        "炎",
+        "阿戈尔"
+      ],
+      "seeds": [
+        20261201
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_015",
+      "blessing": "harvest"
+    }
+  }
+}
