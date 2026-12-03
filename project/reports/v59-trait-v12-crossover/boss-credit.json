@@ -1,0 +1,3389 @@
+[
+  {
+    "seed": 20261124,
+    "strategy": "tier-first",
+    "source": "results/v59-trait-v12-I/20261124-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 541570.4199081676,
+    "playerDamage": 11458429.580091793,
+    "playerShare": 0.9548691316743161,
+    "meetsFourSeat25": true,
+    "totalRemoved": 11458429.580091832,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "叙拉古",
+        "damage": 1337791.5071586154,
+        "poolShare": 0.11148262559655128,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1292,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "乌萨斯",
+        "damage": 1887426.6890121165,
+        "poolShare": 0.15728555741767639,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1073,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1437728.2670660007,
+        "poolShare": 0.11981068892216673,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 130,
+        "failures": [
+          "NATURAL_ACTIVE_300",
+          "NATIVE_ROUTE_CHOICE",
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 6795483.116855063,
+        "poolShare": 0.5662902597379219,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1301,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "strategy": "tier-first",
+    "source": "results/v59-trait-v12-I/20261126-mature-bridge-adaptive-layout.json",
+    "seconds": 38.06666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000017,
+    "playerShare": 1.0000000000000013,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 26743.50346399999,
+        "poolShare": 0.002228625288666666,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 20,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "NATURAL_ACTIVE_300",
+          "NATIVE_ROUTE_CHOICE",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT",
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 428522.7247324097,
+        "poolShare": 0.03571022706103414,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 980,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 806609.6470379998,
+        "poolShare": 0.06721747058649999,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1435,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 10738124.124765607,
+        "poolShare": 0.8948436770638005,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2623,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "tier-first",
+    "source": "results/v59-trait-v12-I/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 7797603.729468929,
+    "playerDamage": 4201756.270531018,
+    "playerShare": 0.35014635587758486,
+    "meetsFourSeat25": true,
+    "totalRemoved": 4202396.270531071,
+    "terrainDamage": 640,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 1515260.2817125642,
+        "poolShare": 0.1262716901427137,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 560,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 770448.195198491,
+        "poolShare": 0.06420401626654092,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 347,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 466852.36257400044,
+        "poolShare": 0.038904363547833366,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 40,
+        "failures": [
+          "NATURAL_ACTIVE_300",
+          "NATIVE_ROUTE_CHOICE",
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 1449195.431045963,
+        "poolShare": 0.12076628592049692,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1439,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261124,
+    "strategy": "role-first",
+    "source": "results/v59-trait-cross-D-role-first/20261124-mature-bridge-adaptive-layout.json",
+    "seconds": 47.6,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000,
+    "playerShare": 1,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "叙拉古",
+        "damage": 1883331.7385715991,
+        "poolShare": 0.15694431154763325,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1146,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "乌萨斯",
+        "damage": 2056233.3547887465,
+        "poolShare": 0.17135277956572886,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1011,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 3591804.1350640026,
+        "poolShare": 0.29931701125533355,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2558,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 4468630.771575652,
+        "poolShare": 0.37238589763130436,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1355,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "strategy": "role-first",
+    "source": "results/v59-trait-cross-D-role-first/20261126-mature-bridge-adaptive-layout.json",
+    "seconds": 57.43333333333333,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000007,
+    "playerShare": 1.0000000000000007,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 77064.35836228007,
+        "poolShare": 0.006422029863523339,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 146,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "NATURAL_ACTIVE_300",
+          "NATIVE_ROUTE_CHOICE",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT",
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 1896040.9220170148,
+        "poolShare": 0.15800341016808456,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 944,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1866794.6037971992,
+        "poolShare": 0.15556621698309994,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1991,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 8160100.115823513,
+        "poolShare": 0.6800083429852928,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2693,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "role-first",
+    "source": "results/v59-trait-cross-D-role-first/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 394681.53342198906,
+    "playerDamage": 11604118.466578003,
+    "playerShare": 0.9670098722148336,
+    "meetsFourSeat25": true,
+    "totalRemoved": 11605318.46657801,
+    "terrainDamage": 1200,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 3837962.7802933226,
+        "poolShare": 0.31983023169111024,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 1622,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 1894445.3938106815,
+        "poolShare": 0.15787044948422346,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 841,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 4472290.6678808,
+        "poolShare": 0.37269088899006664,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2772,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 1399419.6245931983,
+        "poolShare": 0.11661830204943319,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 546,
+        "failures": [
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261124,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-D-role-layout/20261124-mature-bridge-adaptive-layout.json",
+    "seconds": 42.9,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000069,
+    "playerShare": 1.0000000000000058,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "叙拉古",
+        "damage": 1924870.863150555,
+        "poolShare": 0.16040590526254625,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1136,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "乌萨斯",
+        "damage": 1771343.157642117,
+        "poolShare": 0.14761192980350976,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1013,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1344522.9213961598,
+        "poolShare": 0.11204357678301331,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 522,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 6959263.057811237,
+        "poolShare": 0.5799385881509365,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1829,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-D-role-layout/20261126-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 2336089.935600203,
+    "playerDamage": 9663910.064399824,
+    "playerShare": 0.8053258386999853,
+    "meetsFourSeat25": true,
+    "totalRemoved": 9663910.064399797,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 81163.00516419999,
+        "poolShare": 0.006763583763683333,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 156,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "NATURAL_ACTIVE_300",
+          "NATIVE_ROUTE_CHOICE",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT",
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 2554761.317207108,
+        "poolShare": 0.21289677643392566,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 953,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 2114348.531600396,
+        "poolShare": 0.17619571096669967,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1293,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 4913637.210428118,
+        "poolShare": 0.4094697675356765,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2334,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-D-role-layout/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 807433.5139974435,
+    "playerDamage": 11191486.48600258,
+    "playerShare": 0.9326238738335483,
+    "meetsFourSeat25": true,
+    "totalRemoved": 11192566.486002557,
+    "terrainDamage": 1080,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 4306061.461085718,
+        "poolShare": 0.3588384550904765,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 1586,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 928420.1308019132,
+        "poolShare": 0.07736834423349277,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 785,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1659924.3374368022,
+        "poolShare": 0.13832702811973352,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1054,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 4297080.556678144,
+        "poolShare": 0.3580900463898454,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1059,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261124,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-E-role-layout/20261124-mature-bridge-adaptive-layout.json",
+    "seconds": 28.066666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000045,
+    "playerShare": 1.0000000000000038,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "谢拉格",
+        "damage": 3632914.5690854993,
+        "poolShare": 0.30274288075712497,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 417,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "卡西米尔",
+        "damage": 4220879.719284678,
+        "poolShare": 0.35173997660705647,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1976,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "叙拉古",
+        "damage": 722047.8599226885,
+        "poolShare": 0.06017065499355737,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 988,
+        "failures": [
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 3424157.851707179,
+        "poolShare": 0.28534648764226495,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1613,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261131,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-E-role-layout/20261131-mature-bridge-adaptive-layout.json",
+    "seconds": 46.03333333333333,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999519.999999974,
+    "playerShare": 0.9999599999999979,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 480,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "谢拉格",
+        "damage": 5726687.155839204,
+        "poolShare": 0.477223929653267,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 644,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "卡西米尔",
+        "damage": 5564949.791251518,
+        "poolShare": 0.4637458159376265,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2188,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "拉特兰",
+        "damage": 440341.7689530759,
+        "poolShare": 0.036695147412756327,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1147,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "伊比利亚",
+        "damage": 267541.2839561762,
+        "poolShare": 0.022295106996348017,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 886,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261134,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-E-role-layout/20261134-mature-bridge-adaptive-layout.json",
+    "seconds": 25.53333333333333,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.999999963,
+    "playerShare": 0.9999999999999969,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "谢拉格",
+        "damage": 5320386.376201479,
+        "poolShare": 0.44336553135012324,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 588,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "卡西米尔",
+        "damage": 2696654.0289530084,
+        "poolShare": 0.22472116907941736,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1590,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "叙拉古",
+        "damage": 1431325.358971139,
+        "poolShare": 0.11927711324759491,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 1510,
+        "failures": [
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 2551634.235874336,
+        "poolShare": 0.21263618632286135,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 914,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261146,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-E-role-layout/20261146-mature-bridge-adaptive-layout.json",
+    "seconds": 9.866666666666667,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000004,
+    "playerShare": 1.0000000000000002,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "谢拉格",
+        "damage": 11985447.158037864,
+        "poolShare": 0.998787263169822,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 8181,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "卡西米尔",
+        "damage": 5878.466762139485,
+        "poolShare": 0.0004898722301782904,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 2701,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "拉特兰",
+        "damage": 8674.375200000002,
+        "poolShare": 0.0007228646000000001,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 3034,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 0,
+        "poolShare": 0,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 1152,
+        "failures": [
+          "ROUTE_BATTLE_EVENT"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261124,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-F-role-layout/20261124-mature-bridge-adaptive-layout.json",
+    "seconds": 34.9,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.999999976,
+    "playerShare": 0.999999999999998,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "莱塔尼亚",
+        "damage": 1081081.7613997557,
+        "poolShare": 0.09009014678331298,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 750,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "叙拉古",
+        "damage": 1133547.6908945334,
+        "poolShare": 0.09446230757454445,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 1093,
+        "failures": [
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_2",
+        "major": "乌萨斯",
+        "damage": 1220239.6981178478,
+        "poolShare": 0.10168664150982065,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1055,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 8565130.84958784,
+        "poolShare": 0.71376090413232,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2313,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-F-role-layout/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 2766754.8575374703,
+    "playerDamage": 9232165.14246253,
+    "playerShare": 0.7693470952052107,
+    "meetsFourSeat25": true,
+    "totalRemoved": 9233245.14246253,
+    "terrainDamage": 1080,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "莱塔尼亚",
+        "damage": 2711511.2262065164,
+        "poolShare": 0.22595926885054304,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1126,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 516985.94032394525,
+        "poolShare": 0.04308216169366211,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 754,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "乌萨斯",
+        "damage": 1622846.7691968363,
+        "poolShare": 0.135237230766403,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1014,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 4380821.206735231,
+        "poolShare": 0.3650684338946026,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 1121,
+        "failures": [
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261134,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-F-role-layout/20261134-mature-bridge-adaptive-layout.json",
+    "seconds": 51.96666666666667,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000075,
+    "playerShare": 1.0000000000000062,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "伊比利亚",
+        "damage": 2330854.822843141,
+        "poolShare": 0.19423790190359508,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1060,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "叙拉古",
+        "damage": 1543188.3477426416,
+        "poolShare": 0.12859902897855346,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1015,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "乌萨斯",
+        "damage": 2649348.9901811923,
+        "poolShare": 0.22077908251509937,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1347,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 5476607.8392330995,
+        "poolShare": 0.4563839866027583,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1647,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261140,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-F-role-layout/20261140-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 5600928.372661076,
+    "playerDamage": 6398231.627338819,
+    "playerShare": 0.5331859689449016,
+    "meetsFourSeat25": true,
+    "totalRemoved": 6399071.627338924,
+    "terrainDamage": 840,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "莱塔尼亚",
+        "damage": 1686933.0556756498,
+        "poolShare": 0.14057775463963748,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 757,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "叙拉古",
+        "damage": 1648038.744537342,
+        "poolShare": 0.1373365620447785,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1316,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "乌萨斯",
+        "damage": 2266368.3244741303,
+        "poolShare": 0.18886402703951086,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 871,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 796891.5026516963,
+        "poolShare": 0.0664076252209747,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 877,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261133,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-G-role-layout/20261133-mature-bridge-adaptive-layout.json",
+    "seconds": 24.3,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.999999987,
+    "playerShare": 0.9999999999999989,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 53476.165696239994,
+        "poolShare": 0.004456347141353333,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 294,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "NATURAL_ACTIVE_300",
+          "NATIVE_ROUTE_CHOICE",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT",
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "萨尔贡",
+        "damage": 132478.35330800002,
+        "poolShare": 0.011039862775666669,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 972,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "谢拉格",
+        "damage": 9815177.580719193,
+        "poolShare": 0.8179314650599327,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1132,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 1998867.9002765543,
+        "poolShare": 0.1665723250230462,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 985,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261132,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-J-role-layout/20261132-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 5781714.2672068775,
+    "playerDamage": 6217405.732793063,
+    "playerShare": 0.5181171443994219,
+    "meetsFourSeat25": true,
+    "totalRemoved": 6218285.7327931225,
+    "terrainDamage": 880,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "伊比利亚",
+        "damage": 756446.7605481157,
+        "poolShare": 0.06303723004567631,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1300,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "叙拉古",
+        "damage": 1102669.3314574491,
+        "poolShare": 0.09188911095478743,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1086,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "莱塔尼亚",
+        "damage": 2302328.756350215,
+        "poolShare": 0.19186072969585125,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 896,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "乌萨斯",
+        "damage": 2055960.884437283,
+        "poolShare": 0.17133007370310693,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 963,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261138,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-J-role-layout/20261138-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 5027767.439595076,
+    "playerDamage": 6971352.560404908,
+    "playerShare": 0.580946046700409,
+    "meetsFourSeat25": true,
+    "totalRemoved": 6972232.560404924,
+    "terrainDamage": 880,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "伊比利亚",
+        "damage": 1406465.3609860558,
+        "poolShare": 0.11720544674883798,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 756,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "叙拉古",
+        "damage": 1619010.4613480952,
+        "poolShare": 0.1349175384456746,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1428,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "莱塔尼亚",
+        "damage": 1668207.1968699708,
+        "poolShare": 0.1390172664058309,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 694,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "乌萨斯",
+        "damage": 2277669.5412007873,
+        "poolShare": 0.1898057951000656,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 972,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261142,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-J-role-layout/20261142-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 5057884.4814091,
+    "playerDamage": 6941355.518590864,
+    "playerShare": 0.5784462932159053,
+    "meetsFourSeat25": true,
+    "totalRemoved": 6942115.5185909,
+    "terrainDamage": 760,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "伊比利亚",
+        "damage": 505831.40089132835,
+        "poolShare": 0.04215261674094403,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 1018,
+        "failures": [
+          "ELITE_MERGE_LEDGER"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "叙拉古",
+        "damage": 1188805.5351574053,
+        "poolShare": 0.09906712792978377,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1098,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "莱塔尼亚",
+        "damage": 2489791.5421764613,
+        "poolShare": 0.20748262851470511,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1075,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "乌萨斯",
+        "damage": 2756927.040365668,
+        "poolShare": 0.22974392003047234,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 949,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261206,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-J-role-layout/20261206-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 3216244.4530264596,
+    "playerDamage": 8783755.546973543,
+    "playerShare": 0.7319796289144619,
+    "meetsFourSeat25": true,
+    "totalRemoved": 8783755.546973541,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "伊比利亚",
+        "damage": 1168159.0030776951,
+        "poolShare": 0.09734658358980793,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 828,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "叙拉古",
+        "damage": 731671.7585600027,
+        "poolShare": 0.06097264654666689,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 775,
+        "failures": [
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_2",
+        "major": "莱塔尼亚",
+        "damage": 3175832.719014196,
+        "poolShare": 0.26465272658451633,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1132,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "乌萨斯",
+        "damage": 3708092.0663216487,
+        "poolShare": 0.3090076721934707,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1559,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261137,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-K-role-layout/20261137-mature-bridge-adaptive-layout.json",
+    "seconds": 20.133333333333333,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000002,
+    "playerShare": 1.0000000000000002,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "谢拉格",
+        "damage": 381840.40308985946,
+        "poolShare": 0.031820033590821625,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 798,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "卡西米尔",
+        "damage": 2015824.890662168,
+        "poolShare": 0.16798540755518065,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 1637,
+        "failures": [
+          "ITEM_LEDGER"
+        ]
+      },
+      {
+        "player": "p_2",
+        "major": "炎",
+        "damage": 139019.71964405122,
+        "poolShare": 0.011584976637004269,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1336,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 9463314.986603925,
+        "poolShare": 0.7886095822169937,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2805,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261201,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-K-role-layout/20261201-mature-bridge-adaptive-layout.json",
+    "seconds": 32.6,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999280.00000002,
+    "playerShare": 0.9999400000000017,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 720,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "谢拉格",
+        "damage": 3285816.6540176254,
+        "poolShare": 0.2738180545014688,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 923,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "卡西米尔",
+        "damage": 4801224.817187574,
+        "poolShare": 0.4001020680989645,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1931,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "炎",
+        "damage": 2926144.471767063,
+        "poolShare": 0.24384537264725523,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1457,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 986094.0570277586,
+        "poolShare": 0.08217450475231321,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1685,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261202,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-K-role-layout/20261202-mature-bridge-adaptive-layout.json",
+    "seconds": 23.766666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.999999989,
+    "playerShare": 0.9999999999999991,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "谢拉格",
+        "damage": 4737457.191282897,
+        "poolShare": 0.3947880992735748,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 852,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "卡西米尔",
+        "damage": 2620443.108776239,
+        "poolShare": 0.2183702590646866,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1869,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "炎",
+        "damage": 1876325.1216769377,
+        "poolShare": 0.15636042680641146,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 836,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 2765774.5782639133,
+        "poolShare": 0.2304812148553261,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 2766,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261203,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-K-role-layout/20261203-mature-bridge-adaptive-layout.json",
+    "seconds": 34.833333333333336,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000054,
+    "playerShare": 1.0000000000000044,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "谢拉格",
+        "damage": 3735245.52004014,
+        "poolShare": 0.311270460003345,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 619,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "卡西米尔",
+        "damage": 2534171.2583443625,
+        "poolShare": 0.21118093819536354,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 890,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "炎",
+        "damage": 4909586.592806928,
+        "poolShare": 0.409132216067244,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 993,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 820996.6288086239,
+        "poolShare": 0.068416385734052,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1646,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261124,
+    "strategy": "role-first",
+    "source": "results/v59-trait-cross-L-role-first/20261124-mature-bridge-adaptive-layout.json",
+    "seconds": 47.6,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000,
+    "playerShare": 1,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "叙拉古",
+        "damage": 1883331.7385715991,
+        "poolShare": 0.15694431154763325,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1146,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "乌萨斯",
+        "damage": 2056233.3547887465,
+        "poolShare": 0.17135277956572886,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1011,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 3591804.1350640026,
+        "poolShare": 0.29931701125533355,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2558,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 4468630.771575652,
+        "poolShare": 0.37238589763130436,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1355,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "strategy": "role-first",
+    "source": "results/v59-trait-cross-L-role-first/20261126-mature-bridge-adaptive-layout.json",
+    "seconds": 38.06666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.999999985,
+    "playerShare": 0.9999999999999988,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 3980509.7976916456,
+        "poolShare": 0.3317091498076371,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 1862,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 371830.5539560541,
+        "poolShare": 0.03098587949633784,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 887,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1143436.0545196002,
+        "poolShare": 0.09528633787663335,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1709,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 6504223.593832685,
+        "poolShare": 0.5420186328193904,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2818,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "role-first",
+    "source": "results/v59-trait-cross-L-role-first/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 394681.53342198906,
+    "playerDamage": 11604118.466578003,
+    "playerShare": 0.9670098722148336,
+    "meetsFourSeat25": true,
+    "totalRemoved": 11605318.46657801,
+    "terrainDamage": 1200,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 3837962.7802933226,
+        "poolShare": 0.31983023169111024,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 1622,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 1894445.3938106815,
+        "poolShare": 0.15787044948422346,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 841,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 4472290.6678808,
+        "poolShare": 0.37269088899006664,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2772,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 1399419.6245931983,
+        "poolShare": 0.11661830204943319,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 546,
+        "failures": [
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261124,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-L-role-layout/20261124-mature-bridge-adaptive-layout.json",
+    "seconds": 42.9,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000069,
+    "playerShare": 1.0000000000000058,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "叙拉古",
+        "damage": 1924870.863150555,
+        "poolShare": 0.16040590526254625,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1136,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "乌萨斯",
+        "damage": 1771343.157642117,
+        "poolShare": 0.14761192980350976,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1013,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1344522.9213961598,
+        "poolShare": 0.11204357678301331,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 522,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 6959263.057811237,
+        "poolShare": 0.5799385881509365,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1829,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-L-role-layout/20261126-mature-bridge-adaptive-layout.json",
+    "seconds": 45.06666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000013,
+    "playerShare": 1.000000000000001,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 4274762.187652314,
+        "poolShare": 0.3562301823043595,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 1822,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 843033.1740065615,
+        "poolShare": 0.0702527645005468,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 889,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1669122.9322591987,
+        "poolShare": 0.13909357768826655,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1645,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 5213081.706081939,
+        "poolShare": 0.43442347550682825,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2557,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-L-role-layout/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 807433.5139974435,
+    "playerDamage": 11191486.48600258,
+    "playerShare": 0.9326238738335483,
+    "meetsFourSeat25": true,
+    "totalRemoved": 11192566.486002557,
+    "terrainDamage": 1080,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 4306061.461085718,
+        "poolShare": 0.3588384550904765,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 1586,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 928420.1308019132,
+        "poolShare": 0.07736834423349277,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 785,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1659924.3374368022,
+        "poolShare": 0.13832702811973352,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1054,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 4297080.556678144,
+        "poolShare": 0.3580900463898454,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1059,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261131,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-M-role-layout/20261131-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 3969026.0070603844,
+    "playerDamage": 8030053.9929396715,
+    "playerShare": 0.669171166078306,
+    "meetsFourSeat25": true,
+    "totalRemoved": 8030973.992939616,
+    "terrainDamage": 920,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 2241495.4774639974,
+        "poolShare": 0.18679128978866646,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 1470,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "拉特兰",
+        "damage": 716185.9796648326,
+        "poolShare": 0.05968216497206938,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1464,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "莱塔尼亚",
+        "damage": 2700851.1949088527,
+        "poolShare": 0.22507093290907107,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 699,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "乌萨斯",
+        "damage": 2371521.3409019895,
+        "poolShare": 0.19762677840849913,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 998,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261140,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-M-role-layout/20261140-mature-bridge-adaptive-layout.json",
+    "seconds": 49.63333333333333,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999439.999999886,
+    "playerShare": 0.9999533333333238,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 560,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 2545888.971384509,
+        "poolShare": 0.2121574142820424,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 1838,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "拉特兰",
+        "damage": 6381605.366255641,
+        "poolShare": 0.53180044718797,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1066,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "莱塔尼亚",
+        "damage": 1130921.0231514093,
+        "poolShare": 0.09424341859595078,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 619,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "乌萨斯",
+        "damage": 1941024.6392083284,
+        "poolShare": 0.1617520532673607,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 966,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-N-role-layout/20261126-mature-bridge-adaptive-layout.json",
+    "seconds": 52.93333333333333,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.00000004,
+    "playerShare": 1.0000000000000033,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "拉特兰",
+        "damage": 3206777.8111538026,
+        "poolShare": 0.2672314842628169,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 680,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "炎",
+        "damage": 6483268.567363169,
+        "poolShare": 0.5402723806135974,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 873,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "伊比利亚",
+        "damage": 2283817.5865066666,
+        "poolShare": 0.19031813220888888,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1020,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "维多利亚",
+        "damage": 26136.03497639999,
+        "poolShare": 0.0021780029146999994,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 288,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "NATURAL_ACTIVE_300",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-N-role-layout/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 44.06666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999160.00000003,
+    "playerShare": 0.9999300000000025,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 840,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "拉特兰",
+        "damage": 496493.50522625475,
+        "poolShare": 0.041374458768854566,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1169,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "炎",
+        "damage": 3615768.9937929222,
+        "poolShare": 0.30131408281607686,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 985,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "伊比利亚",
+        "damage": 2622799.0295744822,
+        "poolShare": 0.21856658579787352,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 942,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "维多利亚",
+        "damage": 5264098.471406371,
+        "poolShare": 0.4386748726171976,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2339,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261133,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-N-role-layout/20261133-mature-bridge-adaptive-layout.json",
+    "seconds": 51.93333333333333,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.999999976,
+    "playerShare": 0.999999999999998,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "乌萨斯",
+        "damage": 2219919.0781366336,
+        "poolShare": 0.18499325651138612,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1352,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "炎",
+        "damage": 8481172.076746605,
+        "poolShare": 0.7067643397288838,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1045,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "伊比利亚",
+        "damage": 1252657.6923559373,
+        "poolShare": 0.10438814102966144,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 826,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "维多利亚",
+        "damage": 46251.152760800025,
+        "poolShare": 0.003854262730066669,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 8,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "NATURAL_ACTIVE_300",
+          "NATIVE_ROUTE_CHOICE",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT",
+          "ROUTE_BATTLE_EVENT"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261125,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-P-role-layout/20261125-mature-bridge-adaptive-layout.json",
+    "seconds": 25.366666666666667,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11997130.700000018,
+    "playerShare": 0.9997608916666682,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 2869.300000000163,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 1119787.591845746,
+        "poolShare": 0.09331563265381217,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 828,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "萨尔贡",
+        "damage": 250149.77319200008,
+        "poolShare": 0.020845814432666674,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 865,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "谢拉格",
+        "damage": 2240623.4143090523,
+        "poolShare": 0.1867186178590877,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 673,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 8386569.920653221,
+        "poolShare": 0.6988808267211017,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1527,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261130,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-P-role-layout/20261130-mature-bridge-adaptive-layout.json",
+    "seconds": 26.766666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11995448.52999998,
+    "playerShare": 0.9996207108333317,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 4551.470000000147,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 481313.9237009602,
+        "poolShare": 0.04010949364174668,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 1395,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "萨尔贡",
+        "damage": 630610.4573255996,
+        "poolShare": 0.05255087144379997,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1010,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "谢拉格",
+        "damage": 7647781.690512136,
+        "poolShare": 0.6373151408760113,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 932,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 3235742.458461284,
+        "poolShare": 0.2696452048717737,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 840,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261133,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-P-role-layout/20261133-mature-bridge-adaptive-layout.json",
+    "seconds": 27.7,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.99999999,
+    "playerShare": 0.9999999999999992,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 847434.1415712797,
+        "poolShare": 0.07061951179760664,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 2274,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "萨尔贡",
+        "damage": 380606.6653664001,
+        "poolShare": 0.031717222113866676,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1095,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "谢拉格",
+        "damage": 5841646.023850718,
+        "poolShare": 0.4868038353208931,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 644,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 4930313.169211593,
+        "poolShare": 0.41085943076763276,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1107,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261141,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-P-role-layout/20261141-mature-bridge-adaptive-layout.json",
+    "seconds": 31.633333333333333,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.99999997,
+    "playerShare": 0.9999999999999976,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 477193.79191512015,
+        "poolShare": 0.03976614932626001,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 917,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "萨尔贡",
+        "damage": 794258.8568932001,
+        "poolShare": 0.06618823807443334,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 674,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "谢拉格",
+        "damage": 2018562.9399242827,
+        "poolShare": 0.16821357832702355,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1052,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 8709984.411267366,
+        "poolShare": 0.7258320342722805,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1461,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261124,
+    "strategy": "role-first",
+    "source": "results/v59-trait-cross-R-role-first/20261124-mature-bridge-adaptive-layout.json",
+    "seconds": 51.699999999999996,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.999999989,
+    "playerShare": 0.9999999999999991,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "叙拉古",
+        "damage": 1959480.511298276,
+        "poolShare": 0.16329004260818966,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1164,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "乌萨斯",
+        "damage": 2571802.679522793,
+        "poolShare": 0.21431688996023274,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 982,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 2011406.8936432027,
+        "poolShare": 0.16761724113693355,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1578,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 5457309.915535718,
+        "poolShare": 0.4547758262946432,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1351,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "strategy": "role-first",
+    "source": "results/v59-trait-cross-R-role-first/20261126-mature-bridge-adaptive-layout.json",
+    "seconds": 34.266666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.999999983,
+    "playerShare": 0.9999999999999986,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 4574914.712716406,
+        "poolShare": 0.3812428927263672,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 2410,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 355762.03639468027,
+        "poolShare": 0.029646836366223357,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 901,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 915490.4228463996,
+        "poolShare": 0.0762908685705333,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1654,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 6153832.828042498,
+        "poolShare": 0.5128194023368748,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 2795,
+        "failures": [
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "role-first",
+    "source": "results/v59-trait-cross-R-role-first/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 394681.53342198906,
+    "playerDamage": 11604118.466578003,
+    "playerShare": 0.9670098722148336,
+    "meetsFourSeat25": true,
+    "totalRemoved": 11605318.46657801,
+    "terrainDamage": 1200,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 3837962.7802933226,
+        "poolShare": 0.31983023169111024,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 1622,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 1894445.3938106815,
+        "poolShare": 0.15787044948422346,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 841,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 4472290.6678808,
+        "poolShare": 0.37269088899006664,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2772,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 1399419.6245931983,
+        "poolShare": 0.11661830204943319,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 546,
+        "failures": [
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261124,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-R-role-layout/20261124-mature-bridge-adaptive-layout.json",
+    "seconds": 42.1,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000026,
+    "playerShare": 1.0000000000000022,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "叙拉古",
+        "damage": 1841256.4179297886,
+        "poolShare": 0.1534380348274824,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1112,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "乌萨斯",
+        "damage": 1888181.0134437548,
+        "poolShare": 0.15734841778697956,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 975,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1279197.9548843955,
+        "poolShare": 0.10659982957369962,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 721,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 6991364.613742088,
+        "poolShare": 0.5826137178118407,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1822,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-R-role-layout/20261126-mature-bridge-adaptive-layout.json",
+    "seconds": 36.4,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999999.999999968,
+    "playerShare": 0.9999999999999973,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 5357099.603274638,
+        "poolShare": 0.44642496693955314,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2254,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 581823.9945826203,
+        "poolShare": 0.04848533288188503,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 941,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1031485.8872887988,
+        "poolShare": 0.08595715727406657,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1394,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 5029590.514853912,
+        "poolShare": 0.4191325429044927,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2515,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-R-role-layout/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 57.5,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11998919.999999989,
+    "playerShare": 0.9999099999999991,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 1080,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 5528063.042508401,
+        "poolShare": 0.4606719202090334,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2026,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "伊比利亚",
+        "damage": 989455.8089396986,
+        "poolShare": 0.08245465074497489,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 785,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "萨尔贡",
+        "damage": 1527064.455767258,
+        "poolShare": 0.12725537131393816,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1054,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "阿戈尔",
+        "damage": 3954336.6927846316,
+        "poolShare": 0.3295280577320526,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1063,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261131,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-S-role-layout/20261131-mature-bridge-adaptive-layout.json",
+    "seconds": 51.5,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999079.999999987,
+    "playerShare": 0.9999233333333323,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 920,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 6463347.771535965,
+        "poolShare": 0.5386123142946637,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2337,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "拉特兰",
+        "damage": 544785.7326603116,
+        "poolShare": 0.04539881105502597,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1338,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "莱塔尼亚",
+        "damage": 3059965.775502394,
+        "poolShare": 0.25499714795853284,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 716,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "乌萨斯",
+        "damage": 1930980.7203013157,
+        "poolShare": 0.16091506002510964,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1010,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261140,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-S-role-layout/20261140-mature-bridge-adaptive-layout.json",
+    "seconds": 47.56666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999439.999999983,
+    "playerShare": 0.9999533333333319,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 560,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 4796852.093825001,
+        "poolShare": 0.39973767448541675,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1900,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "拉特兰",
+        "damage": 4443769.271245625,
+        "poolShare": 0.37031410593713543,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1046,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "莱塔尼亚",
+        "damage": 1048872.4081405294,
+        "poolShare": 0.08740603401171078,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 625,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "乌萨斯",
+        "damage": 1709946.2267888286,
+        "poolShare": 0.14249551889906906,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 948,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261125,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-T-role-layout/20261125-mature-bridge-adaptive-layout.json",
+    "seconds": 24.03333333333333,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11997433.799999988,
+    "playerShare": 0.9997861499999989,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 2566.20000000007,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 2060376.0355875995,
+        "poolShare": 0.17169800296563328,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1704,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "萨尔贡",
+        "damage": 274481.229792,
+        "poolShare": 0.022873435816,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1121,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "谢拉格",
+        "damage": 1865311.6632344767,
+        "poolShare": 0.15544263860287305,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 685,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 7797264.871385911,
+        "poolShare": 0.6497720726154925,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1537,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261130,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-T-role-layout/20261130-mature-bridge-adaptive-layout.json",
+    "seconds": 25.766666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11995766.329999996,
+    "playerShare": 0.9996471941666664,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 4233.670000000333,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 2239654.7239287994,
+        "poolShare": 0.18663789366073327,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 2384,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "萨尔贡",
+        "damage": 510319.3324439996,
+        "poolShare": 0.042526611036999964,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 794,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "谢拉格",
+        "damage": 5678536.26578488,
+        "poolShare": 0.4732113554820733,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 810,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 3567256.0078423177,
+        "poolShare": 0.2972713339868598,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1011,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261133,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-T-role-layout/20261133-mature-bridge-adaptive-layout.json",
+    "seconds": 26.4,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000007,
+    "playerShare": 1.0000000000000007,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 884004.2696174374,
+        "poolShare": 0.07366702246811978,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 2404,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "萨尔贡",
+        "damage": 286169.43537200015,
+        "poolShare": 0.02384745294766668,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1063,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "谢拉格",
+        "damage": 5604454.67714613,
+        "poolShare": 0.4670378897621775,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 644,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 5225371.617864439,
+        "poolShare": 0.4354476348220366,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1127,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261141,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-T-role-layout/20261141-mature-bridge-adaptive-layout.json",
+    "seconds": 27.433333333333334,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000015,
+    "playerShare": 1.0000000000000013,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "维多利亚",
+        "damage": 3364214.4190171193,
+        "poolShare": 0.28035120158475996,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 2164,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      },
+      {
+        "player": "p_1",
+        "major": "萨尔贡",
+        "damage": 909283.9818720005,
+        "poolShare": 0.07577366515600004,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 856,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "谢拉格",
+        "damage": 1526001.4818244863,
+        "poolShare": 0.12716679015204052,
+        "meetsSeat25": false,
+        "individuallyMature": false,
+        "layers": 1344,
+        "failures": [
+          "ROUTE_BATTLE_EVENT"
+        ]
+      },
+      {
+        "player": "p_3",
+        "major": "炎",
+        "damage": 6200500.117286408,
+        "poolShare": 0.5167083431072007,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1273,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-U-role-layout/20261126-mature-bridge-adaptive-layout.json",
+    "seconds": 30.933333333333334,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000007,
+    "playerShare": 1.0000000000000007,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "拉特兰",
+        "damage": 4065282.499524676,
+        "poolShare": 0.3387735416270563,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 608,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "炎",
+        "damage": 2441646.0188894127,
+        "poolShare": 0.20347050157411772,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 908,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "伊比利亚",
+        "damage": 423344.39590263856,
+        "poolShare": 0.035278699658553216,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 926,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "维多利亚",
+        "damage": 5069727.085683281,
+        "poolShare": 0.4224772571402734,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 2714,
+        "failures": [
+          "ITEM_LEDGER"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-U-role-layout/20261127-mature-bridge-adaptive-layout.json",
+    "seconds": 45.56666666666666,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 11999160.000000047,
+    "playerShare": 0.9999300000000039,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 840,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "拉特兰",
+        "damage": 529208.5293711948,
+        "poolShare": 0.044100710780932896,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1169,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "炎",
+        "damage": 3994456.6455713436,
+        "poolShare": 0.3328713871309453,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 997,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "伊比利亚",
+        "damage": 2358772.302181675,
+        "poolShare": 0.1965643585151396,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 942,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "维多利亚",
+        "damage": 5116722.522875833,
+        "poolShare": 0.4263935435729861,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 2330,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "seed": 20261133,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-U-role-layout/20261133-mature-bridge-adaptive-layout.json",
+    "seconds": 36.3,
+    "pool": 12000000,
+    "remaining": 0,
+    "playerDamage": 12000000.000000011,
+    "playerShare": 1.0000000000000009,
+    "meetsFourSeat25": true,
+    "totalRemoved": 12000000,
+    "terrainDamage": 0,
+    "technicalAdmission": false,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "乌萨斯",
+        "damage": 1537020.3035963462,
+        "poolShare": 0.1280850252996955,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1359,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "炎",
+        "damage": 6207019.959950176,
+        "poolShare": 0.5172516633291814,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1081,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "伊比利亚",
+        "damage": 622160.1729799876,
+        "poolShare": 0.05184668108166563,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 976,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "维多利亚",
+        "damage": 3633799.5634735003,
+        "poolShare": 0.3028166302894584,
+        "meetsSeat25": true,
+        "individuallyMature": false,
+        "layers": 2154,
+        "failures": [
+          "EIGHT_TARGET_ELITES",
+          "SIXTEEN_RECEIPTED_ITEMS",
+          "ITEM_LEDGER",
+          "ELITE_MERGE_LEDGER",
+          "SKILL_MODULE_LOADOUT"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20261140,
+    "strategy": "role-layout",
+    "source": "results/v59-trait-cross-U-role-layout/20261140-mature-bridge-adaptive-layout.json",
+    "seconds": 60,
+    "pool": 12000000,
+    "remaining": 1199126.44646033,
+    "playerDamage": 10800233.553539798,
+    "playerShare": 0.9000194627949831,
+    "meetsFourSeat25": true,
+    "totalRemoved": 10800873.553539671,
+    "terrainDamage": 640,
+    "technicalAdmission": true,
+    "seats": [
+      {
+        "player": "p_0",
+        "major": "拉特兰",
+        "damage": 316292.10198191984,
+        "poolShare": 0.026357675165159987,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 620,
+        "failures": []
+      },
+      {
+        "player": "p_1",
+        "major": "叙拉古",
+        "damage": 1653021.4951181926,
+        "poolShare": 0.13775179125984938,
+        "meetsSeat25": false,
+        "individuallyMature": true,
+        "layers": 1238,
+        "failures": []
+      },
+      {
+        "player": "p_2",
+        "major": "乌萨斯",
+        "damage": 3137066.4805457923,
+        "poolShare": 0.26142220671214933,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 893,
+        "failures": []
+      },
+      {
+        "player": "p_3",
+        "major": "维多利亚",
+        "damage": 5693853.475893892,
+        "poolShare": 0.47448778965782434,
+        "meetsSeat25": true,
+        "individuallyMature": true,
+        "layers": 1752,
+        "failures": []
+      }
+    ]
+  }
+]

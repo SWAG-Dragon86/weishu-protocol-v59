@@ -5,10 +5,11 @@ import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { engine, engineFolder, candidateDigest, root, prepareRc1, traitRedesign, traitDigest } from './prepare-v59-rc1.mjs';
 import { rcDigest } from '../src/v59-rc1-data.mjs';
+import { adaptTraitNaturalSource } from './v59-trait-natural-source.mjs';
 
 const [mode,...commandArgs]=process.argv.slice(2);
 const auditArg=commandArgs.find(arg=>arg.startsWith('--rc2-policy='));
-const rc2Policy=auditArg?.split('=')[1];
+const rc2Policy=auditArg?.split('=')[1]??(traitRedesign&&mode==='natural'?'transition':undefined);
 assert.ok(!auditArg || (mode==='natural' && ['fixed','transition'].includes(rc2Policy)));
 const args=commandArgs.filter(arg=>arg!==auditArg && arg!=='--rc2-final' && arg!=='--trait-v12');
 assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','verify'].includes(mode),
@@ -29,13 +30,18 @@ if (mode==='prepare') {
 } else if(mode==='verify') {
   console.log(JSON.stringify(readManifest()));
 } else {
+  if (traitRedesign && mode==='natural' && !args.some(arg=>arg==='--research-roster'||arg.startsWith('--research-roster='))) {
+    args.push('--research-roster=role-layout');
+  }
   const manifest=readManifest();
   const files={natural:'run-v59-native-paired.mjs',routes:'run-v59-combat-matrix.mjs',marginal:'run-v59-combat-matrix.mjs',
     browser:'run-v59-browser-coop.mjs','browser-combat':'run-v59-final-browser.mjs'};
   const relative='运行环境/'+engineFolder;
   const parent=path.join(root,'scripts');
-  let code=fs.readFileSync(path.join(parent,files[mode]),'utf8').replaceAll('\r\n','\n')
-    .replaceAll('../Stronghold-Protocol/', '../'+relative+'/').replaceAll("path.join(root, 'Stronghold-Protocol')","path.join(root,'"+relative+"')");
+  let code=fs.readFileSync(path.join(parent,files[mode]),'utf8').replaceAll('\r\n','\n');
+  if(traitRedesign&&mode==='natural')code=adaptTraitNaturalSource(code);
+  code=code.replaceAll('../Stronghold-Protocol/', '../'+relative+'/')
+    .replaceAll("path.join(root, 'Stronghold-Protocol')","path.join(root,'"+relative+"')");
   if(mode==='natural') {
     code=code.replace("import { GameData }","import { abyssBossProfile } from '../src/v59-formal-boss.mjs';\n"+
       "import { observeRc1Funds } from '../src/v59-rc1-economy.mjs';\nimport { GameData }")
@@ -78,9 +84,11 @@ if (mode==='prepare') {
           "  if (shouldLevel && (!bridge || player.deployCount >= Math.min(transition && round < 15 ? 3 : 2, player.deployCap)) &&")
         .replace("      if (!target) break;","      if (!target && transition) target=pickRc2Support(player,roster,piece=>choosePlacement(match,player,piece,coverage),held);\n      if (!target) break;")
         .replace("    if (!reuse || roster.chosen.length !== 8 || countGoldens(player, roster) !== 8) return;",
-          "    if (!reuse || roster.chosen.length !== 8 || (!transition && countGoldens(player, roster) !== 8)) return;")
+          "    if (!reuse || roster.chosen.length !== 8 || (!transition && "+
+          (traitRedesign?"!roleBased && ":"")+"countGoldens(player, roster) !== 8)) return;")
         .replace("if (policy === 'mature-bridge-adaptive-layout' && round <= 14 && player.deployCount >= 2)",
-          "if (policy === 'mature-bridge-adaptive-layout' && (round <= 14 || transition) && player.deployCount >= 2)")
+          "if (policy === 'mature-bridge-adaptive-layout' && (round <= 14 || transition"+
+          (traitRedesign?" || rosterStrategy === 'role-layout'":"")+") && player.deployCount >= 2)")
         .replace("          shop(match, player", "          const prepStart=performance.now();\n          shop(match, player")
         .replace("          const routeId = researchChoices", "          actions.push({type:'prep-compute',wallMs:performance.now()-prepStart});\n          const routeId = researchChoices");
       assert.ok(code.includes('rc2ShopAudit:readShopAudit()'));
@@ -139,6 +147,7 @@ if (mode==='prepare') {
   try {
     const defaults=mode==='natural'?['--seed-list','20261124,20261126,20261127,20261134','--rounds','50','--bridge-only',
       '--mature-bridge','--reuse-gear','--adaptive-rosters','--adapt-layout','--boss-preview','--approved-loadouts']:
+      mode==='routes'&&args.includes('--role-value')?['--route-acceptance']:
       mode==='routes'&&!args.includes('--eternal-probe')?['--route-endurance']: mode==='browser-combat'?['--snapshot-states']:[];
     const run=spawnSync(process.execPath,[script,...defaults,...args],{cwd:root,stdio:'inherit'});
     if(run.error)throw run.error;

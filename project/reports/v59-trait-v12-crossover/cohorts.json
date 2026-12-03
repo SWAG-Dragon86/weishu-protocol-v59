@@ -1,0 +1,28 @@
+{
+  "baselineCommit": "48a0276",
+  "comparisonGroups": ["v59-trait-v12-I", "v59-trait-cross-R-role-first", "v59-trait-cross-R-role-layout"],
+  "roleRouteEvidence": "results/v59-combat-matrix-5MmrUT/route-acceptance.json",
+  "groups": {
+    "v59-trait-v12-I": { "intent": ["维多利亚", "伊比利亚", "萨尔贡", "阿戈尔"], "seeds": [20261124, 20261126, 20261127], "strategy": "tier-first" },
+    "v59-trait-cross-D-role-first": { "intent": ["维多利亚", "伊比利亚", "萨尔贡", "阿戈尔"], "seeds": [20261124, 20261126, 20261127], "strategy": "role-first" },
+    "v59-trait-cross-D-role-layout": { "intent": ["维多利亚", "伊比利亚", "萨尔贡", "阿戈尔"], "seeds": [20261124, 20261126, 20261127], "strategy": "role-layout" },
+    "v59-trait-cross-E-role-layout": { "intent": ["谢拉格", "卡西米尔", "拉特兰", "炎"], "seeds": [20261124, 20261134, 20261131, 20261146], "strategy": "role-layout" },
+    "v59-trait-cross-F-role-layout": { "intent": ["莱塔尼亚", "叙拉古", "乌萨斯", "阿戈尔"], "seeds": [20261124, 20261127, 20261134, 20261140], "strategy": "role-layout" },
+    "v59-trait-cross-G-role-layout": { "intent": ["维多利亚", "萨尔贡", "谢拉格", "炎"], "seeds": [20261125, 20261130, 20261133, 20261135], "strategy": "role-layout" },
+    "v59-trait-cross-H-role-layout": { "intent": ["维多利亚", "萨尔贡", "卡西米尔", "拉特兰"], "seeds": [20261131, 20261143, 20261144, 20261200], "strategy": "role-layout" },
+    "v59-trait-cross-J-role-layout": { "intent": ["伊比利亚", "叙拉古", "莱塔尼亚", "乌萨斯"], "seeds": [20261132, 20261138, 20261142, 20261206], "strategy": "role-layout" },
+    "v59-trait-cross-K-role-layout": { "intent": ["谢拉格", "卡西米尔", "炎", "阿戈尔"], "seeds": [20261137, 20261201, 20261202, 20261203], "strategy": "role-layout" },
+    "v59-trait-cross-L-role-first": { "intent": ["维多利亚", "伊比利亚", "萨尔贡", "阿戈尔"], "seeds": [20261124, 20261126, 20261127], "strategy": "role-first", "revision": "bench-release" },
+    "v59-trait-cross-L-role-layout": { "intent": ["维多利亚", "伊比利亚", "萨尔贡", "阿戈尔"], "seeds": [20261124, 20261126, 20261127], "strategy": "role-layout", "revision": "bench-release" },
+    "v59-trait-cross-M-role-layout": { "intent": ["维多利亚", "拉特兰", "莱塔尼亚", "乌萨斯"], "seeds": [20261131, 20261140, 20261146], "strategy": "role-layout", "revision": "bench-release" },
+    "v59-trait-cross-N-role-layout": { "intent": ["拉特兰", "炎", "伊比利亚", "维多利亚"], "seeds": [20261126, 20261127, 20261128, 20261133], "strategy": "role-layout", "revision": "bench-release" },
+    "v59-trait-cross-P-role-layout": { "intent": ["维多利亚", "萨尔贡", "谢拉格", "炎"], "seeds": [20261125, 20261130, 20261133, 20261141], "strategy": "role-layout", "revision": "bench-release" },
+    "v59-trait-cross-R-role-first": { "intent": ["维多利亚", "伊比利亚", "萨尔贡", "阿戈尔"], "seeds": [20261124, 20261126, 20261127], "strategy": "role-first", "revision": "gear-space" },
+    "v59-trait-cross-R-role-layout": { "intent": ["维多利亚", "伊比利亚", "萨尔贡", "阿戈尔"], "seeds": [20261124, 20261126, 20261127], "strategy": "role-layout", "revision": "gear-space" },
+    "v59-trait-cross-S-role-layout": { "intent": ["维多利亚", "拉特兰", "莱塔尼亚", "乌萨斯"], "seeds": [20261131, 20261140, 20261146], "strategy": "role-layout", "revision": "gear-space" },
+    "v59-trait-cross-T-role-layout": { "intent": ["维多利亚", "萨尔贡", "谢拉格", "炎"], "seeds": [20261125, 20261130, 20261133, 20261141], "strategy": "role-layout", "revision": "gear-space" },
+    "v59-trait-cross-U-role-layout": { "intent": ["拉特兰", "炎", "伊比利亚", "维多利亚"], "seeds": [20261126, 20261127, 20261133, 20261140], "strategy": "role-layout", "revision": "gear-space" },
+    "v59-trait-cross-V-role-layout": { "intent": ["维多利亚", "萨尔贡", "卡西米尔", "拉特兰"], "seeds": [20261130, 20261145, 20261150, 20261204, 20261222], "strategy": "role-layout", "revision": "gear-space" }
+  },
+  "preliminaryGroups": ["A-role-first", "A-role-layout", "B-role-first", "C-role-first"]
+}

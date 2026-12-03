@@ -1,0 +1,21 @@
+--- a/src/v56-economy-policy.mjs
++++ b/src/v56-economy-policy.mjs
+@@ -28,11 +28,16 @@
+     all.sort((a,b)=>a.tier-b.tier||a.id.localeCompare(b.id));
+     found.push({...all[0],ssotName:name,requested:true});
+   }
+-  const picked=major==='谢拉格' ? found : found.slice().sort((a,b)=>a.tier-b.tier||wanted.indexOf(a.name)-wanted.indexOf(b.name)).slice(0,8);
++  const trialRosters={
++    '维多利亚':['慕斯','哈洛德','凯瑟琳','白铁','风笛','号角','维娜·维多利亚','焰影苇草'],
++    '萨尔贡':['莎草','泡泡','森蚺','百炼嘉维尔','异客','佩佩','缇缇','真言'],
++  };
++  const roleTrial=process.env.WEISHU_ROLE_ROSTER==='1'&&trialRosters[major];
++  const picked=roleTrial ? roleTrial.map(name=>{const row=found.find(x=>x.name===name);if(!row)throw Error('Unavailable role-trial member: '+name);return row;}).sort((a,b)=>a.tier-b.tier) : major==='谢拉格' ? found : found.slice().sort((a,b)=>a.tier-b.tier||wanted.indexOf(a.name)-wanted.indexOf(b.name)).slice(0,8);
+   // No off-bond fallback: blocked rosters remain blocked and are not misreported as completed.
+   return {major,wanted,eligible:found.length,missing,chosen:picked.slice(0,8),
+     eightMapped:picked.length>=8,canonicalEight:major==='谢拉格',
+-    mapBasis:major==='谢拉格'?'V5.0 approved eight-operator squad':'V5.0 major roster, eight chosen by experimental tier-first policy'};
++    mapBasis:roleTrial?'RESEARCH role-first fixed roster, no economy changes':major==='谢拉格'?'V5.0 approved eight-operator squad':'V5.0 major roster, eight chosen by experimental tier-first policy'};
+ }
+ export function countGoldens(ps,roster){
+   const owned=ps._chessLocations().map(x=>x.piece);

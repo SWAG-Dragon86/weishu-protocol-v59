@@ -17,6 +17,7 @@ import { withHistoricalOperatorResearch } from '../src/v59-research-cards.mjs';
 import { withResearchAurora } from '../src/v59-natural-rosters.mjs';
 import { abyssBossProfile } from '../src/v59-formal-boss.mjs';
 import { researchRouteCoefficients, researchRouteSettings } from '../src/v59-research-evolution.mjs';
+import { roleBattleUnits } from '../src/v59-trait-rosters.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const pin = fs.readFileSync(path.join(root, 'Stronghold-Protocol/.yoshu-source-revision'), 'utf8').trim();
@@ -35,6 +36,8 @@ const routeAcceptance = process.argv.includes('--route-acceptance');
 const routeConditions = process.argv.includes('--route-conditions');
 const routeEndurance = process.argv.includes('--route-endurance');
 const eternalProbe = process.argv.includes('--eternal-probe');
+const roleValue = process.argv.includes('--role-value');
+assert.ok(!roleValue || getData().config.weishuTraitV12, 'Role value requires the trait runtime');
 const followup = process.argv.find(arg => arg.startsWith('--talent-followup='));
 const diyTalents = process.argv.includes('--talent-diy');
 const talentCompletion = process.argv.includes('--talent-completion');
@@ -69,12 +72,13 @@ function runTrial(bundle, definitions, { scenario, bondId, bondLayers, route, ge
   setGameData(bundle);
   const unitRows = definitions.map((def, index) => ({
     ...def, uid:index + 1, row:def.row ?? round6Tiles[index][0], col:def.col ?? round6Tiles[index][1], dir:'RIGHT',
-    items:Array.isArray(gear) ? gear : gear ? [gearFor(bundle)] : [],
+    items:roleValue && def.items ? def.items : Array.isArray(gear) ? gear : gear ? [gearFor(bundle)] : [],
   }));
-  const bond = bondId && withBond ? { [bondId]:{ active:true, count:6, tier:3, layers:bondLayers } } : {};
+  const count = roleValue ? unitRows.length : 6;
+  const bond = bondId && withBond ? { [bondId]:{ active:true, count, tier:3, layers:bondLayers } } : {};
   const input = { playerId:'p1', units:unitRows, bonds:bond };
   if (route) input.weishuResearchRoutes = [{ routeId:route, bondId,
-    ...(route === 'legacy_rule_015' ? { blessing:'martial', members:6 } : {}) }];
+    ...(route === 'legacy_rule_015' ? { blessing:'martial', members:count } : {}) }];
   const h = makeBattle({ data:bundle, timeLimit:seconds, autoFinish:false, hooks:[], recordEvents:false, players:[input],
     ...(bossBattle ? { kind:'boss' } : {}),
     flags:{ bondLayerCap:Number.MAX_SAFE_INTEGER,...flags } });
@@ -93,7 +97,7 @@ function runTrial(bundle, definitions, { scenario, bondId, bondLayers, route, ge
   });
   const enemy = scenario.leader ?? enemyRec({ key:'matrix_target', hp:2e7, def:scenario.def, res:scenario.res, speed:0, atk:450, range:2,
     immunities:scenario.immunities });
-  const points = [[9,7],[10,7],[11,7],[12,7]];
+  const points = roleValue ? [[10,7],[9,7],[11,7],[12,7]] : [[9,7],[10,7],[11,7],[12,7]];
   for (const pos of points.slice(0, scenario.targets)) {
     const target = bossBattle ? [pos[0] + GEO.BOSS_RECT.r1 - GEO.FIELD.r1, pos[1]] : pos;
     assert.ok(h.b.spawnEnemy(enemy.key, { pos:target, def:enemy, ...(scenario.boss ? { tag:'boss' } : {}) }));
@@ -209,6 +213,12 @@ function runFocusedRoutes() {
 }
 
 function sourceForRoute(route) {
+  if(roleValue){
+    const bundle=bundles.get('default');
+    const bondId=Object.keys(bundle.bonds).find(id=>bundle.bonds[id].name===route.covenant);
+    assert.ok(bondId, route.covenant);
+    return {bundle,bondId,members:roleBattleUnits(bundle,bondId,ssot.rules.kjerag.squad)};
+  }
   for (const bundle of route.id === 'legacy_rule_021' ? [regulation] : [bundles.get('default'), regulation]) {
     const bondEntry = Object.entries(bundle.bonds).find(([, record]) => record.name === route.covenant);
     if (!bondEntry) continue;
@@ -589,7 +599,8 @@ function runRouteAcceptance(conditioned = false) {
   const leader = { ...raw.enemies[profile.leaderKey], stats:{ ...profile.leaderBase, maxHp:profile.poolHp } };
   const conditions = {
     legacy_rule_022:{ counter:'devours', description:'吞噬者前方一格部署合法目标',
-      layout:members => members.map((unit,index) => index === 4 ? { ...unit,row:10,col:5 } : unit) },
+      layout:members => roleValue ? members : members.map((unit,index) =>
+        index===4 ? { ...unit,row:10,col:5 } : unit) },
     legacy_rule_025:{ counter:'damageHits', description:'处于寒冷的领袖受到足够的实际生命流失',
       fixture(h,[actor]) {
         const target = h.b.enemies.find(unit => unit.isBoss);
@@ -607,9 +618,9 @@ function runRouteAcceptance(conditioned = false) {
     const { bundle,bondId,members } = sourceForRoute(route);
     const condition = conditioned ? conditions[route.id] : null;
     const cohort = condition?.layout ? condition.layout(members) : members;
-    const gear = ['chess_item_1_01_e_b','chess_item_1_02_e_b'];
+    const gear = roleValue ? null : ['chess_item_1_01_e_b','chess_item_1_02_e_b'];
     const options = { scenario:{ ...profiles[3], leader }, bondId,bondLayers:300,gear,seconds:60,bossBattle:true,
-      flags:{ weishuEternalLeaderCurve:pulseProfiles.lower }, allowInitialExit:route.id === 'legacy_rule_022' && !!condition,
+      flags:{ weishuEternalLeaderCurve:pulseProfiles.lower }, allowInitialExit:route.id === 'legacy_rule_022' && (!!condition||roleValue),
       fixture:condition?.fixture };
     const control = runTrial(bundle,cohort,options);
     const candidate = runTrial(bundle,cohort,{ ...options,route:route.id });
@@ -692,7 +703,9 @@ try {
     pin, status:'RESEARCH_ONLY', seconds:60,
     rows:runLongRoutes({ checkpoints:[199,200,2001,2200,4000],duration:60,endurance:true }),
   }) + '\n');
-  if (routeAcceptance) fs.writeFileSync(path.join(out,'route-acceptance.json'), JSON.stringify({ pin, seconds:60, rows:runRouteAcceptance() }) + '\n');
+  if (routeAcceptance) fs.writeFileSync(path.join(out,'route-acceptance.json'), JSON.stringify({ pin,
+    ...(roleValue?{traitDigest:getData().config.weishuTraitV12.digest,scope:'CONTROLLED_NATIVE_ONE_SEAT'}:{}),
+    seconds:60, rows:runRouteAcceptance() }) + '\n');
   if (routeConditions) fs.writeFileSync(path.join(out,'route-conditions.json'),JSON.stringify({ pin,seconds:60,rows:runRouteAcceptance(true) }) + '\n');
   if (eternalProbe) fs.writeFileSync(path.join(out,'eternal-probe.json'), JSON.stringify({ pin, seconds:120, rows:runEternalProbe() }) + '\n');
   if (talentStudy) {

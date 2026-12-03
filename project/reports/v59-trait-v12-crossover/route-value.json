@@ -1,0 +1,3297 @@
+{
+  "scope": "CONTROLLED_NATIVE_ONE_SEAT",
+  "source": "results/v59-combat-matrix-5MmrUT/route-acceptance.json",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "rows": [
+    {
+      "route": "legacy_rule_012",
+      "name": "炽天弹幕",
+      "bondId": "lateranoShip",
+      "units": [
+        {
+          "chessId": "chess_char_5_01_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_excu2",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_053_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_forcer",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_01_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_rmixer",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_01_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_angel",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_01_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_lemuen",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_01_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_inside",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_01_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_excu",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_21_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_archet",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        }
+      ],
+      "events": {
+        "ammoCasts": 2,
+        "addedRounds": 12
+      },
+      "noRouteDamage": 32286.819600000978,
+      "routeDamage": 37349.10979999602,
+      "delta": 5062.290199995041,
+      "share": 0.003112425816666335,
+      "dps": 789.1518299999336,
+      "skillDps": 547.3964057809745,
+      "burstDps": 4299.737239998952,
+      "cycleDps": null,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_013",
+      "name": "终末狙击",
+      "bondId": "lateranoShip",
+      "units": [
+        {
+          "chessId": "chess_char_5_01_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_excu2",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_053_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_forcer",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_01_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_rmixer",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_01_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_angel",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_01_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_lemuen",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_01_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_inside",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_01_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_excu",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_21_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_archet",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        }
+      ],
+      "events": {
+        "casts": 3
+      },
+      "noRouteDamage": 32286.819600000978,
+      "routeDamage": 37755.42078239843,
+      "delta": 5468.601182397455,
+      "share": 0.0031462850651998693,
+      "dps": 795.9236797066402,
+      "skillDps": 601.4182009294074,
+      "burstDps": 4704.245860799402,
+      "cycleDps": null,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_014",
+      "name": "灼燃",
+      "bondId": "yanShip",
+      "units": [
+        {
+          "chessId": "chess_char_6_03_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_yu",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "block",
+            "grow"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_106_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_shu",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_15_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_qiubai",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_03_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_blaze2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_03_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_leizi",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_04_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_grabds",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_055_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": null,
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "heal"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_23_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_reckpr",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "damageHits": 154,
+        "damage": 178320.79866199195,
+        "burnAttempts": 135,
+        "emberTicks": 40
+      },
+      "noRouteDamage": 1296289.744081732,
+      "routeDamage": 939937.2949101552,
+      "delta": -356352.44917157665,
+      "share": 0.0783281079091796,
+      "dps": 16165.621581835921,
+      "skillDps": 12995.481123802421,
+      "burstDps": 42274.14596292079,
+      "cycleDps": 2293.507353305597,
+      "taggedDamage": 178320.79866199195,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_015",
+      "name": "人间百艺",
+      "bondId": "yanShip",
+      "units": [
+        {
+          "chessId": "chess_char_6_03_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_yu",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "block",
+            "grow"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_106_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_shu",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_15_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_qiubai",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_03_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_blaze2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_03_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_leizi",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_04_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_grabds",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_055_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": null,
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "heal"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_23_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_reckpr",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "blessed": 10
+      },
+      "noRouteDamage": 1296289.744081732,
+      "routeDamage": 1543068.2584659364,
+      "delta": 246778.51438420452,
+      "share": 0.12858902153882804,
+      "dps": 26217.80430776561,
+      "skillDps": 18640.833492124617,
+      "burstDps": 60853.01335671321,
+      "cycleDps": 2350.4837145925785,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_016",
+      "name": "永冻",
+      "bondId": "kjeragShip",
+      "units": [
+        {
+          "chessId": "chess_char_4_22_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_svrash",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_14_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_svash2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_13_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_gnosis",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_19_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_blkkgt",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_aurora_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_aurora",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_11_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_snhunt",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_14_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_slbell",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_02_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_sbell2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "support"
+          ]
+        }
+      ],
+      "events": {
+        "openings": 2,
+        "refreshes": 14,
+        "damageHits": 12,
+        "damage": 510000
+      },
+      "noRouteDamage": 592790.860610297,
+      "routeDamage": 712080.0879787374,
+      "delta": 119289.22736844048,
+      "share": 0.05934000733156145,
+      "dps": 12034.668132978957,
+      "skillDps": 2109.696805341308,
+      "burstDps": 63925.17050803527,
+      "cycleDps": 26489.22928505781,
+      "taggedDamage": 510000,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_017",
+      "name": "破冰",
+      "bondId": "kjeragShip",
+      "units": [
+        {
+          "chessId": "chess_char_4_22_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_svrash",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_14_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_svash2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_13_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_gnosis",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_19_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_blkkgt",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_aurora_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_aurora",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_11_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_snhunt",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_14_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_slbell",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_02_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_sbell2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "support"
+          ]
+        }
+      ],
+      "events": {
+        "openings": 5,
+        "refreshes": 2,
+        "damageHits": 5,
+        "damage": 623176.432
+      },
+      "noRouteDamage": 592790.860610297,
+      "routeDamage": 773398.4492186159,
+      "delta": 180607.58860831894,
+      "share": 0.064449870768218,
+      "dps": 13056.640820310266,
+      "skillDps": 10340.64027270996,
+      "burstDps": 78122.97327463813,
+      "cycleDps": 16424.21887120703,
+      "taggedDamage": 623176.432,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_018",
+      "name": "装备进化",
+      "bondId": "victoriaShip",
+      "units": [
+        {
+          "chessId": "chess_char_5_08_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_horn",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_07_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_bpipe",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_07_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_siege2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_005_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_frncat",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "bridge",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_11_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_cathy",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "gear",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_072_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_ironmn",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "gear",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_08_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_reed2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_05_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_harold",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "advancedEquipmentBattlers": 8
+      },
+      "noRouteDamage": 284932.1919999756,
+      "routeDamage": 335679.35456765257,
+      "delta": 50747.162567676976,
+      "share": 0.02797327954730438,
+      "dps": 5761.322576127543,
+      "skillDps": 10167.039840225076,
+      "burstDps": 14562.705303446948,
+      "cycleDps": null,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_019",
+      "name": "帝国军团",
+      "bondId": "victoriaShip",
+      "units": [
+        {
+          "chessId": "chess_char_5_08_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_horn",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_07_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_bpipe",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_07_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_siege2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_005_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_frncat",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "bridge",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_11_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_cathy",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "gear",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_072_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_ironmn",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "gear",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_08_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_reed2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_05_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_harold",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "damageHits": 7,
+        "damage": 38000,
+        "chargeEvents": 30,
+        "chargeEarned": 720,
+        "cannonShots": 7
+      },
+      "noRouteDamage": 284932.1919999756,
+      "routeDamage": 317332.1919999756,
+      "delta": 32400,
+      "share": 0.0264443493333313,
+      "dps": 5455.536533332926,
+      "skillDps": 9627.417411763989,
+      "burstDps": 14577.507199998945,
+      "cycleDps": null,
+      "taggedDamage": 38000,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_020",
+      "name": "密林血性",
+      "bondId": "sargonShip",
+      "units": [
+        {
+          "chessId": "chess_char_6_06_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_pepe",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_23_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_gvial2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_02_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_titi",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_08_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_bubble",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_065_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_zumama",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "gear",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_05_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_pasngr",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_118_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_mantra",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_06_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_papyrs",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "heal",
+            "grow"
+          ]
+        }
+      ],
+      "events": {
+        "stackCasts": 9
+      },
+      "noRouteDamage": 161054.8734800052,
+      "routeDamage": 161054.8734800052,
+      "delta": 0,
+      "share": 0.0134212394566671,
+      "dps": 2850.9145580000863,
+      "skillDps": 1571.8543920000086,
+      "burstDps": 10307.785280001164,
+      "cycleDps": 2409.166029748428,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_021",
+      "name": "沙海吞噬",
+      "bondId": "sargonShip",
+      "units": [
+        {
+          "chessId": "chess_char_6_06_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_pepe",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_23_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_gvial2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_02_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_titi",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_08_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_bubble",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_065_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_zumama",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "gear",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_05_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_pasngr",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_118_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_mantra",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_06_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_papyrs",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "heal",
+            "grow"
+          ]
+        }
+      ],
+      "events": {
+        "slowFields": 28
+      },
+      "noRouteDamage": 161054.8734800052,
+      "routeDamage": 223444.61712000333,
+      "delta": 62389.74363999814,
+      "share": 0.018620384760000278,
+      "dps": 2899.0769520000554,
+      "skillDps": 1289.9574879999739,
+      "burstDps": 10343.752784001084,
+      "cycleDps": 2566.4634352079242,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_022",
+      "name": "极限吞噬",
+      "bondId": "egirShip",
+      "units": [
+        {
+          "chessId": "chess_char_5_05_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_ulpia",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_04_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_udflow",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_09_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_mizuki",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_07_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_ghost",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_12_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_glady",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "support",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_019_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_cuttle",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_09_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_haini",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_04_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_skadi2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "heal",
+            "support"
+          ]
+        }
+      ],
+      "events": {
+        "devours": 4
+      },
+      "noRouteDamage": 172103.0544205252,
+      "routeDamage": 179323.46682425402,
+      "delta": 7220.412403728813,
+      "share": 0.014943622235354502,
+      "dps": 3155.3911137375662,
+      "skillDps": 2410.5474436423615,
+      "burstDps": 10990.496335840226,
+      "cycleDps": 587.7314015643,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_023",
+      "name": "生命演化",
+      "bondId": "egirShip",
+      "units": [
+        {
+          "chessId": "chess_char_5_05_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_ulpia",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_04_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_udflow",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_09_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_mizuki",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_07_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_ghost",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_12_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_glady",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "support",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_019_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_cuttle",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_09_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_haini",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_04_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_skadi2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "heal",
+            "support"
+          ]
+        }
+      ],
+      "events": {
+        "growthCredits": 3
+      },
+      "noRouteDamage": 172103.0544205252,
+      "routeDamage": 172103.0544205252,
+      "delta": 0,
+      "share": 0.014341921201710434,
+      "dps": 3035.0509070087533,
+      "skillDps": 2303.290338321088,
+      "burstDps": 10672.636691578105,
+      "cycleDps": 542.0052138850391,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_024",
+      "name": "暗影法则",
+      "bondId": "siracusaShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_062_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_judge",
+          "items": [
+            "chess_item_6_11_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_08_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_texas",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "bridge",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_18_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_vulpis",
+          "items": [
+            "chess_item_6_11_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_18_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_whitw2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_07_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_prove",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "bridge",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_19_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_vigil",
+          "items": [
+            "chess_item_6_11_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_10_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_lisa",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "support",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_20_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_aglina",
+          "items": [
+            "chess_item_6_11_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "support",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "damageHits": 69,
+        "damage": 46700.23826118745,
+        "ambushes": 69
+      },
+      "noRouteDamage": 948350.6884063166,
+      "routeDamage": 995260.8096729945,
+      "delta": 46910.121266677976,
+      "share": 0.08293840080608288,
+      "dps": 16587.680161216576,
+      "skillDps": 11586.362253215415,
+      "burstDps": 31354.295070791617,
+      "cycleDps": 466.3463962985275,
+      "taggedDamage": 46700.23826118745,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_025",
+      "name": "血债清算",
+      "bondId": "siracusaShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_062_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_judge",
+          "items": [
+            "chess_item_6_11_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_08_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_texas",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "bridge",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_18_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_vulpis",
+          "items": [
+            "chess_item_6_11_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_18_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_whitw2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_07_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_prove",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "bridge",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_19_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_vigil",
+          "items": [
+            "chess_item_6_11_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_10_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_lisa",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "support",
+            "gear"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_20_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_aglina",
+          "items": [
+            "chess_item_6_11_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "support",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "damageHits": 7,
+        "damage": 252172.77134400047
+      },
+      "noRouteDamage": 948350.6884063166,
+      "routeDamage": 1201423.686750643,
+      "delta": 253072.9983443264,
+      "share": 0.10011864056255358,
+      "dps": 20023.728112510715,
+      "skillDps": 14922.079255870387,
+      "burstDps": 45927.17368695326,
+      "cycleDps": 451.9793568957662,
+      "taggedDamage": 252172.77134400047,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_026",
+      "name": "冠军之路",
+      "bondId": "kazimierzShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_102_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_vvana",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_20_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_fartth",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_19_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_mlynar",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_17_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_nearl2",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_19_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_wildmn",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_12_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_gravel",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_18_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_ashlok",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_12_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_blemsh",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "support",
+            "heal",
+            "block"
+          ]
+        }
+      ],
+      "events": {
+        "champions": 1
+      },
+      "noRouteDamage": 146877.83241395094,
+      "routeDamage": 146877.83241395094,
+      "delta": 0,
+      "share": 0.012239819367829245,
+      "dps": 2614.6305402325156,
+      "skillDps": 3335.129783389225,
+      "burstDps": 10133.895990446212,
+      "cycleDps": null,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_027",
+      "name": "骑士誓约",
+      "bondId": "kazimierzShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_102_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_vvana",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_4_20_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_fartth",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_19_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_mlynar",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_17_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_nearl2",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_19_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_wildmn",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_12_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_gravel",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_18_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_ashlok",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_3_12_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_blemsh",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "support",
+            "heal",
+            "block"
+          ]
+        }
+      ],
+      "events": {
+        "guardTriggers": 10,
+        "oathPulses": 7
+      },
+      "noRouteDamage": 146877.83241395094,
+      "routeDamage": 148750.02404620126,
+      "delta": 1872.191632250324,
+      "share": 0.012395835337183438,
+      "dps": 2645.8337341033543,
+      "skillDps": 3415.0241631438616,
+      "burstDps": 10297.729558264838,
+      "cycleDps": null,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_028",
+      "name": "失谐禁谱",
+      "bondId": "lethaniaShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_095_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_baslin",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_081_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_004_ebnhlz",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_114_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_lessng",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_054_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_pianst",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "gear",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_075_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_amgoat",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_001_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_skgoat",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_017_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_liesel",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_20_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_agoat2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "damageHits": 6,
+        "damage": 9023.344213139266,
+        "discords": 6
+      },
+      "noRouteDamage": 222416.87447997928,
+      "routeDamage": 231440.21869311854,
+      "delta": 9023.344213139266,
+      "share": 0.01928668489109321,
+      "dps": 4190.670311551976,
+      "skillDps": 2965.576485729424,
+      "burstDps": 13227.893121635094,
+      "cycleDps": 2364.725691303475,
+      "taggedDamage": 9023.344213139266,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_029",
+      "name": "命运变奏",
+      "bondId": "lethaniaShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_095_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_baslin",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_081_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_004_ebnhlz",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_114_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_lessng",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_054_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_pianst",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "gear",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_075_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_amgoat",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_001_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_skgoat",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_017_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_liesel",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_20_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_agoat2",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "variations": 6
+      },
+      "noRouteDamage": 222416.87447997928,
+      "routeDamage": 248959.01458096877,
+      "delta": 26542.14010098949,
+      "share": 0.020746584548414063,
+      "dps": 4482.650243016146,
+      "skillDps": 3145.7093462981325,
+      "burstDps": 15841.010080346092,
+      "cycleDps": 2597.284768085601,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_030",
+      "name": "审判庭·猎潮",
+      "bondId": "iberiaShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_101_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_irene",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_093_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_thorns",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_15_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_thorn2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_17_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_indigo",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_019_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_cuttle",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_042_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_hbound",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_025_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_rosesa",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_14_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_lumen",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "damageHits": 4,
+        "damage": 139964.17680000328,
+        "weakPointFinishes": 4
+      },
+      "noRouteDamage": 173260.81125891954,
+      "routeDamage": 313224.9880589228,
+      "delta": 139964.17680000328,
+      "share": 0.026102082338243567,
+      "dps": 5387.08313431538,
+      "skillDps": 2986.542088437241,
+      "burstDps": 23036.814493985476,
+      "cycleDps": null,
+      "taggedDamage": 139964.17680000328,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_031",
+      "name": "深潮蔓延",
+      "bondId": "iberiaShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_101_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_irene",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_093_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_thorns",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_char_5_15_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_thorn2",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_1_17_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_indigo",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_019_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 0,
+          "moduleId": "uniequip_002_cuttle",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_042_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_hbound",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_025_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_rosesa",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        },
+        {
+          "chessId": "chess_char_6_14_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_lumen",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "splashCasts": 17,
+        "dotTicks": 36
+      },
+      "noRouteDamage": 173260.81125891954,
+      "routeDamage": 189921.90906914137,
+      "delta": 16661.097810221836,
+      "share": 0.015826825755761782,
+      "dps": 3498.6984844856897,
+      "skillDps": 2269.860276421242,
+      "burstDps": 9358.323781467805,
+      "cycleDps": null,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_032",
+      "name": "帝国铁军",
+      "bondId": "ursusShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_110_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": null,
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_063_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_poca",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_077_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_helage",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_092_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_headb2",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_17_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_branch",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_010_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_leto",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_039_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_alga",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "gear",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_033_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_turdus",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "merit": 1
+      },
+      "noRouteDamage": 148600.6052499935,
+      "routeDamage": 149773.6839700006,
+      "delta": 1173.0787200070918,
+      "share": 0.012481140330833383,
+      "dps": 2662.8947328333434,
+      "skillDps": 2552.014732833331,
+      "burstDps": 10912.633636401593,
+      "cycleDps": 0,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    },
+    {
+      "route": "legacy_rule_033",
+      "name": "皇帝国度",
+      "bondId": "ursusShip",
+      "units": [
+        {
+          "chessId": "chess_x_weishu_rc1_op_110_b",
+          "row": 10,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": null,
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage",
+            "block"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_063_b",
+          "row": 9,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 2,
+          "moduleId": "uniequip_002_poca",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_077_b",
+          "row": 11,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_helage",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_092_b",
+          "row": 12,
+          "col": 6,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_headb2",
+          "items": [
+            "chess_item_1_02_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "block",
+            "damage"
+          ]
+        },
+        {
+          "chessId": "chess_char_2_17_b",
+          "row": 9,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_branch",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_010_b",
+          "row": 11,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_leto",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_02_e_b"
+          ],
+          "roles": [
+            "grow",
+            "bridge"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_039_b",
+          "row": 12,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_alga",
+          "items": [
+            "chess_item_1_01_e_b",
+            "chess_item_3_10_e_b"
+          ],
+          "roles": [
+            "gear",
+            "support"
+          ]
+        },
+        {
+          "chessId": "chess_x_weishu_rc1_op_033_b",
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "skillIndex": 1,
+          "moduleId": "uniequip_002_turdus",
+          "items": [
+            "chess_item_3_05_e_b",
+            "chess_item_1_01_e_b"
+          ],
+          "roles": [
+            "grow",
+            "heal"
+          ]
+        }
+      ],
+      "events": {
+        "countryStarts": 2,
+        "countryRefreshes": 5,
+        "countryBoostedHits": 59,
+        "countryTransfers": 1
+      },
+      "noRouteDamage": 148600.6052499935,
+      "routeDamage": 225982.43116341718,
+      "delta": 77381.82591342367,
+      "share": 0.018831869263618097,
+      "dps": 4099.707186056952,
+      "skillDps": 3511.450861274983,
+      "burstDps": 14802.024621333927,
+      "cycleDps": 0,
+      "taggedDamage": 0,
+      "errorCount": 0,
+      "addedRecursion": 0
+    }
+  ]
+}

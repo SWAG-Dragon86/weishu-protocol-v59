@@ -1,0 +1,537 @@
+[
+  {
+    "seed": 20261124,
+    "arms": [
+      {
+        "strategy": "tier-first",
+        "source": "results/v59-trait-v12-I/20261124-mature-bridge-adaptive-layout.json",
+        "major": [
+          "叙拉古",
+          "乌萨斯",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seats": [
+          {
+            "player": "p_0",
+            "major": "叙拉古",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1292,
+            "chosen": "legacy_rule_024",
+            "failures": []
+          },
+          {
+            "player": "p_1",
+            "major": "乌萨斯",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1073,
+            "chosen": "legacy_rule_033",
+            "failures": []
+          },
+          {
+            "player": "p_2",
+            "major": "萨尔贡",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 130,
+            "chosen": null,
+            "failures": [
+              "NATURAL_ACTIVE_300",
+              "NATIVE_ROUTE_CHOICE",
+              "ROUTE_BATTLE_EVENT"
+            ]
+          },
+          {
+            "player": "p_3",
+            "major": "阿戈尔",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1301,
+            "chosen": "legacy_rule_023",
+            "failures": []
+          }
+        ],
+        "sameActualCovenants": true,
+        "sameEarlyEconomyAndBoard": true
+      },
+      {
+        "strategy": "role-first",
+        "source": "results/v59-trait-cross-R-role-first/20261124-mature-bridge-adaptive-layout.json",
+        "major": [
+          "叙拉古",
+          "乌萨斯",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seats": [
+          {
+            "player": "p_0",
+            "major": "叙拉古",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1164,
+            "chosen": "legacy_rule_024",
+            "failures": []
+          },
+          {
+            "player": "p_1",
+            "major": "乌萨斯",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 982,
+            "chosen": "legacy_rule_033",
+            "failures": []
+          },
+          {
+            "player": "p_2",
+            "major": "萨尔贡",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1578,
+            "chosen": "legacy_rule_020",
+            "failures": []
+          },
+          {
+            "player": "p_3",
+            "major": "阿戈尔",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1351,
+            "chosen": "legacy_rule_023",
+            "failures": []
+          }
+        ],
+        "sameActualCovenants": true,
+        "sameEarlyEconomyAndBoard": true
+      },
+      {
+        "strategy": "role-layout",
+        "source": "results/v59-trait-cross-R-role-layout/20261124-mature-bridge-adaptive-layout.json",
+        "major": [
+          "叙拉古",
+          "乌萨斯",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seats": [
+          {
+            "player": "p_0",
+            "major": "叙拉古",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1112,
+            "chosen": "legacy_rule_024",
+            "failures": []
+          },
+          {
+            "player": "p_1",
+            "major": "乌萨斯",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 975,
+            "chosen": "legacy_rule_033",
+            "failures": []
+          },
+          {
+            "player": "p_2",
+            "major": "萨尔贡",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 721,
+            "chosen": "legacy_rule_020",
+            "failures": []
+          },
+          {
+            "player": "p_3",
+            "major": "阿戈尔",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1822,
+            "chosen": "legacy_rule_023",
+            "failures": []
+          }
+        ],
+        "sameActualCovenants": true,
+        "sameEarlyEconomyAndBoard": true
+      }
+    ]
+  },
+  {
+    "seed": 20261126,
+    "arms": [
+      {
+        "strategy": "tier-first",
+        "source": "results/v59-trait-v12-I/20261126-mature-bridge-adaptive-layout.json",
+        "major": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seats": [
+          {
+            "player": "p_0",
+            "major": "维多利亚",
+            "alive": true,
+            "targetElite": 1,
+            "equipment": 2,
+            "layers": 20,
+            "chosen": null,
+            "failures": [
+              "EIGHT_TARGET_ELITES",
+              "SIXTEEN_RECEIPTED_ITEMS",
+              "NATURAL_ACTIVE_300",
+              "NATIVE_ROUTE_CHOICE",
+              "ITEM_LEDGER",
+              "ELITE_MERGE_LEDGER",
+              "SKILL_MODULE_LOADOUT",
+              "ROUTE_BATTLE_EVENT"
+            ]
+          },
+          {
+            "player": "p_1",
+            "major": "伊比利亚",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 980,
+            "chosen": "legacy_rule_031",
+            "failures": []
+          },
+          {
+            "player": "p_2",
+            "major": "萨尔贡",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1435,
+            "chosen": "legacy_rule_020",
+            "failures": []
+          },
+          {
+            "player": "p_3",
+            "major": "阿戈尔",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 2623,
+            "chosen": "legacy_rule_023",
+            "failures": []
+          }
+        ],
+        "sameActualCovenants": true,
+        "sameEarlyEconomyAndBoard": true
+      },
+      {
+        "strategy": "role-first",
+        "source": "results/v59-trait-cross-R-role-first/20261126-mature-bridge-adaptive-layout.json",
+        "major": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seats": [
+          {
+            "player": "p_0",
+            "major": "维多利亚",
+            "alive": true,
+            "targetElite": 7,
+            "equipment": 14,
+            "layers": 2410,
+            "chosen": "legacy_rule_019",
+            "failures": [
+              "EIGHT_TARGET_ELITES",
+              "SIXTEEN_RECEIPTED_ITEMS",
+              "ITEM_LEDGER",
+              "ELITE_MERGE_LEDGER",
+              "SKILL_MODULE_LOADOUT"
+            ]
+          },
+          {
+            "player": "p_1",
+            "major": "伊比利亚",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 901,
+            "chosen": "legacy_rule_031",
+            "failures": []
+          },
+          {
+            "player": "p_2",
+            "major": "萨尔贡",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1654,
+            "chosen": "legacy_rule_020",
+            "failures": []
+          },
+          {
+            "player": "p_3",
+            "major": "阿戈尔",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 14,
+            "layers": 2795,
+            "chosen": "legacy_rule_023",
+            "failures": [
+              "SIXTEEN_RECEIPTED_ITEMS",
+              "ITEM_LEDGER"
+            ]
+          }
+        ],
+        "sameActualCovenants": true,
+        "sameEarlyEconomyAndBoard": true
+      },
+      {
+        "strategy": "role-layout",
+        "source": "results/v59-trait-cross-R-role-layout/20261126-mature-bridge-adaptive-layout.json",
+        "major": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seats": [
+          {
+            "player": "p_0",
+            "major": "维多利亚",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 2254,
+            "chosen": "legacy_rule_019",
+            "failures": []
+          },
+          {
+            "player": "p_1",
+            "major": "伊比利亚",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 941,
+            "chosen": "legacy_rule_031",
+            "failures": []
+          },
+          {
+            "player": "p_2",
+            "major": "萨尔贡",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1394,
+            "chosen": "legacy_rule_020",
+            "failures": []
+          },
+          {
+            "player": "p_3",
+            "major": "阿戈尔",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 2515,
+            "chosen": "legacy_rule_023",
+            "failures": []
+          }
+        ],
+        "sameActualCovenants": true,
+        "sameEarlyEconomyAndBoard": true
+      }
+    ]
+  },
+  {
+    "seed": 20261127,
+    "arms": [
+      {
+        "strategy": "tier-first",
+        "source": "results/v59-trait-v12-I/20261127-mature-bridge-adaptive-layout.json",
+        "major": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seats": [
+          {
+            "player": "p_0",
+            "major": "维多利亚",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 560,
+            "chosen": "legacy_rule_019",
+            "failures": []
+          },
+          {
+            "player": "p_1",
+            "major": "伊比利亚",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 347,
+            "chosen": "legacy_rule_031",
+            "failures": []
+          },
+          {
+            "player": "p_2",
+            "major": "萨尔贡",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 40,
+            "chosen": null,
+            "failures": [
+              "NATURAL_ACTIVE_300",
+              "NATIVE_ROUTE_CHOICE",
+              "ROUTE_BATTLE_EVENT"
+            ]
+          },
+          {
+            "player": "p_3",
+            "major": "阿戈尔",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1439,
+            "chosen": "legacy_rule_023",
+            "failures": []
+          }
+        ],
+        "sameActualCovenants": true,
+        "sameEarlyEconomyAndBoard": true
+      },
+      {
+        "strategy": "role-first",
+        "source": "results/v59-trait-cross-R-role-first/20261127-mature-bridge-adaptive-layout.json",
+        "major": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seats": [
+          {
+            "player": "p_0",
+            "major": "维多利亚",
+            "alive": true,
+            "targetElite": 7,
+            "equipment": 14,
+            "layers": 1622,
+            "chosen": "legacy_rule_019",
+            "failures": [
+              "EIGHT_TARGET_ELITES",
+              "SIXTEEN_RECEIPTED_ITEMS",
+              "ITEM_LEDGER",
+              "ELITE_MERGE_LEDGER"
+            ]
+          },
+          {
+            "player": "p_1",
+            "major": "伊比利亚",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 841,
+            "chosen": "legacy_rule_031",
+            "failures": []
+          },
+          {
+            "player": "p_2",
+            "major": "萨尔贡",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 2772,
+            "chosen": "legacy_rule_020",
+            "failures": []
+          },
+          {
+            "player": "p_3",
+            "major": "阿戈尔",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 15,
+            "layers": 546,
+            "chosen": "legacy_rule_023",
+            "failures": [
+              "SIXTEEN_RECEIPTED_ITEMS",
+              "ITEM_LEDGER"
+            ]
+          }
+        ],
+        "sameActualCovenants": true,
+        "sameEarlyEconomyAndBoard": true
+      },
+      {
+        "strategy": "role-layout",
+        "source": "results/v59-trait-cross-R-role-layout/20261127-mature-bridge-adaptive-layout.json",
+        "major": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "seats": [
+          {
+            "player": "p_0",
+            "major": "维多利亚",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 2026,
+            "chosen": "legacy_rule_019",
+            "failures": []
+          },
+          {
+            "player": "p_1",
+            "major": "伊比利亚",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 785,
+            "chosen": "legacy_rule_031",
+            "failures": []
+          },
+          {
+            "player": "p_2",
+            "major": "萨尔贡",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1054,
+            "chosen": "legacy_rule_020",
+            "failures": []
+          },
+          {
+            "player": "p_3",
+            "major": "阿戈尔",
+            "alive": true,
+            "targetElite": 8,
+            "equipment": 16,
+            "layers": 1063,
+            "chosen": "legacy_rule_023",
+            "failures": []
+          }
+        ],
+        "sameActualCovenants": true,
+        "sameEarlyEconomyAndBoard": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,310 @@
+TAP version 13
+# Subtest: V5.6 targets the locked V5.0 Kjerag eight (never substitutes)
+ok 1 - V5.6 targets the locked V5.0 Kjerag eight (never substitutes)
+  ---
+  duration_ms: 4.5673
+  type: 'test'
+  ...
+# Subtest: All 22 evolution routes retained, not automatically activated
+ok 2 - All 22 evolution routes retained, not automatically activated
+  ---
+  duration_ms: 0.7781
+  type: 'test'
+  ...
+# Subtest: Third normal is prioritized over first, no purchase of already golden
+ok 3 - Third normal is prioritized over first, no purchase of already golden
+  ---
+  duration_ms: 0.295
+  type: 'test'
+  ...
+# Subtest: V5.6 preserves round-15 base five, no hard refresh quota changes
+ok 4 - V5.6 preserves round-15 base five, no hard refresh quota changes
+  ---
+  duration_ms: 1.1512
+  type: 'test'
+  ...
+# Subtest: Economic receipt counts native owned elite and gear without inventing quantities
+ok 5 - Economic receipt counts native owned elite and gear without inventing quantities
+  ---
+  duration_ms: 0.9552
+  type: 'test'
+  ...
+# Subtest: Formal Boss gate refuses partial builds and unimplemented custom routes
+ok 6 - Formal Boss gate refuses partial builds and unimplemented custom routes
+  ---
+  duration_ms: 0.3519
+  type: 'test'
+  ...
+# Subtest: P1 study does not inject gold, layers, hand cards, or promote units
+ok 7 - P1 study does not inject gold, layers, hand cards, or promote units
+  ---
+  duration_ms: 3.1683
+  type: 'test'
+  ...
+# Subtest: Probes are explicitly natural R30 non-Boss, native Battle, without forced 300 stacks
+ok 8 - Probes are explicitly natural R30 non-Boss, native Battle, without forced 300 stacks
+  ---
+  duration_ms: 0.7913
+  type: 'test'
+  ...
+# Subtest: Paired operating policies are compared by matching seeds and identical strict rosters
+ok 9 - Paired operating policies are compared by matching seeds and identical strict rosters
+  ---
+  duration_ms: 0.9141
+  type: 'test'
+  ...
+# Subtest: V5.0 locked official data unchanged, all original source statuses retained
+ok 10 - V5.0 locked official data unchanged, all original source statuses retained
+  ---
+  duration_ms: 5.5199
+  type: 'test'
+  ...
+# {"status":"RESEARCH","route":"legacy_rule_019","layers":200,"gain":20,"damage":440,"shots":1,"volleys":5}
+# {"status":"RESEARCH","route":"legacy_rule_019","layers":300,"gain":24,"damage":740,"shots":1,"volleys":5}
+# {"status":"RESEARCH","route":"legacy_rule_019","layers":1001,"gain":52.04,"damage":2843,"shots":1,"volleys":2}
+# {"status":"RESEARCH","route":"legacy_rule_019","layers":1600,"gain":76,"damage":4640,"shots":1,"volleys":2}
+# {"status":"RESEARCH","route":"legacy_rule_033","layers":200,"baseline":100,"damage":115,"timeBeforeLeak":8.9,"stats":{"openings":0,"refreshes":0,"damageHits":0,"damage":0,"devours":0,"stackCasts":0,"slowFields":0,"ammoCasts":0,"addedRounds":0,"champions":0,"guardTriggers":0,"oathPulses":0,"countryStarts":1,"countryBoostedHits":1,"countryTransfers":1,"countryRefreshes":1}}
+# {"status":"RESEARCH","route":"legacy_rule_033","layers":300,"baseline":100,"damage":119,"timeBeforeLeak":8.9,"stats":{"openings":0,"refreshes":0,"damageHits":0,"damage":0,"devours":0,"stackCasts":0,"slowFields":0,"ammoCasts":0,"addedRounds":0,"champions":0,"guardTriggers":0,"oathPulses":0,"countryStarts":1,"countryBoostedHits":1,"countryTransfers":1,"countryRefreshes":1}}
+# {"status":"RESEARCH","route":"legacy_rule_033","layers":1001,"baseline":100,"damage":147.0399999999936,"timeBeforeLeak":8.9,"stats":{"openings":0,"refreshes":0,"damageHits":0,"damage":0,"devours":0,"stackCasts":0,"slowFields":0,"ammoCasts":0,"addedRounds":0,"champions":0,"guardTriggers":0,"oathPulses":0,"countryStarts":1,"countryBoostedHits":1,"countryTransfers":1,"countryRefreshes":1}}
+# {"status":"RESEARCH","route":"legacy_rule_033","layers":1600,"baseline":100,"damage":171,"timeBeforeLeak":8.9,"stats":{"openings":0,"refreshes":0,"damageHits":0,"damage":0,"devours":0,"stackCasts":0,"slowFields":0,"ammoCasts":0,"addedRounds":0,"champions":0,"guardTriggers":0,"oathPulses":0,"countryStarts":1,"countryBoostedHits":1,"countryTransfers":1,"countryRefreshes":1}}
+# {"status":"RESEARCH","route":"legacy_rule_013","layers":200,"physical":49,"arts":83,"def":119,"res":20}
+# {"status":"RESEARCH","route":"legacy_rule_013","layers":300,"physical":51.39999999999418,"arts":83.80000000000291,"def":119,"res":20}
+# {"status":"RESEARCH","route":"legacy_rule_013","layers":1001,"physical":68.22400000000198,"arts":89.40799999999581,"def":119,"res":20}
+# {"status":"RESEARCH","route":"legacy_rule_013","layers":1600,"physical":82.60000000000582,"arts":94.19999999999709,"def":119,"res":20}
+# {"status":"RESEARCH","route":"legacy_rule_014","layers":200,"burn":36.36}
+# {"status":"RESEARCH","route":"legacy_rule_014","layers":300,"burn":60.915}
+# {"status":"RESEARCH","route":"legacy_rule_014","layers":1001,"burn":409.91836499999994}
+# {"status":"RESEARCH","route":"legacy_rule_014","layers":1600,"burn":953.43}
+# {"status":"RESEARCH","route":"legacy_rule_024","layers":200,"damage":127.30000000001746,"splash":34.20000000001164}
+# {"status":"RESEARCH","route":"legacy_rule_024","layers":300,"damage":144.05000000001746,"splash":38.70000000001164}
+# {"status":"RESEARCH","route":"legacy_rule_024","layers":1001,"damage":261.46749999999884,"splash":70.24499999999534}
+# {"status":"RESEARCH","route":"legacy_rule_024","layers":1600,"damage":361.800000000012,"splash":97.20000000001164}
+# {"status":"RESEARCH","route":"legacy_rule_025","layers":200,"damage":2640}
+# {"status":"RESEARCH","route":"legacy_rule_025","layers":300,"damage":3000}
+# {"status":"RESEARCH","route":"legacy_rule_025","layers":1001,"damage":5523.5999999999985}
+# {"status":"RESEARCH","route":"legacy_rule_025","layers":1600,"damage":7680}
+# {"status":"RESEARCH","route":"legacy_rule_028","layers":200,"damage":50.39999999999418,"enemyAtk":16.85}
+# {"status":"RESEARCH","route":"legacy_rule_028","layers":300,"damage":56,"enemyAtk":16.5}
+# {"status":"RESEARCH","route":"legacy_rule_028","layers":1001,"damage":95.25599999999395,"enemyAtk":14.046500000000002}
+# {"status":"RESEARCH","route":"legacy_rule_028","layers":1600,"damage":128.8000000000029,"enemyAtk":11.95}
+# {"status":"RESEARCH","route":"legacy_rule_029","layers":200,"peak":1.32,"strong":1.16}
+# {"status":"RESEARCH","route":"legacy_rule_029","layers":300,"peak":1.38,"strong":1.19}
+# {"status":"RESEARCH","route":"legacy_rule_029","layers":1001,"peak":1.8006,"strong":1.4003}
+# {"status":"RESEARCH","route":"legacy_rule_029","layers":1600,"peak":2.16,"strong":1.58}
+# {"status":"RESEARCH","route":"legacy_rule_030","layers":200,"damage":48}
+# {"status":"RESEARCH","route":"legacy_rule_030","layers":300,"damage":56}
+# {"status":"RESEARCH","route":"legacy_rule_030","layers":1001,"damage":112.08000000000175}
+# {"status":"RESEARCH","route":"legacy_rule_030","layers":1600,"damage":160}
+# {"status":"RESEARCH","route":"legacy_rule_031","layers":200,"dots":1457.2799999999843,"splash":264,"ticks":5,"move":0.612}
+# {"status":"RESEARCH","route":"legacy_rule_031","layers":300,"dots":1887.5520000000251,"splash":271.1999999999971,"ticks":5,"move":0.5915999999999999}
+# {"status":"RESEARCH","route":"legacy_rule_031","layers":1001,"dots":5485.922956799986,"splash":321.67200000000594,"ticks":5,"move":0.44859599999999994}
+# {"status":"RESEARCH","route":"legacy_rule_031","layers":1600,"dots":9368.063999999998,"splash":364.8000000000029,"ticks":5,"move":0.374}
+# {"status":"RESEARCH","route":"legacy_rule_032","layers":200,"extraAtk":12,"extraDef":6}
+# {"status":"RESEARCH","route":"legacy_rule_032","layers":300,"extraAtk":15,"extraDef":7.5}
+# {"status":"RESEARCH","route":"legacy_rule_032","layers":1001,"extraAtk":36.03,"extraDef":18.014999999999986}
+# {"status":"RESEARCH","route":"legacy_rule_032","layers":1600,"extraAtk":54,"extraDef":27}
+# {"status":"RESEARCH","route":"legacy_rule_015","layers":200,"martial":{"dmgDealtMul":1.15,"aspd":12},"forge":{"defPct":0.0675,"dmgTakenMul":0.91},"harvest":{"hpRegenRatio":0.018,"resFlat":2.4}}
+# {"status":"RESEARCH","route":"legacy_rule_015","layers":300,"martial":{"dmgDealtMul":1.18,"aspd":14.399999999999999},"forge":{"defPct":0.081,"dmgTakenMul":0.892},"harvest":{"hpRegenRatio":0.021599999999999998,"resFlat":2.88}}
+# {"status":"RESEARCH","route":"legacy_rule_015","layers":1001,"martial":{"dmgDealtMul":1.3902999999999999,"aspd":31.223999999999997},"forge":{"defPct":0.17563499999999999,"dmgTakenMul":0.7658200000000001},"harvest":{"hpRegenRatio":0.046835999999999996,"resFlat":6.2448}}
+# {"status":"RESEARCH","route":"legacy_rule_015","layers":1600,"martial":{"dmgDealtMul":1.5699999999999998,"aspd":45.599999999999994},"forge":{"defPct":0.2565,"dmgTakenMul":0.658},"harvest":{"hpRegenRatio":0.06839999999999999,"resFlat":9.12}}
+# {"status":"RESEARCH","route":"legacy_rule_018","layers":200,"multiplier":1.1400000000000001,"advancedId":"chess_item_1_01_e_b"}
+# {"status":"RESEARCH","route":"legacy_rule_018","layers":300,"multiplier":1.18,"advancedId":"chess_item_1_01_e_b"}
+# {"status":"RESEARCH","route":"legacy_rule_018","layers":1001,"multiplier":1.4604,"advancedId":"chess_item_1_01_e_b"}
+# {"status":"RESEARCH","route":"legacy_rule_018","layers":1600,"multiplier":1.7000000000000002,"advancedId":"chess_item_1_01_e_b"}
+# {"status":"RESEARCH","route":"legacy_rule_023","layers":200,"uid":1,"atk":5,"hp":20,"def":3.75}
+# {"status":"RESEARCH","route":"legacy_rule_023","layers":300,"uid":1,"atk":8,"hp":32,"def":6}
+# {"status":"RESEARCH","route":"legacy_rule_023","layers":1001,"uid":1,"atk":29.029999999999998,"hp":116.11999999999999,"def":21.772499999999997}
+# {"status":"RESEARCH","route":"legacy_rule_023","layers":1600,"uid":1,"atk":47,"hp":188,"def":35.25}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_012","seed":20261119,"bondId":"lateranoShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_013","seed":20261119,"bondId":"lateranoShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_014","seed":20261120,"bondId":"yanShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_015","seed":20261120,"bondId":"yanShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_016","seed":20261119,"bondId":"kjeragShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_017","seed":20261119,"bondId":"kjeragShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_018","seed":20261119,"bondId":"victoriaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_019","seed":20261119,"bondId":"victoriaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_020","seed":20261121,"bondId":"sargonShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_021","seed":20261120,"bondId":"sargonShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_022","seed":20261119,"bondId":"egirShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_023","seed":20261119,"bondId":"egirShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_024","seed":20261119,"bondId":"siracusaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_025","seed":20261119,"bondId":"siracusaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_026","seed":20261119,"bondId":"kazimierzShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_027","seed":20261119,"bondId":"kazimierzShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_028","seed":20261119,"bondId":"lethaniaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_029","seed":20261119,"bondId":"lethaniaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_030","seed":20261119,"bondId":"iberiaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_031","seed":20261119,"bondId":"iberiaShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_032","seed":20261120,"bondId":"ursusShip"}
+# {"status":"NATIVE_MATCH_GATE","route":"legacy_rule_033","seed":20261120,"bondId":"ursusShip"}
+# Subtest: 019 a native multi-hit volley charges once and the cannon hits both ground and air
+ok 11 - 019 a native multi-hit volley charges once and the cannon hits both ground and air
+  ---
+  duration_ms: 108.0694
+  type: 'test'
+  ...
+# Subtest: 033 country follows its carrier, anchors on retreat, and transfers without resetting time
+ok 12 - 033 country follows its carrier, anchors on retreat, and transfers without resetting time
+  ---
+  duration_ms: 74.1836
+  type: 'test'
+  ...
+# Subtest: 033 a second allied cast replaces the single country and clears pressure from the previous area
+ok 13 - 033 a second allied cast replaces the single country and clears pressure from the previous area
+  ---
+  duration_ms: 2.921
+  type: 'test'
+  ...
+# Subtest: 013 skill window changes native physical and arts mitigation without changing ammo
+ok 14 - 013 skill window changes native physical and arts mitigation without changing ammo
+  ---
+  duration_ms: 26.5846
+  type: 'test'
+  ...
+# Subtest: 013 penetration is active for the opening hit of an accepted skill
+ok 15 - 013 penetration is active for the opening hit of an accepted skill
+  ---
+  duration_ms: 13.5193
+  type: 'test'
+  ...
+# Subtest: 014 hits charge native burn and the chosen route suppresses Yanyou even while paused
+ok 16 - 014 hits charge native burn and the chosen route suppresses Yanyou even while paused
+  ---
+  duration_ms: 21.8666
+  type: 'test'
+  ...
+# Subtest: 024 hides on a real kill and charges a boss ambush without adds
+ok 17 - 024 hides on a real kill and charges a boss ambush without adds
+  ---
+  duration_ms: 16.3797
+  type: 'test'
+  ...
+# Subtest: 025 charges actual HP loss against an abnormal enemy once and clears debt on form change
+ok 18 - 025 charges actual HP loss against an abnormal enemy once and clears debt on form change
+  ---
+  duration_ms: 9.9267
+  type: 'test'
+  ...
+# Subtest: 028 triggers at the native enemy attack boundary and resonates around the enemy
+ok 19 - 028 triggers at the native enemy attack boundary and resonates around the enemy
+  ---
+  duration_ms: 15.1228
+  type: 'test'
+  ...
+# Subtest: 029 only own Lethania casts advance and climax keeps its original clock
+ok 20 - 029 only own Lethania casts advance and climax keeps its original clock
+  ---
+  duration_ms: 25.7479
+  type: 'test'
+  ...
+# Subtest: 030 sustained focus is required before native weak-point arts damage
+ok 21 - 030 sustained focus is required before native weak-point arts damage
+  ---
+  duration_ms: 15.8887
+  type: 'test'
+  ...
+# Subtest: 031 amplifies the original Iberia DOT, slow and splash without making another application
+ok 22 - 031 amplifies the original Iberia DOT, slow and splash without making another application
+  ---
+  duration_ms: 206.6937
+  type: 'test'
+  ...
+# Subtest: 032 awards kill merit separately from the native layer ledger
+ok 23 - 032 awards kill merit separately from the native layer ledger
+  ---
+  duration_ms: 4.6641
+  type: 'test'
+  ...
+# Subtest: 015 mutually exclusive blessing travels through the protocol and each type changes Battle stats at nine
+ok 24 - 015 mutually exclusive blessing travels through the protocol and each type changes Battle stats at nine
+  ---
+  duration_ms: 117.6414
+  type: 'test'
+  ...
+# Subtest: 018 advances exactly one legal item automatically and respects Match stock and advanced Battle stats
+ok 25 - 018 advances exactly one legal item automatically and respects Match stock and advanced Battle stats
+  ---
+  duration_ms: 42.4025
+  type: 'test'
+  ...
+# Subtest: 023 credits distinct wildlife deaths, persists through native Match, and clears on sale
+ok 26 - 023 credits distinct wildlife deaths, persists through native Match, and clears on sale
+  ---
+  duration_ms: 59.9486
+  type: 'test'
+  ...
+# Subtest: all implemented routes pass the real Match eligibility, permanent lock and pause/resume matrix
+ok 27 - all implemented routes pass the real Match eligibility, permanent lock and pause/resume matrix
+  ---
+  duration_ms: 1377.4444
+  type: 'test'
+  ...
+# Subtest: first Boss validates all 190 decision IDs against the pinned ABYSS profile
+ok 28 - first Boss validates all 190 decision IDs against the pinned ABYSS profile
+  ---
+  duration_ms: 1.0991
+  type: 'test'
+  ...
+# Subtest: formal roster uses only the locked base economy and leaves public vanilla untouched
+ok 29 - formal roster uses only the locked base economy and leaves public vanilla untouched
+  ---
+  duration_ms: 1.0332
+  type: 'test'
+  ...
+# Subtest: a candidate or unrelated approval cannot authorize the run
+ok 30 - a candidate or unrelated approval cannot authorize the run
+  ---
+  duration_ms: 12.323
+  type: 'test'
+  ...
+# Subtest: invalid input IDs, missing fields, data drift and shared pool conflicts stop the gate
+ok 31 - invalid input IDs, missing fields, data drift and shared pool conflicts stop the gate
+  ---
+  duration_ms: 985.0617
+  type: 'test'
+  ...
+# Subtest: Boss report reconciles attribution and rejects coerced layer numbers
+ok 32 - Boss report reconciles attribution and rejects coerced layer numbers
+  ---
+  duration_ms: 3.1724
+  type: 'test'
+  ...
+# Subtest: confirmed Degen form stops gaining inherited deployment layers and deals more damage from active covenants
+ok 33 - confirmed Degen form stops gaining inherited deployment layers and deals more damage from active covenants
+  ---
+  duration_ms: 229.4438
+  type: 'test'
+  ...
+# Subtest: Mizuki restores Skillful membership and modifies one native slow aura at high layers
+ok 34 - Mizuki restores Skillful membership and modifies one native slow aura at high layers
+  ---
+  duration_ms: 38.6844
+  type: 'test'
+  ...
+# Subtest: SilverAsh extends a single native front-tile layer event without recursive settlement
+ok 35 - SilverAsh extends a single native front-tile layer event without recursive settlement
+  ---
+  duration_ms: 11.0493
+  type: 'test'
+  ...
+# Subtest: both Specter forms switch, tick their native Arts aura, and exit the substitute after 20 seconds
+ok 36 - both Specter forms switch, tick their native Arts aura, and exit the substitute after 20 seconds
+  ---
+  duration_ms: 61.8485
+  type: 'test'
+  ...
+# Subtest: the opt-in regulation edition keeps the restored operator identities and native aura
+ok 37 - the opt-in regulation edition keeps the restored operator identities and native aura
+  ---
+  duration_ms: 183.3832
+  type: 'test'
+  ...
+1..37
+# tests 37
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4496.5835

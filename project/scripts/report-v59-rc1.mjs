@@ -7,14 +7,16 @@ import { covenants, rcDigest } from '../src/v59-rc1-data.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const next = process.argv.includes('--next');
 const rc2 = process.argv.includes('--rc2');
-const trait = process.argv.includes('--trait-v12');
+const cross = process.argv.includes('--trait-crossover');
+const trait = cross || process.argv.includes('--trait-v12');
 const final = trait || process.argv.includes('--rc2-final');
-const output = path.join(root, 'reports', trait?'v59-trait-v12':final?'v59-rc2-final':rc2 ? 'v59-rc2' : next ? 'v59-rc1-next' : 'v59-rc1');
+const traitReport = path.join(root,'reports','v59-trait-v12');
+const output = path.join(root, 'reports', cross?'v59-trait-v12-crossover':trait?'v59-trait-v12':final?'v59-rc2-final':rc2 ? 'v59-rc2' : next ? 'v59-rc1-next' : 'v59-rc1');
 const results = path.join(root, 'results');
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (file, value) => fs.writeFileSync(path.join(output, file), JSON.stringify(value, null, 2) + '\n');
-const diff = read(path.join(output, 'runtime-diff.json'));
-const cohorts = final ? read(path.join(output,'cohorts.json')).groups : null;
+const diff = read(path.join(cross?traitReport:output, 'runtime-diff.json'));
+const cohorts = final && !cross ? read(path.join(output,'cohorts.json')).groups : null;
 const finalData=final?Object.fromEntries(['chess','garrisons','items'].map(name=>[name,
   read(path.join(root,'运行环境',trait?'v59-trait-v12-engine':'v59-rc2-final-engine','data',name+'.json'))])):null;
 assert.equal(diff.rcDigest, rcDigest);
@@ -37,9 +39,14 @@ function prepItemUpgrades(player,rounds,actions){
       const now=after.lineup.find(row=>row.uid===holder.uid&&row.id===holder.id&&row.area==='board');
       for(const item of holder.equipment){
         const record=finalData.items[item.id], next=record?.upgradeChessId||record?.goldenId;
-        if(!record||record.isGolden||!next||!now?.equipment.some(e=>e.uid===item.uid&&e.id===next))continue;
+        if(!record||record.isGolden||!next)continue;
+        const destination = now?.equipment.some(e=>e.uid===item.uid&&e.id===next) ? now :
+          cross ? after.lineup.find(piece=>piece.equipment.some(e=>e.uid===item.uid&&e.id===next)) : null;
+        if(!destination)continue;
+        if(cross && destination.uid!==holder.uid && !after.actions.some(e=>e.type==='equip'&&
+          e.itemUid===item.uid&&e.targetUid===destination.uid&&e.id===next))continue;
         if(!actions.some(e=>e.player===player&&e.round===after.round&&e.type==='equip'&&e.ok&&
-          e.args[0]===item.uid&&e.args[1]===holder.uid))continue;
+          e.args[0]===item.uid&&e.args[1]===destination.uid))continue;
         upgrades.push({uid:item.uid,from:item.id,to:next,round:after.round,holder:holder.id,holderUid:holder.uid,
           source:'garrison:SERVER_UPGRADE_SELF_EQUIP'});
       }
@@ -62,6 +69,12 @@ function reportRows(ledger, boss) {
     const worn = receipt.roster.flatMap(row => row.equipment).filter(holder => units.some(unit => unit.uid === holder.uid));
     const wornItems = worn.flatMap(holder => holder.items);
     const upgrades=prepItemUpgrades(player,playerRounds,ledger.rc2ShopAudit?.actions??[]);
+    if(cross)for(const event of events.filter(e=>e.hook==='itemUpgrade')){
+      const original = finalData.items[event.from];
+      if(!original?.isGolden&&(original?.upgradeChessId||original?.goldenId)===event.id){
+        upgrades.push({uid:event.uid,from:event.from,to:event.id,round:event.round,source:event.source});
+      }
+    }
     const equipment = wornItems.filter(item => events.some(event => event.kind === 'item' && event.uid === item.uid &&
       (event.hook === 'onMerge' || event.hook === 'onGain' && gearSource(event.source)) &&
       (event.id === item.id || upgrades.some(row=>row.uid===item.uid&&row.from===event.id&&
@@ -116,8 +129,13 @@ function reportRows(ledger, boss) {
 function reportBoss(boss) {
   if (!boss?.fields) return boss ? { status:boss.status, reason:boss.reason } : null;
   const credited = Object.values(boss.creditedBySeat).reduce((sum, value) => sum + value, 0);
-  const terrainDamage = boss.bossHits.filter(hit => !hit.player && hit.tags.includes('deepsea') &&
-      (!final || (!hit.operator && hit.kind==='damage' && hit.type==='true' && hit.tags.includes('periodic') && hit.tags.includes('dot'))))
+  const terrainDamage = boss.bossHits.filter(hit => {
+    if(hit.player)return false;
+    const environmentHit=!hit.operator&&hit.kind==='damage'&&hit.type==='true';
+    if(cross&&environmentHit&&hit.tags.length===1&&hit.tags[0]==='terrain')return true;
+    return hit.tags.includes('deepsea')&&(!final||
+      (environmentHit&&hit.tags.includes('periodic')&&hit.tags.includes('dot')));
+  })
     .reduce((sum, hit) => sum + hit.amount, 0);
   const poolLedgerAgrees = Math.abs(boss.damage - boss.hpLedgerTotal) < 0.01 &&
     Math.abs(boss.maxHp - boss.hpLeft - boss.damage) < 0.01;
@@ -138,8 +156,10 @@ function reportBoss(boss) {
 const runs = [];
 const earlierTraitRuns=[];
 const rates = new Map(covenants.map(row => [row.bondId, []]));
+const crossInput = cross ? read(path.join(output,'cohorts.json')) : null;
 const available = fs.readdirSync(results).filter(name => (trait ? /^v59-trait-v12-[A-Z]$/ : final ? /^v59-rc2-final-[A-Z]$/ : rc2 ? /^v59-rc2-(?:fixed-[ABC]|transition-[A-E])$/ : next ? /^v59-rc1-next-[ABC]$/ :
   /^v59-rc1-(?:natural-final-[ABC]|exact-300-final)-locked$/).test(name));
+if(cross)available.splice(0,available.length,...Object.keys(crossInput.groups));
 if(final)assert.ok(available.length>0);
 else assert.equal(available.length, rc2 ? 8 : next ? 3 : 4, 'Required natural cohorts are missing');
 const supplemental = rc2 ? ['F','G'].map(group => `v59-rc2-transition-${group}`).filter(name =>
@@ -148,16 +168,21 @@ available.push(...supplemental);
 for (const entry of available) {
   const groupDir = path.join(results, entry);
   const summaryFile = path.join(groupDir, 'summary.json');
-  assert.ok(fs.existsSync(summaryFile), 'Cohort still incomplete: ' + entry);
-  const summary = read(summaryFile);
-  assert.equal(summary.rc1Digest, rcDigest, entry);
-  if(final){assert.ok(diff.candidateDigest);assert.equal(summary.candidateDigest,diff.candidateDigest,entry);}
-  if(trait){
+  if(cross && !fs.existsSync(groupDir))continue;
+  if(!cross)assert.ok(fs.existsSync(summaryFile), 'Cohort still incomplete: ' + entry);
+  const summary = fs.existsSync(summaryFile) ? read(summaryFile) : null;
+  if(summary)assert.equal(summary.rc1Digest, rcDigest, entry);
+  if(final&&summary){assert.ok(diff.candidateDigest);assert.equal(summary.candidateDigest,diff.candidateDigest,entry);}
+  if(trait&&summary){
     assert.ok(diff.traitDigest);
     if(summary.traitDigest!==diff.traitDigest){earlierTraitRuns.push(entry);continue;}
   }
   for (const file of fs.readdirSync(groupDir).filter(name => /^\d.*\.json$/.test(name))) {
     const ledger = read(path.join(groupDir, file));
+    if(cross&&!ledger.executionPassed){
+      runs.push({source:path.posix.join('results',entry,file), group:entry, seed:ledger.seed, executionError:ledger.error});
+      continue;
+    }
     if(final)assert.equal(ledger.candidateDigest,diff.candidateDigest,file);
     if(trait)assert.equal(ledger.traitDigest,diff.traitDigest,file);
     const boss = ledger.bossPreview;
@@ -172,7 +197,9 @@ for (const entry of available) {
     const technicallyAdmitted = reachedR50 && native && Boolean(wallet) && seats.length === 4 &&
       seats.every(row => !row.failures.length);
     runs.push({ source:path.posix.join('results', entry, file), seed:ledger.seed, reached:ledger.reachedPrep,
-      ...(final && cohorts[entry.at(-1)]?.replicaOf?{replicaOf:cohorts[entry.at(-1)].replicaOf}:{}),
+      ...(cross?{group:entry,strategy:ledger.rosterStrategy??'tier-first',
+        expected:crossInput.groups[entry],actual:ledger.cohort.selected.map(row=>row.major)}:{}),
+      ...(cohorts?.[entry.at(-1)]?.replicaOf?{replicaOf:cohorts[entry.at(-1)].replicaOf}:{}),
       native, technicallyAdmitted, minimumDamageMet:Boolean(bossResult?.thresholdMet), status:bossResult?.normalized ?
         'EXACT_300_RESEARCH' : 'RC1_CANDIDATE', formalAccepted:false, seats, boss:bossResult,
       technicalBossPassed:!bossResult?.normalized && technicallyAdmitted && Boolean(bossResult?.valid && bossResult.thresholdMet),
@@ -202,6 +229,24 @@ for (const entry of available) {
         layersPerOwnFieldSecond:seconds > 0 ? layers / seconds : null });
     }
   }
+}
+if(cross){
+  const passed = runs.filter(row=>row.native);
+  const coverage = Object.fromEntries(covenants.map(row=>[row.covenant,
+    [...new Set(passed.filter(run=>run.strategy!=='tier-first'&&run.reached===50&&run.boss?.valid&&
+      run.seats.some(seat=>seat.major===row.covenant&&!seat.failures.length)).map(run=>run.seed))].sort()]));
+  const archive = read(path.join(traitReport,'admission.json'));
+  const priorCoverage = Object.fromEntries(covenants.map(row=>[row.covenant,
+    [...new Set(archive.runs.filter(run=>run.reached===50&&run.native&&run.boss?.valid&&
+      run.seats.some(seat=>seat.major===row.covenant&&!seat.failures.length)).map(run=>run.seed))].sort()]));
+  const combined = Object.fromEntries(covenants.map(row=>[row.covenant,
+    [...new Set([...coverage[row.covenant],...priorCoverage[row.covenant]])].sort()]));
+  write('admission.json',{scope:'V12_ROSTER_CROSSOVER_RESEARCH_ONLY',traitDigest:diff.traitDigest,
+    candidateDigest:diff.candidateDigest,formalAccepted:0,coverage,priorCoverage,combined,runs});
+  console.log(JSON.stringify({runs:runs.length,r50:passed.filter(row=>row.reached===50).length,
+    fourAdmitted:passed.filter(row=>row.technicallyAdmitted).length,
+    coverage,combined:Object.fromEntries(Object.entries(combined).map(([name,seeds])=>[name,seeds.length]))}));
+  process.exit(0);
 }
 if(final){
   const primary=runs.filter(row=>!row.replicaOf);

@@ -1,0 +1,274 @@
+{
+  "scope": "RESEARCH_ONLY_NO_NEW_APPROVALS",
+  "runtimeCandidateDigest": "f37f30c72e1e40825f31f647d9372800969ea7ada3345a4fc1a59170356e28da",
+  "runtimeChanges": [],
+  "formalAccepted": 0,
+  "baseCommit": "48a0276",
+  "decision": "KEEP_CURRENT_RC2_VALUES_FOR_PLAY; RETAIN_TWO_UNAPPROVED_SLOPES_FOR_RESEARCH",
+  "bonds": [
+    {
+      "id": "lateranoShip",
+      "name": "拉特兰",
+      "activeResearchSlope": 0.00718,
+      "retainedCandidateSlope": null,
+      "measuredMatureSeeds": [
+        20261126,
+        20261127,
+        20261131,
+        20261140,
+        20261146
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.1202270158353475,
+        "meanDpsGain": 3921.9056962966893,
+        "meanHealingGain": 0,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": null
+    },
+    {
+      "id": "yanShip",
+      "name": "炎",
+      "activeResearchSlope": 0.0135,
+      "retainedCandidateSlope": 0.006811654,
+      "measuredMatureSeeds": [
+        20261124,
+        20261125,
+        20261126,
+        20261127,
+        20261130,
+        20261133,
+        20261134,
+        20261137,
+        20261141,
+        20261201,
+        20261202,
+        20261203
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.09718790031580105,
+        "meanDpsGain": 5573.108740552263,
+        "meanHealingGain": 0,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": {
+        "meanRatio": 0.06513161115886079,
+        "meanDpsGain": 3323.360775248209,
+        "meanHealingGain": 0,
+        "meanLivingGain": 0
+      }
+    },
+    {
+      "id": "kjeragShip",
+      "name": "谢拉格",
+      "activeResearchSlope": 0.0102,
+      "retainedCandidateSlope": null,
+      "measuredMatureSeeds": [
+        20261124,
+        20261125,
+        20261130,
+        20261131,
+        20261133,
+        20261134,
+        20261137,
+        20261141,
+        20261146,
+        20261201,
+        20261202,
+        20261203
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.08985008119264931,
+        "meanDpsGain": 6195.856268882748,
+        "meanHealingGain": 0,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": null
+    },
+    {
+      "id": "victoriaShip",
+      "name": "维多利亚",
+      "activeResearchSlope": 0.002,
+      "retainedCandidateSlope": null,
+      "measuredMatureSeeds": [
+        20261125,
+        20261126,
+        20261127,
+        20261131,
+        20261140
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.09043968658318913,
+        "meanDpsGain": 3360.3194289525363,
+        "meanHealingGain": 3.7124999999998636,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": null
+    },
+    {
+      "id": "sargonShip",
+      "name": "萨尔贡",
+      "activeResearchSlope": 0.22,
+      "retainedCandidateSlope": null,
+      "measuredMatureSeeds": [
+        20261124,
+        20261125,
+        20261126,
+        20261127,
+        20261130,
+        20261133,
+        20261141
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.029802976227757905,
+        "meanDpsGain": 998.2584046173108,
+        "meanHealingGain": 8.437499999995453,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": null
+    },
+    {
+      "id": "egirShip",
+      "name": "阿戈尔",
+      "activeResearchSlope": 0.0033,
+      "retainedCandidateSlope": null,
+      "measuredMatureSeeds": [
+        20261124,
+        20261126,
+        20261127,
+        20261134,
+        20261137,
+        20261140,
+        20261201,
+        20261202,
+        20261203
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.04552942142433364,
+        "meanDpsGain": 746.1100317637138,
+        "meanHealingGain": 543.0734888491015,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": null
+    },
+    {
+      "id": "siracusaShip",
+      "name": "叙拉古",
+      "activeResearchSlope": 8,
+      "retainedCandidateSlope": null,
+      "measuredMatureSeeds": [
+        20261124,
+        20261132,
+        20261134,
+        20261138,
+        20261140,
+        20261142
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.023541079332126624,
+        "meanDpsGain": 770.0994824727368,
+        "meanHealingGain": 0,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": null
+    },
+    {
+      "id": "kazimierzShip",
+      "name": "卡西米尔",
+      "activeResearchSlope": 0.01,
+      "retainedCandidateSlope": null,
+      "measuredMatureSeeds": [
+        20261124,
+        20261131,
+        20261134,
+        20261146,
+        20261201,
+        20261202,
+        20261203
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.11302552628583296,
+        "meanDpsGain": 5074.5725719451875,
+        "meanHealingGain": 0,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": null
+    },
+    {
+      "id": "lethaniaShip",
+      "name": "莱塔尼亚",
+      "activeResearchSlope": 0.002,
+      "retainedCandidateSlope": 0.001041986,
+      "measuredMatureSeeds": [
+        20261124,
+        20261127,
+        20261131,
+        20261132,
+        20261138,
+        20261140,
+        20261142,
+        20261206
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.05621355913568349,
+        "meanDpsGain": 952.1246098200481,
+        "meanHealingGain": 0.283134782608613,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": {
+        "meanRatio": 0.05337972660750484,
+        "meanDpsGain": 885.791133499145,
+        "meanHealingGain": 0.14751123979476688,
+        "meanLivingGain": 0
+      }
+    },
+    {
+      "id": "iberiaShip",
+      "name": "伊比利亚",
+      "activeResearchSlope": 0.000312,
+      "retainedCandidateSlope": null,
+      "measuredMatureSeeds": [
+        20261126,
+        20261127,
+        20261131,
+        20261132,
+        20261133,
+        20261134,
+        20261138,
+        20261206
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.044602864888230065,
+        "meanDpsGain": 979.809675661721,
+        "meanHealingGain": 1.531930138298776e-11,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": null
+    },
+    {
+      "id": "ursusShip",
+      "name": "乌萨斯",
+      "activeResearchSlope": 0.00416,
+      "retainedCandidateSlope": null,
+      "measuredMatureSeeds": [
+        20261124,
+        20261127,
+        20261131,
+        20261132,
+        20261133,
+        20261134,
+        20261138,
+        20261140,
+        20261142,
+        20261206
+      ],
+      "currentBenefit": {
+        "meanRatio": 0.03495477824934823,
+        "meanDpsGain": 765.8877039591464,
+        "meanHealingGain": -14.892012499956536,
+        "meanLivingGain": 0
+      },
+      "candidateBenefit": null
+    }
+  ]
+}
