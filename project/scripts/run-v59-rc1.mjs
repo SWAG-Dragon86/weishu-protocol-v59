@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
-import { engine, engineFolder, candidateDigest, root, prepareRc1, traitRedesign, traitDigest, rc3Balance } from './prepare-v59-rc1.mjs';
+import { engine, engineFolder, candidateDigest, root, prepareRc1, traitRedesign, traitDigest, rc3Balance, rc3Convergence } from './prepare-v59-rc1.mjs';
 import { rcDigest } from '../src/v59-rc1-data.mjs';
 import { adaptTraitNaturalSource } from './v59-trait-natural-source.mjs';
 
@@ -11,7 +11,7 @@ const [mode,...commandArgs]=process.argv.slice(2);
 const auditArg=commandArgs.find(arg=>arg.startsWith('--rc2-policy='));
 const rc2Policy=auditArg?.split('=')[1]??(traitRedesign&&mode==='natural'?'transition':undefined);
 assert.ok(!auditArg || (mode==='natural' && ['fixed','transition'].includes(rc2Policy)));
-const args=commandArgs.filter(arg=>arg!==auditArg && !['--rc2-final','--trait-v12','--rc3-final-balance','--rc3-calibration','--rc3-pilot'].includes(arg));
+const args=commandArgs.filter(arg=>arg!==auditArg && !['--rc2-final','--trait-v12','--rc3-final-balance','--rc3-calibration','--rc3-convergence','--rc3-pilot'].includes(arg));
 assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','verify'].includes(mode),
   'Choose prepare, natural, routes, marginal, browser, browser-combat or verify');
 function readManifest() {
@@ -96,6 +96,12 @@ if (mode==='prepare') {
         .replace("          const routeId = researchChoices", "          actions.push({type:'prep-compute',wallMs:performance.now()-prepStart});\n          const routeId = researchChoices");
       assert.ok(code.includes('rc2ShopAudit:readShopAudit()'));
     }
+  }
+  if(rc3Convergence&&mode==='natural'){
+    const install="    if (values['adaptive-rosters']) observeEconomy(match, economyEvents);";
+    assert.ok(code.includes(install));
+    code="import { observeNativeEquipmentReturns } from '../src/v59-rc1-economy.mjs';\n"+code.replace(install,
+      install+"\n    observeNativeEquipmentReturns(match, economyEvents);");
   }
   if(mode==='routes' || mode==='marginal') {
     code=code.replace("const regulation = loadData(versionDataDir('act3autochess@V3_1'), { expected:[] });",

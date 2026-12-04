@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 20261207,
+    "source": "results/v59-rc3-convergence-trade/20261207-mature-bridge-adaptive-layout.json",
+    "owner": "p_2",
+    "hits": 7,
+    "damage": 94214.39999999967,
+    "controlPool": 12000000,
+    "candidatePool": 12000000,
+    "controlSeconds": 26.53333333333333,
+    "candidateSeconds": 26.53333333333333,
+    "ownerCreditBefore": 1429253.8159040003,
+    "ownerCreditAfter": 1523468.215904,
+    "sameDamage": true,
+    "correctOwner": true
+  },
+  {
+    "seed": 20261222,
+    "source": "results/v59-rc3-convergence-trade/20261222-mature-bridge-adaptive-layout.json",
+    "owner": "p_2",
+    "hits": 13,
+    "damage": 50816.4000000027,
+    "controlPool": 12000000,
+    "candidatePool": 12000000,
+    "controlSeconds": 29.666666666666668,
+    "candidateSeconds": 29.666666666666668,
+    "ownerCreditBefore": 1004967.4482662398,
+    "ownerCreditAfter": 1055783.8482662425,
+    "sameDamage": true,
+    "correctOwner": true
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "seed": 20261226,
+  "original": "results/v59-rc3-convergence-victoria-20261226/20261226-mature-bridge-adaptive-layout.json",
+  "verification": "results/v59-rc3-convergence-victoria-20261226-audit/20261226-mature-bridge-adaptive-layout.json",
+  "verified": [
+    {
+      "round": 22,
+      "player": "p_0",
+      "hook": "itemUpgrade",
+      "kind": "item",
+      "uid": 282,
+      "from": "chess_item_6_02_e_a",
+      "id": "chess_item_6_02_e_b",
+      "source": "garrison:SERVER_UPGRADE_SELF_EQUIP",
+      "garrisonId": "garrison_rc1_op_072_garrison_84_b",
+      "holderUid": 260
+    }
+  ],
+  "originalItemCount": 15,
+  "verifiedItemCount": 16,
+  "economyIdentical": true,
+  "battleIdentical": true
+}

@@ -1,0 +1,9 @@
+{
+  "status": "BLOCKED_BY_TECHNICAL_GATES",
+  "candidateDigest": "f5983ff6e7de42908dc0c61714bb31e8fcc5b288af63c240c55fe198ce6d2476",
+  "approvalPackageSha256": "d14cc9c357c3ba03a26aa4e244ca1945faa9a1a0a4b32a0189b00b13939571df",
+  "formalAccepted": 0,
+  "blockers": [
+    "singleRoutes"
+  ]
+}

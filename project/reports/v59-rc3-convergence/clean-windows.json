@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "candidateDigest": "f5983ff6e7de42908dc0c61714bb31e8fcc5b288af63c240c55fe198ce6d2476",
+  "launcher": "启动RC3最终候选.cmd",
+  "endpoints": {
+    "/healthz": 200,
+    "/": 200,
+    "/sim/weishuRc3Curve.js": 200,
+    "/sim/content/garrisons/weishu-trait-v12.js": 200
+  },
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "baseArchive": "卫戍协议_V5.9_RC3_校准候选Windows工程.zip"
+}

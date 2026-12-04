@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { engine, root, candidateDigest, traitDigest, rc3Balance, rc3Calibration, reportFolder } from './prepare-v59-rc1.mjs';
+import { engine, root, candidateDigest, traitDigest, convergenceProfile, rc3Balance, rc3Calibration, rc3Convergence, reportFolder } from './prepare-v59-rc1.mjs';
 import { measureBattle } from '../src/v59-battle-measurement.mjs';
 
 assert.ok(rc3Balance, 'Use --rc3-final-balance');
@@ -23,14 +23,15 @@ assert.ok(Number.isInteger(part)&&Number.isInteger(parts)&&part>=0&&part<parts);
 const outputIndex=Number(process.argv.find(x=>x.startsWith('--output-index='))?.slice('--output-index='.length)??part);
 assert.ok(Number.isSafeInteger(outputIndex)&&outputIndex>=0);
 assert.ok(['search','refine','standard','bosses','team','fresh-team','stress','history','calibrate','main-off',
-  'layout-acceptance','layout-stress'].includes(mode),mode);
+  'layout-acceptance','layout-stress','convergence-training','convergence-holdout','convergence-stress',
+  'devour-diagnosis','boss-credit'].includes(mode),mode);
 const grid=process.argv.find(x=>x.startsWith('--grid='))?.slice('--grid='.length)??'rc3/calibration-grid.json';
 const calibration=mode==='calibrate'?read(grid):{};
 const records=read(input), baseline=JSON.parse(fs.readFileSync(path.join(root,auditFolder,'44席_140场独立对照.json')));
 const originalByKey=new Map(baseline.rows.map(r=>[JSON.stringify([r.source,r.target,r.route,r.blessing]),r]));
 const rosterSources=new Map();
 for(const row of records){
-  if(!['team','fresh-team','bosses'].includes(mode)){
+  if(!['team','fresh-team','bosses','boss-credit'].includes(mode)){
     assert.ok(row.target&&row.bondId&&Array.isArray(row.routes),`${mode} needs per-seat replay records: ${input}`);
   }
   const rel=row.source;
@@ -66,10 +67,10 @@ const refinement={'legacy_rule_018':[.85,1.1],'legacy_rule_019':[38000,44000],
 const sum=(rows,fn)=>rows.reduce((n,x)=>n+fn(x),0);
 const buildFor=(probe)=>{
   if(!probe)return data;
-  const {family,id,anchorDelta,fields}=probe;
+  const {family,id,anchorDelta,fields,numbers}=probe;
   const original=numeric[family][id];
   return {...data,config:{...data.config,weishuRC1:{...numeric,[family]:{...numeric[family],
-    [id]:{...original,...fields,rc3:{...original.rc3,anchorDelta:anchorDelta??original.rc3?.anchorDelta}}}}}};
+    [id]:{...original,...fields,rc3:{...original.rc3,...numbers,anchorDelta:anchorDelta??original.rc3?.anchorDelta}}}}}};
 };
 function faceDevourChain(units) {
   const pieces=units.filter(unit=>unit.kind==='chess');
@@ -87,7 +88,8 @@ function faceDevourChain(units) {
   for(const {unit,dir} of pathFrom(first,new Set([first.uid])))unit.dir=dir;
 }
 function run(rec,trial){
-  const {route=null,blessing=null,probe=null,layers=300,bossId='boss_5',team=false,natural=false,noMajor=false}=trial;
+  const {route=null,blessing=null,probe=null,layers=300,bossId='boss_5',team=false,natural=false,noMajor=false,
+    creditControl=false}=trial;
   const layout=trial.layout??probe?.layout??null;
   const bundle=buildFor(probe);
   setGameData(bundle);
@@ -143,6 +145,16 @@ function run(rec,trial){
         side:mapped.side,colOffset:mapped.colOffset,lpForBoss:mapped.lpForBoss}));
       const b=native.call(this,{...options,players:actual},other), measure=measureBattle(b);
       fields.push({b,measure,id:options.fieldId,players:actual.map(p=>p.playerId)});
+      if(creditControl){
+        const dealDamage=b.dealDamage.bind(b);
+        b.dealDamage=(...args)=>{
+          const [request]=args;
+          return args.length===1&&request.source===null&&request.target?.bossPool&&
+            request.tags?.includes('bond:sargon')&&request.tags.includes('periodic')
+            ? dealDamage({...request,credit:undefined})
+            : dealDamage(...args);
+        };
+      }
       b.on('hpChanged',e=>{
         if(e.hpRemoved<=0)return;
         if(e.dmg?.tags?.includes('bond:egir:devour')){
@@ -191,7 +203,8 @@ function run(rec,trial){
     const credit=team?sum(Object.values(totals),x=>x):totals[rec.target];
     const original=originalByKey.get(JSON.stringify([rec.source,rec.target,route,blessing]));
     return {candidateDigest,seed:rec.seed,source:rec.source,strategy:rec.strategy,major:rec.major,target:rec.target??null,
-      route,blessing,probe,layout,bossId,team,natural,noMajor,layers:natural?null:layers,sameHistory,historyRoute:historicalRoute?.routeId??null,
+      route,blessing,probe,layout,bossId,team,natural,noMajor,...(mode==='boss-credit'?{creditControl}:{}),
+      layers:natural?null:layers,sameHistory,historyRoute:historicalRoute?.routeId??null,
       ...(layout?{facingChanges:originalFacing.flatMap(row=>{
         const facing=selected.units.find(u=>u.uid===row.uid).dir;
         return facing===row.dir?[]:[{...row,to:facing}];
@@ -205,10 +218,14 @@ function run(rec,trial){
 
 const blessings=route=> route==='legacy_rule_015'?['martial','forge','harvest']:[null];
 const candidateLayout=route=>rc3Calibration&&route==='legacy_rule_022'?'carry-chain':null;
+const convergenceLayout=route=>convergenceProfile?.facing?.[route]??(route==='legacy_rule_030'?'RIGHT':candidateLayout(route));
 const jobs=[];
 for(const [index,record] of records.entries()){
   if(mode==='team'||mode==='fresh-team'){
     jobs.push([record,{team:true}],[record,{team:true,natural:true}]);
+  }else if(mode==='boss-credit'){
+    assert.ok(rc3Convergence);
+    jobs.push([record,{team:true,natural:true,creditControl:true}],[record,{team:true,natural:true}]);
   }else if(mode==='bosses'){
     if(index===0)for(const bossId of Object.keys(data.bosses))jobs.push([record,{bossId,team:true}]);
   }else if(mode==='stress'){
@@ -232,13 +249,28 @@ for(const [index,record] of records.entries()){
     else if(records.findIndex(x=>x.bondId===record.bondId)===index){
       for(const layers of [200,300,1001,1600,2200,3000,10000])jobs.push([record,{route,layers,layout:'RIGHT'}]);
     }
+  }else if(mode.startsWith('convergence-')){
+    assert.ok(rc3Convergence);
+    for(const route of record.routes){
+      const series=mode==='convergence-stress'?[200,300,1001,1600,2200,3000,10000]:[300];
+      const selectedBlessings=route==='legacy_rule_015'&&record.historicalBlessing?[record.historicalBlessing]:blessings(route);
+      for(const layers of series)for(const blessing of selectedBlessings){
+        jobs.push([record,{route,blessing,layers,layout:convergenceLayout(route)}]);
+      }
+    }
+  }else if(mode==='devour-diagnosis'){
+    for(const layout of [null,'carry-chain','RIGHT','DOWN']){
+      jobs.push([record,{route:'legacy_rule_022',layout}]);
+    }
+    jobs.push([record,{route:'legacy_rule_022',layout:'carry-chain',
+      probe:{id:'legacy_rule_022',family:'routes',anchorDelta:32}}]);
   }else if(mode==='calibrate'){
     for(const route of record.routes){
       if(!calibration[route])continue;
       for(const blessing of record.historicalBlessing?[record.historicalBlessing]:blessings(route)){
         jobs.push([record,{route,blessing}]);
-        for(const {anchorDelta,fields,layout} of calibration[route]){
-          jobs.push([record,{route,blessing,probe:{family:'routes',id:route,anchorDelta,fields,layout}}]);
+        for(const {anchorDelta,fields,numbers,layout} of calibration[route]){
+          jobs.push([record,{route,blessing,probe:{family:'routes',id:route,anchorDelta,fields,numbers,layout}}]);
         }
       }
     }
@@ -264,7 +296,7 @@ for(const [index,record] of records.entries()){
     }
   }
 }
-const reportDir=path.join(root,'reports',mode==='calibrate'?'v59-rc3-calibration':reportFolder);
+const reportDir=path.join(root,'reports',mode==='calibrate'&&!rc3Convergence?'v59-rc3-calibration':reportFolder);
 const output=path.join(reportDir,mode+'-'+outputIndex+'.jsonl');
 try{
   const writer=fs.openSync(output,'wx');

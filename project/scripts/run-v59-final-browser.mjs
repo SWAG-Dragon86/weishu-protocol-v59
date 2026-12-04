@@ -19,10 +19,11 @@ const puppeteer = createRequire(path.join(engine, 'package.json'))('puppeteer-co
 const out = fs.mkdtempSync(path.join(root, 'results', 'v59-final-browser-'));
 const closingRoutes = process.argv.includes('--closing-routes');
 const snapshotStates = process.argv.includes('--snapshot-states');
+const mixedRoutes = process.argv.includes('--mixed-routes');
 const snapshotLayers = Number(process.env.WEISHU_V59_BROWSER_LAYERS ?? 1001);
 assert.ok(Number.isSafeInteger(snapshotLayers) && snapshotLayers >= 200);
 const report = { pin, status:'RESEARCH_PRESET_BROWSER', seed:closingRoutes ? 20261120 : 20261126,
-  scenario:closingRoutes ? 'victoria-ursus' : snapshotStates ? 'native-combat-reconnect' : 'kjerag',
+  scenario:mixedRoutes?'same-covenant-different-routes':closingRoutes ? 'victoria-ursus' : snapshotStates ? 'native-combat-reconnect' : 'kjerag',
   ...(snapshotStates ? { snapshotLayers } : {}),
   steps:[], accepted:false, passed:false };
 const clients = [];
@@ -220,6 +221,48 @@ async function checkCombatStateReconnect() {
   step('four-combat-reconnects-recovered-ammo-shield-wolf-module-and-shared-pool',{ levels });
 }
 
+async function checkMixedRouteReconnect() {
+  const choices=[
+    {id:'legacy_rule_012',name:'炽天弹幕'},
+    {id:'legacy_rule_013',name:'终末狙击'},
+  ];
+  const roomSeats=[];
+  for(const [index,client] of clients.entries()){
+    const choice=choices[index%2];
+    await client.page.evaluate(trackNativeFrames);
+    await client.page.evaluateOnNewDocument(trackNativeFrames);
+    for(const piece of await client.handPieces('chess')){
+      const tile=await client.freeTileFor(piece.uid);
+      if(tile)await request(client,'g.move',{uid:piece.uid,to:{area:'board',...tile,dir:'RIGHT'}});
+    }
+    await wait(client,()=>globalThis.__SP__.store.get().match.private.weishuEvolution.majors
+      .some(row=>row.major==='拉特兰'&&row.eligibility?.eligible));
+    await client.click('.ws58-open');
+    await client.click('.ws58-picks button',choice.name);
+    await wait(client,id=>globalThis.__SP__.store.get().match.private.weishuEvolution.majors
+      .some(row=>row.major==='拉特兰'&&row.chosen?.id===id),choice.id);
+    roomSeats.push({player:(await client.st()).me,choice:choice.id});
+  }
+  await readyAll();
+  const hasBoss=()=>globalThis.__nativeSnapshots?.frames.some(f=>f.boss?.hp<f.boss?.max);
+  await Promise.all(clients.map(client=>wait(client,hasBoss)));
+  for(const [index,client] of clients.entries()){
+    const seat=roomSeats[index];
+    await client.page.reload({waitUntil:'domcontentloaded'});
+    await wait(client,({player,choice})=>{
+      const data=globalThis.__SP__?.store.get();
+      return data?.match.private?.weishuEvolution?.majors.some(row=>row.major==='拉特兰'&&row.chosen?.id===choice)&&
+        data.me?.playerId===player;
+    },seat);
+    await wait(client,hasBoss);
+    const frame=await client.page.evaluate(()=>globalThis.__nativeSnapshots.frames.find(f=>f.boss?.hp<f.boss?.max));
+    assert.ok(frame.boss.hp>=0&&frame.boss.hp<frame.boss.max);
+    step('same-covenant-route-recovered',{...seat,fieldId:frame.fieldId,boss:frame.boss});
+  }
+  assert.equal(new Set(roomSeats.map(r=>r.player)).size,4);
+  step('two-laterano-choices-separated-after-four-reconnects',{roomSeats});
+}
+
 async function readyAll() {
   await Promise.all(clients.map(async client => {
     for (let attempt = 0; attempt < 40; attempt++) {
@@ -402,7 +445,7 @@ try {
       SP_ASSET_INDEX:'0', SP_STUDIO:'off',
     },
     fast:{ startRound:'boss', timerScale:1, combatSpeed:closingRoutes || snapshotStates ? 1 : 6, autoPlace:true, seatPairs:true,
-      ...(snapshotStates ? { kits:Array.from({ length:4 },(_,seat) => seat % 2 === 0
+      ...(snapshotStates ? { kits:Array.from({ length:4 },(_,seat) => mixedRoutes||seat % 2 === 0
         ? ['chess_char_1_01_b','chess_char_2_01_b','chess_char_3_01_b','chess_char_3_07_b','chess_char_3_21_b','chess_char_5_01_b']
         : ['chess_char_4_18_b','chess_char_3_19_b','chess_char_1_05_b','chess_char_3_22_b']) } : {}),
       ...(closingRoutes ? { kits:[
@@ -424,7 +467,9 @@ try {
   await enterRound();
   delete report.draftDeadline;
   step('four-browsers-in-boss-prep', { code });
-  if (snapshotStates) {
+  if (mixedRoutes) {
+    await checkMixedRouteReconnect();
+  } else if (snapshotStates) {
     await checkCombatStateReconnect();
   } else if (closingRoutes) {
     await checkClosingRoutes();

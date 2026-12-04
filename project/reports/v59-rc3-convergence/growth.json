@@ -1,0 +1,6783 @@
+{
+  "candidateDigest": "f5983ff6e7de42908dc0c61714bb31e8fcc5b288af63c240c55fe198ce6d2476",
+  "growth": [
+    {
+      "id": "lateranoShip",
+      "name": "拉特兰",
+      "samples": [
+        [
+          20261207,
+          {
+            "source": "results/v59-rc3-convergence-trade/20261207-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 19,
+                "seconds": 90.7,
+                "layers": 116
+              },
+              {
+                "round": 20,
+                "seconds": 85.333,
+                "layers": 60
+              },
+              {
+                "round": 21,
+                "seconds": 87.2,
+                "layers": 32
+              },
+              {
+                "round": 22,
+                "seconds": 86.833,
+                "layers": 32
+              },
+              {
+                "round": 23,
+                "seconds": 87.067,
+                "layers": 60
+              },
+              {
+                "round": 24,
+                "seconds": 86.1,
+                "layers": 74
+              },
+              {
+                "round": 25,
+                "seconds": 85.8,
+                "layers": 60
+              },
+              {
+                "round": 26,
+                "seconds": 85.833,
+                "layers": 74
+              },
+              {
+                "round": 27,
+                "seconds": 85.833,
+                "layers": 74
+              },
+              {
+                "round": 28,
+                "seconds": 86.5,
+                "layers": 60
+              },
+              {
+                "round": 29,
+                "seconds": 86.9,
+                "layers": 74
+              },
+              {
+                "round": 30,
+                "seconds": 86.533,
+                "layers": 60
+              },
+              {
+                "round": 31,
+                "seconds": 87.1,
+                "layers": 88
+              },
+              {
+                "round": 32,
+                "seconds": 87.867,
+                "layers": 60
+              },
+              {
+                "round": 33,
+                "seconds": 81.533,
+                "layers": 46
+              },
+              {
+                "round": 34,
+                "seconds": 82.167,
+                "layers": 46
+              },
+              {
+                "round": 35,
+                "seconds": 82.467,
+                "layers": 88
+              },
+              {
+                "round": 36,
+                "seconds": 81.6,
+                "layers": 102
+              },
+              {
+                "round": 37,
+                "seconds": 85.8,
+                "layers": 60
+              },
+              {
+                "round": 38,
+                "seconds": 86.733,
+                "layers": 60
+              },
+              {
+                "round": 39,
+                "seconds": 85.367,
+                "layers": 74
+              },
+              {
+                "round": 40,
+                "seconds": 85.133,
+                "layers": 60
+              },
+              {
+                "round": 41,
+                "seconds": 85.1,
+                "layers": 74
+              },
+              {
+                "round": 42,
+                "seconds": 86.267,
+                "layers": 60
+              },
+              {
+                "round": 43,
+                "seconds": 86.267,
+                "layers": 46
+              },
+              {
+                "round": 44,
+                "seconds": 85.1,
+                "layers": 74
+              },
+              {
+                "round": 45,
+                "seconds": 85.1,
+                "layers": 74
+              },
+              {
+                "round": 46,
+                "seconds": 85.1,
+                "layers": 74
+              },
+              {
+                "round": 47,
+                "seconds": 86.267,
+                "layers": 60
+              },
+              {
+                "round": 48,
+                "seconds": 86.267,
+                "layers": 60
+              },
+              {
+                "round": 49,
+                "seconds": 86.267,
+                "layers": 60
+              }
+            ]
+          }
+        ],
+        [
+          20261222,
+          {
+            "source": "results/v59-rc3-convergence-trade/20261222-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 26,
+                "seconds": 106.767,
+                "layers": 32
+              },
+              {
+                "round": 27,
+                "seconds": 100.367,
+                "layers": 32
+              },
+              {
+                "round": 28,
+                "seconds": 97.367,
+                "layers": 60
+              },
+              {
+                "round": 29,
+                "seconds": 104.433,
+                "layers": 32
+              },
+              {
+                "round": 30,
+                "seconds": 100.367,
+                "layers": 18
+              },
+              {
+                "round": 31,
+                "seconds": 100.367,
+                "layers": 18
+              },
+              {
+                "round": 32,
+                "seconds": 104.233,
+                "layers": 32
+              },
+              {
+                "round": 33,
+                "seconds": 99.367,
+                "layers": 32
+              },
+              {
+                "round": 34,
+                "seconds": 109.5,
+                "layers": 32
+              },
+              {
+                "round": 35,
+                "seconds": 99.367,
+                "layers": 32
+              },
+              {
+                "round": 36,
+                "seconds": 98.133,
+                "layers": 46
+              },
+              {
+                "round": 37,
+                "seconds": 99.367,
+                "layers": 32
+              },
+              {
+                "round": 38,
+                "seconds": 100.367,
+                "layers": 32
+              },
+              {
+                "round": 39,
+                "seconds": 100.3,
+                "layers": 18
+              },
+              {
+                "round": 40,
+                "seconds": 99.3,
+                "layers": 32
+              },
+              {
+                "round": 41,
+                "seconds": 99.3,
+                "layers": 32
+              },
+              {
+                "round": 42,
+                "seconds": 106.767,
+                "layers": 18
+              },
+              {
+                "round": 43,
+                "seconds": 100.3,
+                "layers": 32
+              },
+              {
+                "round": 44,
+                "seconds": 104.267,
+                "layers": 32
+              },
+              {
+                "round": 45,
+                "seconds": 104.267,
+                "layers": 18
+              },
+              {
+                "round": 46,
+                "seconds": 100.3,
+                "layers": 18
+              },
+              {
+                "round": 47,
+                "seconds": 109.833,
+                "layers": 32
+              },
+              {
+                "round": 48,
+                "seconds": 106.767,
+                "layers": 32
+              },
+              {
+                "round": 49,
+                "seconds": 99.3,
+                "layers": 32
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 55,
+      "seconds": 5108.8369999999995,
+      "layersGained": 2768,
+      "measuredPer90": 48.76256572679849,
+      "layersPerRound": 50.32727272727273,
+      "modelPer90": 48.76256572679849,
+      "unitsPerLayer": 0.0055,
+      "nativeStatGainPer90": 0.2681941114973917,
+      "priorPer90": 29.603014884568623,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "yanShip",
+      "name": "炎",
+      "samples": [
+        [
+          20261211,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261211-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 24,
+                "seconds": 75.333,
+                "layers": 40
+              },
+              {
+                "round": 25,
+                "seconds": 75.333,
+                "layers": 18
+              },
+              {
+                "round": 26,
+                "seconds": 75.333,
+                "layers": 28
+              },
+              {
+                "round": 27,
+                "seconds": 75.333,
+                "layers": 32
+              },
+              {
+                "round": 28,
+                "seconds": 75.333,
+                "layers": 22
+              },
+              {
+                "round": 29,
+                "seconds": 75.333,
+                "layers": 16
+              },
+              {
+                "round": 30,
+                "seconds": 75.333,
+                "layers": 22
+              },
+              {
+                "round": 31,
+                "seconds": 75.333,
+                "layers": 34
+              },
+              {
+                "round": 32,
+                "seconds": 75.333,
+                "layers": 24
+              },
+              {
+                "round": 33,
+                "seconds": 75.333,
+                "layers": 24
+              },
+              {
+                "round": 34,
+                "seconds": 75.333,
+                "layers": 18
+              },
+              {
+                "round": 35,
+                "seconds": 75.333,
+                "layers": 24
+              },
+              {
+                "round": 36,
+                "seconds": 75.333,
+                "layers": 26
+              },
+              {
+                "round": 37,
+                "seconds": 75.333,
+                "layers": 30
+              },
+              {
+                "round": 38,
+                "seconds": 75.333,
+                "layers": 26
+              },
+              {
+                "round": 39,
+                "seconds": 75.333,
+                "layers": 24
+              },
+              {
+                "round": 40,
+                "seconds": 75.333,
+                "layers": 12
+              },
+              {
+                "round": 41,
+                "seconds": 75.333,
+                "layers": 18
+              },
+              {
+                "round": 42,
+                "seconds": 75.333,
+                "layers": 12
+              },
+              {
+                "round": 43,
+                "seconds": 75.333,
+                "layers": 22
+              },
+              {
+                "round": 44,
+                "seconds": 75.333,
+                "layers": 26
+              },
+              {
+                "round": 45,
+                "seconds": 75.333,
+                "layers": 24
+              },
+              {
+                "round": 46,
+                "seconds": 75.333,
+                "layers": 28
+              },
+              {
+                "round": 47,
+                "seconds": 75.333,
+                "layers": 22
+              },
+              {
+                "round": 48,
+                "seconds": 75.333,
+                "layers": 18
+              },
+              {
+                "round": 49,
+                "seconds": 75.333,
+                "layers": 22
+              }
+            ]
+          }
+        ],
+        [
+          20261213,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261213-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 20,
+                "seconds": 85.667,
+                "layers": 52
+              },
+              {
+                "round": 21,
+                "seconds": 78.467,
+                "layers": 20
+              },
+              {
+                "round": 22,
+                "seconds": 79.733,
+                "layers": 14
+              },
+              {
+                "round": 23,
+                "seconds": 73.067,
+                "layers": 20
+              },
+              {
+                "round": 24,
+                "seconds": 73.133,
+                "layers": 24
+              },
+              {
+                "round": 25,
+                "seconds": 73.033,
+                "layers": 30
+              },
+              {
+                "round": 26,
+                "seconds": 73.067,
+                "layers": 28
+              },
+              {
+                "round": 27,
+                "seconds": 73.133,
+                "layers": 18
+              },
+              {
+                "round": 28,
+                "seconds": 73.067,
+                "layers": 30
+              },
+              {
+                "round": 29,
+                "seconds": 73.333,
+                "layers": 22
+              },
+              {
+                "round": 30,
+                "seconds": 73.333,
+                "layers": 24
+              },
+              {
+                "round": 31,
+                "seconds": 73.067,
+                "layers": 16
+              },
+              {
+                "round": 32,
+                "seconds": 73.067,
+                "layers": 20
+              },
+              {
+                "round": 33,
+                "seconds": 73.133,
+                "layers": 20
+              },
+              {
+                "round": 34,
+                "seconds": 73.033,
+                "layers": 16
+              },
+              {
+                "round": 35,
+                "seconds": 73.033,
+                "layers": 20
+              },
+              {
+                "round": 36,
+                "seconds": 73.033,
+                "layers": 22
+              },
+              {
+                "round": 37,
+                "seconds": 73.033,
+                "layers": 26
+              },
+              {
+                "round": 38,
+                "seconds": 73.033,
+                "layers": 24
+              },
+              {
+                "round": 39,
+                "seconds": 73.333,
+                "layers": 20
+              },
+              {
+                "round": 40,
+                "seconds": 73.333,
+                "layers": 20
+              },
+              {
+                "round": 41,
+                "seconds": 73.333,
+                "layers": 12
+              },
+              {
+                "round": 42,
+                "seconds": 73.333,
+                "layers": 20
+              },
+              {
+                "round": 43,
+                "seconds": 73.333,
+                "layers": 18
+              },
+              {
+                "round": 44,
+                "seconds": 73.333,
+                "layers": 14
+              },
+              {
+                "round": 45,
+                "seconds": 73.333,
+                "layers": 22
+              },
+              {
+                "round": 46,
+                "seconds": 73.333,
+                "layers": 20
+              },
+              {
+                "round": 47,
+                "seconds": 73.333,
+                "layers": 22
+              },
+              {
+                "round": 48,
+                "seconds": 73.033,
+                "layers": 18
+              },
+              {
+                "round": 49,
+                "seconds": 73.333,
+                "layers": 22
+              }
+            ]
+          }
+        ],
+        [
+          20261224,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261224-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 22,
+                "seconds": 73.067,
+                "layers": 18
+              },
+              {
+                "round": 23,
+                "seconds": 73.067,
+                "layers": 20
+              },
+              {
+                "round": 24,
+                "seconds": 73.067,
+                "layers": 16
+              },
+              {
+                "round": 25,
+                "seconds": 73.067,
+                "layers": 24
+              },
+              {
+                "round": 26,
+                "seconds": 73.067,
+                "layers": 20
+              },
+              {
+                "round": 27,
+                "seconds": 73.067,
+                "layers": 18
+              },
+              {
+                "round": 28,
+                "seconds": 73.067,
+                "layers": 22
+              },
+              {
+                "round": 29,
+                "seconds": 73.067,
+                "layers": 24
+              },
+              {
+                "round": 30,
+                "seconds": 73.067,
+                "layers": 18
+              },
+              {
+                "round": 31,
+                "seconds": 73.067,
+                "layers": 18
+              },
+              {
+                "round": 32,
+                "seconds": 73.067,
+                "layers": 18
+              },
+              {
+                "round": 33,
+                "seconds": 73.067,
+                "layers": 18
+              },
+              {
+                "round": 34,
+                "seconds": 73.067,
+                "layers": 16
+              },
+              {
+                "round": 35,
+                "seconds": 73.067,
+                "layers": 18
+              },
+              {
+                "round": 36,
+                "seconds": 73.067,
+                "layers": 12
+              },
+              {
+                "round": 37,
+                "seconds": 73.067,
+                "layers": 18
+              },
+              {
+                "round": 38,
+                "seconds": 73.067,
+                "layers": 24
+              },
+              {
+                "round": 39,
+                "seconds": 73.067,
+                "layers": 24
+              },
+              {
+                "round": 40,
+                "seconds": 73.067,
+                "layers": 12
+              },
+              {
+                "round": 41,
+                "seconds": 73.067,
+                "layers": 16
+              },
+              {
+                "round": 42,
+                "seconds": 73.067,
+                "layers": 12
+              },
+              {
+                "round": 43,
+                "seconds": 73.067,
+                "layers": 34
+              },
+              {
+                "round": 44,
+                "seconds": 73.067,
+                "layers": 16
+              },
+              {
+                "round": 45,
+                "seconds": 73.067,
+                "layers": 16
+              },
+              {
+                "round": 46,
+                "seconds": 73.067,
+                "layers": 18
+              },
+              {
+                "round": 47,
+                "seconds": 73.067,
+                "layers": 22
+              },
+              {
+                "round": 48,
+                "seconds": 73.067,
+                "layers": 24
+              },
+              {
+                "round": 49,
+                "seconds": 73.067,
+                "layers": 22
+              }
+            ]
+          }
+        ],
+        [
+          20261137,
+          {
+            "source": "results/v59-rc3-convergence-growth-k37/20261137-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 28,
+                "seconds": 84.933,
+                "layers": 30
+              },
+              {
+                "round": 29,
+                "seconds": 79.5,
+                "layers": 28
+              },
+              {
+                "round": 30,
+                "seconds": 84.933,
+                "layers": 30
+              },
+              {
+                "round": 31,
+                "seconds": 86.6,
+                "layers": 34
+              },
+              {
+                "round": 32,
+                "seconds": 86.233,
+                "layers": 34
+              },
+              {
+                "round": 33,
+                "seconds": 84.133,
+                "layers": 26
+              },
+              {
+                "round": 34,
+                "seconds": 80.133,
+                "layers": 28
+              },
+              {
+                "round": 35,
+                "seconds": 80.133,
+                "layers": 28
+              },
+              {
+                "round": 36,
+                "seconds": 87.733,
+                "layers": 38
+              },
+              {
+                "round": 37,
+                "seconds": 79.633,
+                "layers": 28
+              },
+              {
+                "round": 38,
+                "seconds": 79.633,
+                "layers": 28
+              },
+              {
+                "round": 39,
+                "seconds": 79.733,
+                "layers": 30
+              },
+              {
+                "round": 40,
+                "seconds": 87.733,
+                "layers": 32
+              },
+              {
+                "round": 41,
+                "seconds": 84.4,
+                "layers": 30
+              },
+              {
+                "round": 42,
+                "seconds": 87.233,
+                "layers": 32
+              },
+              {
+                "round": 43,
+                "seconds": 84.867,
+                "layers": 30
+              },
+              {
+                "round": 44,
+                "seconds": 79.733,
+                "layers": 28
+              },
+              {
+                "round": 45,
+                "seconds": 79.633,
+                "layers": 28
+              },
+              {
+                "round": 46,
+                "seconds": 84.933,
+                "layers": 30
+              },
+              {
+                "round": 47,
+                "seconds": 86.233,
+                "layers": 38
+              },
+              {
+                "round": 48,
+                "seconds": 86.3,
+                "layers": 30
+              },
+              {
+                "round": 49,
+                "seconds": 87.733,
+                "layers": 44
+              }
+            ]
+          }
+        ],
+        [
+          20261203,
+          {
+            "source": "results/v59-rc3-convergence-growth-k03/20261203-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 35,
+                "seconds": 95.367,
+                "layers": 40
+              },
+              {
+                "round": 36,
+                "seconds": 95.367,
+                "layers": 34
+              },
+              {
+                "round": 37,
+                "seconds": 81,
+                "layers": 38
+              },
+              {
+                "round": 38,
+                "seconds": 95.367,
+                "layers": 24
+              },
+              {
+                "round": 39,
+                "seconds": 81,
+                "layers": 26
+              },
+              {
+                "round": 40,
+                "seconds": 81,
+                "layers": 30
+              },
+              {
+                "round": 41,
+                "seconds": 95.367,
+                "layers": 30
+              },
+              {
+                "round": 42,
+                "seconds": 95.367,
+                "layers": 26
+              },
+              {
+                "round": 43,
+                "seconds": 95.367,
+                "layers": 32
+              },
+              {
+                "round": 44,
+                "seconds": 95.367,
+                "layers": 26
+              },
+              {
+                "round": 45,
+                "seconds": 81,
+                "layers": 26
+              },
+              {
+                "round": 46,
+                "seconds": 81,
+                "layers": 26
+              },
+              {
+                "round": 47,
+                "seconds": 95.367,
+                "layers": 24
+              },
+              {
+                "round": 48,
+                "seconds": 93.367,
+                "layers": 24
+              },
+              {
+                "round": 49,
+                "seconds": 95.367,
+                "layers": 26
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 121,
+      "seconds": 9423.160000000003,
+      "layersGained": 2920,
+      "measuredPer90": 27.88873371565376,
+      "layersPerRound": 24.132231404958677,
+      "modelPer90": 27.88873371565376,
+      "unitsPerLayer": 0.0135,
+      "nativeStatGainPer90": 0.37649790516132575,
+      "priorPer90": 28.227272875603134,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "kjeragShip",
+      "name": "谢拉格",
+      "samples": [
+        [
+          20261211,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261211-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 33,
+                "seconds": 78.133,
+                "layers": 16
+              },
+              {
+                "round": 34,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 35,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 36,
+                "seconds": 76.867,
+                "layers": 16
+              },
+              {
+                "round": 37,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 38,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 39,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 40,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 41,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 42,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 43,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 44,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 45,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 46,
+                "seconds": 76.767,
+                "layers": 16
+              },
+              {
+                "round": 47,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 48,
+                "seconds": 76.733,
+                "layers": 16
+              },
+              {
+                "round": 49,
+                "seconds": 76.733,
+                "layers": 16
+              }
+            ]
+          }
+        ],
+        [
+          20261213,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261213-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 25,
+                "seconds": 76.667,
+                "layers": 36
+              },
+              {
+                "round": 26,
+                "seconds": 75,
+                "layers": 16
+              },
+              {
+                "round": 27,
+                "seconds": 76.667,
+                "layers": 34
+              },
+              {
+                "round": 28,
+                "seconds": 76.667,
+                "layers": 40
+              },
+              {
+                "round": 29,
+                "seconds": 76.667,
+                "layers": 32
+              },
+              {
+                "round": 30,
+                "seconds": 76.667,
+                "layers": 34
+              },
+              {
+                "round": 31,
+                "seconds": 76.667,
+                "layers": 34
+              },
+              {
+                "round": 32,
+                "seconds": 76.667,
+                "layers": 16
+              },
+              {
+                "round": 33,
+                "seconds": 76.667,
+                "layers": 32
+              },
+              {
+                "round": 34,
+                "seconds": 76.667,
+                "layers": 34
+              },
+              {
+                "round": 35,
+                "seconds": 76.667,
+                "layers": 34
+              },
+              {
+                "round": 36,
+                "seconds": 76.667,
+                "layers": 34
+              },
+              {
+                "round": 37,
+                "seconds": 76.667,
+                "layers": 34
+              },
+              {
+                "round": 38,
+                "seconds": 76.667,
+                "layers": 36
+              },
+              {
+                "round": 39,
+                "seconds": 76.667,
+                "layers": 34
+              },
+              {
+                "round": 40,
+                "seconds": 76.667,
+                "layers": 32
+              },
+              {
+                "round": 41,
+                "seconds": 76.667,
+                "layers": 16
+              },
+              {
+                "round": 42,
+                "seconds": 76.667,
+                "layers": 34
+              },
+              {
+                "round": 43,
+                "seconds": 76.667,
+                "layers": 16
+              },
+              {
+                "round": 44,
+                "seconds": 76.667,
+                "layers": 32
+              },
+              {
+                "round": 45,
+                "seconds": 76,
+                "layers": 32
+              },
+              {
+                "round": 46,
+                "seconds": 76.667,
+                "layers": 32
+              },
+              {
+                "round": 47,
+                "seconds": 76,
+                "layers": 16
+              },
+              {
+                "round": 48,
+                "seconds": 76.667,
+                "layers": 16
+              },
+              {
+                "round": 49,
+                "seconds": 75,
+                "layers": 16
+              }
+            ]
+          }
+        ],
+        [
+          20261224,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261224-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 31,
+                "seconds": 83,
+                "layers": 16
+              },
+              {
+                "round": 32,
+                "seconds": 78.167,
+                "layers": 16
+              },
+              {
+                "round": 33,
+                "seconds": 83.933,
+                "layers": 16
+              },
+              {
+                "round": 34,
+                "seconds": 75.567,
+                "layers": 0
+              },
+              {
+                "round": 35,
+                "seconds": 75.567,
+                "layers": 0
+              },
+              {
+                "round": 36,
+                "seconds": 75.567,
+                "layers": 0
+              },
+              {
+                "round": 37,
+                "seconds": 83.933,
+                "layers": 16
+              },
+              {
+                "round": 38,
+                "seconds": 75.567,
+                "layers": 0
+              },
+              {
+                "round": 39,
+                "seconds": 83.567,
+                "layers": 16
+              },
+              {
+                "round": 40,
+                "seconds": 77,
+                "layers": 16
+              },
+              {
+                "round": 41,
+                "seconds": 77,
+                "layers": 16
+              },
+              {
+                "round": 42,
+                "seconds": 82.333,
+                "layers": 16
+              },
+              {
+                "round": 43,
+                "seconds": 83.567,
+                "layers": 16
+              },
+              {
+                "round": 44,
+                "seconds": 75.567,
+                "layers": 0
+              },
+              {
+                "round": 45,
+                "seconds": 83.567,
+                "layers": 16
+              },
+              {
+                "round": 46,
+                "seconds": 83.567,
+                "layers": 16
+              },
+              {
+                "round": 47,
+                "seconds": 77,
+                "layers": 16
+              },
+              {
+                "round": 48,
+                "seconds": 75.567,
+                "layers": 0
+              },
+              {
+                "round": 49,
+                "seconds": 82.6,
+                "layers": 16
+              }
+            ]
+          }
+        ],
+        [
+          20261137,
+          {
+            "source": "results/v59-rc3-convergence-growth-k37/20261137-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 36,
+                "seconds": 89.033,
+                "layers": 10
+              },
+              {
+                "round": 37,
+                "seconds": 94.033,
+                "layers": 28
+              },
+              {
+                "round": 38,
+                "seconds": 94.033,
+                "layers": 26
+              },
+              {
+                "round": 39,
+                "seconds": 94.033,
+                "layers": 28
+              },
+              {
+                "round": 40,
+                "seconds": 94.033,
+                "layers": 26
+              },
+              {
+                "round": 41,
+                "seconds": 89.033,
+                "layers": 10
+              },
+              {
+                "round": 42,
+                "seconds": 89.033,
+                "layers": 10
+              },
+              {
+                "round": 43,
+                "seconds": 93.833,
+                "layers": 26
+              },
+              {
+                "round": 44,
+                "seconds": 93.833,
+                "layers": 10
+              },
+              {
+                "round": 45,
+                "seconds": 89.033,
+                "layers": 10
+              },
+              {
+                "round": 46,
+                "seconds": 93.833,
+                "layers": 26
+              },
+              {
+                "round": 47,
+                "seconds": 89.033,
+                "layers": 10
+              },
+              {
+                "round": 48,
+                "seconds": 93.833,
+                "layers": 26
+              },
+              {
+                "round": 49,
+                "seconds": 93.833,
+                "layers": 26
+              }
+            ]
+          }
+        ],
+        [
+          20261203,
+          {
+            "source": "results/v59-rc3-convergence-growth-k03/20261203-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 31,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 32,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 33,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 34,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 35,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 36,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 37,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 38,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 39,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 40,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 41,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 42,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 43,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 44,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 45,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 46,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 47,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 48,
+                "seconds": 86.767,
+                "layers": 16
+              },
+              {
+                "round": 49,
+                "seconds": 86.767,
+                "layers": 16
+              }
+            ]
+          }
+        ],
+        [
+          20261226,
+          {
+            "source": "results/v59-rc3-convergence-victoria-20261226/20261226-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 23,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 24,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 25,
+                "seconds": 111.6,
+                "layers": 32
+              },
+              {
+                "round": 26,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 27,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 28,
+                "seconds": 106.467,
+                "layers": 32
+              },
+              {
+                "round": 29,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 30,
+                "seconds": 104.1,
+                "layers": 32
+              },
+              {
+                "round": 31,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 32,
+                "seconds": 108.4,
+                "layers": 32
+              },
+              {
+                "round": 33,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 34,
+                "seconds": 94.733,
+                "layers": 22
+              },
+              {
+                "round": 35,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 36,
+                "seconds": 94.333,
+                "layers": 24
+              },
+              {
+                "round": 37,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 38,
+                "seconds": 101.9,
+                "layers": 32
+              },
+              {
+                "round": 39,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 40,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 41,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 42,
+                "seconds": 108.467,
+                "layers": 32
+              },
+              {
+                "round": 43,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 44,
+                "seconds": 103.633,
+                "layers": 32
+              },
+              {
+                "round": 45,
+                "seconds": 152.333,
+                "layers": 34
+              },
+              {
+                "round": 46,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 47,
+                "seconds": 105.4,
+                "layers": 32
+              },
+              {
+                "round": 48,
+                "seconds": 161.633,
+                "layers": 0
+              },
+              {
+                "round": 49,
+                "seconds": 161.633,
+                "layers": 0
+              }
+            ]
+          }
+        ],
+        [
+          20261242,
+          {
+            "source": "results/v59-rc3-convergence-victoria-20261242/20261242-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 21,
+                "seconds": 90.067,
+                "layers": 20
+              },
+              {
+                "round": 22,
+                "seconds": 90.067,
+                "layers": 18
+              },
+              {
+                "round": 23,
+                "seconds": 94.833,
+                "layers": 20
+              },
+              {
+                "round": 24,
+                "seconds": 94.833,
+                "layers": 18
+              },
+              {
+                "round": 25,
+                "seconds": 90.067,
+                "layers": 24
+              },
+              {
+                "round": 26,
+                "seconds": 93.5,
+                "layers": 16
+              },
+              {
+                "round": 27,
+                "seconds": 108.667,
+                "layers": 36
+              },
+              {
+                "round": 28,
+                "seconds": 90.067,
+                "layers": 20
+              },
+              {
+                "round": 29,
+                "seconds": 89.867,
+                "layers": 16
+              },
+              {
+                "round": 30,
+                "seconds": 90.067,
+                "layers": 18
+              },
+              {
+                "round": 31,
+                "seconds": 93.467,
+                "layers": 16
+              },
+              {
+                "round": 32,
+                "seconds": 93.467,
+                "layers": 16
+              },
+              {
+                "round": 33,
+                "seconds": 93.467,
+                "layers": 16
+              },
+              {
+                "round": 34,
+                "seconds": 93.467,
+                "layers": 16
+              },
+              {
+                "round": 35,
+                "seconds": 95.267,
+                "layers": 16
+              },
+              {
+                "round": 36,
+                "seconds": 94.933,
+                "layers": 16
+              },
+              {
+                "round": 37,
+                "seconds": 87.1,
+                "layers": 16
+              },
+              {
+                "round": 38,
+                "seconds": 94.933,
+                "layers": 16
+              },
+              {
+                "round": 39,
+                "seconds": 85.367,
+                "layers": 18
+              },
+              {
+                "round": 40,
+                "seconds": 85.367,
+                "layers": 22
+              },
+              {
+                "round": 41,
+                "seconds": 104.767,
+                "layers": 18
+              },
+              {
+                "round": 42,
+                "seconds": 98.7,
+                "layers": 22
+              },
+              {
+                "round": 43,
+                "seconds": 83.633,
+                "layers": 22
+              },
+              {
+                "round": 44,
+                "seconds": 83.633,
+                "layers": 18
+              },
+              {
+                "round": 45,
+                "seconds": 96.233,
+                "layers": 18
+              },
+              {
+                "round": 46,
+                "seconds": 83.633,
+                "layers": 18
+              },
+              {
+                "round": 47,
+                "seconds": 93.5,
+                "layers": 16
+              },
+              {
+                "round": 48,
+                "seconds": 94.833,
+                "layers": 16
+              },
+              {
+                "round": 49,
+                "seconds": 99.567,
+                "layers": 16
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 150,
+      "seconds": 14134.569999999996,
+      "layersGained": 2652,
+      "measuredPer90": 16.886258301455232,
+      "layersPerRound": 17.68,
+      "modelPer90": 16.886258301455232,
+      "unitsPerLayer": 0.0102,
+      "nativeStatGainPer90": 0.17223983467484338,
+      "priorPer90": 10.81080656703505,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "victoriaShip",
+      "name": "维多利亚",
+      "samples": [
+        [
+          20261207,
+          {
+            "source": "results/v59-rc3-convergence-trade/20261207-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 30,
+                "seconds": 82.767,
+                "layers": 68
+              },
+              {
+                "round": 31,
+                "seconds": 82.767,
+                "layers": 68
+              },
+              {
+                "round": 32,
+                "seconds": 82.5,
+                "layers": 68
+              },
+              {
+                "round": 33,
+                "seconds": 82.667,
+                "layers": 68
+              },
+              {
+                "round": 34,
+                "seconds": 82.5,
+                "layers": 68
+              },
+              {
+                "round": 35,
+                "seconds": 82.233,
+                "layers": 68
+              },
+              {
+                "round": 36,
+                "seconds": 82.233,
+                "layers": 68
+              },
+              {
+                "round": 37,
+                "seconds": 81.967,
+                "layers": 68
+              },
+              {
+                "round": 38,
+                "seconds": 82.233,
+                "layers": 68
+              },
+              {
+                "round": 39,
+                "seconds": 81.967,
+                "layers": 68
+              },
+              {
+                "round": 40,
+                "seconds": 81.967,
+                "layers": 68
+              },
+              {
+                "round": 41,
+                "seconds": 81.967,
+                "layers": 68
+              },
+              {
+                "round": 42,
+                "seconds": 81.967,
+                "layers": 68
+              },
+              {
+                "round": 43,
+                "seconds": 81.767,
+                "layers": 68
+              },
+              {
+                "round": 44,
+                "seconds": 81.767,
+                "layers": 68
+              },
+              {
+                "round": 45,
+                "seconds": 81.633,
+                "layers": 68
+              },
+              {
+                "round": 46,
+                "seconds": 81.7,
+                "layers": 68
+              },
+              {
+                "round": 47,
+                "seconds": 81.7,
+                "layers": 68
+              },
+              {
+                "round": 48,
+                "seconds": 81.7,
+                "layers": 68
+              },
+              {
+                "round": 49,
+                "seconds": 81.433,
+                "layers": 68
+              }
+            ]
+          }
+        ],
+        [
+          20261242,
+          {
+            "source": "results/v59-rc3-convergence-victoria-20261242/20261242-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 26,
+                "seconds": 78.7,
+                "layers": 68
+              },
+              {
+                "round": 27,
+                "seconds": 96.667,
+                "layers": 68
+              },
+              {
+                "round": 28,
+                "seconds": 77.633,
+                "layers": 68
+              },
+              {
+                "round": 29,
+                "seconds": 82.367,
+                "layers": 68
+              },
+              {
+                "round": 30,
+                "seconds": 97.633,
+                "layers": 68
+              },
+              {
+                "round": 31,
+                "seconds": 91.467,
+                "layers": 68
+              },
+              {
+                "round": 32,
+                "seconds": 75.3,
+                "layers": 68
+              },
+              {
+                "round": 33,
+                "seconds": 86.6,
+                "layers": 68
+              },
+              {
+                "round": 34,
+                "seconds": 86.6,
+                "layers": 68
+              },
+              {
+                "round": 35,
+                "seconds": 81.967,
+                "layers": 68
+              },
+              {
+                "round": 36,
+                "seconds": 92.433,
+                "layers": 68
+              },
+              {
+                "round": 37,
+                "seconds": 76.367,
+                "layers": 68
+              },
+              {
+                "round": 38,
+                "seconds": 92.433,
+                "layers": 68
+              },
+              {
+                "round": 39,
+                "seconds": 75.3,
+                "layers": 68
+              },
+              {
+                "round": 40,
+                "seconds": 79.033,
+                "layers": 68
+              },
+              {
+                "round": 41,
+                "seconds": 92.433,
+                "layers": 68
+              },
+              {
+                "round": 42,
+                "seconds": 92.367,
+                "layers": 68
+              },
+              {
+                "round": 43,
+                "seconds": 92.367,
+                "layers": 68
+              },
+              {
+                "round": 44,
+                "seconds": 75.3,
+                "layers": 68
+              },
+              {
+                "round": 45,
+                "seconds": 92.367,
+                "layers": 68
+              },
+              {
+                "round": 46,
+                "seconds": 77.233,
+                "layers": 68
+              },
+              {
+                "round": 47,
+                "seconds": 86.6,
+                "layers": 68
+              },
+              {
+                "round": 48,
+                "seconds": 92.367,
+                "layers": 68
+              },
+              {
+                "round": 49,
+                "seconds": 81.7,
+                "layers": 68
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 44,
+      "seconds": 3694.6690000000012,
+      "layersGained": 2992,
+      "measuredPer90": 72.88338955397626,
+      "layersPerRound": 68,
+      "modelPer90": 72.88338955397626,
+      "unitsPerLayer": 0.0016,
+      "nativeStatGainPer90": 0.11661342328636203,
+      "priorPer90": 74.54798899140656,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "sargonShip",
+      "name": "萨尔贡",
+      "samples": [
+        [
+          20261207,
+          {
+            "source": "results/v59-rc3-convergence-trade/20261207-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 25,
+                "seconds": 97,
+                "layers": 50
+              },
+              {
+                "round": 26,
+                "seconds": 105.5,
+                "layers": 56
+              },
+              {
+                "round": 27,
+                "seconds": 100.067,
+                "layers": 56
+              },
+              {
+                "round": 28,
+                "seconds": 91.667,
+                "layers": 18
+              },
+              {
+                "round": 29,
+                "seconds": 90.033,
+                "layers": 14
+              },
+              {
+                "round": 30,
+                "seconds": 107.567,
+                "layers": 18
+              },
+              {
+                "round": 31,
+                "seconds": 102.267,
+                "layers": 22
+              },
+              {
+                "round": 32,
+                "seconds": 97.033,
+                "layers": 56
+              },
+              {
+                "round": 33,
+                "seconds": 96.033,
+                "layers": 56
+              },
+              {
+                "round": 34,
+                "seconds": 103.133,
+                "layers": 56
+              },
+              {
+                "round": 35,
+                "seconds": 100.967,
+                "layers": 56
+              },
+              {
+                "round": 36,
+                "seconds": 98.033,
+                "layers": 8
+              },
+              {
+                "round": 37,
+                "seconds": 94.033,
+                "layers": 8
+              },
+              {
+                "round": 38,
+                "seconds": 107.767,
+                "layers": 22
+              },
+              {
+                "round": 39,
+                "seconds": 100.033,
+                "layers": 24
+              },
+              {
+                "round": 40,
+                "seconds": 95.067,
+                "layers": 56
+              },
+              {
+                "round": 41,
+                "seconds": 102.8,
+                "layers": 56
+              },
+              {
+                "round": 42,
+                "seconds": 96.167,
+                "layers": 16
+              },
+              {
+                "round": 43,
+                "seconds": 125.5,
+                "layers": 34
+              },
+              {
+                "round": 44,
+                "seconds": 108.767,
+                "layers": 30
+              },
+              {
+                "round": 45,
+                "seconds": 108.833,
+                "layers": 20
+              },
+              {
+                "round": 46,
+                "seconds": 115.967,
+                "layers": 16
+              },
+              {
+                "round": 47,
+                "seconds": 97.267,
+                "layers": 56
+              },
+              {
+                "round": 48,
+                "seconds": 122.033,
+                "layers": 18
+              },
+              {
+                "round": 49,
+                "seconds": 99.567,
+                "layers": 10
+              }
+            ]
+          }
+        ],
+        [
+          20261222,
+          {
+            "source": "results/v59-rc3-convergence-trade/20261222-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 23,
+                "seconds": 90.033,
+                "layers": 16
+              },
+              {
+                "round": 24,
+                "seconds": 85.033,
+                "layers": 12
+              },
+              {
+                "round": 25,
+                "seconds": 100.033,
+                "layers": 16
+              },
+              {
+                "round": 26,
+                "seconds": 90.033,
+                "layers": 16
+              },
+              {
+                "round": 27,
+                "seconds": 90.033,
+                "layers": 8
+              },
+              {
+                "round": 28,
+                "seconds": 90.033,
+                "layers": 14
+              },
+              {
+                "round": 29,
+                "seconds": 100.033,
+                "layers": 12
+              },
+              {
+                "round": 30,
+                "seconds": 85.033,
+                "layers": 12
+              },
+              {
+                "round": 31,
+                "seconds": 90.033,
+                "layers": 8
+              },
+              {
+                "round": 32,
+                "seconds": 100.033,
+                "layers": 12
+              },
+              {
+                "round": 33,
+                "seconds": 85.033,
+                "layers": 10
+              },
+              {
+                "round": 34,
+                "seconds": 90.033,
+                "layers": 14
+              },
+              {
+                "round": 35,
+                "seconds": 100.033,
+                "layers": 14
+              },
+              {
+                "round": 36,
+                "seconds": 90.033,
+                "layers": 14
+              },
+              {
+                "round": 37,
+                "seconds": 100.033,
+                "layers": 12
+              },
+              {
+                "round": 38,
+                "seconds": 100.033,
+                "layers": 12
+              },
+              {
+                "round": 39,
+                "seconds": 90.033,
+                "layers": 8
+              },
+              {
+                "round": 40,
+                "seconds": 84.033,
+                "layers": 12
+              },
+              {
+                "round": 41,
+                "seconds": 100.033,
+                "layers": 12
+              },
+              {
+                "round": 42,
+                "seconds": 90.033,
+                "layers": 8
+              },
+              {
+                "round": 43,
+                "seconds": 100.033,
+                "layers": 12
+              },
+              {
+                "round": 44,
+                "seconds": 83.033,
+                "layers": 12
+              },
+              {
+                "round": 45,
+                "seconds": 100.033,
+                "layers": 12
+              },
+              {
+                "round": 46,
+                "seconds": 100.033,
+                "layers": 14
+              },
+              {
+                "round": 47,
+                "seconds": 100.033,
+                "layers": 14
+              },
+              {
+                "round": 48,
+                "seconds": 90.033,
+                "layers": 8
+              },
+              {
+                "round": 49,
+                "seconds": 90.033,
+                "layers": 8
+              }
+            ]
+          }
+        ],
+        [
+          20261124,
+          {
+            "source": "results/v59-rc3-convergence-growth-r/20261124-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 30,
+                "seconds": 87.2,
+                "layers": 8
+              },
+              {
+                "round": 31,
+                "seconds": 79.133,
+                "layers": 10
+              },
+              {
+                "round": 32,
+                "seconds": 87.2,
+                "layers": 10
+              },
+              {
+                "round": 33,
+                "seconds": 79.133,
+                "layers": 8
+              },
+              {
+                "round": 34,
+                "seconds": 87.2,
+                "layers": 8
+              },
+              {
+                "round": 35,
+                "seconds": 89.1,
+                "layers": 6
+              },
+              {
+                "round": 36,
+                "seconds": 88.867,
+                "layers": 6
+              },
+              {
+                "round": 37,
+                "seconds": 87,
+                "layers": 14
+              },
+              {
+                "round": 38,
+                "seconds": 87.2,
+                "layers": 8
+              },
+              {
+                "round": 39,
+                "seconds": 87.2,
+                "layers": 8
+              },
+              {
+                "round": 40,
+                "seconds": 87.2,
+                "layers": 8
+              },
+              {
+                "round": 41,
+                "seconds": 79.133,
+                "layers": 8
+              },
+              {
+                "round": 42,
+                "seconds": 92,
+                "layers": 16
+              },
+              {
+                "round": 43,
+                "seconds": 79.133,
+                "layers": 8
+              },
+              {
+                "round": 44,
+                "seconds": 89.067,
+                "layers": 10
+              },
+              {
+                "round": 45,
+                "seconds": 87.2,
+                "layers": 10
+              },
+              {
+                "round": 46,
+                "seconds": 89.067,
+                "layers": 10
+              },
+              {
+                "round": 47,
+                "seconds": 87.2,
+                "layers": 8
+              },
+              {
+                "round": 48,
+                "seconds": 89.067,
+                "layers": 10
+              },
+              {
+                "round": 49,
+                "seconds": 87.2,
+                "layers": 10
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 72,
+      "seconds": 6801.492,
+      "layersGained": 1338,
+      "measuredPer90": 17.704938857533023,
+      "layersPerRound": 18.583333333333332,
+      "modelPer90": 17.704938857533023,
+      "unitsPerLayer": 0.22,
+      "nativeStatGainPer90": 3.895086548657265,
+      "priorPer90": 29.312324990698105,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "egirShip",
+      "name": "阿戈尔",
+      "samples": [
+        [
+          20261211,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261211-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 27,
+                "seconds": 78.033,
+                "layers": 78
+              },
+              {
+                "round": 28,
+                "seconds": 79.033,
+                "layers": 85
+              },
+              {
+                "round": 29,
+                "seconds": 78.033,
+                "layers": 74
+              },
+              {
+                "round": 30,
+                "seconds": 75.3,
+                "layers": 81
+              },
+              {
+                "round": 31,
+                "seconds": 78.033,
+                "layers": 78
+              },
+              {
+                "round": 32,
+                "seconds": 80.033,
+                "layers": 74
+              },
+              {
+                "round": 33,
+                "seconds": 79.033,
+                "layers": 85
+              },
+              {
+                "round": 34,
+                "seconds": 78.033,
+                "layers": 78
+              },
+              {
+                "round": 35,
+                "seconds": 78.033,
+                "layers": 74
+              },
+              {
+                "round": 36,
+                "seconds": 77.033,
+                "layers": 30
+              },
+              {
+                "round": 37,
+                "seconds": 79.033,
+                "layers": 74
+              },
+              {
+                "round": 38,
+                "seconds": 77.033,
+                "layers": 30
+              },
+              {
+                "round": 39,
+                "seconds": 77.033,
+                "layers": 30
+              },
+              {
+                "round": 40,
+                "seconds": 77.033,
+                "layers": 30
+              },
+              {
+                "round": 41,
+                "seconds": 79.033,
+                "layers": 74
+              },
+              {
+                "round": 42,
+                "seconds": 77.033,
+                "layers": 74
+              },
+              {
+                "round": 43,
+                "seconds": 77.033,
+                "layers": 78
+              },
+              {
+                "round": 44,
+                "seconds": 79.033,
+                "layers": 85
+              },
+              {
+                "round": 45,
+                "seconds": 77.033,
+                "layers": 30
+              },
+              {
+                "round": 46,
+                "seconds": 79.033,
+                "layers": 85
+              },
+              {
+                "round": 47,
+                "seconds": 81.3,
+                "layers": 74
+              },
+              {
+                "round": 48,
+                "seconds": 79.033,
+                "layers": 79
+              },
+              {
+                "round": 49,
+                "seconds": 77.033,
+                "layers": 30
+              }
+            ]
+          }
+        ],
+        [
+          20261213,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261213-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 34,
+                "seconds": 77.267,
+                "layers": 85
+              },
+              {
+                "round": 35,
+                "seconds": 77.267,
+                "layers": 85
+              },
+              {
+                "round": 36,
+                "seconds": 79.867,
+                "layers": 74
+              },
+              {
+                "round": 37,
+                "seconds": 77.267,
+                "layers": 85
+              },
+              {
+                "round": 38,
+                "seconds": 77.267,
+                "layers": 85
+              },
+              {
+                "round": 39,
+                "seconds": 79.867,
+                "layers": 74
+              },
+              {
+                "round": 40,
+                "seconds": 75.033,
+                "layers": 42
+              },
+              {
+                "round": 41,
+                "seconds": 78.033,
+                "layers": 79
+              },
+              {
+                "round": 42,
+                "seconds": 77.267,
+                "layers": 79
+              },
+              {
+                "round": 43,
+                "seconds": 75.033,
+                "layers": 30
+              },
+              {
+                "round": 44,
+                "seconds": 75.033,
+                "layers": 30
+              },
+              {
+                "round": 45,
+                "seconds": 75.033,
+                "layers": 38
+              },
+              {
+                "round": 46,
+                "seconds": 78.033,
+                "layers": 74
+              },
+              {
+                "round": 47,
+                "seconds": 77.267,
+                "layers": 85
+              },
+              {
+                "round": 48,
+                "seconds": 75.033,
+                "layers": 42
+              },
+              {
+                "round": 49,
+                "seconds": 75.033,
+                "layers": 30
+              }
+            ]
+          }
+        ],
+        [
+          20261224,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261224-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 25,
+                "seconds": 75.167,
+                "layers": 42
+              },
+              {
+                "round": 26,
+                "seconds": 75.167,
+                "layers": 37
+              },
+              {
+                "round": 27,
+                "seconds": 76.567,
+                "layers": 35
+              },
+              {
+                "round": 28,
+                "seconds": 82.467,
+                "layers": 27
+              },
+              {
+                "round": 29,
+                "seconds": 75.167,
+                "layers": 39
+              },
+              {
+                "round": 30,
+                "seconds": 76.567,
+                "layers": 39
+              },
+              {
+                "round": 31,
+                "seconds": 76.633,
+                "layers": 29
+              },
+              {
+                "round": 32,
+                "seconds": 82.467,
+                "layers": 27
+              },
+              {
+                "round": 33,
+                "seconds": 76.567,
+                "layers": 33
+              },
+              {
+                "round": 34,
+                "seconds": 75.167,
+                "layers": 39
+              },
+              {
+                "round": 35,
+                "seconds": 82.467,
+                "layers": 27
+              },
+              {
+                "round": 36,
+                "seconds": 75.167,
+                "layers": 42
+              },
+              {
+                "round": 37,
+                "seconds": 76.567,
+                "layers": 37
+              },
+              {
+                "round": 38,
+                "seconds": 76.433,
+                "layers": 72
+              },
+              {
+                "round": 39,
+                "seconds": 75.167,
+                "layers": 42
+              },
+              {
+                "round": 40,
+                "seconds": 76.567,
+                "layers": 33
+              },
+              {
+                "round": 41,
+                "seconds": 76.633,
+                "layers": 30
+              },
+              {
+                "round": 42,
+                "seconds": 75.167,
+                "layers": 51
+              },
+              {
+                "round": 43,
+                "seconds": 75.167,
+                "layers": 44
+              },
+              {
+                "round": 44,
+                "seconds": 76.433,
+                "layers": 72
+              },
+              {
+                "round": 45,
+                "seconds": 76.433,
+                "layers": 72
+              },
+              {
+                "round": 46,
+                "seconds": 75.167,
+                "layers": 42
+              },
+              {
+                "round": 47,
+                "seconds": 76.567,
+                "layers": 35
+              },
+              {
+                "round": 48,
+                "seconds": 76.633,
+                "layers": 29
+              },
+              {
+                "round": 49,
+                "seconds": 82.467,
+                "layers": 27
+              }
+            ]
+          }
+        ],
+        [
+          20261124,
+          {
+            "source": "results/v59-rc3-convergence-growth-r/20261124-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 25,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 26,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 27,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 28,
+                "seconds": 84.367,
+                "layers": 31
+              },
+              {
+                "round": 29,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 30,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 31,
+                "seconds": 84.367,
+                "layers": 33
+              },
+              {
+                "round": 32,
+                "seconds": 84.367,
+                "layers": 31
+              },
+              {
+                "round": 33,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 34,
+                "seconds": 84.367,
+                "layers": 31
+              },
+              {
+                "round": 35,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 36,
+                "seconds": 84.367,
+                "layers": 33
+              },
+              {
+                "round": 37,
+                "seconds": 84.367,
+                "layers": 33
+              },
+              {
+                "round": 38,
+                "seconds": 84.367,
+                "layers": 37
+              },
+              {
+                "round": 39,
+                "seconds": 84.367,
+                "layers": 31
+              },
+              {
+                "round": 40,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 41,
+                "seconds": 84.367,
+                "layers": 31
+              },
+              {
+                "round": 42,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 43,
+                "seconds": 84.367,
+                "layers": 37
+              },
+              {
+                "round": 44,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 45,
+                "seconds": 84.367,
+                "layers": 31
+              },
+              {
+                "round": 46,
+                "seconds": 84.367,
+                "layers": 74
+              },
+              {
+                "round": 47,
+                "seconds": 84.367,
+                "layers": 33
+              },
+              {
+                "round": 48,
+                "seconds": 84.367,
+                "layers": 31
+              },
+              {
+                "round": 49,
+                "seconds": 84.367,
+                "layers": 31
+              }
+            ]
+          }
+        ],
+        [
+          20261140,
+          {
+            "source": "results/v59-rc3-convergence-growth-f/20261140-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 27,
+                "seconds": 65.6,
+                "layers": 15
+              },
+              {
+                "round": 28,
+                "seconds": 64.967,
+                "layers": 22
+              },
+              {
+                "round": 29,
+                "seconds": 70.367,
+                "layers": 18
+              },
+              {
+                "round": 30,
+                "seconds": 64.033,
+                "layers": 22
+              },
+              {
+                "round": 31,
+                "seconds": 64.033,
+                "layers": 22
+              },
+              {
+                "round": 32,
+                "seconds": 64.033,
+                "layers": 22
+              },
+              {
+                "round": 33,
+                "seconds": 64.033,
+                "layers": 15
+              },
+              {
+                "round": 34,
+                "seconds": 63.4,
+                "layers": 15
+              },
+              {
+                "round": 35,
+                "seconds": 68.267,
+                "layers": 14
+              },
+              {
+                "round": 36,
+                "seconds": 63.867,
+                "layers": 15
+              },
+              {
+                "round": 37,
+                "seconds": 63.467,
+                "layers": 15
+              },
+              {
+                "round": 38,
+                "seconds": 67.033,
+                "layers": 14
+              },
+              {
+                "round": 39,
+                "seconds": 63.4,
+                "layers": 22
+              },
+              {
+                "round": 40,
+                "seconds": 62.433,
+                "layers": 15
+              },
+              {
+                "round": 41,
+                "seconds": 62.433,
+                "layers": 15
+              },
+              {
+                "round": 42,
+                "seconds": 63.467,
+                "layers": 15
+              },
+              {
+                "round": 43,
+                "seconds": 63.4,
+                "layers": 15
+              },
+              {
+                "round": 44,
+                "seconds": 68.833,
+                "layers": 16
+              },
+              {
+                "round": 45,
+                "seconds": 68.8,
+                "layers": 14
+              },
+              {
+                "round": 46,
+                "seconds": 63.4,
+                "layers": 21
+              },
+              {
+                "round": 47,
+                "seconds": 62.433,
+                "layers": 15
+              },
+              {
+                "round": 48,
+                "seconds": 62.433,
+                "layers": 15
+              },
+              {
+                "round": 49,
+                "seconds": 61.833,
+                "layers": 16
+              }
+            ]
+          }
+        ],
+        [
+          20261137,
+          {
+            "source": "results/v59-rc3-convergence-growth-k37/20261137-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 19,
+                "seconds": 90.8,
+                "layers": 72
+              },
+              {
+                "round": 20,
+                "seconds": 90.8,
+                "layers": 76
+              },
+              {
+                "round": 21,
+                "seconds": 90.8,
+                "layers": 76
+              },
+              {
+                "round": 22,
+                "seconds": 90.8,
+                "layers": 74
+              },
+              {
+                "round": 23,
+                "seconds": 90.8,
+                "layers": 74
+              },
+              {
+                "round": 24,
+                "seconds": 90.8,
+                "layers": 72
+              },
+              {
+                "round": 25,
+                "seconds": 90.8,
+                "layers": 76
+              },
+              {
+                "round": 26,
+                "seconds": 90.8,
+                "layers": 76
+              },
+              {
+                "round": 27,
+                "seconds": 90.8,
+                "layers": 72
+              },
+              {
+                "round": 28,
+                "seconds": 90.8,
+                "layers": 76
+              },
+              {
+                "round": 29,
+                "seconds": 90.8,
+                "layers": 72
+              },
+              {
+                "round": 30,
+                "seconds": 90.8,
+                "layers": 72
+              },
+              {
+                "round": 31,
+                "seconds": 90.8,
+                "layers": 74
+              },
+              {
+                "round": 32,
+                "seconds": 90.8,
+                "layers": 74
+              },
+              {
+                "round": 33,
+                "seconds": 90.8,
+                "layers": 74
+              },
+              {
+                "round": 34,
+                "seconds": 90.8,
+                "layers": 74
+              },
+              {
+                "round": 35,
+                "seconds": 90.8,
+                "layers": 72
+              },
+              {
+                "round": 36,
+                "seconds": 90.8,
+                "layers": 74
+              },
+              {
+                "round": 37,
+                "seconds": 91.9,
+                "layers": 72
+              },
+              {
+                "round": 38,
+                "seconds": 93,
+                "layers": 72
+              },
+              {
+                "round": 39,
+                "seconds": 94.8,
+                "layers": 74
+              },
+              {
+                "round": 40,
+                "seconds": 98.6,
+                "layers": 74
+              },
+              {
+                "round": 41,
+                "seconds": 103.2,
+                "layers": 74
+              },
+              {
+                "round": 42,
+                "seconds": 103.2,
+                "layers": 74
+              },
+              {
+                "round": 43,
+                "seconds": 103.2,
+                "layers": 76
+              },
+              {
+                "round": 44,
+                "seconds": 103.2,
+                "layers": 74
+              },
+              {
+                "round": 45,
+                "seconds": 103.2,
+                "layers": 74
+              },
+              {
+                "round": 46,
+                "seconds": 103.2,
+                "layers": 72
+              },
+              {
+                "round": 47,
+                "seconds": 103.2,
+                "layers": 74
+              },
+              {
+                "round": 48,
+                "seconds": 103.2,
+                "layers": 74
+              },
+              {
+                "round": 49,
+                "seconds": 103.2,
+                "layers": 72
+              }
+            ]
+          }
+        ],
+        [
+          20261203,
+          {
+            "source": "results/v59-rc3-convergence-growth-k03/20261203-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 26,
+                "seconds": 75.033,
+                "layers": 35
+              },
+              {
+                "round": 27,
+                "seconds": 78.033,
+                "layers": 35
+              },
+              {
+                "round": 28,
+                "seconds": 74.033,
+                "layers": 28
+              },
+              {
+                "round": 29,
+                "seconds": 74.033,
+                "layers": 30
+              },
+              {
+                "round": 30,
+                "seconds": 81.133,
+                "layers": 33
+              },
+              {
+                "round": 31,
+                "seconds": 74.033,
+                "layers": 27
+              },
+              {
+                "round": 32,
+                "seconds": 77.033,
+                "layers": 33
+              },
+              {
+                "round": 33,
+                "seconds": 74.033,
+                "layers": 28
+              },
+              {
+                "round": 34,
+                "seconds": 79.3,
+                "layers": 39
+              },
+              {
+                "round": 35,
+                "seconds": 76.033,
+                "layers": 31
+              },
+              {
+                "round": 36,
+                "seconds": 74.033,
+                "layers": 29
+              },
+              {
+                "round": 37,
+                "seconds": 74.033,
+                "layers": 28
+              },
+              {
+                "round": 38,
+                "seconds": 79.3,
+                "layers": 37
+              },
+              {
+                "round": 39,
+                "seconds": 77.033,
+                "layers": 33
+              },
+              {
+                "round": 40,
+                "seconds": 76.033,
+                "layers": 31
+              },
+              {
+                "round": 41,
+                "seconds": 79.3,
+                "layers": 39
+              },
+              {
+                "round": 42,
+                "seconds": 79.3,
+                "layers": 37
+              },
+              {
+                "round": 43,
+                "seconds": 81.133,
+                "layers": 35
+              },
+              {
+                "round": 44,
+                "seconds": 77.033,
+                "layers": 31
+              },
+              {
+                "round": 45,
+                "seconds": 79.3,
+                "layers": 37
+              },
+              {
+                "round": 46,
+                "seconds": 77.033,
+                "layers": 33
+              },
+              {
+                "round": 47,
+                "seconds": 74.033,
+                "layers": 31
+              },
+              {
+                "round": 48,
+                "seconds": 79.3,
+                "layers": 37
+              },
+              {
+                "round": 49,
+                "seconds": 74.033,
+                "layers": 33
+              }
+            ]
+          }
+        ],
+        [
+          20261226,
+          {
+            "source": "results/v59-rc3-convergence-victoria-20261226/20261226-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 47,
+                "seconds": 91.767,
+                "layers": 65
+              },
+              {
+                "round": 48,
+                "seconds": 88.933,
+                "layers": 62
+              },
+              {
+                "round": 49,
+                "seconds": 121.033,
+                "layers": 12
+              }
+            ]
+          }
+        ],
+        [
+          20261242,
+          {
+            "source": "results/v59-rc3-convergence-victoria-20261242/20261242-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 28,
+                "seconds": 83.033,
+                "layers": 33
+              },
+              {
+                "round": 29,
+                "seconds": 81.933,
+                "layers": 33
+              },
+              {
+                "round": 30,
+                "seconds": 81.933,
+                "layers": 31
+              },
+              {
+                "round": 31,
+                "seconds": 81.933,
+                "layers": 35
+              },
+              {
+                "round": 32,
+                "seconds": 84.567,
+                "layers": 38
+              },
+              {
+                "round": 33,
+                "seconds": 81.933,
+                "layers": 33
+              },
+              {
+                "round": 34,
+                "seconds": 84.567,
+                "layers": 38
+              },
+              {
+                "round": 35,
+                "seconds": 81.933,
+                "layers": 33
+              },
+              {
+                "round": 36,
+                "seconds": 81.933,
+                "layers": 43
+              },
+              {
+                "round": 37,
+                "seconds": 81.933,
+                "layers": 39
+              },
+              {
+                "round": 38,
+                "seconds": 81.933,
+                "layers": 35
+              },
+              {
+                "round": 39,
+                "seconds": 82.033,
+                "layers": 35
+              },
+              {
+                "round": 40,
+                "seconds": 81.933,
+                "layers": 35
+              },
+              {
+                "round": 41,
+                "seconds": 84.567,
+                "layers": 38
+              },
+              {
+                "round": 42,
+                "seconds": 81.933,
+                "layers": 35
+              },
+              {
+                "round": 43,
+                "seconds": 84.567,
+                "layers": 38
+              },
+              {
+                "round": 44,
+                "seconds": 81.933,
+                "layers": 33
+              },
+              {
+                "round": 45,
+                "seconds": 84.567,
+                "layers": 38
+              },
+              {
+                "round": 46,
+                "seconds": 81.933,
+                "layers": 33
+              },
+              {
+                "round": 47,
+                "seconds": 81.933,
+                "layers": 31
+              },
+              {
+                "round": 48,
+                "seconds": 84.567,
+                "layers": 38
+              },
+              {
+                "round": 49,
+                "seconds": 82.033,
+                "layers": 33
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 192,
+      "seconds": 15452.460999999988,
+      "layersGained": 9178,
+      "measuredPer90": 53.45556283882552,
+      "layersPerRound": 47.802083333333336,
+      "modelPer90": 53.45556283882552,
+      "unitsPerLayer": 0.0033,
+      "nativeStatGainPer90": 0.1764033573681242,
+      "priorPer90": 41.68287995094745,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "siracusaShip",
+      "name": "叙拉古",
+      "samples": [
+        [
+          20261208,
+          {
+            "source": "results/v59-rc3-convergence-north/20261208-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 23,
+                "seconds": 90.667,
+                "layers": 42
+              },
+              {
+                "round": 24,
+                "seconds": 90.4,
+                "layers": 36
+              },
+              {
+                "round": 25,
+                "seconds": 90.5,
+                "layers": 30
+              },
+              {
+                "round": 26,
+                "seconds": 91.067,
+                "layers": 30
+              },
+              {
+                "round": 27,
+                "seconds": 90.267,
+                "layers": 36
+              },
+              {
+                "round": 28,
+                "seconds": 90.167,
+                "layers": 36
+              },
+              {
+                "round": 29,
+                "seconds": 77.233,
+                "layers": 36
+              },
+              {
+                "round": 30,
+                "seconds": 90.3,
+                "layers": 24
+              },
+              {
+                "round": 31,
+                "seconds": 91,
+                "layers": 24
+              },
+              {
+                "round": 32,
+                "seconds": 90.267,
+                "layers": 30
+              },
+              {
+                "round": 33,
+                "seconds": 91,
+                "layers": 24
+              },
+              {
+                "round": 34,
+                "seconds": 90.267,
+                "layers": 24
+              },
+              {
+                "round": 35,
+                "seconds": 82.733,
+                "layers": 36
+              },
+              {
+                "round": 36,
+                "seconds": 90.633,
+                "layers": 30
+              },
+              {
+                "round": 37,
+                "seconds": 90,
+                "layers": 30
+              },
+              {
+                "round": 38,
+                "seconds": 83.533,
+                "layers": 24
+              },
+              {
+                "round": 39,
+                "seconds": 90,
+                "layers": 24
+              },
+              {
+                "round": 40,
+                "seconds": 90.7,
+                "layers": 24
+              },
+              {
+                "round": 41,
+                "seconds": 90.933,
+                "layers": 24
+              },
+              {
+                "round": 42,
+                "seconds": 90,
+                "layers": 24
+              },
+              {
+                "round": 43,
+                "seconds": 89.1,
+                "layers": 30
+              },
+              {
+                "round": 44,
+                "seconds": 90,
+                "layers": 30
+              },
+              {
+                "round": 45,
+                "seconds": 91,
+                "layers": 24
+              },
+              {
+                "round": 46,
+                "seconds": 89.833,
+                "layers": 30
+              },
+              {
+                "round": 47,
+                "seconds": 80.833,
+                "layers": 30
+              },
+              {
+                "round": 48,
+                "seconds": 79.633,
+                "layers": 24
+              },
+              {
+                "round": 49,
+                "seconds": 79.633,
+                "layers": 24
+              }
+            ]
+          }
+        ],
+        [
+          20261215,
+          {
+            "source": "results/v59-rc3-convergence-north/20261215-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 28,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 29,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 30,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 31,
+                "seconds": 79.1,
+                "layers": 20
+              },
+              {
+                "round": 32,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 33,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 34,
+                "seconds": 84.067,
+                "layers": 20
+              },
+              {
+                "round": 35,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 36,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 37,
+                "seconds": 81.033,
+                "layers": 20
+              },
+              {
+                "round": 38,
+                "seconds": 85.833,
+                "layers": 26
+              },
+              {
+                "round": 39,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 40,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 41,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 42,
+                "seconds": 79.7,
+                "layers": 20
+              },
+              {
+                "round": 43,
+                "seconds": 78.967,
+                "layers": 14
+              },
+              {
+                "round": 44,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 45,
+                "seconds": 81.2,
+                "layers": 20
+              },
+              {
+                "round": 46,
+                "seconds": 80.067,
+                "layers": 20
+              },
+              {
+                "round": 47,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 48,
+                "seconds": 74.3,
+                "layers": 20
+              },
+              {
+                "round": 49,
+                "seconds": 77.367,
+                "layers": 14
+              }
+            ]
+          }
+        ],
+        [
+          20261218,
+          {
+            "source": "results/v59-rc3-convergence-north/20261218-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 29,
+                "seconds": 89.5,
+                "layers": 14
+              },
+              {
+                "round": 30,
+                "seconds": 90.033,
+                "layers": 14
+              },
+              {
+                "round": 31,
+                "seconds": 86.9,
+                "layers": 14
+              },
+              {
+                "round": 32,
+                "seconds": 82.567,
+                "layers": 14
+              },
+              {
+                "round": 33,
+                "seconds": 90,
+                "layers": 14
+              },
+              {
+                "round": 34,
+                "seconds": 87.3,
+                "layers": 14
+              },
+              {
+                "round": 35,
+                "seconds": 91,
+                "layers": 14
+              },
+              {
+                "round": 36,
+                "seconds": 81.667,
+                "layers": 14
+              },
+              {
+                "round": 37,
+                "seconds": 90.633,
+                "layers": 14
+              },
+              {
+                "round": 38,
+                "seconds": 89.6,
+                "layers": 14
+              },
+              {
+                "round": 39,
+                "seconds": 86.767,
+                "layers": 14
+              },
+              {
+                "round": 40,
+                "seconds": 83.7,
+                "layers": 14
+              },
+              {
+                "round": 41,
+                "seconds": 90.533,
+                "layers": 14
+              },
+              {
+                "round": 42,
+                "seconds": 86.8,
+                "layers": 14
+              },
+              {
+                "round": 43,
+                "seconds": 81.833,
+                "layers": 14
+              },
+              {
+                "round": 44,
+                "seconds": 86.167,
+                "layers": 14
+              },
+              {
+                "round": 45,
+                "seconds": 81.667,
+                "layers": 20
+              },
+              {
+                "round": 46,
+                "seconds": 86.533,
+                "layers": 14
+              },
+              {
+                "round": 47,
+                "seconds": 90,
+                "layers": 14
+              },
+              {
+                "round": 48,
+                "seconds": 89.067,
+                "layers": 14
+              },
+              {
+                "round": 49,
+                "seconds": 89.4,
+                "layers": 14
+              }
+            ]
+          }
+        ],
+        [
+          20261124,
+          {
+            "source": "results/v59-rc3-convergence-growth-r/20261124-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 24,
+                "seconds": 94,
+                "layers": 26
+              },
+              {
+                "round": 25,
+                "seconds": 92.433,
+                "layers": 26
+              },
+              {
+                "round": 26,
+                "seconds": 95.167,
+                "layers": 20
+              },
+              {
+                "round": 27,
+                "seconds": 94.233,
+                "layers": 26
+              },
+              {
+                "round": 28,
+                "seconds": 96.7,
+                "layers": 20
+              },
+              {
+                "round": 29,
+                "seconds": 93.467,
+                "layers": 14
+              },
+              {
+                "round": 30,
+                "seconds": 93.967,
+                "layers": 20
+              },
+              {
+                "round": 31,
+                "seconds": 95.4,
+                "layers": 20
+              },
+              {
+                "round": 32,
+                "seconds": 94.667,
+                "layers": 20
+              },
+              {
+                "round": 33,
+                "seconds": 93.933,
+                "layers": 20
+              },
+              {
+                "round": 34,
+                "seconds": 94.567,
+                "layers": 20
+              },
+              {
+                "round": 35,
+                "seconds": 93.533,
+                "layers": 14
+              },
+              {
+                "round": 36,
+                "seconds": 93.533,
+                "layers": 26
+              },
+              {
+                "round": 37,
+                "seconds": 93,
+                "layers": 20
+              },
+              {
+                "round": 38,
+                "seconds": 92.267,
+                "layers": 20
+              },
+              {
+                "round": 39,
+                "seconds": 93.3,
+                "layers": 26
+              },
+              {
+                "round": 40,
+                "seconds": 93,
+                "layers": 26
+              },
+              {
+                "round": 41,
+                "seconds": 93.267,
+                "layers": 14
+              },
+              {
+                "round": 42,
+                "seconds": 93,
+                "layers": 20
+              },
+              {
+                "round": 43,
+                "seconds": 93.4,
+                "layers": 26
+              },
+              {
+                "round": 44,
+                "seconds": 93.667,
+                "layers": 20
+              },
+              {
+                "round": 45,
+                "seconds": 92.667,
+                "layers": 14
+              },
+              {
+                "round": 46,
+                "seconds": 92.4,
+                "layers": 20
+              },
+              {
+                "round": 47,
+                "seconds": 92.967,
+                "layers": 20
+              },
+              {
+                "round": 48,
+                "seconds": 92.767,
+                "layers": 20
+              },
+              {
+                "round": 49,
+                "seconds": 93.067,
+                "layers": 20
+              }
+            ]
+          }
+        ],
+        [
+          20261140,
+          {
+            "source": "results/v59-rc3-convergence-growth-f/20261140-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 22,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 23,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 24,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 25,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 26,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 27,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 28,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 29,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 30,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 31,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 32,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 33,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 34,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 35,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 36,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 37,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 38,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 39,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 40,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 41,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 42,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 43,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 44,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 45,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 46,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 47,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 48,
+                "seconds": 56.8,
+                "layers": 24
+              },
+              {
+                "round": 49,
+                "seconds": 56.8,
+                "layers": 24
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 124,
+      "seconds": 9931.368999999982,
+      "layersGained": 2724,
+      "measuredPer90": 24.68541849567773,
+      "layersPerRound": 21.967741935483872,
+      "modelPer90": 24.68541849567773,
+      "unitsPerLayer": 8,
+      "nativeStatGainPer90": 197.48334796542184,
+      "priorPer90": 30.466775191067335,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "kazimierzShip",
+      "name": "卡西米尔",
+      "samples": [
+        [
+          20261211,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261211-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 27,
+                "seconds": 76.933,
+                "layers": 50
+              },
+              {
+                "round": 28,
+                "seconds": 76.933,
+                "layers": 54
+              },
+              {
+                "round": 29,
+                "seconds": 76.6,
+                "layers": 54
+              },
+              {
+                "round": 30,
+                "seconds": 77.2,
+                "layers": 50
+              },
+              {
+                "round": 31,
+                "seconds": 77.8,
+                "layers": 54
+              },
+              {
+                "round": 32,
+                "seconds": 76.667,
+                "layers": 50
+              },
+              {
+                "round": 33,
+                "seconds": 77.267,
+                "layers": 54
+              },
+              {
+                "round": 34,
+                "seconds": 77.267,
+                "layers": 54
+              },
+              {
+                "round": 35,
+                "seconds": 75.9,
+                "layers": 54
+              },
+              {
+                "round": 36,
+                "seconds": 76.6,
+                "layers": 38
+              },
+              {
+                "round": 37,
+                "seconds": 76.033,
+                "layers": 54
+              },
+              {
+                "round": 38,
+                "seconds": 76.3,
+                "layers": 50
+              },
+              {
+                "round": 39,
+                "seconds": 76.033,
+                "layers": 54
+              },
+              {
+                "round": 40,
+                "seconds": 76.533,
+                "layers": 38
+              },
+              {
+                "round": 41,
+                "seconds": 76.033,
+                "layers": 54
+              },
+              {
+                "round": 42,
+                "seconds": 76.033,
+                "layers": 54
+              },
+              {
+                "round": 43,
+                "seconds": 76.267,
+                "layers": 42
+              },
+              {
+                "round": 44,
+                "seconds": 76.267,
+                "layers": 38
+              },
+              {
+                "round": 45,
+                "seconds": 76.267,
+                "layers": 50
+              },
+              {
+                "round": 46,
+                "seconds": 75.833,
+                "layers": 50
+              },
+              {
+                "round": 47,
+                "seconds": 76.033,
+                "layers": 54
+              },
+              {
+                "round": 48,
+                "seconds": 76.267,
+                "layers": 38
+              },
+              {
+                "round": 49,
+                "seconds": 76.267,
+                "layers": 38
+              }
+            ]
+          }
+        ],
+        [
+          20261213,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261213-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 24,
+                "seconds": 73.033,
+                "layers": 50
+              },
+              {
+                "round": 25,
+                "seconds": 73.033,
+                "layers": 46
+              },
+              {
+                "round": 26,
+                "seconds": 74.6,
+                "layers": 50
+              },
+              {
+                "round": 27,
+                "seconds": 74.667,
+                "layers": 82
+              },
+              {
+                "round": 28,
+                "seconds": 73.033,
+                "layers": 46
+              },
+              {
+                "round": 29,
+                "seconds": 74.6,
+                "layers": 42
+              },
+              {
+                "round": 30,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 31,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 32,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 33,
+                "seconds": 74.233,
+                "layers": 42
+              },
+              {
+                "round": 34,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 35,
+                "seconds": 73.033,
+                "layers": 50
+              },
+              {
+                "round": 36,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 37,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 38,
+                "seconds": 74.2,
+                "layers": 42
+              },
+              {
+                "round": 39,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 40,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 41,
+                "seconds": 74.167,
+                "layers": 38
+              },
+              {
+                "round": 42,
+                "seconds": 74.167,
+                "layers": 38
+              },
+              {
+                "round": 43,
+                "seconds": 73.033,
+                "layers": 58
+              },
+              {
+                "round": 44,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 45,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 46,
+                "seconds": 73.033,
+                "layers": 42
+              },
+              {
+                "round": 47,
+                "seconds": 74.133,
+                "layers": 38
+              },
+              {
+                "round": 48,
+                "seconds": 74.033,
+                "layers": 38
+              },
+              {
+                "round": 49,
+                "seconds": 73.033,
+                "layers": 42
+              }
+            ]
+          }
+        ],
+        [
+          20261224,
+          {
+            "source": "results/v59-rc3-convergence-martial/20261224-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 23,
+                "seconds": 80.133,
+                "layers": 54
+              },
+              {
+                "round": 24,
+                "seconds": 75,
+                "layers": 58
+              },
+              {
+                "round": 25,
+                "seconds": 75.433,
+                "layers": 54
+              },
+              {
+                "round": 26,
+                "seconds": 79.267,
+                "layers": 58
+              },
+              {
+                "round": 27,
+                "seconds": 75.167,
+                "layers": 54
+              },
+              {
+                "round": 28,
+                "seconds": 74.3,
+                "layers": 38
+              },
+              {
+                "round": 29,
+                "seconds": 74.9,
+                "layers": 46
+              },
+              {
+                "round": 30,
+                "seconds": 74.233,
+                "layers": 46
+              },
+              {
+                "round": 31,
+                "seconds": 76.467,
+                "layers": 50
+              },
+              {
+                "round": 32,
+                "seconds": 78.933,
+                "layers": 50
+              },
+              {
+                "round": 33,
+                "seconds": 74.9,
+                "layers": 46
+              },
+              {
+                "round": 34,
+                "seconds": 74.967,
+                "layers": 54
+              },
+              {
+                "round": 35,
+                "seconds": 74.967,
+                "layers": 50
+              },
+              {
+                "round": 36,
+                "seconds": 75.833,
+                "layers": 58
+              },
+              {
+                "round": 37,
+                "seconds": 75.833,
+                "layers": 58
+              },
+              {
+                "round": 38,
+                "seconds": 74.9,
+                "layers": 46
+              },
+              {
+                "round": 39,
+                "seconds": 74.033,
+                "layers": 46
+              },
+              {
+                "round": 40,
+                "seconds": 74.9,
+                "layers": 46
+              },
+              {
+                "round": 41,
+                "seconds": 74.9,
+                "layers": 46
+              },
+              {
+                "round": 42,
+                "seconds": 74.967,
+                "layers": 46
+              },
+              {
+                "round": 43,
+                "seconds": 74.9,
+                "layers": 54
+              },
+              {
+                "round": 44,
+                "seconds": 75.133,
+                "layers": 38
+              },
+              {
+                "round": 45,
+                "seconds": 74.033,
+                "layers": 50
+              },
+              {
+                "round": 46,
+                "seconds": 75.433,
+                "layers": 54
+              },
+              {
+                "round": 47,
+                "seconds": 74.033,
+                "layers": 46
+              },
+              {
+                "round": 48,
+                "seconds": 75.433,
+                "layers": 42
+              },
+              {
+                "round": 49,
+                "seconds": 74.9,
+                "layers": 54
+              }
+            ]
+          }
+        ],
+        [
+          20261137,
+          {
+            "source": "results/v59-rc3-convergence-growth-k37/20261137-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 25,
+                "seconds": 88.533,
+                "layers": 58
+              },
+              {
+                "round": 26,
+                "seconds": 88.533,
+                "layers": 58
+              },
+              {
+                "round": 27,
+                "seconds": 85.5,
+                "layers": 62
+              },
+              {
+                "round": 28,
+                "seconds": 86.367,
+                "layers": 74
+              },
+              {
+                "round": 29,
+                "seconds": 85.467,
+                "layers": 62
+              },
+              {
+                "round": 30,
+                "seconds": 85.467,
+                "layers": 78
+              },
+              {
+                "round": 31,
+                "seconds": 85.467,
+                "layers": 78
+              },
+              {
+                "round": 32,
+                "seconds": 85.133,
+                "layers": 78
+              },
+              {
+                "round": 33,
+                "seconds": 85.567,
+                "layers": 70
+              },
+              {
+                "round": 34,
+                "seconds": 85.567,
+                "layers": 70
+              },
+              {
+                "round": 35,
+                "seconds": 82.433,
+                "layers": 70
+              },
+              {
+                "round": 36,
+                "seconds": 82.433,
+                "layers": 70
+              },
+              {
+                "round": 37,
+                "seconds": 82.133,
+                "layers": 78
+              },
+              {
+                "round": 38,
+                "seconds": 82.367,
+                "layers": 62
+              },
+              {
+                "round": 39,
+                "seconds": 82.1,
+                "layers": 74
+              },
+              {
+                "round": 40,
+                "seconds": 82.1,
+                "layers": 74
+              },
+              {
+                "round": 41,
+                "seconds": 82.367,
+                "layers": 70
+              },
+              {
+                "round": 42,
+                "seconds": 82.367,
+                "layers": 70
+              },
+              {
+                "round": 43,
+                "seconds": 82.367,
+                "layers": 70
+              },
+              {
+                "round": 44,
+                "seconds": 82.367,
+                "layers": 70
+              },
+              {
+                "round": 45,
+                "seconds": 82.1,
+                "layers": 78
+              },
+              {
+                "round": 46,
+                "seconds": 82.367,
+                "layers": 70
+              },
+              {
+                "round": 47,
+                "seconds": 82.367,
+                "layers": 70
+              },
+              {
+                "round": 48,
+                "seconds": 82.367,
+                "layers": 70
+              },
+              {
+                "round": 49,
+                "seconds": 82.1,
+                "layers": 70
+              }
+            ]
+          }
+        ],
+        [
+          20261203,
+          {
+            "source": "results/v59-rc3-convergence-growth-k03/20261203-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 30,
+                "seconds": 72.2,
+                "layers": 34
+              },
+              {
+                "round": 31,
+                "seconds": 72.2,
+                "layers": 30
+              },
+              {
+                "round": 32,
+                "seconds": 74,
+                "layers": 30
+              },
+              {
+                "round": 33,
+                "seconds": 74,
+                "layers": 30
+              },
+              {
+                "round": 34,
+                "seconds": 72.2,
+                "layers": 30
+              },
+              {
+                "round": 35,
+                "seconds": 72.2,
+                "layers": 30
+              },
+              {
+                "round": 36,
+                "seconds": 74,
+                "layers": 26
+              },
+              {
+                "round": 37,
+                "seconds": 71.833,
+                "layers": 30
+              },
+              {
+                "round": 38,
+                "seconds": 71.833,
+                "layers": 26
+              },
+              {
+                "round": 39,
+                "seconds": 71.833,
+                "layers": 26
+              },
+              {
+                "round": 40,
+                "seconds": 71.833,
+                "layers": 26
+              },
+              {
+                "round": 41,
+                "seconds": 71.833,
+                "layers": 26
+              },
+              {
+                "round": 42,
+                "seconds": 71.833,
+                "layers": 26
+              },
+              {
+                "round": 43,
+                "seconds": 71.833,
+                "layers": 26
+              },
+              {
+                "round": 44,
+                "seconds": 74,
+                "layers": 26
+              },
+              {
+                "round": 45,
+                "seconds": 74,
+                "layers": 26
+              },
+              {
+                "round": 46,
+                "seconds": 74,
+                "layers": 30
+              },
+              {
+                "round": 47,
+                "seconds": 74,
+                "layers": 30
+              },
+              {
+                "round": 48,
+                "seconds": 72.2,
+                "layers": 30
+              },
+              {
+                "round": 49,
+                "seconds": 74,
+                "layers": 26
+              }
+            ]
+          }
+        ],
+        [
+          20261226,
+          {
+            "source": "results/v59-rc3-convergence-victoria-20261226/20261226-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 28,
+                "seconds": 79.133,
+                "layers": 78
+              },
+              {
+                "round": 29,
+                "seconds": 79.633,
+                "layers": 78
+              },
+              {
+                "round": 30,
+                "seconds": 79.633,
+                "layers": 78
+              },
+              {
+                "round": 31,
+                "seconds": 79.3,
+                "layers": 86
+              },
+              {
+                "round": 32,
+                "seconds": 79.233,
+                "layers": 82
+              },
+              {
+                "round": 33,
+                "seconds": 79.233,
+                "layers": 86
+              },
+              {
+                "round": 34,
+                "seconds": 79.233,
+                "layers": 82
+              },
+              {
+                "round": 35,
+                "seconds": 78.733,
+                "layers": 78
+              },
+              {
+                "round": 36,
+                "seconds": 81.467,
+                "layers": 90
+              },
+              {
+                "round": 37,
+                "seconds": 77.933,
+                "layers": 70
+              },
+              {
+                "round": 38,
+                "seconds": 78.733,
+                "layers": 78
+              },
+              {
+                "round": 39,
+                "seconds": 79.233,
+                "layers": 82
+              },
+              {
+                "round": 40,
+                "seconds": 87.767,
+                "layers": 82
+              },
+              {
+                "round": 41,
+                "seconds": 83.467,
+                "layers": 86
+              },
+              {
+                "round": 42,
+                "seconds": 81.467,
+                "layers": 90
+              },
+              {
+                "round": 43,
+                "seconds": 77.933,
+                "layers": 70
+              },
+              {
+                "round": 44,
+                "seconds": 81.467,
+                "layers": 90
+              },
+              {
+                "round": 45,
+                "seconds": 79.233,
+                "layers": 78
+              },
+              {
+                "round": 46,
+                "seconds": 78.733,
+                "layers": 78
+              },
+              {
+                "round": 47,
+                "seconds": 78.733,
+                "layers": 78
+              },
+              {
+                "round": 48,
+                "seconds": 80.133,
+                "layers": 78
+              },
+              {
+                "round": 49,
+                "seconds": 79.233,
+                "layers": 78
+              }
+            ]
+          }
+        ],
+        [
+          20261242,
+          {
+            "source": "results/v59-rc3-convergence-victoria-20261242/20261242-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 32,
+                "seconds": 75.3,
+                "layers": 52
+              },
+              {
+                "round": 33,
+                "seconds": 77.567,
+                "layers": 52
+              },
+              {
+                "round": 34,
+                "seconds": 77.567,
+                "layers": 52
+              },
+              {
+                "round": 35,
+                "seconds": 77.367,
+                "layers": 52
+              },
+              {
+                "round": 36,
+                "seconds": 75.3,
+                "layers": 60
+              },
+              {
+                "round": 37,
+                "seconds": 75.3,
+                "layers": 52
+              },
+              {
+                "round": 38,
+                "seconds": 75.3,
+                "layers": 36
+              },
+              {
+                "round": 39,
+                "seconds": 75.3,
+                "layers": 48
+              },
+              {
+                "round": 40,
+                "seconds": 78.5,
+                "layers": 48
+              },
+              {
+                "round": 41,
+                "seconds": 75.3,
+                "layers": 52
+              },
+              {
+                "round": 42,
+                "seconds": 75.3,
+                "layers": 48
+              },
+              {
+                "round": 43,
+                "seconds": 75.3,
+                "layers": 44
+              },
+              {
+                "round": 44,
+                "seconds": 75.3,
+                "layers": 36
+              },
+              {
+                "round": 45,
+                "seconds": 75.3,
+                "layers": 36
+              },
+              {
+                "round": 46,
+                "seconds": 75.3,
+                "layers": 60
+              },
+              {
+                "round": 47,
+                "seconds": 75.3,
+                "layers": 60
+              },
+              {
+                "round": 48,
+                "seconds": 75.3,
+                "layers": 48
+              },
+              {
+                "round": 49,
+                "seconds": 75.3,
+                "layers": 36
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 161,
+      "seconds": 12384.222999999993,
+      "layersGained": 8598,
+      "measuredPer90": 62.48433995414977,
+      "layersPerRound": 53.40372670807454,
+      "modelPer90": 62.48433995414977,
+      "unitsPerLayer": 0.01,
+      "nativeStatGainPer90": 0.6248433995414977,
+      "priorPer90": 59.97436906187054,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "lethaniaShip",
+      "name": "莱塔尼亚",
+      "samples": [
+        [
+          20261208,
+          {
+            "source": "results/v59-rc3-convergence-north/20261208-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 25,
+                "seconds": 86.033,
+                "layers": 26
+              },
+              {
+                "round": 26,
+                "seconds": 83.567,
+                "layers": 32
+              },
+              {
+                "round": 27,
+                "seconds": 87.067,
+                "layers": 26
+              },
+              {
+                "round": 28,
+                "seconds": 76.467,
+                "layers": 26
+              },
+              {
+                "round": 29,
+                "seconds": 84.9,
+                "layers": 30
+              },
+              {
+                "round": 30,
+                "seconds": 89.2,
+                "layers": 28
+              },
+              {
+                "round": 31,
+                "seconds": 85.867,
+                "layers": 22
+              },
+              {
+                "round": 32,
+                "seconds": 75.3,
+                "layers": 20
+              },
+              {
+                "round": 33,
+                "seconds": 85.2,
+                "layers": 14
+              },
+              {
+                "round": 34,
+                "seconds": 76.9,
+                "layers": 22
+              },
+              {
+                "round": 35,
+                "seconds": 85.433,
+                "layers": 26
+              },
+              {
+                "round": 36,
+                "seconds": 93,
+                "layers": 14
+              },
+              {
+                "round": 37,
+                "seconds": 94.433,
+                "layers": 14
+              },
+              {
+                "round": 38,
+                "seconds": 79.2,
+                "layers": 20
+              },
+              {
+                "round": 39,
+                "seconds": 77.6,
+                "layers": 18
+              },
+              {
+                "round": 40,
+                "seconds": 97.467,
+                "layers": 14
+              },
+              {
+                "round": 41,
+                "seconds": 77.8,
+                "layers": 26
+              },
+              {
+                "round": 42,
+                "seconds": 75.467,
+                "layers": 26
+              },
+              {
+                "round": 43,
+                "seconds": 92.233,
+                "layers": 14
+              },
+              {
+                "round": 44,
+                "seconds": 81.467,
+                "layers": 14
+              },
+              {
+                "round": 45,
+                "seconds": 75.467,
+                "layers": 22
+              },
+              {
+                "round": 46,
+                "seconds": 84.8,
+                "layers": 16
+              },
+              {
+                "round": 47,
+                "seconds": 77.5,
+                "layers": 26
+              },
+              {
+                "round": 48,
+                "seconds": 75.467,
+                "layers": 24
+              },
+              {
+                "round": 49,
+                "seconds": 86.567,
+                "layers": 14
+              }
+            ]
+          }
+        ],
+        [
+          20261215,
+          {
+            "source": "results/v59-rc3-convergence-north/20261215-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 26,
+                "seconds": 82.533,
+                "layers": 28
+              },
+              {
+                "round": 27,
+                "seconds": 77.8,
+                "layers": 18
+              },
+              {
+                "round": 28,
+                "seconds": 89.667,
+                "layers": 18
+              },
+              {
+                "round": 29,
+                "seconds": 87.533,
+                "layers": 18
+              },
+              {
+                "round": 30,
+                "seconds": 81.633,
+                "layers": 16
+              },
+              {
+                "round": 31,
+                "seconds": 87.3,
+                "layers": 18
+              },
+              {
+                "round": 32,
+                "seconds": 76.933,
+                "layers": 16
+              },
+              {
+                "round": 33,
+                "seconds": 75.533,
+                "layers": 16
+              },
+              {
+                "round": 34,
+                "seconds": 82.8,
+                "layers": 16
+              },
+              {
+                "round": 35,
+                "seconds": 75.533,
+                "layers": 16
+              },
+              {
+                "round": 36,
+                "seconds": 88.8,
+                "layers": 22
+              },
+              {
+                "round": 37,
+                "seconds": 76.8,
+                "layers": 20
+              },
+              {
+                "round": 38,
+                "seconds": 75.533,
+                "layers": 16
+              },
+              {
+                "round": 39,
+                "seconds": 80.633,
+                "layers": 18
+              },
+              {
+                "round": 40,
+                "seconds": 75.533,
+                "layers": 16
+              },
+              {
+                "round": 41,
+                "seconds": 74.133,
+                "layers": 16
+              },
+              {
+                "round": 42,
+                "seconds": 75.6,
+                "layers": 16
+              },
+              {
+                "round": 43,
+                "seconds": 77.667,
+                "layers": 18
+              },
+              {
+                "round": 44,
+                "seconds": 89.133,
+                "layers": 18
+              },
+              {
+                "round": 45,
+                "seconds": 74.133,
+                "layers": 16
+              },
+              {
+                "round": 46,
+                "seconds": 98,
+                "layers": 20
+              },
+              {
+                "round": 47,
+                "seconds": 75.533,
+                "layers": 16
+              },
+              {
+                "round": 48,
+                "seconds": 74.133,
+                "layers": 16
+              },
+              {
+                "round": 49,
+                "seconds": 74.867,
+                "layers": 20
+              }
+            ]
+          }
+        ],
+        [
+          20261218,
+          {
+            "source": "results/v59-rc3-convergence-north/20261218-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 27,
+                "seconds": 92.1,
+                "layers": 14
+              },
+              {
+                "round": 28,
+                "seconds": 89,
+                "layers": 16
+              },
+              {
+                "round": 29,
+                "seconds": 81.367,
+                "layers": 30
+              },
+              {
+                "round": 30,
+                "seconds": 82.967,
+                "layers": 16
+              },
+              {
+                "round": 31,
+                "seconds": 80.767,
+                "layers": 30
+              },
+              {
+                "round": 32,
+                "seconds": 88.267,
+                "layers": 16
+              },
+              {
+                "round": 33,
+                "seconds": 81.3,
+                "layers": 16
+              },
+              {
+                "round": 34,
+                "seconds": 83.267,
+                "layers": 16
+              },
+              {
+                "round": 35,
+                "seconds": 96.8,
+                "layers": 14
+              },
+              {
+                "round": 36,
+                "seconds": 79.5,
+                "layers": 32
+              },
+              {
+                "round": 37,
+                "seconds": 88.567,
+                "layers": 34
+              },
+              {
+                "round": 38,
+                "seconds": 89.533,
+                "layers": 32
+              },
+              {
+                "round": 39,
+                "seconds": 76.633,
+                "layers": 32
+              },
+              {
+                "round": 40,
+                "seconds": 85.967,
+                "layers": 30
+              },
+              {
+                "round": 41,
+                "seconds": 85.933,
+                "layers": 32
+              },
+              {
+                "round": 42,
+                "seconds": 76.633,
+                "layers": 30
+              },
+              {
+                "round": 43,
+                "seconds": 86.7,
+                "layers": 32
+              },
+              {
+                "round": 44,
+                "seconds": 76.633,
+                "layers": 30
+              },
+              {
+                "round": 45,
+                "seconds": 84.967,
+                "layers": 32
+              },
+              {
+                "round": 46,
+                "seconds": 88.133,
+                "layers": 14
+              },
+              {
+                "round": 47,
+                "seconds": 78.833,
+                "layers": 32
+              },
+              {
+                "round": 48,
+                "seconds": 87.967,
+                "layers": 30
+              },
+              {
+                "round": 49,
+                "seconds": 83.4,
+                "layers": 30
+              }
+            ]
+          }
+        ],
+        [
+          20261140,
+          {
+            "source": "results/v59-rc3-convergence-growth-f/20261140-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 29,
+                "seconds": 73.267,
+                "layers": 18
+              },
+              {
+                "round": 30,
+                "seconds": 72.633,
+                "layers": 16
+              },
+              {
+                "round": 31,
+                "seconds": 67.6,
+                "layers": 22
+              },
+              {
+                "round": 32,
+                "seconds": 73.267,
+                "layers": 20
+              },
+              {
+                "round": 33,
+                "seconds": 66.833,
+                "layers": 18
+              },
+              {
+                "round": 34,
+                "seconds": 73.267,
+                "layers": 20
+              },
+              {
+                "round": 35,
+                "seconds": 76.433,
+                "layers": 20
+              },
+              {
+                "round": 36,
+                "seconds": 71.4,
+                "layers": 18
+              },
+              {
+                "round": 37,
+                "seconds": 65.033,
+                "layers": 18
+              },
+              {
+                "round": 38,
+                "seconds": 69.467,
+                "layers": 18
+              },
+              {
+                "round": 39,
+                "seconds": 66.667,
+                "layers": 18
+              },
+              {
+                "round": 40,
+                "seconds": 67.6,
+                "layers": 20
+              },
+              {
+                "round": 41,
+                "seconds": 68,
+                "layers": 20
+              },
+              {
+                "round": 42,
+                "seconds": 69.467,
+                "layers": 18
+              },
+              {
+                "round": 43,
+                "seconds": 65.7,
+                "layers": 16
+              },
+              {
+                "round": 44,
+                "seconds": 65.033,
+                "layers": 18
+              },
+              {
+                "round": 45,
+                "seconds": 63.833,
+                "layers": 20
+              },
+              {
+                "round": 46,
+                "seconds": 63.833,
+                "layers": 20
+              },
+              {
+                "round": 47,
+                "seconds": 63.967,
+                "layers": 20
+              },
+              {
+                "round": 48,
+                "seconds": 64.6,
+                "layers": 16
+              },
+              {
+                "round": 49,
+                "seconds": 63.833,
+                "layers": 16
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 93,
+      "seconds": 7389.131999999995,
+      "layersGained": 1942,
+      "measuredPer90": 23.653657831528808,
+      "layersPerRound": 20.881720430107528,
+      "modelPer90": 23.653657831528808,
+      "unitsPerLayer": 0.002,
+      "nativeStatGainPer90": 0.04730731566305762,
+      "priorPer90": 16.949207285426198,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "iberiaShip",
+      "name": "伊比利亚",
+      "samples": [
+        [
+          20261208,
+          {
+            "source": "results/v59-rc3-convergence-north/20261208-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 30,
+                "seconds": 76.8,
+                "layers": 22
+              },
+              {
+                "round": 31,
+                "seconds": 77.033,
+                "layers": 22
+              },
+              {
+                "round": 32,
+                "seconds": 80.567,
+                "layers": 22
+              },
+              {
+                "round": 33,
+                "seconds": 80.567,
+                "layers": 22
+              },
+              {
+                "round": 34,
+                "seconds": 76.8,
+                "layers": 22
+              },
+              {
+                "round": 35,
+                "seconds": 78.033,
+                "layers": 20
+              },
+              {
+                "round": 36,
+                "seconds": 76.8,
+                "layers": 22
+              },
+              {
+                "round": 37,
+                "seconds": 77.033,
+                "layers": 22
+              },
+              {
+                "round": 38,
+                "seconds": 77.4,
+                "layers": 22
+              },
+              {
+                "round": 39,
+                "seconds": 78.033,
+                "layers": 20
+              },
+              {
+                "round": 40,
+                "seconds": 80.567,
+                "layers": 20
+              },
+              {
+                "round": 41,
+                "seconds": 80,
+                "layers": 22
+              },
+              {
+                "round": 42,
+                "seconds": 80,
+                "layers": 22
+              },
+              {
+                "round": 43,
+                "seconds": 77.033,
+                "layers": 22
+              },
+              {
+                "round": 44,
+                "seconds": 79.567,
+                "layers": 22
+              },
+              {
+                "round": 45,
+                "seconds": 79.567,
+                "layers": 22
+              },
+              {
+                "round": 46,
+                "seconds": 79.567,
+                "layers": 22
+              },
+              {
+                "round": 47,
+                "seconds": 77.4,
+                "layers": 22
+              },
+              {
+                "round": 48,
+                "seconds": 76.8,
+                "layers": 22
+              },
+              {
+                "round": 49,
+                "seconds": 79.567,
+                "layers": 22
+              }
+            ]
+          }
+        ],
+        [
+          20261215,
+          {
+            "source": "results/v59-rc3-convergence-north/20261215-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 27,
+                "seconds": 80.333,
+                "layers": 20
+              },
+              {
+                "round": 28,
+                "seconds": 81.333,
+                "layers": 20
+              },
+              {
+                "round": 29,
+                "seconds": 78.1,
+                "layers": 20
+              },
+              {
+                "round": 30,
+                "seconds": 81.333,
+                "layers": 20
+              },
+              {
+                "round": 31,
+                "seconds": 81.333,
+                "layers": 20
+              },
+              {
+                "round": 32,
+                "seconds": 78.1,
+                "layers": 20
+              },
+              {
+                "round": 33,
+                "seconds": 80.333,
+                "layers": 20
+              },
+              {
+                "round": 34,
+                "seconds": 80.333,
+                "layers": 20
+              },
+              {
+                "round": 35,
+                "seconds": 79.067,
+                "layers": 20
+              },
+              {
+                "round": 36,
+                "seconds": 80.6,
+                "layers": 20
+              },
+              {
+                "round": 37,
+                "seconds": 81.9,
+                "layers": 20
+              },
+              {
+                "round": 38,
+                "seconds": 80.6,
+                "layers": 20
+              },
+              {
+                "round": 39,
+                "seconds": 80.333,
+                "layers": 20
+              },
+              {
+                "round": 40,
+                "seconds": 80.333,
+                "layers": 20
+              },
+              {
+                "round": 41,
+                "seconds": 79.333,
+                "layers": 20
+              },
+              {
+                "round": 42,
+                "seconds": 75.533,
+                "layers": 20
+              },
+              {
+                "round": 43,
+                "seconds": 80.333,
+                "layers": 20
+              },
+              {
+                "round": 44,
+                "seconds": 79.1,
+                "layers": 20
+              },
+              {
+                "round": 45,
+                "seconds": 74.8,
+                "layers": 20
+              },
+              {
+                "round": 46,
+                "seconds": 79.067,
+                "layers": 20
+              },
+              {
+                "round": 47,
+                "seconds": 80.333,
+                "layers": 20
+              },
+              {
+                "round": 48,
+                "seconds": 80.333,
+                "layers": 20
+              },
+              {
+                "round": 49,
+                "seconds": 80.333,
+                "layers": 20
+              }
+            ]
+          }
+        ],
+        [
+          20261218,
+          {
+            "source": "results/v59-rc3-convergence-north/20261218-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 33,
+                "seconds": 82.9,
+                "layers": 40
+              },
+              {
+                "round": 34,
+                "seconds": 82.567,
+                "layers": 38
+              },
+              {
+                "round": 35,
+                "seconds": 82.667,
+                "layers": 34
+              },
+              {
+                "round": 36,
+                "seconds": 83.133,
+                "layers": 40
+              },
+              {
+                "round": 37,
+                "seconds": 80.667,
+                "layers": 34
+              },
+              {
+                "round": 38,
+                "seconds": 80.667,
+                "layers": 40
+              },
+              {
+                "round": 39,
+                "seconds": 83.6,
+                "layers": 34
+              },
+              {
+                "round": 40,
+                "seconds": 82.667,
+                "layers": 34
+              },
+              {
+                "round": 41,
+                "seconds": 83.567,
+                "layers": 32
+              },
+              {
+                "round": 42,
+                "seconds": 83.033,
+                "layers": 32
+              },
+              {
+                "round": 43,
+                "seconds": 82.6,
+                "layers": 38
+              },
+              {
+                "round": 44,
+                "seconds": 82.867,
+                "layers": 34
+              },
+              {
+                "round": 45,
+                "seconds": 82.133,
+                "layers": 34
+              },
+              {
+                "round": 46,
+                "seconds": 82.667,
+                "layers": 34
+              },
+              {
+                "round": 47,
+                "seconds": 82.667,
+                "layers": 40
+              },
+              {
+                "round": 48,
+                "seconds": 82.667,
+                "layers": 34
+              },
+              {
+                "round": 49,
+                "seconds": 83.033,
+                "layers": 40
+              }
+            ]
+          }
+        ],
+        [
+          20261207,
+          {
+            "source": "results/v59-rc3-convergence-trade/20261207-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 26,
+                "seconds": 78.533,
+                "layers": 20
+              },
+              {
+                "round": 27,
+                "seconds": 78.533,
+                "layers": 26
+              },
+              {
+                "round": 28,
+                "seconds": 78.733,
+                "layers": 26
+              },
+              {
+                "round": 29,
+                "seconds": 77.567,
+                "layers": 20
+              },
+              {
+                "round": 30,
+                "seconds": 78.533,
+                "layers": 20
+              },
+              {
+                "round": 31,
+                "seconds": 78.533,
+                "layers": 26
+              },
+              {
+                "round": 32,
+                "seconds": 79.533,
+                "layers": 20
+              },
+              {
+                "round": 33,
+                "seconds": 78.533,
+                "layers": 20
+              },
+              {
+                "round": 34,
+                "seconds": 78.533,
+                "layers": 20
+              },
+              {
+                "round": 35,
+                "seconds": 77.533,
+                "layers": 20
+              },
+              {
+                "round": 36,
+                "seconds": 78.533,
+                "layers": 26
+              },
+              {
+                "round": 37,
+                "seconds": 78.533,
+                "layers": 26
+              },
+              {
+                "round": 38,
+                "seconds": 78.533,
+                "layers": 20
+              },
+              {
+                "round": 39,
+                "seconds": 78.533,
+                "layers": 26
+              },
+              {
+                "round": 40,
+                "seconds": 77.733,
+                "layers": 26
+              },
+              {
+                "round": 41,
+                "seconds": 78.533,
+                "layers": 26
+              },
+              {
+                "round": 42,
+                "seconds": 81.533,
+                "layers": 26
+              },
+              {
+                "round": 43,
+                "seconds": 78.533,
+                "layers": 20
+              },
+              {
+                "round": 44,
+                "seconds": 78.533,
+                "layers": 20
+              },
+              {
+                "round": 45,
+                "seconds": 79.533,
+                "layers": 26
+              },
+              {
+                "round": 46,
+                "seconds": 81.567,
+                "layers": 20
+              },
+              {
+                "round": 47,
+                "seconds": 78.533,
+                "layers": 20
+              },
+              {
+                "round": 48,
+                "seconds": 77.733,
+                "layers": 26
+              },
+              {
+                "round": 49,
+                "seconds": 81.533,
+                "layers": 20
+              }
+            ]
+          }
+        ],
+        [
+          20261222,
+          {
+            "source": "results/v59-rc3-convergence-trade/20261222-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 26,
+                "seconds": 91.333,
+                "layers": 26
+              },
+              {
+                "round": 27,
+                "seconds": 89.167,
+                "layers": 22
+              },
+              {
+                "round": 28,
+                "seconds": 90.333,
+                "layers": 26
+              },
+              {
+                "round": 29,
+                "seconds": 89.4,
+                "layers": 22
+              },
+              {
+                "round": 30,
+                "seconds": 90.233,
+                "layers": 20
+              },
+              {
+                "round": 31,
+                "seconds": 85.367,
+                "layers": 22
+              },
+              {
+                "round": 32,
+                "seconds": 96,
+                "layers": 26
+              },
+              {
+                "round": 33,
+                "seconds": 100.033,
+                "layers": 28
+              },
+              {
+                "round": 34,
+                "seconds": 91.333,
+                "layers": 26
+              },
+              {
+                "round": 35,
+                "seconds": 82.933,
+                "layers": 22
+              },
+              {
+                "round": 36,
+                "seconds": 88.333,
+                "layers": 22
+              },
+              {
+                "round": 37,
+                "seconds": 88.8,
+                "layers": 22
+              },
+              {
+                "round": 38,
+                "seconds": 92.867,
+                "layers": 22
+              },
+              {
+                "round": 39,
+                "seconds": 96.1,
+                "layers": 26
+              },
+              {
+                "round": 40,
+                "seconds": 88.233,
+                "layers": 26
+              },
+              {
+                "round": 41,
+                "seconds": 90.567,
+                "layers": 22
+              },
+              {
+                "round": 42,
+                "seconds": 88.433,
+                "layers": 22
+              },
+              {
+                "round": 43,
+                "seconds": 92.8,
+                "layers": 26
+              },
+              {
+                "round": 44,
+                "seconds": 90.667,
+                "layers": 26
+              },
+              {
+                "round": 45,
+                "seconds": 90.567,
+                "layers": 22
+              },
+              {
+                "round": 46,
+                "seconds": 96.967,
+                "layers": 22
+              },
+              {
+                "round": 47,
+                "seconds": 91.433,
+                "layers": 20
+              },
+              {
+                "round": 48,
+                "seconds": 93.767,
+                "layers": 28
+              },
+              {
+                "round": 49,
+                "seconds": 89.633,
+                "layers": 22
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 108,
+      "seconds": 8884.19100000001,
+      "layersGained": 2620,
+      "measuredPer90": 26.541527529068176,
+      "layersPerRound": 24.25925925925926,
+      "modelPer90": 26.541527529068176,
+      "unitsPerLayer": 0.000312,
+      "nativeStatGainPer90": 0.008280956589069272,
+      "priorPer90": 31.068399138763567,
+      "source": "CURRENT_NATIVE_R1_R50"
+    },
+    {
+      "id": "ursusShip",
+      "name": "乌萨斯",
+      "samples": [
+        [
+          20261208,
+          {
+            "source": "results/v59-rc3-convergence-north/20261208-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 29,
+                "seconds": 77.133,
+                "layers": 24
+              },
+              {
+                "round": 30,
+                "seconds": 77.133,
+                "layers": 25
+              },
+              {
+                "round": 31,
+                "seconds": 77.133,
+                "layers": 25
+              },
+              {
+                "round": 32,
+                "seconds": 75.667,
+                "layers": 24
+              },
+              {
+                "round": 33,
+                "seconds": 75.667,
+                "layers": 24
+              },
+              {
+                "round": 34,
+                "seconds": 75.667,
+                "layers": 24
+              },
+              {
+                "round": 35,
+                "seconds": 75.667,
+                "layers": 24
+              },
+              {
+                "round": 36,
+                "seconds": 76.833,
+                "layers": 24
+              },
+              {
+                "round": 37,
+                "seconds": 75.667,
+                "layers": 24
+              },
+              {
+                "round": 38,
+                "seconds": 76.5,
+                "layers": 25
+              },
+              {
+                "round": 39,
+                "seconds": 76.5,
+                "layers": 25
+              },
+              {
+                "round": 40,
+                "seconds": 75.333,
+                "layers": 24
+              },
+              {
+                "round": 41,
+                "seconds": 76.5,
+                "layers": 25
+              },
+              {
+                "round": 42,
+                "seconds": 76.5,
+                "layers": 25
+              },
+              {
+                "round": 43,
+                "seconds": 76.5,
+                "layers": 25
+              },
+              {
+                "round": 44,
+                "seconds": 75.333,
+                "layers": 24
+              },
+              {
+                "round": 45,
+                "seconds": 76.5,
+                "layers": 25
+              },
+              {
+                "round": 46,
+                "seconds": 75.333,
+                "layers": 24
+              },
+              {
+                "round": 47,
+                "seconds": 76.5,
+                "layers": 24
+              },
+              {
+                "round": 48,
+                "seconds": 76.5,
+                "layers": 24
+              },
+              {
+                "round": 49,
+                "seconds": 76.5,
+                "layers": 24
+              }
+            ]
+          }
+        ],
+        [
+          20261215,
+          {
+            "source": "results/v59-rc3-convergence-north/20261215-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 20,
+                "seconds": 86.033,
+                "layers": 37
+              },
+              {
+                "round": 21,
+                "seconds": 73.667,
+                "layers": 37
+              },
+              {
+                "round": 22,
+                "seconds": 73.667,
+                "layers": 37
+              },
+              {
+                "round": 23,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 24,
+                "seconds": 85.6,
+                "layers": 38
+              },
+              {
+                "round": 25,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 26,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 27,
+                "seconds": 73.667,
+                "layers": 36
+              },
+              {
+                "round": 28,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 29,
+                "seconds": 85.167,
+                "layers": 38
+              },
+              {
+                "round": 30,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 31,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 32,
+                "seconds": 73.667,
+                "layers": 37
+              },
+              {
+                "round": 33,
+                "seconds": 73.667,
+                "layers": 37
+              },
+              {
+                "round": 34,
+                "seconds": 84.4,
+                "layers": 38
+              },
+              {
+                "round": 35,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 36,
+                "seconds": 73.667,
+                "layers": 35
+              },
+              {
+                "round": 37,
+                "seconds": 84.133,
+                "layers": 38
+              },
+              {
+                "round": 38,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 39,
+                "seconds": 73.667,
+                "layers": 35
+              },
+              {
+                "round": 40,
+                "seconds": 84.133,
+                "layers": 38
+              },
+              {
+                "round": 41,
+                "seconds": 73.667,
+                "layers": 35
+              },
+              {
+                "round": 42,
+                "seconds": 84,
+                "layers": 38
+              },
+              {
+                "round": 43,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 44,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 45,
+                "seconds": 84,
+                "layers": 38
+              },
+              {
+                "round": 46,
+                "seconds": 73.667,
+                "layers": 35
+              },
+              {
+                "round": 47,
+                "seconds": 73.667,
+                "layers": 35
+              },
+              {
+                "round": 48,
+                "seconds": 86.167,
+                "layers": 38
+              },
+              {
+                "round": 49,
+                "seconds": 73.667,
+                "layers": 35
+              }
+            ]
+          }
+        ],
+        [
+          20261218,
+          {
+            "source": "results/v59-rc3-convergence-north/20261218-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 28,
+                "seconds": 89.433,
+                "layers": 24
+              },
+              {
+                "round": 29,
+                "seconds": 86.9,
+                "layers": 30
+              },
+              {
+                "round": 30,
+                "seconds": 86.233,
+                "layers": 29
+              },
+              {
+                "round": 31,
+                "seconds": 86.233,
+                "layers": 29
+              },
+              {
+                "round": 32,
+                "seconds": 89.233,
+                "layers": 24
+              },
+              {
+                "round": 33,
+                "seconds": 89.233,
+                "layers": 24
+              },
+              {
+                "round": 34,
+                "seconds": 83.867,
+                "layers": 24
+              },
+              {
+                "round": 35,
+                "seconds": 83.933,
+                "layers": 24
+              },
+              {
+                "round": 36,
+                "seconds": 83.9,
+                "layers": 24
+              },
+              {
+                "round": 37,
+                "seconds": 84.867,
+                "layers": 29
+              },
+              {
+                "round": 38,
+                "seconds": 84.033,
+                "layers": 29
+              },
+              {
+                "round": 39,
+                "seconds": 84.033,
+                "layers": 29
+              },
+              {
+                "round": 40,
+                "seconds": 88.633,
+                "layers": 24
+              },
+              {
+                "round": 41,
+                "seconds": 88.633,
+                "layers": 24
+              },
+              {
+                "round": 42,
+                "seconds": 83.967,
+                "layers": 24
+              },
+              {
+                "round": 43,
+                "seconds": 83.933,
+                "layers": 24
+              },
+              {
+                "round": 44,
+                "seconds": 84.033,
+                "layers": 29
+              },
+              {
+                "round": 45,
+                "seconds": 86.567,
+                "layers": 24
+              },
+              {
+                "round": 46,
+                "seconds": 86.567,
+                "layers": 24
+              },
+              {
+                "round": 47,
+                "seconds": 86.567,
+                "layers": 24
+              },
+              {
+                "round": 48,
+                "seconds": 83.233,
+                "layers": 24
+              },
+              {
+                "round": 49,
+                "seconds": 86.567,
+                "layers": 24
+              }
+            ]
+          }
+        ],
+        [
+          20261124,
+          {
+            "source": "results/v59-rc3-convergence-growth-r/20261124-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 27,
+                "seconds": 78,
+                "layers": 25
+              },
+              {
+                "round": 28,
+                "seconds": 78.167,
+                "layers": 25
+              },
+              {
+                "round": 29,
+                "seconds": 79.033,
+                "layers": 25
+              },
+              {
+                "round": 30,
+                "seconds": 79.033,
+                "layers": 25
+              },
+              {
+                "round": 31,
+                "seconds": 78,
+                "layers": 25
+              },
+              {
+                "round": 32,
+                "seconds": 79.033,
+                "layers": 24
+              },
+              {
+                "round": 33,
+                "seconds": 78.067,
+                "layers": 25
+              },
+              {
+                "round": 34,
+                "seconds": 79.033,
+                "layers": 25
+              },
+              {
+                "round": 35,
+                "seconds": 78,
+                "layers": 24
+              },
+              {
+                "round": 36,
+                "seconds": 78.967,
+                "layers": 25
+              },
+              {
+                "round": 37,
+                "seconds": 78.967,
+                "layers": 25
+              },
+              {
+                "round": 38,
+                "seconds": 77.767,
+                "layers": 25
+              },
+              {
+                "round": 39,
+                "seconds": 77.467,
+                "layers": 24
+              },
+              {
+                "round": 40,
+                "seconds": 78.667,
+                "layers": 24
+              },
+              {
+                "round": 41,
+                "seconds": 77.467,
+                "layers": 24
+              },
+              {
+                "round": 42,
+                "seconds": 77.467,
+                "layers": 25
+              },
+              {
+                "round": 43,
+                "seconds": 77.167,
+                "layers": 24
+              },
+              {
+                "round": 44,
+                "seconds": 78.367,
+                "layers": 25
+              },
+              {
+                "round": 45,
+                "seconds": 77.167,
+                "layers": 25
+              },
+              {
+                "round": 46,
+                "seconds": 78.367,
+                "layers": 25
+              },
+              {
+                "round": 47,
+                "seconds": 78.067,
+                "layers": 24
+              },
+              {
+                "round": 48,
+                "seconds": 76.867,
+                "layers": 24
+              },
+              {
+                "round": 49,
+                "seconds": 76.867,
+                "layers": 24
+              }
+            ]
+          }
+        ],
+        [
+          20261140,
+          {
+            "source": "results/v59-rc3-convergence-growth-f/20261140-mature-bridge-adaptive-layout.json",
+            "intervals": [
+              {
+                "round": 32,
+                "seconds": 92,
+                "layers": 24
+              },
+              {
+                "round": 33,
+                "seconds": 84.933,
+                "layers": 24
+              },
+              {
+                "round": 34,
+                "seconds": 90.767,
+                "layers": 24
+              },
+              {
+                "round": 35,
+                "seconds": 84.933,
+                "layers": 24
+              },
+              {
+                "round": 36,
+                "seconds": 83.867,
+                "layers": 24
+              },
+              {
+                "round": 37,
+                "seconds": 89.133,
+                "layers": 24
+              },
+              {
+                "round": 38,
+                "seconds": 83.867,
+                "layers": 24
+              },
+              {
+                "round": 39,
+                "seconds": 89.133,
+                "layers": 24
+              },
+              {
+                "round": 40,
+                "seconds": 83.2,
+                "layers": 24
+              },
+              {
+                "round": 41,
+                "seconds": 80.7,
+                "layers": 24
+              },
+              {
+                "round": 42,
+                "seconds": 84.367,
+                "layers": 24
+              },
+              {
+                "round": 43,
+                "seconds": 88.1,
+                "layers": 24
+              },
+              {
+                "round": 44,
+                "seconds": 88.1,
+                "layers": 24
+              },
+              {
+                "round": 45,
+                "seconds": 88.1,
+                "layers": 24
+              },
+              {
+                "round": 46,
+                "seconds": 81.767,
+                "layers": 24
+              },
+              {
+                "round": 47,
+                "seconds": 81.767,
+                "layers": 24
+              },
+              {
+                "round": 48,
+                "seconds": 88,
+                "layers": 24
+              },
+              {
+                "round": 49,
+                "seconds": 81.867,
+                "layers": 24
+              }
+            ]
+          }
+        ]
+      ],
+      "observedRounds": 114,
+      "seconds": 9267.909000000003,
+      "layersGained": 3189,
+      "measuredPer90": 30.968150420984916,
+      "layersPerRound": 27.973684210526315,
+      "modelPer90": 30.968150420984916,
+      "unitsPerLayer": 0.00416,
+      "nativeStatGainPer90": 0.12882750575129723,
+      "priorPer90": 27.01672065340624,
+      "source": "CURRENT_NATIVE_R1_R50"
+    }
+  ]
+}

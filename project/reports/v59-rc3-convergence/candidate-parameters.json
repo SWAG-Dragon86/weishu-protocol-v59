@@ -1,0 +1,328 @@
+{
+  "scope": "RC3_RESEARCH_ONLY",
+  "candidateDigest": "f5983ff6e7de42908dc0c61714bb31e8fcc5b288af63c240c55fe198ce6d2476",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "profile": {
+    "baselineCommit": "c28aa49328b994f985a6ff238d849f44fba7c189",
+    "status": "RESEARCH_CANDIDATE_PENDING_APPROVAL",
+    "routes": {
+      "legacy_rule_012": {
+        "attackSpeedPerBonus": 260
+      },
+      "legacy_rule_013": {
+        "anchorDelta": 0.72,
+        "instantSeconds": 3
+      },
+      "legacy_rule_021": {
+        "slowCeiling": 0.52
+      },
+      "legacy_rule_023": {
+        "anchorDelta": 60
+      },
+      "legacy_rule_024": {
+        "anchorDelta": 420
+      },
+      "legacy_rule_027": {
+        "anchorDelta": 52
+      },
+      "legacy_rule_028": {
+        "anchorDelta": 155
+      }
+    },
+    "facing": {
+      "legacy_rule_024": "RIGHT"
+    }
+  },
+  "fullBonds": {
+    "lateranoShip": {
+      "slope": 0.00718,
+      "oldSlope": 0.015,
+      "oldBase": 0.05,
+      "field": "ammo_percent_per_stack",
+      "rc3": {
+        "longSlope": 0.0055
+      }
+    },
+    "yanShip": {
+      "slope": 0.0135,
+      "oldSlope": 0.009,
+      "oldBase": 0.23,
+      "field": "atk_per_stack",
+      "rc3": {
+        "anchorDelta": 0.45
+      }
+    },
+    "kjeragShip": {
+      "slope": 0.0102,
+      "oldSlope": 0.01,
+      "oldBase": 1.35,
+      "field": "ex_damage_scale_per_stack"
+    },
+    "victoriaShip": {
+      "slope": 0.002,
+      "oldSlope": 0.008,
+      "oldBase": 1.25,
+      "field": "damage_scale_per_stack",
+      "rc3": {
+        "anchorDelta": 0.35,
+        "longSlope": 0.0016
+      }
+    },
+    "sargonShip": {
+      "slope": 0.22,
+      "oldSlope": 0.22,
+      "oldBase": 5,
+      "field": "time_per_stack"
+    },
+    "egirShip": {
+      "slope": 0.0033,
+      "oldSlope": 0.01,
+      "oldBase": 0.35,
+      "field": "max_hp_per_stack"
+    },
+    "siracusaShip": {
+      "slope": 8,
+      "oldSlope": 50,
+      "oldBase": 5000,
+      "field": "damage_per_stack",
+      "attackSpeedSlope": 0.15
+    },
+    "kazimierzShip": {
+      "slope": 0.01,
+      "oldSlope": 0.01,
+      "oldBase": 0.5,
+      "field": "max_atk_when_born_per_stack"
+    },
+    "lethaniaShip": {
+      "slope": 0.002,
+      "oldSlope": 0.01,
+      "oldBase": 0.3,
+      "field": "atk_per_stack",
+      "rc3": {
+        "anchorDelta": 0.45
+      }
+    },
+    "iberiaShip": {
+      "slope": 0.000312,
+      "oldSlope": 0.0006,
+      "oldBase": 0.11,
+      "field": "dot_atk_scale_per_stack",
+      "rc3": {
+        "anchorDelta": 0.1
+      }
+    },
+    "ursusShip": {
+      "slope": 0.00416,
+      "oldSlope": 0.0075,
+      "oldBase": 0.35,
+      "field": "atk_per_stack",
+      "rc3": {
+        "anchorDelta": 0.45
+      }
+    }
+  },
+  "fullRoutes": {
+    "legacy_rule_012": {
+      "base": 0.1,
+      "perLayer": 0.00037037,
+      "rc3": {
+        "anchorDelta": 0.7,
+        "attackSpeedPerBonus": 260
+      }
+    },
+    "legacy_rule_013": {
+      "base": 0.15,
+      "perLayer": 0.000555556,
+      "rc3": {
+        "anchorDelta": 0.72,
+        "instantSeconds": 3
+      }
+    },
+    "legacy_rule_014": {
+      "base": 0.12,
+      "perLayer": 0.00035,
+      "extras": {
+        "emberHPPerGameSec": {
+          "200": 8000,
+          "300": 8500,
+          "1001": 12005,
+          "1600": 15000,
+          "2200": 18000,
+          "3000": 22000,
+          "10000": 57000
+        },
+        "emberDurationSec": 10,
+        "cooldownElementalFragilityPct": 18,
+        "directHitElementalToHpConversion": {
+          "200": 8,
+          "300": 8,
+          "1001": 4.293184489,
+          "1600": 3.965517241,
+          "2200": 3.829268293,
+          "3000": 3.736842105,
+          "10000": 3.568527919
+        },
+        "retainElementalProc": "0.12+0.00035*(L-200) per direct effective hit",
+        "yanYouRemovedPermanently": true,
+        "extraDamageRecursionForbidden": true
+      },
+      "emberBase": 2000,
+      "cooldownConversionRatio": 1,
+      "rc3": {
+        "anchorDelta": 3.4,
+        "cooldownConversionRatio": 3
+      }
+    },
+    "legacy_rule_015": {
+      "base": 0.15,
+      "perLayer": 0.000445545,
+      "rc3": {
+        "anchorDelta": 0.15
+      }
+    },
+    "legacy_rule_016": {
+      "base": 30000,
+      "perLayer": 125
+    },
+    "legacy_rule_017": {
+      "base": 38,
+      "perLayer": 0.27,
+      "rc2Slope200To300": 0.42
+    },
+    "legacy_rule_018": {
+      "base": 0.14,
+      "perLayer": 0.000392982,
+      "rc3": {
+        "anchorDelta": 1.1
+      }
+    },
+    "legacy_rule_019": {
+      "base": 5500,
+      "perLayer": 5,
+      "extras": {
+        "chargePerLegalEquipHolderAttack": {
+          "200": 20,
+          "300": 24,
+          "1001": 52.04,
+          "1600": 76,
+          "2200": 100,
+          "3000": 132,
+          "10000": 412
+        },
+        "chargeThreshold": 100,
+        "radius": 2,
+        "canHitAirAndGround": true
+      },
+      "rc3": {
+        "anchorDelta": 38000
+      }
+    },
+    "legacy_rule_020": {
+      "base": 2,
+      "perLayer": 0.002699055
+    },
+    "legacy_rule_021": {
+      "base": 0.04,
+      "perLayer": 0.000053981,
+      "rc3": {
+        "slowCeiling": 0.52
+      }
+    },
+    "legacy_rule_022": {
+      "base": 0.1,
+      "perLayer": 0.000166667,
+      "rc3": {
+        "anchorDelta": 20
+      }
+    },
+    "legacy_rule_023": {
+      "base": 5,
+      "perLayer": 0.008333333,
+      "rc3": {
+        "anchorDelta": 60
+      }
+    },
+    "legacy_rule_024": {
+      "base": 0.38,
+      "perLayer": 0.001266667,
+      "rc3": {
+        "anchorDelta": 420
+      }
+    },
+    "legacy_rule_025": {
+      "base": 0.22,
+      "perLayer": 0.000733333,
+      "rc3": {
+        "anchorDelta": 12
+      }
+    },
+    "legacy_rule_026": {
+      "base": 0.12,
+      "perLayer": 0.000117647,
+      "rc3": {
+        "anchorDelta": 0.65
+      }
+    },
+    "legacy_rule_027": {
+      "base": 0.1,
+      "perLayer": 0.000098039,
+      "rc3": {
+        "anchorDelta": 52
+      }
+    },
+    "legacy_rule_028": {
+      "base": 0.45,
+      "perLayer": 0.001363636,
+      "rc3": {
+        "anchorDelta": 155
+      }
+    },
+    "legacy_rule_029": {
+      "base": 0.16,
+      "perLayer": 0.000484848,
+      "rc3": {
+        "anchorDelta": 2.05
+      }
+    },
+    "legacy_rule_030": {
+      "base": 30,
+      "perLayer": 0.03,
+      "quadratic": 0.00026,
+      "tail": {
+        "afterLayer": 3000,
+        "valueAt3000": 2152.4,
+        "slopeAbove3000": 1.486,
+        "reason": "避免未经测试的L^2爆炸增长；继续线性无上限，不减少前期与已测到3000层的值"
+      },
+      "rc3": {
+        "anchorDelta": 220
+      }
+    },
+    "legacy_rule_031": {
+      "base": 0.1,
+      "perLayer": 0.00026087,
+      "rc3": {
+        "anchorDelta": 13
+      }
+    },
+    "legacy_rule_032": {
+      "base": 12,
+      "perLayer": 0.03,
+      "rc3": {
+        "anchorDelta": 1350
+      }
+    },
+    "legacy_rule_033": {
+      "base": 0.15,
+      "perLayer": 0.000394737,
+      "rc3": {
+        "anchorDelta": 6.6
+      }
+    }
+  },
+  "references": [
+    "validation.json",
+    "layer-evidence.json",
+    "sensitivity.json"
+  ]
+}

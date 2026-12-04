@@ -1,0 +1,14 @@
+{
+  "baselineCommit":"c28aa49328b994f985a6ff238d849f44fba7c189",
+  "status":"RESEARCH_CANDIDATE_PENDING_APPROVAL",
+  "routes":{
+    "legacy_rule_012":{"attackSpeedPerBonus":260},
+    "legacy_rule_013":{"anchorDelta":0.72,"instantSeconds":3},
+    "legacy_rule_021":{"slowCeiling":0.52},
+    "legacy_rule_023":{"anchorDelta":60},
+    "legacy_rule_024":{"anchorDelta":420},
+    "legacy_rule_027":{"anchorDelta":52},
+    "legacy_rule_028":{"anchorDelta":155}
+  },
+  "facing":{"legacy_rule_024":"RIGHT"}
+}

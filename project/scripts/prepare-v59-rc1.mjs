@@ -10,18 +10,21 @@ import { applyTraitV12 } from '../trait-v12/trait-data.mjs';
 import { installTraitV12 } from '../trait-v12/native-install.mjs';
 import { anchorAdjustment, validateAnchor } from '../rc3/curve.mjs';
 import { applyCalibration, installCalibrationRuntime } from '../rc3/calibration.mjs';
+import { applyConvergence, installConvergenceNumbers } from '../rc3/convergence.mjs';
 
 export const root=fileURLToPath(new URL('../',import.meta.url));
 export const rc3Pilot=process.argv.includes('--rc3-pilot');
-export const rc3Calibration=process.argv.includes('--rc3-calibration');
+export const rc3Convergence=process.argv.includes('--rc3-convergence');
+export const rc3Calibration=rc3Convergence||process.argv.includes('--rc3-calibration');
 export const rc3Balance=rc3Pilot||rc3Calibration||process.argv.includes('--rc3-final-balance');
 assert.ok(!(rc3Pilot&&rc3Calibration),'Choose one RC3 configuration');
 export const traitRedesign=rc3Balance||process.env.WEISHU_TRAIT_V12==='1'||process.argv.includes('--trait-v12');
 const finalCandidate=traitRedesign||process.env.WEISHU_RC2_FINAL==='1'||process.argv.includes('--rc2-final');
-export const engineFolder=rc3Balance?(rc3Pilot?'v59-rc3-engine':rc3Calibration?'v59-rc3-calibration-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
+export const engineFolder=rc3Balance?(rc3Pilot?'v59-rc3-engine':rc3Convergence?'v59-rc3-convergence-engine':
+  rc3Calibration?'v59-rc3-calibration-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
   traitRedesign?'v59-trait-v12-engine':finalCandidate?'v59-rc2-final-engine':'v59-rc1-engine';
 export const engine=path.join(root,'运行环境',engineFolder);
-export const reportFolder=rc3Balance?(rc3Pilot?'v59-rc3':rc3Calibration?'v59-rc3-calibration':'v59-rc3-delivery'):
+export const reportFolder=rc3Balance?(rc3Pilot?'v59-rc3':rc3Convergence?'v59-rc3-convergence':rc3Calibration?'v59-rc3-calibration':'v59-rc3-delivery'):
   traitRedesign?'v59-trait-v12':finalCandidate?'v59-rc2-final':'v59-rc1';
 const finalProfile=finalCandidate?JSON.parse(fs.readFileSync(path.join(root,'rc2','final-candidate.json'))):null;
 const priorDigest=finalProfile?createHash('sha256').update(JSON.stringify(finalProfile)).digest('hex'):null;
@@ -29,8 +32,11 @@ const rc3Profile=rc3Balance?JSON.parse(fs.readFileSync(path.join(root,'rc3',rc3P
 export const calibrationProfile=rc3Calibration?JSON.parse(fs.readFileSync(path.join(root,'rc3','calibration.json'))):null;
 const rc3Digest=rc3Balance?createHash('sha256').update(priorDigest).update(JSON.stringify(rc3Profile))
   .update(fs.readFileSync(new URL('../rc3/curve.mjs',import.meta.url),'utf8').replaceAll('\r\n','\n')).digest('hex'):priorDigest;
-export const candidateDigest=rc3Calibration?createHash('sha256').update(rc3Digest).update(JSON.stringify(calibrationProfile))
+const calibrationDigest=rc3Calibration?createHash('sha256').update(rc3Digest).update(JSON.stringify(calibrationProfile))
   .update(fs.readFileSync(new URL('../rc3/calibration.mjs',import.meta.url),'utf8').replaceAll('\r\n','\n')).digest('hex'):rc3Digest;
+export const convergenceProfile=rc3Convergence?JSON.parse(fs.readFileSync(path.join(root,'rc3','convergence.json'))):null;
+export const candidateDigest=convergenceProfile?createHash('sha256').update(calibrationDigest).update(JSON.stringify(convergenceProfile))
+  .update(fs.readFileSync(new URL('../rc3/convergence.mjs',import.meta.url),'utf8').replaceAll('\r\n','\n')).digest('hex'):calibrationDigest;
 export const traitDigest=traitRedesign?createHash('sha256').update(priorDigest).update([
   'trait-data.mjs','native-install.mjs','battle-installers.mjs','交接原件/trait-overlay.mjs',
   '交接原件/native-hooks.mjs','交接原件/trait-plan-v12.json',
@@ -108,6 +114,19 @@ function coreBonds() {
     ["sargonQuicksandAvailable:bondId==='sargonShip'&&gd.bond(bondId)?.effectId==='bondeffect_sargon_2'",
       "sargonQuicksandAvailable:bondId==='sargonShip'&&(!!gd.raw.config?.weishuRC1||gd.bond(bondId)?.effectId==='bondeffect_sargon_2')"],
   ]);
+}
+
+function installConvergenceBossCredit() {
+  const file=path.join(engine,'server/sim/content/bonds/regulation.js');
+  const request="battle.dealDamage({ source: null, target: e, amount, type: 'arts', attackType: 'BUFF', tags: ['bond:sargon', 'periodic'] });";
+  const damage=`const credit = e.isBoss && e.bossPool
+          ? members.find(member => member.ownerId === pid && S.onField(member) && S.inRange(member, e))
+          : undefined;
+        battle.dealDamage({ source: null, credit, target: e, amount, type: 'arts',
+          attackType: 'BUFF', tags: ['bond:sargon', 'periodic'] });`;
+  const body=fs.readFileSync(file,'utf8');
+  assert.equal(body.split(request).length,3,'Sargon periodic damage call sites changed');
+  fs.writeFileSync(file,body.replaceAll(request,damage));
 }
 
 function researchRoutes() {
@@ -272,6 +291,7 @@ export function prepareRc1({reportName=reportFolder} = {}) {
     }
   }
   if(calibrationProfile)applyCalibration(balance,calibrationProfile);
+  if(convergenceProfile)applyConvergence(balance,convergenceProfile);
   if(traitRedesign){
     const overlay=applyTraitV12(data,getData());
     data=overlay.data;
@@ -287,11 +307,13 @@ export function prepareRc1({reportName=reportFolder} = {}) {
     fs.writeFileSync(path.join(engine,'data',name+'.json'),JSON.stringify(data[name])+'\n');
   }
   coreBonds();
+  if(rc3Convergence)installConvergenceBossCredit();
   researchRoutes();
   const rc3Files=rc3Balance?[installRc3Curves()]:[];
   if(rc3Calibration){
     const runtime=path.join(engine,'server/sim/weishuResearchEvolution.js');
-    fs.writeFileSync(runtime,installCalibrationRuntime(fs.readFileSync(runtime,'utf8')));
+    const patched=installCalibrationRuntime(fs.readFileSync(runtime,'utf8'));
+    fs.writeFileSync(runtime,rc3Convergence?installConvergenceNumbers(patched):patched);
   }
   patched('server/sim/attack/health.js',[
     ['export function leaderHitCancelled(battle, target, amount) {',

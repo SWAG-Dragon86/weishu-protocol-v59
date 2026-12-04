@@ -46,3 +46,24 @@ export function observeRc1Funds(match) {
     return { opening:Object.fromEntries(opening), closing:Object.fromEntries(closing), changes };
   };
 }
+
+export function observeNativeEquipmentReturns(match, events) {
+  const dispatcher = match.dispatcher;
+  const invoke = dispatcher._call;
+  dispatcher._call = function (player, key, handler, hook, source, ...args) {
+    if (key !== 'garrison:SERVER_UPGRADE_SELF_EQUIP') {
+      return invoke.call(this, player, key, handler, hook, source, ...args);
+    }
+    const carried = (source.piece?.items ?? []).map(({ uid, id }) => ({ uid, id }));
+    const result = invoke.call(this, player, key, handler, hook, source, ...args);
+    for (const { uid, id: from } of carried) {
+      const returned = player.find(uid);
+      const id = returned?.piece.id;
+      if (returned && returned.area !== 'equipped' && id !== from) {
+        events.push({ round:match.round, player:player.playerId, hook:'itemUpgrade', kind:'item',
+          uid, from, id, source:key, garrisonId:source.garrisonId, holderUid:source.piece.uid });
+      }
+    }
+    return result;
+  };
+}

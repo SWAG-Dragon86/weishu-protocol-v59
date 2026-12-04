@@ -1,0 +1,7 @@
+{
+  "legacy_rule_012":[{"anchorDelta":0.22,"numbers":{"attackSpeedPerBonus":450}},{"anchorDelta":0.42,"numbers":{"attackSpeedPerBonus":450}},{"numbers":{"attackSpeedPerBonus":260},"layout":"RIGHT"}],
+  "legacy_rule_024":[{"anchorDelta":300,"layout":"RIGHT"},{"anchorDelta":300,"layout":"UP"},{"anchorDelta":300,"layout":"DOWN"},{"anchorDelta":480}],
+  "legacy_rule_026":[{"anchorDelta":12,"numbers":{"championSeconds":26}},{"anchorDelta":12,"numbers":{"championSeconds":36}},{"anchorDelta":9,"numbers":{"championSeconds":24},"layout":"DOWN"}],
+  "legacy_rule_027":[{"anchorDelta":45},{"anchorDelta":52},{"anchorDelta":58}],
+  "legacy_rule_028":[{"anchorDelta":155},{"anchorDelta":165},{"anchorDelta":125,"layout":"DOWN"}]
+}

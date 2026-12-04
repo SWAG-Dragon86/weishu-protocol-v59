@@ -1,0 +1,48 @@
+{
+  "candidateDigest": "f5983ff6e7de42908dc0c61714bb31e8fcc5b288af63c240c55fe198ce6d2476",
+  "policy": "First three unused stock-eligible Victoria seeds. Added after formation coverage shortfall, without selecting by Boss damage.",
+  "groups": {
+    "v59-rc3-convergence-victoria-20261226": {
+      "intent": [
+        "维多利亚",
+        "谢拉格",
+        "卡西米尔",
+        "阿戈尔"
+      ],
+      "routes": [],
+      "seeds": [
+        20261226
+      ],
+      "strategy": "role-layout",
+      "supplementMajor": "维多利亚"
+    },
+    "v59-rc3-convergence-victoria-20261228": {
+      "intent": [
+        "维多利亚",
+        "谢拉格",
+        "卡西米尔",
+        "阿戈尔"
+      ],
+      "routes": [],
+      "seeds": [
+        20261228
+      ],
+      "strategy": "role-layout",
+      "supplementMajor": "维多利亚"
+    },
+    "v59-rc3-convergence-victoria-20261242": {
+      "intent": [
+        "维多利亚",
+        "谢拉格",
+        "卡西米尔",
+        "阿戈尔"
+      ],
+      "routes": [],
+      "seeds": [
+        20261242
+      ],
+      "strategy": "role-layout",
+      "supplementMajor": "维多利亚"
+    }
+  }
+}
