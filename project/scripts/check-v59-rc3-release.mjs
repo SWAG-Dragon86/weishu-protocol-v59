@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
-import { candidateDigest, engine, rc3Balance, reportFolder, root, traitDigest } from './prepare-v59-rc1.mjs';
+import { candidateDigest, engine, rc3Balance, rc3Calibration, reportFolder, root, traitDigest } from './prepare-v59-rc1.mjs';
 
 assert.ok(rc3Balance);
 const report=path.join(root,'reports',reportFolder), pilot=path.join(root,'reports','v59-rc3');
@@ -17,7 +17,15 @@ const preservedRuntime=[];
 for(const name of Object.keys(baseManifest.sha256)){
   if(['data/config.json','server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js',
     'server/sim/content/bonds/regulation.js'].includes(name))continue;
-  const actual=sha(path.join(engine,name));
+  if(rc3Calibration&&name==='server/sim/content/garrisons/battle.js'){
+    const original=fs.readFileSync(path.join(root,'运行环境','v59-trait-v12-engine',name),'utf8');
+    assert.equal(fs.readFileSync(path.join(engine,name),'utf8'),original.replace(
+      './weishu-trait-v12.mjs','./weishu-trait-v12.js'));
+    preservedRuntime.push(name);
+    continue;
+  }
+  const currentName=rc3Calibration&&name.endsWith('weishu-trait-v12.mjs')?name.replace(/mjs$/,'js'):name;
+  const actual=sha(path.join(engine,currentName));
   assert.equal(actual,baseManifest.sha256[name],name);
   preservedRuntime.push(name);
 }
@@ -49,14 +57,17 @@ const regressionDetails={engineering:tap(path.join(report,'engineering.log'),339
   curve:tap(path.join(report,'curve-tests.log'),3)};
 const soak=browser('browser-soak'), combat=browser('browser-combat');
 const closing=browser('browser-closing-routes');
-const optionalCommerce=tap(path.join(report,'ui-commerce.log'),6);
+const optionalCommerce=tap(path.join(report,rc3Calibration?'ui-cosmetic-fixtures.log':'ui-commerce.log'),6);
+const isolationFile=path.join(report,'route-isolation.log');
+const routeIsolation=rc3Calibration&&fs.existsSync(isolationFile)&&
+  fs.readFileSync(isolationFile,'utf8').includes('"passed":true');
 const clean=path.join(report,'clean-windows.json');
 const cleanWindows=fs.existsSync(clean)?read(clean):null;
 const reportData={candidateDigest,traitDigest,upstreamPin,preservedRuntime,preservedFiles:preservedFiles.length,
   regression:Object.values(regressionDetails).every(s=>s.passed),regressionDetails,
   network:soak.passed&&soak.observed>=240&&combat.passed&&
     soak.steps.includes('started-a-second-four-player-match')&&combat.steps.some(s=>s.includes('shared-pool')),
-  browser:{soak,combat,closing,optionalCommerce},
+  browser:{soak,combat,closing,optionalCommerce},routeIsolation,
   cleanWindows:cleanWindows?.passed===true&&cleanWindows.candidateDigest===candidateDigest&&cleanWindows.simModuleStatus===200,
   cleanWindowsEvidence:cleanWindows};
 fs.writeFileSync(path.join(report,'release-checks.json'),JSON.stringify(reportData,null,2)+'\n');

@@ -1,0 +1,110 @@
+{
+  "groups": {
+    "v59-rc3-calibration-paired": {
+      "seeds": [
+        20261126
+      ],
+      "intent": [
+        "维多利亚",
+        "伊比利亚",
+        "萨尔贡",
+        "阿戈尔"
+      ],
+      "strategy": "role-layout"
+    },
+    "v59-rc3-calibration-lethania": {
+      "seeds": [
+        20261132
+      ],
+      "intent": [
+        "伊比利亚",
+        "叙拉古",
+        "莱塔尼亚",
+        "乌萨斯"
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_028"
+    },
+    "v59-rc3-calibration-siracusa": {
+      "seeds": [
+        20261138
+      ],
+      "intent": [
+        "伊比利亚",
+        "叙拉古",
+        "莱塔尼亚",
+        "乌萨斯"
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_025"
+    },
+    "v59-rc3-calibration-merit": {
+      "seeds": [
+        20261131
+      ],
+      "intent": [
+        "维多利亚",
+        "拉特兰",
+        "莱塔尼亚",
+        "乌萨斯"
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_032"
+    },
+    "v59-rc3-calibration-devour": {
+      "seeds": [
+        20261140
+      ],
+      "intent": [
+        "莱塔尼亚",
+        "叙拉古",
+        "乌萨斯",
+        "阿戈尔"
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_022"
+    },
+    "v59-rc3-calibration-yan": {
+      "seeds": [
+        20261201
+      ],
+      "intent": [
+        "谢拉格",
+        "卡西米尔",
+        "炎",
+        "阿戈尔"
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_014"
+    },
+    "v59-rc3-calibration-salvo": {
+      "seeds": [
+        20261127
+      ],
+      "intent": [
+        "拉特兰",
+        "炎",
+        "伊比利亚",
+        "维多利亚"
+      ],
+      "strategy": "role-layout",
+      "route": "legacy_rule_012"
+    },
+    "v59-rc3-calibration-devour-debt": {
+      "seeds": [
+        20261140
+      ],
+      "intent": [
+        "莱塔尼亚",
+        "叙拉古",
+        "乌萨斯",
+        "阿戈尔"
+      ],
+      "strategy": "role-layout",
+      "routes": [
+        "legacy_rule_022",
+        "legacy_rule_025"
+      ]
+    }
+  }
+}

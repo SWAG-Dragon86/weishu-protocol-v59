@@ -1,0 +1,7 @@
+{
+  "legacy_rule_014": [{"anchorDelta":3.4,"fields":{"cooldownConversionRatio":3}},{"anchorDelta":4.1,"fields":{"cooldownConversionRatio":3}}],
+  "legacy_rule_022": [
+    {"anchorDelta":8},{"anchorDelta":13},{"anchorDelta":20},{"anchorDelta":32},
+    {"anchorDelta":13,"layout":"carry-chain"},{"anchorDelta":20,"layout":"carry-chain"}
+  ]
+}

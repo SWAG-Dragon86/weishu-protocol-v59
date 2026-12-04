@@ -1,0 +1,2188 @@
+{
+  "candidateDigest": "34b30b89b8b7d57b91281c0943a49fd43c54af86697f131b2afbd6c684ecba2c",
+  "cut": "300_LAYERS_REAL_DEVOUR_HISTORY",
+  "inheritanceFormula": "atkFinal and eligible hpFlat × (1 + coefficient); native block retained; no DEF inheritance",
+  "rows": [
+    {
+      "seed": 20261124,
+      "source": "results/v59-rc3-delivery-egir-devour/20261124-mature-bridge-adaptive-layout.json",
+      "ledger": "history-0.jsonl",
+      "credit": 4547857.731312668,
+      "withoutRouteSameFacing": 363556.0612149965,
+      "facingChanges": [
+        {
+          "uid": 178,
+          "row": 11,
+          "col": 5,
+          "dir": "DOWN",
+          "to": "LEFT"
+        },
+        {
+          "uid": 169,
+          "row": 10,
+          "col": 4,
+          "dir": "RIGHT",
+          "to": "DOWN"
+        },
+        {
+          "uid": 137,
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "to": "UP"
+        },
+        {
+          "uid": 82,
+          "row": 9,
+          "col": 3,
+          "dir": "RIGHT",
+          "to": "UP"
+        }
+      ],
+      "inheritance": [
+        {
+          "owner": "p_3",
+          "unit": "chess_char_4_12_b",
+          "uid": 278,
+          "t": 0,
+          "inheritor": {
+            "atk": 1481.04,
+            "maxHp": 9035.136,
+            "def": 345.40000000000003
+          },
+          "victims": [
+            {
+              "uid": 82,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 720,
+            "blockCnt": 3
+          },
+          "mods": {
+            "atkFinal": 15204.000023999999,
+            "blockCnt": 3
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_1_04_b",
+          "uid": 149,
+          "t": 0,
+          "inheritor": {
+            "atk": 654.94,
+            "maxHp": 12224.960000000001,
+            "def": 745.8000000000001
+          },
+          "victims": [
+            {
+              "uid": 169,
+              "id": "chess_char_3_09_b",
+              "atk": 434,
+              "maxHp": 1534,
+              "def": 113,
+              "currentHp": 6968.962000000001,
+              "currentDef": 124.30000000000001
+            },
+            {
+              "uid": 109,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 28977.740000000005,
+              "currentDef": 0
+            },
+            {
+              "uid": 82,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 278,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 9035.136,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 3559,
+            "blockCnt": 8
+          },
+          "mods": {
+            "atkFinal": 75154.2167853,
+            "blockCnt": 8
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_3_09_b",
+          "uid": 169,
+          "t": 0,
+          "inheritor": {
+            "atk": 620.6200000000001,
+            "maxHp": 6968.962000000001,
+            "def": 124.30000000000001
+          },
+          "victims": [
+            {
+              "uid": 109,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 28977.740000000005,
+              "currentDef": 0
+            },
+            {
+              "uid": 82,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 278,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 9035.136,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 3125,
+            "blockCnt": 7
+          },
+          "mods": {
+            "atkFinal": 65989.5834375,
+            "blockCnt": 7
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_5_05_b",
+          "uid": 109,
+          "t": 0,
+          "inheritor": {
+            "atk": 2306.59,
+            "maxHp": 28977.740000000005,
+            "def": 0
+          },
+          "victims": [
+            {
+              "uid": 82,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 278,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 9035.136,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 1512,
+            "blockCnt": 5
+          },
+          "mods": {
+            "atkFinal": 31928.4000504,
+            "blockCnt": 5
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_x_weishu_rc1_op_019_b",
+          "uid": 178,
+          "t": 0,
+          "inheritor": {
+            "atk": 1585.8700000000001,
+            "maxHp": 5962.704000000001,
+            "def": 132
+          },
+          "victims": [
+            {
+              "uid": 149,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 169,
+              "id": "chess_char_3_09_b",
+              "atk": 434,
+              "maxHp": 1534,
+              "def": 113,
+              "currentHp": 6968.962000000001,
+              "currentDef": 124.30000000000001
+            },
+            {
+              "uid": 109,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 28977.740000000005,
+              "currentDef": 0
+            },
+            {
+              "uid": 82,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 278,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 9035.136,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 4017,
+            "blockCnt": 11
+          },
+          "mods": {
+            "atkFinal": 84825.6501339,
+            "blockCnt": 11
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_4_09_b",
+          "uid": 137,
+          "t": 0,
+          "inheritor": {
+            "atk": 3263.37,
+            "maxHp": 7027.328000000001,
+            "def": 371.8
+          },
+          "victims": [
+            {
+              "uid": 178,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            },
+            {
+              "uid": 149,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 169,
+              "id": "chess_char_3_09_b",
+              "atk": 434,
+              "maxHp": 1534,
+              "def": 113,
+              "currentHp": 6968.962000000001,
+              "currentDef": 124.30000000000001
+            },
+            {
+              "uid": 109,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 28977.740000000005,
+              "currentDef": 0
+            },
+            {
+              "uid": 82,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 278,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 9035.136,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 5126,
+            "blockCnt": 12
+          },
+          "mods": {
+            "atkFinal": 108244.0335042,
+            "blockCnt": 12
+          }
+        }
+      ],
+      "loss": [
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 82,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4602.9,
+          "actorUid": 278,
+          "hpAfter": 5345.500000000002,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 169,
+          "unit": "chess_char_3_09_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4875.7,
+          "actorUid": 149,
+          "hpAfter": 2093.2620000000015,
+          "def": 124.30000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 109,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 149,
+          "hpAfter": 23977.740000000005,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 82,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4602.9,
+          "actorUid": 149,
+          "hpAfter": 742.6000000000022,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 278,
+          "unit": "chess_char_4_12_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4654.6,
+          "actorUid": 149,
+          "hpAfter": 4380.536,
+          "def": 345.40000000000003
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 109,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 169,
+          "hpAfter": 18977.740000000005,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 82,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 742.6000000000022,
+          "actorUid": 169,
+          "hpAfter": 0,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 278,
+          "unit": "chess_char_4_12_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4380.536,
+          "actorUid": 169,
+          "hpAfter": 0,
+          "def": 345.40000000000003
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 149,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4254.2,
+          "actorUid": 178,
+          "hpAfter": 7970.760000000001,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 169,
+          "unit": "chess_char_3_09_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 2093.2620000000015,
+          "actorUid": 178,
+          "hpAfter": 0,
+          "def": 124.30000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 109,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 178,
+          "hpAfter": 13977.740000000005,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 178,
+          "unit": "chess_x_weishu_rc1_op_019_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4868,
+          "actorUid": 137,
+          "hpAfter": 1094.7040000000006,
+          "def": 132
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 149,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4254.2,
+          "actorUid": 137,
+          "hpAfter": 3716.5600000000013,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 109,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 137,
+          "hpAfter": 8977.740000000005,
+          "def": 0
+        }
+      ],
+      "scored": [
+        {
+          "uid": 82,
+          "id": "chess_char_2_07_b",
+          "atk": 720,
+          "maxHp": 2380,
+          "def": 361,
+          "currentHp": 9948.400000000001,
+          "currentDef": 397.1,
+          "healthLoss": 9948.400000000001,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 14231.520000010729,
+          "routeDamage": 14231.520000001416,
+          "afterReturn": 14231.520000001416,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 169,
+          "id": "chess_char_3_09_b",
+          "atk": 434,
+          "maxHp": 1534,
+          "def": 113,
+          "currentHp": 6968.962000000001,
+          "currentDef": 124.30000000000001,
+          "healthLoss": 6968.962000000001,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 59811.840000003576,
+          "routeDamage": 1231632.557924984,
+          "afterReturn": 1231632.557924984,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 109,
+          "id": "chess_char_5_05_b",
+          "atk": 1613,
+          "maxHp": 6155,
+          "def": 0,
+          "currentHp": 28977.740000000005,
+          "currentDef": 0,
+          "healthLoss": 20000,
+          "firstDeath": null,
+          "firstDeathReason": null,
+          "returnAt": null,
+          "baseRouteDamage": 55524.54999999702,
+          "routeDamage": 323188.87044352293,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 278,
+          "id": "chess_char_4_12_b",
+          "atk": 792,
+          "maxHp": 2232,
+          "def": 314,
+          "currentHp": 9035.136,
+          "currentDef": 345.40000000000003,
+          "healthLoss": 9035.136,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 25832.400000000373,
+          "routeDamage": 248886.0003696028,
+          "afterReturn": 248886.0003696028,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 149,
+          "id": "chess_char_1_04_b",
+          "atk": 458,
+          "maxHp": 3020,
+          "def": 678,
+          "currentHp": 12224.960000000001,
+          "currentDef": 745.8000000000001,
+          "healthLoss": 8508.4,
+          "firstDeath": null,
+          "firstDeathReason": null,
+          "returnAt": null,
+          "baseRouteDamage": 0,
+          "routeDamage": 0,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 178,
+          "id": "chess_x_weishu_rc1_op_019_b",
+          "atk": 1109,
+          "maxHp": 1473,
+          "def": 120,
+          "currentHp": 5962.704000000001,
+          "currentDef": 132,
+          "healthLoss": 4868,
+          "firstDeath": 31.4,
+          "firstDeathReason": "killed",
+          "returnAt": null,
+          "baseRouteDamage": 2034.426061000675,
+          "routeDamage": 0,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        }
+      ]
+    },
+    {
+      "seed": 20261134,
+      "source": "results/v59-rc3-delivery-egir-devour/20261134-mature-bridge-adaptive-layout.json",
+      "ledger": "history-0.jsonl",
+      "credit": 7351762.271662992,
+      "withoutRouteSameFacing": 533927.9998899028,
+      "facingChanges": [
+        {
+          "uid": 125,
+          "row": 10,
+          "col": 5,
+          "dir": "RIGHT",
+          "to": "DOWN"
+        },
+        {
+          "uid": 58,
+          "row": 9,
+          "col": 3,
+          "dir": "RIGHT",
+          "to": "UP"
+        }
+      ],
+      "inheritance": [
+        {
+          "owner": "p_3",
+          "unit": "chess_char_2_07_b",
+          "uid": 58,
+          "t": 0,
+          "inheritor": {
+            "atk": 1346.4,
+            "maxHp": 9948.400000000001,
+            "def": 397.1
+          },
+          "victims": [
+            {
+              "uid": 73,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 1109,
+            "blockCnt": 1
+          },
+          "mods": {
+            "atkFinal": 23418.3833703,
+            "blockCnt": 1
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_5_05_b",
+          "uid": 254,
+          "t": 0,
+          "inheritor": {
+            "atk": 2306.59,
+            "maxHp": 24915.440000000002,
+            "def": 0
+          },
+          "victims": [
+            {
+              "uid": 58,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 73,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 1829,
+            "blockCnt": 4
+          },
+          "mods": {
+            "atkFinal": 38622.3833943,
+            "blockCnt": 4
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_3_09_b",
+          "uid": 108,
+          "t": 0,
+          "inheritor": {
+            "atk": 907.06,
+            "maxHp": 6968.962000000001,
+            "def": 124.30000000000001
+          },
+          "victims": [
+            {
+              "uid": 125,
+              "id": "chess_char_4_09_b",
+              "atk": 899,
+              "maxHp": 1736,
+              "def": 338,
+              "currentHp": 7027.328000000001,
+              "currentDef": 371.8
+            },
+            {
+              "uid": 226,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 254,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 24915.440000000002,
+              "currentDef": 0
+            },
+            {
+              "uid": 58,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 73,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 4799,
+            "blockCnt": 9
+          },
+          "mods": {
+            "atkFinal": 101338.8834933,
+            "blockCnt": 9
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_4_09_b",
+          "uid": 125,
+          "t": 0,
+          "inheritor": {
+            "atk": 3263.37,
+            "maxHp": 7027.328000000001,
+            "def": 371.8
+          },
+          "victims": [
+            {
+              "uid": 226,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 254,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 24915.440000000002,
+              "currentDef": 0
+            },
+            {
+              "uid": 58,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 73,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 3900,
+            "blockCnt": 9
+          },
+          "mods": {
+            "atkFinal": 82355.00013,
+            "blockCnt": 9
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_1_04_b",
+          "uid": 226,
+          "t": 0,
+          "inheritor": {
+            "atk": 780.89,
+            "maxHp": 12224.960000000001,
+            "def": 745.8000000000001
+          },
+          "victims": [
+            {
+              "uid": 254,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 24915.440000000002,
+              "currentDef": 0
+            },
+            {
+              "uid": 58,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 73,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 3442,
+            "blockCnt": 6
+          },
+          "mods": {
+            "atkFinal": 72683.5667814,
+            "blockCnt": 6
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_4_12_b",
+          "uid": 269,
+          "t": 0,
+          "inheritor": {
+            "atk": 1132.5600000000002,
+            "maxHp": 9035.136,
+            "def": 414.48
+          },
+          "victims": [
+            {
+              "uid": 226,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 254,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 24915.440000000002,
+              "currentDef": 0
+            },
+            {
+              "uid": 58,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 73,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 3900,
+            "blockCnt": 9
+          },
+          "mods": {
+            "atkFinal": 82355.00013,
+            "blockCnt": 9
+          }
+        }
+      ],
+      "loss": [
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 73,
+          "unit": "chess_x_weishu_rc1_op_019_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4868,
+          "actorUid": 58,
+          "hpAfter": 1094.7040000000006,
+          "def": 132
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 58,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4602.9,
+          "actorUid": 254,
+          "hpAfter": 5345.500000000002,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 73,
+          "unit": "chess_x_weishu_rc1_op_019_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 1094.7040000000006,
+          "actorUid": 254,
+          "hpAfter": 0,
+          "def": 132
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 125,
+          "unit": "chess_char_4_09_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4628.2,
+          "actorUid": 108,
+          "hpAfter": 2399.1280000000015,
+          "def": 371.8
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 226,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4254.2,
+          "actorUid": 108,
+          "hpAfter": 7970.760000000001,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 254,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 108,
+          "hpAfter": 19915.440000000002,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 58,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4602.9,
+          "actorUid": 108,
+          "hpAfter": 742.6000000000022,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 226,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4254.2,
+          "actorUid": 125,
+          "hpAfter": 3716.5600000000013,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 254,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 125,
+          "hpAfter": 14915.440000000002,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 58,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 742.6000000000022,
+          "actorUid": 125,
+          "hpAfter": 0,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 254,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 226,
+          "hpAfter": 9915.440000000002,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 226,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 3716.5600000000013,
+          "actorUid": 269,
+          "hpAfter": 0,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 254,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 269,
+          "hpAfter": 4915.440000000002,
+          "def": 0
+        }
+      ],
+      "scored": [
+        {
+          "uid": 73,
+          "id": "chess_x_weishu_rc1_op_019_b",
+          "atk": 1109,
+          "maxHp": 1473,
+          "def": 120,
+          "currentHp": 5962.704000000001,
+          "currentDef": 132,
+          "healthLoss": 5962.704000000001,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 10827.949141265824,
+          "routeDamage": 21836.698134206235,
+          "afterReturn": 21836.698134206235,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 58,
+          "id": "chess_char_2_07_b",
+          "atk": 720,
+          "maxHp": 2380,
+          "def": 361,
+          "currentHp": 9948.400000000001,
+          "currentDef": 397.1,
+          "healthLoss": 9948.400000000001,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 33784.15200001001,
+          "routeDamage": 298528.9687806275,
+          "afterReturn": 298528.9687806275,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 125,
+          "id": "chess_char_4_09_b",
+          "atk": 899,
+          "maxHp": 1736,
+          "def": 338,
+          "currentHp": 7027.328000000001,
+          "currentDef": 371.8,
+          "healthLoss": 4628.2,
+          "firstDeath": null,
+          "firstDeathReason": null,
+          "returnAt": null,
+          "baseRouteDamage": 221851.25001600385,
+          "routeDamage": 3086601.5911864014,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 226,
+          "id": "chess_char_1_04_b",
+          "atk": 458,
+          "maxHp": 3020,
+          "def": 678,
+          "currentHp": 12224.960000000001,
+          "currentDef": 745.8000000000001,
+          "healthLoss": 12224.960000000001,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 70075.16999999434,
+          "routeDamage": 1284961.1753526386,
+          "afterReturn": 1284961.1753526386,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 254,
+          "id": "chess_char_5_05_b",
+          "atk": 1613,
+          "maxHp": 6155,
+          "def": 0,
+          "currentHp": 24915.440000000002,
+          "currentDef": 0,
+          "healthLoss": 20000,
+          "firstDeath": null,
+          "firstDeathReason": null,
+          "returnAt": null,
+          "baseRouteDamage": 46433.880000004545,
+          "routeDamage": 286145.7204023795,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        }
+      ]
+    },
+    {
+      "seed": 20261140,
+      "source": "results/v59-rc3-delivery-egir-devour/20261140-mature-bridge-adaptive-layout.json",
+      "ledger": "history-0.jsonl",
+      "credit": 4995755.177914047,
+      "withoutRouteSameFacing": 323840.9463177901,
+      "facingChanges": [
+        {
+          "uid": 143,
+          "row": 10,
+          "col": 3,
+          "dir": "RIGHT",
+          "to": "UP"
+        },
+        {
+          "uid": 260,
+          "row": 10,
+          "col": 4,
+          "dir": "UP",
+          "to": "RIGHT"
+        },
+        {
+          "uid": 177,
+          "row": 10,
+          "col": 5,
+          "dir": "UP",
+          "to": "DOWN"
+        }
+      ],
+      "inheritance": [
+        {
+          "owner": "p_3",
+          "unit": "chess_x_weishu_rc1_op_019_b",
+          "uid": 118,
+          "t": 0,
+          "inheritor": {
+            "atk": 1585.8700000000001,
+            "maxHp": 6205.749000000002,
+            "def": 132
+          },
+          "victims": [
+            {
+              "uid": 111,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 260,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 24915.440000000002,
+              "currentDef": 0
+            },
+            {
+              "uid": 177,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 292,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 8298.576000000001,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 3583,
+            "blockCnt": 10
+          },
+          "mods": {
+            "atkFinal": 75661.0167861,
+            "blockCnt": 10
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_4_09_b",
+          "uid": 143,
+          "t": 0,
+          "inheritor": {
+            "atk": 3263.37,
+            "maxHp": 7504.728000000001,
+            "def": 371.8
+          },
+          "victims": [
+            {
+              "uid": 118,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 6205.749000000002,
+              "currentDef": 132
+            },
+            {
+              "uid": 111,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 260,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 24915.440000000002,
+              "currentDef": 0
+            },
+            {
+              "uid": 177,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 292,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 8298.576000000001,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 4692,
+            "blockCnt": 11
+          },
+          "mods": {
+            "atkFinal": 99079.40015639999,
+            "blockCnt": 11
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_2_07_b",
+          "uid": 111,
+          "t": 0,
+          "inheritor": {
+            "atk": 1029.6000000000001,
+            "maxHp": 9948.400000000001,
+            "def": 397.1
+          },
+          "victims": [
+            {
+              "uid": 260,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 24915.440000000002,
+              "currentDef": 0
+            },
+            {
+              "uid": 177,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 292,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 8298.576000000001,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 2863,
+            "blockCnt": 7
+          },
+          "mods": {
+            "atkFinal": 60457.0167621,
+            "blockCnt": 7
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_5_05_b",
+          "uid": 260,
+          "t": 0,
+          "inheritor": {
+            "atk": 2306.59,
+            "maxHp": 24915.440000000002,
+            "def": 0
+          },
+          "victims": [
+            {
+              "uid": 177,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 292,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 8298.576000000001,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 1250,
+            "blockCnt": 5
+          },
+          "mods": {
+            "atkFinal": 26395.833375,
+            "blockCnt": 5
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_1_04_b",
+          "uid": 177,
+          "t": 0,
+          "inheritor": {
+            "atk": 654.94,
+            "maxHp": 12224.960000000001,
+            "def": 745.8000000000001
+          },
+          "victims": [
+            {
+              "uid": 292,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 8298.576000000001,
+              "currentDef": 345.40000000000003
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 792,
+            "blockCnt": 2
+          },
+          "mods": {
+            "atkFinal": 16724.4000264,
+            "blockCnt": 2
+          }
+        }
+      ],
+      "loss": [
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 111,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4602.9,
+          "actorUid": 118,
+          "hpAfter": 5345.500000000002,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 260,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 118,
+          "hpAfter": 19915.440000000002,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 177,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4254.2,
+          "actorUid": 118,
+          "hpAfter": 7970.760000000001,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 292,
+          "unit": "chess_char_4_12_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4654.6,
+          "actorUid": 118,
+          "hpAfter": 3643.9760000000006,
+          "def": 345.40000000000003
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 118,
+          "unit": "chess_x_weishu_rc1_op_019_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4868,
+          "actorUid": 143,
+          "hpAfter": 1337.7490000000016,
+          "def": 132
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 111,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4602.9,
+          "actorUid": 143,
+          "hpAfter": 742.6000000000022,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 260,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 143,
+          "hpAfter": 14915.440000000002,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 177,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4254.2,
+          "actorUid": 143,
+          "hpAfter": 3716.5600000000013,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 292,
+          "unit": "chess_char_4_12_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 3643.9760000000006,
+          "actorUid": 143,
+          "hpAfter": 0,
+          "def": 345.40000000000003
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 260,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 111,
+          "hpAfter": 9915.440000000002,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b2",
+          "owner": "p_3",
+          "uid": 177,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 3716.5600000000013,
+          "actorUid": 111,
+          "hpAfter": 0,
+          "def": 745.8000000000001
+        }
+      ],
+      "scored": [
+        {
+          "uid": 111,
+          "id": "chess_char_2_07_b",
+          "atk": 720,
+          "maxHp": 2380,
+          "def": 361,
+          "currentHp": 9948.400000000001,
+          "currentDef": 397.1,
+          "healthLoss": 9205.8,
+          "firstDeath": null,
+          "firstDeathReason": null,
+          "returnAt": null,
+          "baseRouteDamage": 36705.827247997746,
+          "routeDamage": 1122269.6214321218,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 260,
+          "id": "chess_char_5_05_b",
+          "atk": 1613,
+          "maxHp": 6155,
+          "def": 0,
+          "currentHp": 24915.440000000002,
+          "currentDef": 0,
+          "healthLoss": 15000,
+          "firstDeath": null,
+          "firstDeathReason": null,
+          "returnAt": null,
+          "baseRouteDamage": 58875.20519999787,
+          "routeDamage": 362863.1848703753,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 177,
+          "id": "chess_char_1_04_b",
+          "atk": 458,
+          "maxHp": 3020,
+          "def": 678,
+          "currentHp": 12224.960000000001,
+          "currentDef": 745.8000000000001,
+          "healthLoss": 12224.960000000001,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 0,
+          "routeDamage": 0,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 292,
+          "id": "chess_char_4_12_b",
+          "atk": 792,
+          "maxHp": 2232,
+          "def": 314,
+          "currentHp": 8298.576000000001,
+          "currentDef": 345.40000000000003,
+          "healthLoss": 8298.576000000001,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 4848.384000003338,
+          "routeDamage": 5913.504000004381,
+          "afterReturn": 5913.504000004381,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 118,
+          "id": "chess_x_weishu_rc1_op_019_b",
+          "atk": 1109,
+          "maxHp": 1473,
+          "def": 120,
+          "currentHp": 6205.749000000002,
+          "currentDef": 132,
+          "healthLoss": 4868,
+          "firstDeath": 44.63333333333333,
+          "firstDeathReason": "killed",
+          "returnAt": null,
+          "baseRouteDamage": 18824.663949787617,
+          "routeDamage": 894152.6340134311,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        }
+      ]
+    },
+    {
+      "seed": 20261201,
+      "source": "results/v59-rc3-delivery-coverage-devour/20261201-mature-bridge-adaptive-layout.json",
+      "ledger": "history-0.jsonl",
+      "credit": 3813666.5963312257,
+      "withoutRouteSameFacing": 262935.5520196762,
+      "facingChanges": [
+        {
+          "uid": 103,
+          "row": 10,
+          "col": 3,
+          "dir": "DOWN",
+          "to": "UP"
+        },
+        {
+          "uid": 142,
+          "row": 10,
+          "col": 5,
+          "dir": "UP",
+          "to": "DOWN"
+        },
+        {
+          "uid": 197,
+          "row": 9,
+          "col": 3,
+          "dir": "RIGHT",
+          "to": "UP"
+        }
+      ],
+      "inheritance": [
+        {
+          "owner": "p_3",
+          "unit": "chess_char_1_04_b",
+          "uid": 103,
+          "t": 0,
+          "inheritor": {
+            "atk": 654.94,
+            "maxHp": 12224.960000000001,
+            "def": 745.8000000000001
+          },
+          "victims": [
+            {
+              "uid": 66,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 1109,
+            "blockCnt": 1
+          },
+          "mods": {
+            "atkFinal": 23418.3833703,
+            "blockCnt": 1
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_5_05_b",
+          "uid": 197,
+          "t": 0,
+          "inheritor": {
+            "atk": 2306.59,
+            "maxHp": 27962.165000000008,
+            "def": 0
+          },
+          "victims": [
+            {
+              "uid": 103,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 66,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 1567,
+            "blockCnt": 4
+          },
+          "mods": {
+            "atkFinal": 33089.8167189,
+            "blockCnt": 4
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_2_07_b",
+          "uid": 81,
+          "t": 0,
+          "inheritor": {
+            "atk": 1029.6000000000001,
+            "maxHp": 9948.400000000001,
+            "def": 397.1
+          },
+          "victims": [
+            {
+              "uid": 197,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 27962.165000000008,
+              "currentDef": 0
+            },
+            {
+              "uid": 103,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 66,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 3180,
+            "blockCnt": 6
+          },
+          "mods": {
+            "atkFinal": 67151.00010599999,
+            "blockCnt": 6
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_4_09_b",
+          "uid": 142,
+          "t": 0,
+          "inheritor": {
+            "atk": 3263.37,
+            "maxHp": 6931.848000000001,
+            "def": 371.8
+          },
+          "victims": [
+            {
+              "uid": 236,
+              "id": "chess_char_4_12_b",
+              "atk": 792,
+              "maxHp": 2232,
+              "def": 314,
+              "currentHp": 9035.136,
+              "currentDef": 345.40000000000003
+            },
+            {
+              "uid": 81,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 197,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 27962.165000000008,
+              "currentDef": 0
+            },
+            {
+              "uid": 103,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 66,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 4692,
+            "blockCnt": 11
+          },
+          "mods": {
+            "atkFinal": 99079.40015639999,
+            "blockCnt": 11
+          }
+        },
+        {
+          "owner": "p_3",
+          "unit": "chess_char_4_12_b",
+          "uid": 236,
+          "t": 0,
+          "inheritor": {
+            "atk": 1132.5600000000002,
+            "maxHp": 9035.136,
+            "def": 345.40000000000003
+          },
+          "victims": [
+            {
+              "uid": 81,
+              "id": "chess_char_2_07_b",
+              "atk": 720,
+              "maxHp": 2380,
+              "def": 361,
+              "currentHp": 9948.400000000001,
+              "currentDef": 397.1
+            },
+            {
+              "uid": 197,
+              "id": "chess_char_5_05_b",
+              "atk": 1613,
+              "maxHp": 6155,
+              "def": 0,
+              "currentHp": 27962.165000000008,
+              "currentDef": 0
+            },
+            {
+              "uid": 103,
+              "id": "chess_char_1_04_b",
+              "atk": 458,
+              "maxHp": 3020,
+              "def": 678,
+              "currentHp": 12224.960000000001,
+              "currentDef": 745.8000000000001
+            },
+            {
+              "uid": 66,
+              "id": "chess_x_weishu_rc1_op_019_b",
+              "atk": 1109,
+              "maxHp": 1473,
+              "def": 120,
+              "currentHp": 5962.704000000001,
+              "currentDef": 132
+            }
+          ],
+          "nativeMods": {
+            "atkFinal": 3900,
+            "blockCnt": 9
+          },
+          "mods": {
+            "atkFinal": 82355.00013,
+            "blockCnt": 9
+          }
+        }
+      ],
+      "loss": [
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 66,
+          "unit": "chess_x_weishu_rc1_op_019_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4868,
+          "actorUid": 103,
+          "hpAfter": 1094.7040000000006,
+          "def": 132
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 103,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4254.2,
+          "actorUid": 197,
+          "hpAfter": 7970.760000000001,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 66,
+          "unit": "chess_x_weishu_rc1_op_019_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 1094.7040000000006,
+          "actorUid": 197,
+          "hpAfter": 0,
+          "def": 132
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 197,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 81,
+          "hpAfter": 22962.165000000008,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 103,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4254.2,
+          "actorUid": 81,
+          "hpAfter": 3716.5600000000013,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 236,
+          "unit": "chess_char_4_12_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4654.6,
+          "actorUid": 142,
+          "hpAfter": 4380.536,
+          "def": 345.40000000000003
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 81,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4602.9,
+          "actorUid": 142,
+          "hpAfter": 5345.500000000002,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 197,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 142,
+          "hpAfter": 17962.165000000008,
+          "def": 0
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 103,
+          "unit": "chess_char_1_04_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 3716.5600000000013,
+          "actorUid": 142,
+          "hpAfter": 0,
+          "def": 745.8000000000001
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 81,
+          "unit": "chess_char_2_07_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 4602.9,
+          "actorUid": 236,
+          "hpAfter": 742.6000000000022,
+          "def": 397.1
+        },
+        {
+          "t": 0,
+          "field": "b1",
+          "owner": "p_3",
+          "uid": 197,
+          "unit": "chess_char_5_05_b",
+          "kind": "devour-hp-loss",
+          "hpRemoved": 5000,
+          "actorUid": 236,
+          "hpAfter": 12962.165000000008,
+          "def": 0
+        }
+      ],
+      "scored": [
+        {
+          "uid": 66,
+          "id": "chess_x_weishu_rc1_op_019_b",
+          "atk": 1109,
+          "maxHp": 1473,
+          "def": 120,
+          "currentHp": 5962.704000000001,
+          "currentDef": 132,
+          "healthLoss": 5962.704000000001,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 11652.490127658471,
+          "routeDamage": 13635.548366012052,
+          "afterReturn": 13635.548366012052,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 103,
+          "id": "chess_char_1_04_b",
+          "atk": 458,
+          "maxHp": 3020,
+          "def": 678,
+          "currentHp": 12224.960000000001,
+          "currentDef": 745.8000000000001,
+          "healthLoss": 12224.960000000001,
+          "firstDeath": 0,
+          "firstDeathReason": "killed",
+          "returnAt": 0,
+          "baseRouteDamage": 0,
+          "routeDamage": 0,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 197,
+          "id": "chess_char_5_05_b",
+          "atk": 1613,
+          "maxHp": 6155,
+          "def": 0,
+          "currentHp": 27962.165000000008,
+          "currentDef": 0,
+          "healthLoss": 15000,
+          "firstDeath": null,
+          "firstDeathReason": null,
+          "returnAt": null,
+          "baseRouteDamage": 0,
+          "routeDamage": 0,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 236,
+          "id": "chess_char_4_12_b",
+          "atk": 792,
+          "maxHp": 2232,
+          "def": 314,
+          "currentHp": 9035.136,
+          "currentDef": 345.40000000000003,
+          "healthLoss": 4654.6,
+          "firstDeath": null,
+          "firstDeathReason": null,
+          "returnAt": null,
+          "baseRouteDamage": 50025.600000005215,
+          "routeDamage": 1040242.885630196,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        },
+        {
+          "uid": 81,
+          "id": "chess_char_2_07_b",
+          "atk": 720,
+          "maxHp": 2380,
+          "def": 361,
+          "currentHp": 9948.400000000001,
+          "currentDef": 397.1,
+          "healthLoss": 9205.8,
+          "firstDeath": null,
+          "firstDeathReason": null,
+          "returnAt": null,
+          "baseRouteDamage": 69543.96000000648,
+          "routeDamage": 1099552.2317140214,
+          "afterReturn": 0,
+          "afterDeathPeriodic": 0
+        }
+      ]
+    }
+  ]
+}

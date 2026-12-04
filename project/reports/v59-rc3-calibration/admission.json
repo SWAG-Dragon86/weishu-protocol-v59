@@ -1,0 +1,3012 @@
+{
+  "scope": "RC3_NATURAL_RESEARCH_ONLY",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "candidateDigest": "34b30b89b8b7d57b91281c0943a49fd43c54af86697f131b2afbd6c684ecba2c",
+  "formalAccepted": 0,
+  "coverage": {
+    "拉特兰": [
+      20261127,
+      20261131
+    ],
+    "炎": [
+      20261127,
+      20261201
+    ],
+    "谢拉格": [
+      20261201
+    ],
+    "维多利亚": [
+      20261126,
+      20261127,
+      20261131
+    ],
+    "萨尔贡": [
+      20261126
+    ],
+    "阿戈尔": [
+      20261126,
+      20261140,
+      20261201
+    ],
+    "叙拉古": [
+      20261132,
+      20261138,
+      20261140
+    ],
+    "卡西米尔": [
+      20261201
+    ],
+    "莱塔尼亚": [
+      20261131,
+      20261132,
+      20261138,
+      20261140
+    ],
+    "伊比利亚": [
+      20261126,
+      20261127,
+      20261132,
+      20261138
+    ],
+    "乌萨斯": [
+      20261131,
+      20261132,
+      20261138,
+      20261140
+    ]
+  },
+  "priorCoverage": {
+    "拉特兰": [
+      20261126,
+      20261127,
+      20261131,
+      20261140
+    ],
+    "炎": [
+      20261126,
+      20261127
+    ],
+    "谢拉格": [
+      20261124
+    ],
+    "维多利亚": [
+      20261127
+    ],
+    "萨尔贡": [
+      20261126
+    ],
+    "阿戈尔": [
+      20261124,
+      20261126,
+      20261127,
+      20261134
+    ],
+    "叙拉古": [
+      20261124,
+      20261134
+    ],
+    "卡西米尔": [
+      20261124
+    ],
+    "莱塔尼亚": [
+      20261124,
+      20261127,
+      20261131,
+      20261140
+    ],
+    "伊比利亚": [
+      20261126,
+      20261127,
+      20261134
+    ],
+    "乌萨斯": [
+      20261124,
+      20261127,
+      20261131,
+      20261134,
+      20261140
+    ]
+  },
+  "combined": {
+    "拉特兰": [
+      20261126,
+      20261127,
+      20261131,
+      20261140
+    ],
+    "炎": [
+      20261126,
+      20261127,
+      20261201
+    ],
+    "谢拉格": [
+      20261124,
+      20261201
+    ],
+    "维多利亚": [
+      20261126,
+      20261127,
+      20261131
+    ],
+    "萨尔贡": [
+      20261126
+    ],
+    "阿戈尔": [
+      20261124,
+      20261126,
+      20261127,
+      20261134,
+      20261140,
+      20261201
+    ],
+    "叙拉古": [
+      20261124,
+      20261132,
+      20261134,
+      20261138,
+      20261140
+    ],
+    "卡西米尔": [
+      20261124,
+      20261201
+    ],
+    "莱塔尼亚": [
+      20261124,
+      20261127,
+      20261131,
+      20261132,
+      20261138,
+      20261140
+    ],
+    "伊比利亚": [
+      20261126,
+      20261127,
+      20261132,
+      20261134,
+      20261138
+    ],
+    "乌萨斯": [
+      20261124,
+      20261127,
+      20261131,
+      20261132,
+      20261134,
+      20261138,
+      20261140
+    ]
+  },
+  "runs": [
+    {
+      "source": "results/v59-rc3-calibration-paired/20261126-mature-bridge-adaptive-layout.json",
+      "seed": 20261126,
+      "reached": 50,
+      "group": "v59-rc3-calibration-paired",
+      "strategy": "role-layout",
+      "expected": {
+        "seeds": [
+          20261126
+        ],
+        "intent": [
+          "维多利亚",
+          "伊比利亚",
+          "萨尔贡",
+          "阿戈尔"
+        ],
+        "strategy": "role-layout"
+      },
+      "actual": [
+        "维多利亚",
+        "伊比利亚",
+        "萨尔贡",
+        "阿戈尔"
+      ],
+      "native": true,
+      "technicallyAdmitted": true,
+      "minimumDamageMet": true,
+      "status": "RC3_CANDIDATE",
+      "formalAccepted": false,
+      "seats": [
+        {
+          "player": "p_0",
+          "major": "维多利亚",
+          "alive": true,
+          "lp": 20,
+          "layers": 2258,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 2258
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 20,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 79.433,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 892068.8040000001
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 79.433,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 892068.8039999998
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 34,
+              "cost": 102
+            },
+            "buyItem": {
+              "count": 1,
+              "cost": 2
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [
+            {
+              "uid": 215,
+              "from": "chess_item_3_10_e_a",
+              "to": "chess_item_3_10_e_b",
+              "round": 20,
+              "holder": "chess_x_weishu_rc1_op_072_b",
+              "holderUid": 224,
+              "source": "garrison:SERVER_UPGRADE_SELF_EQUIP"
+            }
+          ],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_019",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 137,
+            "damage": 7064949.355242996,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "chargeEvents": 143,
+            "chargeEarned": 14631.759999999973,
+            "cannonShots": 144
+          },
+          "failures": []
+        },
+        {
+          "player": "p_1",
+          "major": "伊比利亚",
+          "alive": true,
+          "lp": 25,
+          "layers": 941,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 941
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 25,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 78.667,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 892068.8039999987
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 78.3,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 892068.8040000013
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 35,
+              "cost": 102
+            },
+            "reward": {
+              "count": 1,
+              "cost": 0
+            },
+            "buyItem": {
+              "count": 17,
+              "cost": 29
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_031",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "dotTicks": 19,
+            "splashCasts": 5
+          },
+          "failures": []
+        },
+        {
+          "player": "p_2",
+          "major": "萨尔贡",
+          "alive": true,
+          "lp": 45,
+          "layers": 1394,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1394
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 45,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 81.433,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 892068.8039999998
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 88.6,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 892068.8040000013
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 38,
+              "cost": 111
+            },
+            "buyItem": {
+              "count": 16,
+              "cost": 35
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_020",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 9,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          },
+          "failures": []
+        },
+        {
+          "player": "p_3",
+          "major": "阿戈尔",
+          "alive": true,
+          "lp": 28,
+          "layers": 2515,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 2515
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 28,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 81.033,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 892068.8040000001
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 78.2,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 892068.8040000002
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 36,
+              "cost": 108
+            },
+            "buyItem": {
+              "count": 25,
+              "cost": 52
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_023",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "growthCredits": 15
+          },
+          "failures": []
+        }
+      ],
+      "boss": {
+        "status": "NATURAL_ABYSS",
+        "endState": "NATIVE_CLEAR",
+        "valid": true,
+        "thresholdMet": true,
+        "playerDamage": 11999999.999999996,
+        "playerShare": 0.9999999999999997,
+        "pool": 12000000,
+        "hpLeft": 0,
+        "damage": 12000000,
+        "share": 1,
+        "seconds": 26.7,
+        "creditedBySeat": {
+          "p_3": 3952297.5206757607,
+          "p_0": 5928073.1387731,
+          "p_1": 1658588.3949487337,
+          "p_2": 461040.9456024002
+        },
+        "poolLedgerAgrees": true,
+        "allDamageAttributed": true,
+        "terrainDamage": 0,
+        "unexplainedDamage": 3.725290298461914e-9,
+        "normalized": null
+      },
+      "technicalBossPassed": true,
+      "walletChanges": 2040,
+      "outcome": null
+    },
+    {
+      "source": "results/v59-rc3-calibration-lethania/20261132-mature-bridge-adaptive-layout.json",
+      "seed": 20261132,
+      "reached": 50,
+      "group": "v59-rc3-calibration-lethania",
+      "strategy": "role-layout",
+      "expected": {
+        "seeds": [
+          20261132
+        ],
+        "intent": [
+          "伊比利亚",
+          "叙拉古",
+          "莱塔尼亚",
+          "乌萨斯"
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_028"
+      },
+      "actual": [
+        "伊比利亚",
+        "叙拉古",
+        "莱塔尼亚",
+        "乌萨斯"
+      ],
+      "native": true,
+      "technicallyAdmitted": true,
+      "minimumDamageMet": true,
+      "status": "RC3_CANDIDATE",
+      "formalAccepted": false,
+      "seats": [
+        {
+          "player": "p_0",
+          "major": "伊比利亚",
+          "alive": true,
+          "lp": 23,
+          "layers": 1216,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1216
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 23,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 78.3,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 891748.8039999986
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 83.6,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 891788.8040000002
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 36,
+              "cost": 106
+            },
+            "reward": {
+              "count": 1,
+              "cost": 0
+            },
+            "buyItem": {
+              "count": 15,
+              "cost": 28
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_031",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "splashCasts": 12,
+            "dotTicks": 32
+          },
+          "failures": []
+        },
+        {
+          "player": "p_1",
+          "major": "叙拉古",
+          "alive": true,
+          "lp": 35,
+          "layers": 1086,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1086
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 35,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 84.2,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 891388.8039999972
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 87.1,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 891188.8039999953
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 37,
+              "cost": 109
+            },
+            "buyItem": {
+              "count": 16,
+              "cost": 26
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_024",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 2,
+            "damage": 2,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "ambushes": 2
+          },
+          "failures": []
+        },
+        {
+          "player": "p_2",
+          "major": "莱塔尼亚",
+          "alive": true,
+          "lp": 15,
+          "layers": 816,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 816
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 15,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 94.867,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 891108.8039999997
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 90.867,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 890708.8040000034
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 35,
+              "cost": 103
+            },
+            "buyItem": {
+              "count": 16,
+              "cost": 30
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_028",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 5,
+            "damage": 622227.1617113901,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "discords": 5
+          },
+          "failures": []
+        },
+        {
+          "player": "p_3",
+          "major": "乌萨斯",
+          "alive": true,
+          "lp": 21,
+          "layers": 949,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 949
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 21,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 86,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 891148.8039999991
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 86,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 891148.8039999998
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 35,
+              "cost": 99
+            },
+            "buyItem": {
+              "count": 21,
+              "cost": 40
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_033",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "countryStarts": 3,
+            "countryRefreshes": 6,
+            "countryBoostedHits": 96
+          },
+          "failures": []
+        }
+      ],
+      "boss": {
+        "status": "NATURAL_ABYSS",
+        "endState": "NATIVE_CLEAR",
+        "valid": true,
+        "thresholdMet": true,
+        "playerDamage": 11999199.999999939,
+        "playerShare": 0.9999333333333282,
+        "pool": 12000000,
+        "hpLeft": 0,
+        "damage": 12000000,
+        "share": 1,
+        "seconds": 45.06666666666666,
+        "creditedBySeat": {
+          "p_1": 1014579.8294720028,
+          "p_3": 5488979.376872282,
+          "p_0": 4112806.1808914635,
+          "p_2": 1382834.6127641909
+        },
+        "poolLedgerAgrees": true,
+        "allDamageAttributed": false,
+        "terrainDamage": 800,
+        "unexplainedDamage": 6.146728992462158e-8,
+        "normalized": null
+      },
+      "technicalBossPassed": true,
+      "walletChanges": 1808,
+      "outcome": null
+    },
+    {
+      "source": "results/v59-rc3-calibration-siracusa/20261138-mature-bridge-adaptive-layout.json",
+      "seed": 20261138,
+      "reached": 50,
+      "group": "v59-rc3-calibration-siracusa",
+      "strategy": "role-layout",
+      "expected": {
+        "seeds": [
+          20261138
+        ],
+        "intent": [
+          "伊比利亚",
+          "叙拉古",
+          "莱塔尼亚",
+          "乌萨斯"
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_025"
+      },
+      "actual": [
+        "伊比利亚",
+        "叙拉古",
+        "莱塔尼亚",
+        "乌萨斯"
+      ],
+      "native": true,
+      "technicallyAdmitted": true,
+      "minimumDamageMet": true,
+      "status": "RC3_CANDIDATE",
+      "formalAccepted": false,
+      "seats": [
+        {
+          "player": "p_0",
+          "major": "伊比利亚",
+          "alive": true,
+          "lp": 25,
+          "layers": 756,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 756
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 25,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 74.8,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1408790.9283333332
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 74.8,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1408833.595000001
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 38,
+              "cost": 111
+            },
+            "buyItem": {
+              "count": 24,
+              "cost": 42
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_031",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "dotTicks": 9,
+            "splashCasts": 2
+          },
+          "failures": []
+        },
+        {
+          "player": "p_1",
+          "major": "叙拉古",
+          "alive": true,
+          "lp": 28,
+          "layers": 1302,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1302
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 28,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 83.933,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1407676.2616666625
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 88.767,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1410633.5949999918
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 35,
+              "cost": 105
+            },
+            "buyItem": {
+              "count": 21,
+              "cost": 41
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_025",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 5,
+            "damage": 8698623.81873888,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          },
+          "failures": []
+        },
+        {
+          "player": "p_2",
+          "major": "莱塔尼亚",
+          "alive": true,
+          "lp": 29,
+          "layers": 652,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 652
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 29,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 118.567,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1416468.2616666679
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 99.867,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1412630.9283333307
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 33,
+              "cost": 97
+            },
+            "buyItem": {
+              "count": 11,
+              "cost": 23
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_029",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "variations": 4
+          },
+          "failures": []
+        },
+        {
+          "player": "p_3",
+          "major": "乌萨斯",
+          "alive": true,
+          "lp": 45,
+          "layers": 972,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 972
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 45,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 83.333,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1407476.26166667
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 83.333,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1407476.261666664
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 37,
+              "cost": 107
+            },
+            "buyItem": {
+              "count": 17,
+              "cost": 31
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_033",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "countryStarts": 2,
+            "countryRefreshes": 2,
+            "countryBoostedHits": 1
+          },
+          "failures": []
+        }
+      ],
+      "boss": {
+        "status": "NATURAL_ABYSS",
+        "endState": "NATIVE_CLEAR",
+        "valid": true,
+        "thresholdMet": true,
+        "playerDamage": 11999079.99999999,
+        "playerShare": 0.9999233333333326,
+        "pool": 12000000,
+        "hpLeft": 0,
+        "damage": 12000000,
+        "share": 1,
+        "seconds": 28.666666666666668,
+        "creditedBySeat": {
+          "p_1": 9641871.744418077,
+          "p_0": 1507657.472798944,
+          "p_2": 744803.0241030029,
+          "p_3": 104747.75867996797
+        },
+        "poolLedgerAgrees": true,
+        "allDamageAttributed": false,
+        "terrainDamage": 920,
+        "unexplainedDamage": 9.313225746154785e-9,
+        "normalized": null
+      },
+      "technicalBossPassed": true,
+      "walletChanges": 1711,
+      "outcome": null
+    },
+    {
+      "source": "results/v59-rc3-calibration-merit/20261131-mature-bridge-adaptive-layout.json",
+      "seed": 20261131,
+      "reached": 50,
+      "group": "v59-rc3-calibration-merit",
+      "strategy": "role-layout",
+      "expected": {
+        "seeds": [
+          20261131
+        ],
+        "intent": [
+          "维多利亚",
+          "拉特兰",
+          "莱塔尼亚",
+          "乌萨斯"
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_032"
+      },
+      "actual": [
+        "维多利亚",
+        "拉特兰",
+        "莱塔尼亚",
+        "乌萨斯"
+      ],
+      "native": true,
+      "technicallyAdmitted": true,
+      "minimumDamageMet": true,
+      "status": "RC3_CANDIDATE",
+      "formalAccepted": false,
+      "seats": [
+        {
+          "player": "p_0",
+          "major": "维多利亚",
+          "alive": true,
+          "lp": 32,
+          "layers": 2337,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 2337
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 32,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 90.367,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1407479.9575000007
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 83.8,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1413719.9575000005
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 33,
+              "cost": 96
+            },
+            "reward": {
+              "count": 3,
+              "cost": 0
+            },
+            "buyItem": {
+              "count": 4,
+              "cost": 9
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [
+            {
+              "uid": 234,
+              "from": "chess_item_2_03_e_a",
+              "to": "chess_item_2_03_e_b",
+              "round": 20,
+              "holder": "chess_x_weishu_rc1_op_072_b",
+              "holderUid": 241,
+              "source": "garrison:SERVER_UPGRADE_SELF_EQUIP"
+            }
+          ],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_019",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 135,
+            "damage": 7020007.356625265,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "chargeEvents": 142,
+            "chargeEarned": 14978.159999999956,
+            "cannonShots": 149
+          },
+          "failures": []
+        },
+        {
+          "player": "p_1",
+          "major": "拉特兰",
+          "alive": true,
+          "lp": 19,
+          "layers": 1302,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1302
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 19,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 91.333,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1410839.957499995
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 88.767,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1412599.9574999928
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 33,
+              "cost": 99
+            },
+            "buyItem": {
+              "count": 23,
+              "cost": 39
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_013",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "casts": 7
+          },
+          "failures": []
+        },
+        {
+          "player": "p_2",
+          "major": "莱塔尼亚",
+          "alive": true,
+          "lp": 22,
+          "layers": 702,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 702
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 22,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 97.667,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1420064.9575000037
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 96.733,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1417104.9574999942
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 36,
+              "cost": 106
+            },
+            "buyItem": {
+              "count": 11,
+              "cost": 23
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_029",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "variations": 6
+          },
+          "failures": []
+        },
+        {
+          "player": "p_3",
+          "major": "乌萨斯",
+          "alive": true,
+          "lp": 22,
+          "layers": 970,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 970
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 22,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 75.367,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1414639.9575000007
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 83.9,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 1414599.9575000007
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 36,
+              "cost": 102
+            },
+            "buyItem": {
+              "count": 18,
+              "cost": 33
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_032",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "merit": 4
+          },
+          "failures": []
+        }
+      ],
+      "boss": {
+        "status": "NATURAL_ABYSS",
+        "endState": "NATIVE_CLEAR",
+        "valid": true,
+        "thresholdMet": true,
+        "playerDamage": 11999080.000000013,
+        "playerShare": 0.9999233333333344,
+        "pool": 12000000,
+        "hpLeft": 0,
+        "damage": 12000000,
+        "share": 1,
+        "seconds": 36.266666666666666,
+        "creditedBySeat": {
+          "p_2": 5228840.945999411,
+          "p_3": 1619234.8899845867,
+          "p_0": 4917892.105456014,
+          "p_1": 233112.05856000015
+        },
+        "poolLedgerAgrees": true,
+        "allDamageAttributed": false,
+        "terrainDamage": 920,
+        "unexplainedDamage": 0,
+        "normalized": null
+      },
+      "technicalBossPassed": true,
+      "walletChanges": 1957,
+      "outcome": null
+    },
+    {
+      "source": "results/v59-rc3-calibration-devour/20261140-mature-bridge-adaptive-layout.json",
+      "seed": 20261140,
+      "reached": 50,
+      "group": "v59-rc3-calibration-devour",
+      "strategy": "role-layout",
+      "expected": {
+        "seeds": [
+          20261140
+        ],
+        "intent": [
+          "莱塔尼亚",
+          "叙拉古",
+          "乌萨斯",
+          "阿戈尔"
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_022"
+      },
+      "actual": [
+        "莱塔尼亚",
+        "叙拉古",
+        "乌萨斯",
+        "阿戈尔"
+      ],
+      "native": true,
+      "technicallyAdmitted": false,
+      "minimumDamageMet": true,
+      "status": "RC3_CANDIDATE",
+      "formalAccepted": false,
+      "seats": [
+        {
+          "player": "p_0",
+          "major": "莱塔尼亚",
+          "alive": true,
+          "lp": 25,
+          "layers": 703,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 703
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 25,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 64.6,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 623616.8647499995
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 63.833,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 623616.8647499996
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 35,
+              "cost": 105
+            },
+            "buyItem": {
+              "count": 17,
+              "cost": 31
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_029",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "variations": 6
+          },
+          "failures": []
+        },
+        {
+          "player": "p_1",
+          "major": "叙拉古",
+          "alive": true,
+          "lp": 28,
+          "layers": 1316,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1316
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 28,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 87.067,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 636946.2990000006
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 87,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 636946.2990000001
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 37,
+              "cost": 109
+            },
+            "buyItem": {
+              "count": 19,
+              "cost": 39
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_024",
+          "routeEvents": {},
+          "failures": [
+            "ROUTE_BATTLE_EVENT"
+          ]
+        },
+        {
+          "player": "p_2",
+          "major": "乌萨斯",
+          "alive": true,
+          "lp": 20,
+          "layers": 871,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 871
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 20,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 88,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 628060.0094999996
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 81.867,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 628060.0094999999
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 34,
+              "cost": 96
+            },
+            "buyItem": {
+              "count": 19,
+              "cost": 40
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_033",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "countryStarts": 3,
+            "countryRefreshes": 5,
+            "countryBoostedHits": 88
+          },
+          "failures": []
+        },
+        {
+          "player": "p_3",
+          "major": "阿戈尔",
+          "alive": true,
+          "lp": 42,
+          "layers": 892,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 892
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 42,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 83.533,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 623616.8647500001
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 81.9,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 623616.8647500001
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 33,
+              "cost": 99
+            },
+            "reward": {
+              "count": 1,
+              "cost": 0
+            },
+            "buyItem": {
+              "count": 28,
+              "cost": 51
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_022",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 4,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          },
+          "failures": []
+        }
+      ],
+      "boss": {
+        "status": "NATURAL_ABYSS",
+        "endState": "NATIVE_CLEAR",
+        "valid": true,
+        "thresholdMet": true,
+        "playerDamage": 11999159.999999976,
+        "playerShare": 0.999929999999998,
+        "pool": 12000000,
+        "hpLeft": 0,
+        "damage": 12000000,
+        "share": 1,
+        "seconds": 43.06666666666666,
+        "creditedBySeat": {
+          "p_1": 1491360.4259741583,
+          "p_3": 990847.7266799951,
+          "p_2": 5618654.86112553,
+          "p_0": 3898296.986220293
+        },
+        "poolLedgerAgrees": true,
+        "allDamageAttributed": false,
+        "terrainDamage": 840,
+        "unexplainedDamage": 2.421438694000244e-8,
+        "normalized": null
+      },
+      "technicalBossPassed": false,
+      "walletChanges": 1783,
+      "outcome": null
+    },
+    {
+      "source": "results/v59-rc3-calibration-yan/20261201-mature-bridge-adaptive-layout.json",
+      "seed": 20261201,
+      "reached": 50,
+      "group": "v59-rc3-calibration-yan",
+      "strategy": "role-layout",
+      "expected": {
+        "seeds": [
+          20261201
+        ],
+        "intent": [
+          "谢拉格",
+          "卡西米尔",
+          "炎",
+          "阿戈尔"
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_014"
+      },
+      "actual": [
+        "谢拉格",
+        "卡西米尔",
+        "炎",
+        "阿戈尔"
+      ],
+      "native": true,
+      "technicallyAdmitted": true,
+      "minimumDamageMet": true,
+      "status": "RC3_CANDIDATE",
+      "formalAccepted": false,
+      "seats": [
+        {
+          "player": "p_0",
+          "major": "谢拉格",
+          "alive": true,
+          "lp": 8,
+          "layers": 923,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 923
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 8,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 230,
+              "leaks": 2,
+              "leakTypes": {
+                "enemy_1404_msnip": {
+                  "count": 2,
+                  "lpWeight": 2
+                }
+              },
+              "damage": 525384.3165
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 81.967,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 560302.8564999998
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 29,
+              "cost": 85
+            },
+            "reward": {
+              "count": 3,
+              "cost": 0
+            },
+            "buyItem": {
+              "count": 21,
+              "cost": 37
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_016",
+          "routeEvents": {
+            "openings": 1,
+            "refreshes": 3,
+            "damageHits": 1,
+            "damage": 120375,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          },
+          "failures": []
+        },
+        {
+          "player": "p_1",
+          "major": "卡西米尔",
+          "alive": true,
+          "lp": 9,
+          "layers": 1935,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1935
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 9,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 77.233,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 560982.8565000001
+            },
+            {
+              "round": 48,
+              "kind": "unite",
+              "seconds": 8.867,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 34398.54
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 77.233,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 560982.8564999999
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 33,
+              "cost": 99
+            },
+            "reward": {
+              "count": 1,
+              "cost": 0
+            },
+            "buyItem": {
+              "count": 17,
+              "cost": 35
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_026",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 3,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          },
+          "failures": []
+        },
+        {
+          "player": "p_2",
+          "major": "炎",
+          "alive": true,
+          "lp": 24,
+          "layers": 1461,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1461
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 24,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 109.733,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 539982.8564999999
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 117.9,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 538302.8564999998
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 28,
+              "cost": 84
+            },
+            "buyItem": {
+              "count": 24,
+              "cost": 47
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_014",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 30,
+            "damage": 6826961.628538811,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "burnAttempts": 27,
+            "emberTicks": 6
+          },
+          "failures": []
+        },
+        {
+          "player": "p_3",
+          "major": "阿戈尔",
+          "alive": true,
+          "lp": 15,
+          "layers": 1685,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1685
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 15,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 122.7,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 531868.4565000001
+            },
+            {
+              "round": 48,
+              "kind": "unite",
+              "seconds": 8.867,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 0
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 125,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 530450.0565000001
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 34,
+              "cost": 102
+            },
+            "buyItem": {
+              "count": 18,
+              "cost": 32
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_023",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "growthCredits": 8
+          },
+          "failures": []
+        }
+      ],
+      "boss": {
+        "status": "NATURAL_ABYSS",
+        "endState": "NATIVE_CLEAR",
+        "valid": true,
+        "thresholdMet": true,
+        "playerDamage": 11999440.000000015,
+        "playerShare": 0.9999533333333346,
+        "pool": 12000000,
+        "hpLeft": 0,
+        "damage": 12000000,
+        "share": 1,
+        "seconds": 28.3,
+        "creditedBySeat": {
+          "p_3": 269947.52128420316,
+          "p_1": 3733813.42972516,
+          "p_0": 173606.91056344658,
+          "p_2": 7822072.138427204
+        },
+        "poolLedgerAgrees": true,
+        "allDamageAttributed": false,
+        "terrainDamage": 560,
+        "unexplainedDamage": 0,
+        "normalized": null
+      },
+      "technicalBossPassed": true,
+      "walletChanges": 2032,
+      "outcome": null
+    },
+    {
+      "source": "results/v59-rc3-calibration-salvo/20261127-mature-bridge-adaptive-layout.json",
+      "seed": 20261127,
+      "reached": 50,
+      "group": "v59-rc3-calibration-salvo",
+      "strategy": "role-layout",
+      "expected": {
+        "seeds": [
+          20261127
+        ],
+        "intent": [
+          "拉特兰",
+          "炎",
+          "伊比利亚",
+          "维多利亚"
+        ],
+        "strategy": "role-layout",
+        "route": "legacy_rule_012"
+      },
+      "actual": [
+        "拉特兰",
+        "炎",
+        "伊比利亚",
+        "维多利亚"
+      ],
+      "native": true,
+      "technicallyAdmitted": true,
+      "minimumDamageMet": true,
+      "status": "RC3_CANDIDATE",
+      "formalAccepted": false,
+      "seats": [
+        {
+          "player": "p_0",
+          "major": "拉特兰",
+          "alive": true,
+          "lp": 28,
+          "layers": 1197,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1197
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 28,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 84.567,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 947119.4850000012
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 84.233,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 950559.4849999981
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 31,
+              "cost": 93
+            },
+            "buyItem": {
+              "count": 18,
+              "cost": 35
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_012",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 3,
+            "addedRounds": 597,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          },
+          "failures": []
+        },
+        {
+          "player": "p_1",
+          "major": "炎",
+          "alive": true,
+          "lp": 45,
+          "layers": 993,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 993
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 45,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 82.967,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 953839.4850000005
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 83.133,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 953719.4850000005
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 30,
+              "cost": 90
+            },
+            "buyItem": {
+              "count": 26,
+              "cost": 46
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_014",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 23,
+            "damage": 2344993.3276769877,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "burnAttempts": 16,
+            "emberTicks": 9
+          },
+          "failures": []
+        },
+        {
+          "player": "p_2",
+          "major": "伊比利亚",
+          "alive": true,
+          "lp": 29,
+          "layers": 942,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 942
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 29,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 76.8,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 954359.4849999989
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 81.8,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 954359.4850000002
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 37,
+              "cost": 111
+            },
+            "reward": {
+              "count": 1,
+              "cost": 0
+            },
+            "buyItem": {
+              "count": 19,
+              "cost": 37
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_031",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "splashCasts": 4,
+            "dotTicks": 14
+          },
+          "failures": []
+        },
+        {
+          "player": "p_3",
+          "major": "维多利亚",
+          "alive": true,
+          "lp": 25,
+          "layers": 2330,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 2330
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 25,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 82.833,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 953599.4849999996
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 82.833,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 953599.4849999999
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 36,
+              "cost": 108
+            },
+            "buyItem": {
+              "count": 2,
+              "cost": 3
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [
+            {
+              "uid": 130,
+              "from": "chess_item_3_06_e_a",
+              "to": "chess_item_3_06_e_b",
+              "round": 16,
+              "holder": "chess_x_weishu_rc1_op_072_a",
+              "holderUid": 71,
+              "source": "garrison:SERVER_UPGRADE_SELF_EQUIP"
+            },
+            {
+              "uid": 148,
+              "from": "chess_item_2_03_e_a",
+              "to": "chess_item_2_03_e_b",
+              "round": 17,
+              "holder": "chess_x_weishu_rc1_op_072_a",
+              "holderUid": 71,
+              "source": "garrison:SERVER_UPGRADE_SELF_EQUIP"
+            },
+            {
+              "uid": 166,
+              "from": "chess_item_3_06_e_a",
+              "to": "chess_item_3_06_e_b",
+              "round": 18,
+              "holder": "chess_x_weishu_rc1_op_072_b",
+              "holderUid": 179,
+              "source": "garrison:SERVER_UPGRADE_SELF_EQUIP"
+            },
+            {
+              "uid": 215,
+              "from": "chess_item_4_04_e_a",
+              "to": "chess_item_4_04_e_b",
+              "round": 20,
+              "holder": "chess_x_weishu_rc1_op_072_b",
+              "holderUid": 179,
+              "source": "garrison:SERVER_UPGRADE_SELF_EQUIP"
+            }
+          ],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_019",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 92,
+            "damage": 4883482.32,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "chargeEvents": 91,
+            "chargeEarned": 9573.2,
+            "cannonShots": 95
+          },
+          "failures": []
+        }
+      ],
+      "boss": {
+        "status": "NATURAL_ABYSS",
+        "endState": "NATIVE_CLEAR",
+        "valid": true,
+        "thresholdMet": true,
+        "playerDamage": 11998920.000000032,
+        "playerShare": 0.9999100000000026,
+        "pool": 12000000,
+        "hpLeft": 0,
+        "damage": 12000000,
+        "share": 1,
+        "seconds": 31.5,
+        "creditedBySeat": {
+          "p_3": 4275687.528821893,
+          "p_2": 4711174.449651069,
+          "p_0": 132837.5836000001,
+          "p_1": 2879220.4379270696
+        },
+        "poolLedgerAgrees": true,
+        "allDamageAttributed": false,
+        "terrainDamage": 1080,
+        "unexplainedDamage": 0,
+        "normalized": null
+      },
+      "technicalBossPassed": true,
+      "walletChanges": 2048,
+      "outcome": null
+    },
+    {
+      "source": "results/v59-rc3-calibration-devour-debt/20261140-mature-bridge-adaptive-layout.json",
+      "seed": 20261140,
+      "reached": 50,
+      "group": "v59-rc3-calibration-devour-debt",
+      "strategy": "role-layout",
+      "expected": {
+        "seeds": [
+          20261140
+        ],
+        "intent": [
+          "莱塔尼亚",
+          "叙拉古",
+          "乌萨斯",
+          "阿戈尔"
+        ],
+        "strategy": "role-layout",
+        "routes": [
+          "legacy_rule_022",
+          "legacy_rule_025"
+        ]
+      },
+      "actual": [
+        "莱塔尼亚",
+        "叙拉古",
+        "乌萨斯",
+        "阿戈尔"
+      ],
+      "native": true,
+      "technicallyAdmitted": true,
+      "minimumDamageMet": true,
+      "status": "RC3_CANDIDATE",
+      "formalAccepted": false,
+      "seats": [
+        {
+          "player": "p_0",
+          "major": "莱塔尼亚",
+          "alive": true,
+          "lp": 25,
+          "layers": 703,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 703
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 25,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 64.6,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 623616.8647499995
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 63.833,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 623616.8647499996
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 35,
+              "cost": 105
+            },
+            "buyItem": {
+              "count": 17,
+              "cost": 31
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_029",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "variations": 3
+          },
+          "failures": []
+        },
+        {
+          "player": "p_1",
+          "major": "叙拉古",
+          "alive": true,
+          "lp": 28,
+          "layers": 1322,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 1322
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 28,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 81.9,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 636946.2989999998
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 87.633,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 636946.298999999
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 37,
+              "cost": 109
+            },
+            "buyItem": {
+              "count": 19,
+              "cost": 39
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_025",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 6,
+            "damage": 10450099.745145217,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          },
+          "failures": []
+        },
+        {
+          "player": "p_2",
+          "major": "乌萨斯",
+          "alive": true,
+          "lp": 20,
+          "layers": 871,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 871
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 20,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 88,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 628060.0094999996
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 81.867,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 628060.0094999999
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 34,
+              "cost": 96
+            },
+            "buyItem": {
+              "count": 19,
+              "cost": 40
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_033",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 0,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0,
+            "countryStarts": 2,
+            "countryRefreshes": 3,
+            "countryBoostedHits": 12
+          },
+          "failures": []
+        },
+        {
+          "player": "p_3",
+          "major": "阿戈尔",
+          "alive": true,
+          "lp": 42,
+          "layers": 892,
+          "deployed": 8,
+          "targetElite": 8,
+          "equipment": 16,
+          "bondState": {
+            "count": 8,
+            "active": true,
+            "tier": 2,
+            "layers": 892
+          },
+          "lastLivingRound": 50,
+          "eliminationRound": null,
+          "lastLivingLp": 42,
+          "relevantCombat": [
+            {
+              "round": 48,
+              "kind": "normal",
+              "seconds": 83.533,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 623616.8647500001
+            },
+            {
+              "round": 49,
+              "kind": "normal",
+              "seconds": 81.9,
+              "leaks": 0,
+              "leakTypes": {},
+              "damage": 623616.8647500001
+            }
+          ],
+          "missingTargetElites": [],
+          "transactions": {
+            "buy": {
+              "count": 33,
+              "cost": 99
+            },
+            "reward": {
+              "count": 1,
+              "cost": 0
+            },
+            "buyItem": {
+              "count": 28,
+              "cost": 51
+            }
+          },
+          "verifiedItemSources": 16,
+          "verifiedPrepUpgrades": [],
+          "verifiedMerges": 8,
+          "verifiedLoadouts": 8,
+          "loadoutDifferences": [],
+          "chosen": "legacy_rule_022",
+          "routeEvents": {
+            "openings": 0,
+            "refreshes": 0,
+            "damageHits": 0,
+            "damage": 0,
+            "devours": 4,
+            "stackCasts": 0,
+            "slowFields": 0,
+            "ammoCasts": 0,
+            "addedRounds": 0,
+            "champions": 0,
+            "guardTriggers": 0,
+            "oathPulses": 0
+          },
+          "failures": []
+        }
+      ],
+      "boss": {
+        "status": "NATURAL_ABYSS",
+        "endState": "NATIVE_CLEAR",
+        "valid": true,
+        "thresholdMet": true,
+        "playerDamage": 11999520.000000022,
+        "playerShare": 0.9999600000000018,
+        "pool": 12000000,
+        "hpLeft": 0,
+        "damage": 12000000,
+        "share": 1,
+        "seconds": 23.066666666666666,
+        "creditedBySeat": {
+          "p_1": 11155373.038903553,
+          "p_3": 201139.10452876723,
+          "p_2": 471775.84534359764,
+          "p_0": 171232.0112241045
+        },
+        "poolLedgerAgrees": true,
+        "allDamageAttributed": false,
+        "terrainDamage": 480,
+        "unexplainedDamage": 0,
+        "normalized": null
+      },
+      "technicalBossPassed": true,
+      "walletChanges": 1783,
+      "outcome": null
+    }
+  ]
+}

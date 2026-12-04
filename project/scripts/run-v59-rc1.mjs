@@ -11,7 +11,7 @@ const [mode,...commandArgs]=process.argv.slice(2);
 const auditArg=commandArgs.find(arg=>arg.startsWith('--rc2-policy='));
 const rc2Policy=auditArg?.split('=')[1]??(traitRedesign&&mode==='natural'?'transition':undefined);
 assert.ok(!auditArg || (mode==='natural' && ['fixed','transition'].includes(rc2Policy)));
-const args=commandArgs.filter(arg=>arg!==auditArg && !['--rc2-final','--trait-v12','--rc3-final-balance','--rc3-pilot'].includes(arg));
+const args=commandArgs.filter(arg=>arg!==auditArg && !['--rc2-final','--trait-v12','--rc3-final-balance','--rc3-calibration','--rc3-pilot'].includes(arg));
 assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','verify'].includes(mode),
   'Choose prepare, natural, routes, marginal, browser, browser-combat or verify');
 function readManifest() {

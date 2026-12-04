@@ -1,0 +1,13 @@
+{
+  "legacy_rule_014": [{"anchorDelta":2.4},{"anchorDelta":3.5},{"anchorDelta":2.4,"fields":{"cooldownConversionRatio":2}}],
+  "legacy_rule_022": [
+    {"anchorDelta":8,"layout":"carry-chain"},{"anchorDelta":13,"layout":"carry-chain"},{"anchorDelta":20,"layout":"carry-chain"},
+    {"anchorDelta":13,"layout":"UP"},{"anchorDelta":13,"layout":"RIGHT"},{"anchorDelta":13,"layout":"DOWN"},{"anchorDelta":13,"layout":"LEFT"}
+  ],
+  "legacy_rule_025": [{"anchorDelta":11},{"anchorDelta":12}],
+  "legacy_rule_029": [{"anchorDelta":1.85},{"anchorDelta":2.05}],
+  "legacy_rule_030": [{"anchorDelta":180},{"anchorDelta":220}],
+  "legacy_rule_031": [{"anchorDelta":11},{"anchorDelta":13}],
+  "legacy_rule_032": [{"anchorDelta":1200},{"anchorDelta":1350}],
+  "legacy_rule_033": [{"anchorDelta":5.5},{"anchorDelta":6.6}]
+}

@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash, randomUUID } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
-import { engine, root, rc3Balance, rc3Pilot, reportFolder, candidateDigest, traitDigest, prepareRc1 } from './prepare-v59-rc1.mjs';
+import { engine, root, rc3Balance, rc3Pilot, rc3Calibration, reportFolder, candidateDigest, traitDigest, prepareRc1 } from './prepare-v59-rc1.mjs';
 
 assert.ok(rc3Balance&&!rc3Pilot,'Use --rc3-final-balance');
 const report=path.join(root,'reports',reportFolder);
@@ -51,10 +51,12 @@ function execute(args){
   assert.equal(child.status,0,args.join(' '));
 }
 const out=path.join(root,'results',tag);
-execute(['scripts/run-v59-rc1.mjs','natural','--rc3-final-balance','--seed-list',String(baseline.seed),
+const profileFlag=rc3Calibration?'--rc3-calibration':'--rc3-final-balance';
+execute(['scripts/run-v59-rc1.mjs','natural',profileFlag,'--seed-list',String(baseline.seed),
   '--research-roster='+baseline.expected.strategy,'--out',out,
-  ...(baseline.expected.route?['--research-choice',baseline.expected.route]:[])]);
-execute(['scripts/report-v59-rc1.mjs','--rc3-final-balance','--fresh-result='+tag]);
+  ...(baseline.expected.routes??(baseline.expected.route?[baseline.expected.route]:[]))
+    .flatMap(route=>['--research-choice',route])]);
+execute(['scripts/report-v59-rc1.mjs',profileFlag,'--fresh-result='+tag]);
 const result=load(path.join(report,'admission-'+tag+'.json'));
 assert.equal(result.runs.length,1);
 const run=result.runs[0];

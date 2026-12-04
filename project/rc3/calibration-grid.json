@@ -1,0 +1,20 @@
+{
+  "legacy_rule_012": [{"anchorDelta":0.7},{"anchorDelta":1.5},{"anchorDelta":3}],
+  "legacy_rule_013": [{"anchorDelta":0.72},{"anchorDelta":0.85}],
+  "legacy_rule_014": [{"anchorDelta":0.9},{"anchorDelta":1.6},{"fields":{"cooldownConversionRatio":2}},{"fields":{"cooldownConversionRatio":3}},{"fields":{"emberBase":7000}}],
+  "legacy_rule_015": [{"anchorDelta":0.65},{"anchorDelta":1.4},{"anchorDelta":2.3}],
+  "legacy_rule_020": [{"anchorDelta":1.5},{"anchorDelta":4}],
+  "legacy_rule_021": [{"anchorDelta":0.15},{"anchorDelta":0.35}],
+  "legacy_rule_022": [{"anchorDelta":4},{"anchorDelta":8},{"anchorDelta":13},{"anchorDelta":20}],
+  "legacy_rule_023": [{"anchorDelta":2.5},{"anchorDelta":5},{"anchorDelta":10}],
+  "legacy_rule_024": [{"anchorDelta":6},{"anchorDelta":12},{"anchorDelta":22}],
+  "legacy_rule_025": [{"anchorDelta":9},{"anchorDelta":14},{"anchorDelta":20}],
+  "legacy_rule_026": [{"anchorDelta":0.65},{"anchorDelta":1.4},{"anchorDelta":2.5}],
+  "legacy_rule_027": [{"anchorDelta":2.5},{"anchorDelta":4},{"anchorDelta":6}],
+  "legacy_rule_028": [{"anchorDelta":12},{"anchorDelta":22},{"anchorDelta":34}],
+  "legacy_rule_029": [{"anchorDelta":1.5},{"anchorDelta":2.3},{"anchorDelta":3.2}],
+  "legacy_rule_030": [{"anchorDelta":45},{"anchorDelta":90},{"anchorDelta":140}],
+  "legacy_rule_031": [{"anchorDelta":3},{"anchorDelta":5},{"anchorDelta":8}],
+  "legacy_rule_032": [{"anchorDelta":300},{"anchorDelta":600},{"anchorDelta":950}],
+  "legacy_rule_033": [{"anchorDelta":1.6},{"anchorDelta":2.8},{"anchorDelta":4.5}]
+}

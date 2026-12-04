@@ -1,0 +1,1639 @@
+{
+  "schema": "weishu.v59.rc3.approval-package/1",
+  "candidateDigest": "34b30b89b8b7d57b91281c0943a49fd43c54af86697f131b2afbd6c684ecba2c",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "formalAccepted": 0,
+  "runtimeManifestSha256": "cbd522a2e6fe86b4225348726eb668b8d531f742404c9f01485d3831096c83ad",
+  "status": "RESEARCH_PENDING_REMAINING_TECHNICAL_GATES_AND_APPROVAL",
+  "approvals": [
+    {
+      "id": "rc3.bonds.lateranoShip",
+      "target": "拉特兰",
+      "candidate": {
+        "longSlope": 0.0055
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "comparison": [],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_012",
+          "blessing": null,
+          "samples": 4,
+          "min": 314264.7192999739,
+          "median": 1767488.777528368,
+          "max": 2531432.0350815766,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 151189.2432558611
+        },
+        {
+          "route": "legacy_rule_013",
+          "blessing": null,
+          "samples": 4,
+          "min": 269747.36295919865,
+          "median": 1471827.067913251,
+          "max": 2595111.0812929645,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        }
+      ],
+      "risk": "SINGLE_SEAT_FLOOR_NOT_PROVEN",
+      "reason": "保留300层锚点，单独约束后期成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.bonds.yanShip",
+      "target": "炎",
+      "candidate": {
+        "anchorDelta": 0.45
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "comparison": [
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "old": 141738.36003536358,
+          "candidate": 158253.9668130111,
+          "healingBefore": 20731.175387229334,
+          "healingAfter": 19252.612000229332,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 2046443.7594311815,
+          "candidate": 2251329.7093576416,
+          "healingBefore": 22031.470552599996,
+          "healingAfter": 25282.141570199998,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "old": 112016.23163200356,
+          "candidate": 120991.6273300089,
+          "healingBefore": 20655.013050971185,
+          "healingAfter": 21593.445800634552,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "old": 1148455.4988101646,
+          "candidate": 1236964.5482007768,
+          "healingBefore": 24054.5710412752,
+          "healingAfter": 22005.3170290672,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 371571.1364065949,
+          "candidate": 398863.88071046025,
+          "healingBefore": 17617.960031946663,
+          "healingAfter": 17617.960031946663,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "old": 112016.23163200356,
+          "candidate": 120991.6273300089,
+          "healingBefore": 19625.34194502213,
+          "healingAfter": 20666.376885786132,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "old": 1372866.7312288377,
+          "candidate": 1476306.4340118505,
+          "healingBefore": 26633.447034999997,
+          "healingAfter": 25082.979970199995,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "old": 1148455.4988101646,
+          "candidate": 1236964.5482007768,
+          "healingBefore": 25966.679148866206,
+          "healingAfter": 23804.49687558591,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "samples": 4,
+          "min": 120991.6273300089,
+          "median": 1018729.4795280378,
+          "max": 1236964.5482007768,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        },
+        {
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "samples": 4,
+          "min": 120991.6273300089,
+          "median": 1018729.4795280378,
+          "max": 1236964.5482007768,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        },
+        {
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "samples": 4,
+          "min": 255223.69571426138,
+          "median": 1267030.6802739138,
+          "max": 1648407.1909597684,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        },
+        {
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "samples": 4,
+          "min": 3188148.1625030544,
+          "median": 7913970.987680457,
+          "max": 12000000.000000006,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 6163636.760847543
+        }
+      ],
+      "risk": "SINGLE_SEAT_FLOOR_NOT_PROVEN",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.bonds.victoriaShip",
+      "target": "维多利亚",
+      "candidate": {
+        "anchorDelta": 0.35,
+        "longSlope": 0.0016
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "comparison": [
+        {
+          "seed": 20261125,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 1499797.886312373,
+          "candidate": 1651623.1708112117,
+          "healingBefore": 12211.185110752,
+          "healingAfter": 12211.185110752,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261125,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 1488611.3959491383,
+          "candidate": 1672577.2345615774,
+          "healingBefore": 12211.185110752,
+          "healingAfter": 12211.185110752,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 1703849.901829848,
+          "candidate": 1906098.2547880206,
+          "healingBefore": 17443.94806779203,
+          "healingAfter": 17443.94806779203,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 1733000.3570224158,
+          "candidate": 1948621.394044891,
+          "healingBefore": 19217.42910779203,
+          "healingAfter": 18075.037357792033,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "samples": 4,
+          "min": 3167915.2713719886,
+          "median": 3521143.932619024,
+          "max": 3764088.774829399,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        },
+        {
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "samples": 4,
+          "min": 3208768.7793632112,
+          "median": 3254097.646063192,
+          "max": 3420235.6746680196,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.bonds.lethaniaShip",
+      "target": "莱塔尼亚",
+      "candidate": {
+        "anchorDelta": 0.45
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "comparison": [
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 531634.1508857328,
+          "candidate": 582223.9011285156,
+          "healingBefore": 171114.95601320924,
+          "healingAfter": 196176.357963673,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 771150.8000625372,
+          "candidate": 822826.9131940324,
+          "healingBefore": 92720.25776847864,
+          "healingAfter": 94740.37550587862,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 596454.0190488826,
+          "candidate": 633408.7098067869,
+          "healingBefore": 83774.97742148182,
+          "healingAfter": 98973.06461916058,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 793466.460156545,
+          "candidate": 860367.614264315,
+          "healingBefore": 182482.90997873474,
+          "healingAfter": 206991.74588873447,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "samples": 4,
+          "min": 973846.5626879428,
+          "median": 1106331.991644795,
+          "max": 1213902.9870016277,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 389069.5960400002
+        },
+        {
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "samples": 4,
+          "min": 3184950.128821429,
+          "median": 3559035.1331533752,
+          "max": 3634195.9434756273,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 1229259.4532230292
+        }
+      ],
+      "risk": "SINGLE_SEAT_FLOOR_NOT_PROVEN",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.bonds.iberiaShip",
+      "target": "伊比利亚",
+      "candidate": {
+        "anchorDelta": 0.1
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "comparison": [
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "old": 1461368.238582017,
+          "candidate": 1627737.172415685,
+          "healingBefore": 6984.067007999996,
+          "healingAfter": 6984.067007999996,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 617504.1632128581,
+          "candidate": 756726.4501944799,
+          "healingBefore": 6442.782519999998,
+          "healingAfter": 6442.782519999998,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "old": 915594.6319362503,
+          "candidate": 1021903.8740126714,
+          "healingBefore": 6442.782519999999,
+          "healingAfter": 6442.782519999999,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 741040.6905744076,
+          "candidate": 874450.8763629664,
+          "healingBefore": 6984.067007999997,
+          "healingAfter": 6984.067007999997,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "samples": 4,
+          "min": 1921521.190033665,
+          "median": 3506713.3870155253,
+          "max": 6387278.406335687,
+          "passed": 3,
+          "triggered": 4,
+          "pairedMedianDelta": 2387802.9647999983
+        },
+        {
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "samples": 4,
+          "min": 3153915.5965767317,
+          "median": 5384045.600185996,
+          "max": 6378816.627865748,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 3965224.7399496343
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.bonds.ursusShip",
+      "target": "乌萨斯",
+      "candidate": {
+        "anchorDelta": 0.45
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#coreBonds",
+      "comparison": [
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 947472.8707329519,
+          "candidate": 1027717.7143368907,
+          "healingBefore": 16888.053833323,
+          "healingAfter": 16748.053833323,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 716197.8302336168,
+          "candidate": 782303.228622511,
+          "healingBefore": 18651.360427707714,
+          "healingAfter": 18557.321478507714,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 716806.0185404941,
+          "candidate": 804872.176346127,
+          "healingBefore": 14485.21530340013,
+          "healingAfter": 14505.980279600126,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 656620.7637350038,
+          "candidate": 716928.3873580396,
+          "healingBefore": 14658.650726200001,
+          "healingAfter": 14645.789192200002,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "samples": 4,
+          "min": 3270581.219541995,
+          "median": 6193672.594994033,
+          "max": 9300167.788877342,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 5169450.710578756
+        },
+        {
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "samples": 4,
+          "min": 3197047.8024518266,
+          "median": 5081939.170071388,
+          "max": 6590501.0271807145,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 3834886.654090001
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_012",
+      "target": "炽天弹幕",
+      "candidate": {
+        "anchorDelta": 0.7
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_012",
+          "blessing": null,
+          "old": 1337126.667850392,
+          "candidate": 1556615.046322111,
+          "healingBefore": 2855.3280000000004,
+          "healingAfter": 5906.087403999998,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261146,
+          "route": "legacy_rule_012",
+          "blessing": null,
+          "old": 1978362.5087346248,
+          "candidate": 1978362.5087346248,
+          "healingBefore": 2820,
+          "healingAfter": 2820,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_012",
+          "blessing": null,
+          "old": 2531432.0350815766,
+          "candidate": 2531432.0350815766,
+          "healingBefore": 2154.017870000001,
+          "healingAfter": 2154.017870000001,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_012",
+          "blessing": null,
+          "old": 314264.7192999739,
+          "candidate": 314264.7192999739,
+          "healingBefore": 1334.0114600000002,
+          "healingAfter": 1334.0114600000002,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_012",
+          "blessing": null,
+          "samples": 4,
+          "min": 314264.7192999739,
+          "median": 1767488.777528368,
+          "max": 2531432.0350815766,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 151189.2432558611
+        }
+      ],
+      "risk": "SINGLE_SEAT_FLOOR_NOT_PROVEN",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_013",
+      "target": "终末狙击",
+      "candidate": {
+        "anchorDelta": 0.55
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_013",
+          "blessing": null,
+          "old": 1685855.7325276695,
+          "candidate": 1835626.2118509952,
+          "healingBefore": 2573.3520000000003,
+          "healingAfter": 2471.376,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_013",
+          "blessing": null,
+          "old": 2445326.538598573,
+          "candidate": 2595111.0812929645,
+          "healingBefore": 2461.4158400000006,
+          "healingAfter": 2461.4158400000006,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_013",
+          "blessing": null,
+          "samples": 4,
+          "min": 269747.36295919865,
+          "median": 1471827.067913251,
+          "max": 2595111.0812929645,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        }
+      ],
+      "risk": "SINGLE_SEAT_FLOOR_NOT_PROVEN",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_014",
+      "target": "灼燃",
+      "candidate": {
+        "anchorDelta": 3.4,
+        "cooldownConversionRatio": 3
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261203,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 2061885.9682407156,
+          "candidate": 9875090.915612012,
+          "healingBefore": 22953.270261399994,
+          "healingAfter": 22860.66733839999,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261124,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 1438782.485425111,
+          "candidate": 5952851.059748901,
+          "healingBefore": 21173.927547599997,
+          "healingAfter": 19754.5822416,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 586506.1465902533,
+          "candidate": 3188148.1625030544,
+          "healingBefore": 13615.50308233333,
+          "healingAfter": 12302.287099333333,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "old": 2661805.6489775553,
+          "candidate": 12000000.000000006,
+          "healingBefore": 25043.1476502,
+          "healingAfter": 20777.526649199994,
+          "bossSeconds": 53.666666666666664
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_014",
+          "blessing": null,
+          "samples": 4,
+          "min": 3188148.1625030544,
+          "median": 7913970.987680457,
+          "max": 12000000.000000006,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 6163636.760847543
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_015",
+      "target": "人间百艺",
+      "candidate": {
+        "anchorDelta": 0.15
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "old": 112016.23163200356,
+          "candidate": 112016.23163200356,
+          "healingBefore": 19625.34194502213,
+          "healingAfter": 18967.87370502213,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "old": 1372866.7312288377,
+          "candidate": 1530789.2540120073,
+          "healingBefore": 26633.447034999997,
+          "healingAfter": 25082.979970199995,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "old": 1148455.4988101646,
+          "candidate": 1148455.4988101646,
+          "healingBefore": 25966.679148866206,
+          "healingAfter": 26115.415059266023,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "old": 141738.36003536358,
+          "candidate": 233758.84359263815,
+          "healingBefore": 20731.175387229334,
+          "healingAfter": 21446.53262926933,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "old": 112016.23163200356,
+          "candidate": 112016.23163200356,
+          "healingBefore": 20655.013050971185,
+          "healingAfter": 20792.49139927694,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261141,
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "old": 1148455.4988101646,
+          "candidate": 1148455.4988101646,
+          "healingBefore": 24054.5710412752,
+          "healingAfter": 22767.1908812752,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_015",
+          "blessing": "harvest",
+          "samples": 4,
+          "min": 120991.6273300089,
+          "median": 1018729.4795280378,
+          "max": 1236964.5482007768,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        },
+        {
+          "route": "legacy_rule_015",
+          "blessing": "forge",
+          "samples": 4,
+          "min": 120991.6273300089,
+          "median": 1018729.4795280378,
+          "max": 1236964.5482007768,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        },
+        {
+          "route": "legacy_rule_015",
+          "blessing": "martial",
+          "samples": 4,
+          "min": 255223.69571426138,
+          "median": 1267030.6802739138,
+          "max": 1648407.1909597684,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        }
+      ],
+      "risk": "SINGLE_SEAT_FLOOR_NOT_PROVEN",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_018",
+      "target": "装备进化",
+      "candidate": {
+        "anchorDelta": 1.1
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261131,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 2748124.9544329196,
+          "candidate": 3637271.9897345677,
+          "healingBefore": 13207.192812063999,
+          "healingAfter": 13511.775505743997,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 2843651.0987944715,
+          "candidate": 3764088.774829399,
+          "healingBefore": 17443.94806779203,
+          "healingAfter": 17443.94806779203,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 2582706.1100667324,
+          "candidate": 3405015.8755034804,
+          "healingBefore": 13724.94052818403,
+          "healingAfter": 13582.083528184026,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261125,
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "old": 2431805.259519778,
+          "candidate": 3167915.2713719886,
+          "healingBefore": 12211.185110752,
+          "healingAfter": 12211.185110752,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_018",
+          "blessing": null,
+          "samples": 4,
+          "min": 3167915.2713719886,
+          "median": 3521143.932619024,
+          "max": 3764088.774829399,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_019",
+      "target": "帝国军团",
+      "candidate": {
+        "anchorDelta": 38000
+      },
+      "field": "rc3/candidate.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 2759130.436896,
+          "candidate": 3226439.0931360014,
+          "healingBefore": 13724.940528184026,
+          "healingAfter": 12883.671528184004,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261125,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 2717625.219523212,
+          "candidate": 3208768.7793632112,
+          "healingBefore": 12211.185110752,
+          "healingAfter": 11584.774483551999,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261131,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 2813756.1989903823,
+          "candidate": 3281756.1989903823,
+          "healingBefore": 13207.192812063999,
+          "healingAfter": 13511.775505743997,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261126,
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "old": 2864609.383648023,
+          "candidate": 3420235.6746680196,
+          "healingBefore": 16834.29466779203,
+          "healingAfter": 16834.29466779203,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_019",
+          "blessing": null,
+          "samples": 4,
+          "min": 3208768.7793632112,
+          "median": 3254097.646063192,
+          "max": 3420235.6746680196,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 0
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_022",
+      "target": "极限吞噬",
+      "candidate": {
+        "anchorDelta": 20
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261124,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 402245.15052788705,
+          "candidate": 749164.2717064824,
+          "healingBefore": 52780.53284694327,
+          "healingAfter": 45121.91843799967,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261134,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 497638.59495450556,
+          "candidate": 2110488.997799512,
+          "healingBefore": 59555.300185173204,
+          "healingAfter": 46416.482819853896,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 353232.68826619163,
+          "candidate": 510036.0892537106,
+          "healingBefore": 57061.56939300235,
+          "healingAfter": 34679.9975159998,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261201,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 195437.22609547712,
+          "candidate": 1486624.4299135637,
+          "healingBefore": 44570.351297488305,
+          "healingAfter": 46160.98535699985,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261124,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 402245.15052788705,
+          "candidate": 4547857.731312668,
+          "healingBefore": 52780.53284694327,
+          "healingAfter": 58400.41408199933,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 353232.68826619163,
+          "candidate": 4995755.177914047,
+          "healingBefore": 57061.56939300235,
+          "healingAfter": 56377.96214708688,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261134,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 497638.59495450556,
+          "candidate": 7351762.271662992,
+          "healingBefore": 59555.300185173204,
+          "healingAfter": 54866.11750775504,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261201,
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "old": 195437.22609547712,
+          "candidate": 3813666.5963312257,
+          "healingBefore": 44570.351297488305,
+          "healingAfter": 54395.244512000696,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_022",
+          "blessing": null,
+          "samples": 4,
+          "min": 2452836.3479428217,
+          "median": 4847642.314280966,
+          "max": 6387254.810165384,
+          "passed": 3,
+          "triggered": 4,
+          "pairedMedianDelta": 4461854.353638355
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_025",
+      "target": "血债清算",
+      "candidate": {
+        "anchorDelta": 12
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_025",
+          "blessing": null,
+          "old": 1789268.1861799117,
+          "candidate": 3944495.391099915,
+          "healingBefore": 2400.661760000026,
+          "healingAfter": 2473.71188000002,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261134,
+          "route": "legacy_rule_025",
+          "blessing": null,
+          "old": 1810513.0737625938,
+          "candidate": 3672471.473762607,
+          "healingBefore": 0,
+          "healingAfter": 0,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_025",
+          "blessing": null,
+          "old": 1596903.2388976365,
+          "candidate": 3295469.638897637,
+          "healingBefore": 0,
+          "healingAfter": 0,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261124,
+          "route": "legacy_rule_025",
+          "blessing": null,
+          "old": 1689378.4538780656,
+          "candidate": 3387944.853878066,
+          "healingBefore": 955.0000000000091,
+          "healingAfter": 955.0000000000091,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_025",
+          "blessing": null,
+          "samples": 4,
+          "min": 3295469.638897637,
+          "median": 3530208.1638203366,
+          "max": 3944495.391099915,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 1780262.400000007
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_026",
+      "target": "冠军之路",
+      "candidate": {
+        "anchorDelta": 0.65
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261146,
+          "route": "legacy_rule_026",
+          "blessing": null,
+          "old": 1723960.669894196,
+          "candidate": 1777692.2592341993,
+          "healingBefore": 3739.758550000004,
+          "healingAfter": 3739.758550000004,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261124,
+          "route": "legacy_rule_026",
+          "blessing": null,
+          "old": 2263675.4335185103,
+          "candidate": 2263675.4335185103,
+          "healingBefore": 5866.159880000003,
+          "healingAfter": 5866.159880000003,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_026",
+          "blessing": null,
+          "old": 1729119.7356899418,
+          "candidate": 1729119.7356899418,
+          "healingBefore": 7266.557636,
+          "healingAfter": 7266.557636,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261203,
+          "route": "legacy_rule_026",
+          "blessing": null,
+          "old": 1637373.3621855322,
+          "candidate": 1637373.3621855322,
+          "healingBefore": 4028.6459800000002,
+          "healingAfter": 4028.6459800000002,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_026",
+          "blessing": null,
+          "samples": 4,
+          "min": 1637373.3621855322,
+          "median": 1753405.9974620705,
+          "max": 2263675.4335185103,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 32234.310319952667
+        }
+      ],
+      "risk": "SINGLE_SEAT_FLOOR_NOT_PROVEN",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_027",
+      "target": "骑士誓约",
+      "candidate": {
+        "anchorDelta": 6
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261202,
+          "route": "legacy_rule_027",
+          "blessing": null,
+          "old": 1697536.1413748004,
+          "candidate": 1697536.1413748004,
+          "healingBefore": 783.0258400000021,
+          "healingAfter": 783.0258400000021,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261203,
+          "route": "legacy_rule_027",
+          "blessing": null,
+          "old": 1990274.215074299,
+          "candidate": 1990274.215074299,
+          "healingBefore": 4245.455980000001,
+          "healingAfter": 4245.455980000001,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261146,
+          "route": "legacy_rule_027",
+          "blessing": null,
+          "old": 1886974.2447205093,
+          "candidate": 1886974.2447205093,
+          "healingBefore": 3166.824645999999,
+          "healingAfter": 3166.824645999999,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261124,
+          "route": "legacy_rule_027",
+          "blessing": null,
+          "old": 2765359.816677192,
+          "candidate": 2765359.816677192,
+          "healingBefore": 5756.2412,
+          "healingAfter": 5756.2412,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_027",
+          "blessing": null,
+          "samples": 4,
+          "min": 1697536.1413748004,
+          "median": 1938624.229897404,
+          "max": 2765359.816677192,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 247724.9739749981
+        }
+      ],
+      "risk": "SINGLE_SEAT_FLOOR_NOT_PROVEN",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_028",
+      "target": "失谐禁谱",
+      "candidate": {
+        "anchorDelta": 22
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261131,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 1213902.9870016277,
+          "candidate": 1213902.9870016277,
+          "healingBefore": 85773.46440544605,
+          "healingAfter": 85773.46440544605,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 1048311.2777107861,
+          "candidate": 1048311.2777107861,
+          "healingBefore": 85975.37689200902,
+          "healingAfter": 85975.37689200902,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261206,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 1164352.705578804,
+          "candidate": 1164352.705578804,
+          "healingBefore": 111412.34430032587,
+          "healingAfter": 111412.34430032587,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "old": 973846.5626879428,
+          "candidate": 973846.5626879428,
+          "healingBefore": 195721.78688182024,
+          "healingAfter": 195721.78688182024,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_028",
+          "blessing": null,
+          "samples": 4,
+          "min": 973846.5626879428,
+          "median": 1106331.991644795,
+          "max": 1213902.9870016277,
+          "passed": 0,
+          "triggered": 4,
+          "pairedMedianDelta": 389069.5960400002
+        }
+      ],
+      "risk": "SINGLE_SEAT_FLOOR_NOT_PROVEN",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_029",
+      "target": "命运变奏",
+      "candidate": {
+        "anchorDelta": 2.05
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261131,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 2288224.575274054,
+          "candidate": 3530211.144481791,
+          "healingBefore": 91775.9071380872,
+          "healingAfter": 97437.16943591471,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 1968417.7915831078,
+          "candidate": 3184950.128821429,
+          "healingBefore": 139235.50899972284,
+          "healingAfter": 159101.5461261786,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261206,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 2006106.3184078988,
+          "candidate": 3634195.9434756273,
+          "healingBefore": 109510.48040508702,
+          "healingAfter": 123735.31615674353,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "old": 2575323.2148332484,
+          "candidate": 3587859.1218249593,
+          "healingBefore": 253200.11182062636,
+          "healingAfter": 259465.93976695498,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_029",
+          "blessing": null,
+          "samples": 4,
+          "min": 3184950.128821429,
+          "median": 3559035.1331533752,
+          "max": 3634195.9434756273,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 1229259.4532230292
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_030",
+      "target": "审判庭·猎潮",
+      "candidate": {
+        "anchorDelta": 220
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "old": 3300273.0836126674,
+          "candidate": 3300273.0836126674,
+          "healingBefore": 6442.782519999999,
+          "healingAfter": 6442.782519999999,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "old": 6387278.406335687,
+          "candidate": 6387278.406335687,
+          "healingBefore": 6984.067007999996,
+          "healingAfter": 6984.067007999996,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261131,
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "old": 536094.8092336636,
+          "candidate": 1921521.190033665,
+          "healingBefore": 7562.765226666636,
+          "healingAfter": 7562.765226666636,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "old": 1215916.9704183824,
+          "candidate": 3713153.690418383,
+          "healingBefore": 3644.9214391999994,
+          "healingAfter": 3644.9214391999994,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_030",
+          "blessing": null,
+          "samples": 4,
+          "min": 1921521.190033665,
+          "median": 3506713.3870155253,
+          "max": 6387278.406335687,
+          "passed": 3,
+          "triggered": 4,
+          "pairedMedianDelta": 2387802.9647999983
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_031",
+      "target": "深潮蔓延",
+      "candidate": {
+        "anchorDelta": 13
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 1285452.9174432252,
+          "candidate": 5903905.330347408,
+          "healingBefore": 5116.263919999999,
+          "healingAfter": 3754.643102399999,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 1454245.3447497748,
+          "candidate": 6378816.627865748,
+          "healingBefore": 4720.081967999998,
+          "healingAfter": 4463.613547999998,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261131,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 577199.8547130339,
+          "candidate": 3153915.5965767317,
+          "healingBefore": 5129.216506666637,
+          "healingAfter": 5197.29695999997,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261132,
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "old": 1552188.803029498,
+          "candidate": 4864185.870024584,
+          "healingBefore": 3338.7755959999995,
+          "healingAfter": 2445.85022,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_031",
+          "blessing": null,
+          "samples": 4,
+          "min": 3153915.5965767317,
+          "median": 5384045.600185996,
+          "max": 6378816.627865748,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 3965224.7399496343
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_032",
+      "target": "帝国铁军",
+      "candidate": {
+        "anchorDelta": 1350
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 1050089.8769771867,
+          "candidate": 7016954.267917681,
+          "healingBefore": 14740.75346389524,
+          "healingAfter": 8243.077837355353,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 998353.891853366,
+          "candidate": 5370390.922070385,
+          "healingBefore": 13152.761608600107,
+          "healingAfter": 8987.495742999996,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 1316397.4975869954,
+          "candidate": 9300167.788877342,
+          "healingBefore": 10055.356253020036,
+          "healingAfter": 6731.312959353345,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261206,
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "old": 682640.9475820009,
+          "candidate": 3270581.219541995,
+          "healingBefore": 18236.548359480115,
+          "healingAfter": 9113.927784809996,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_032",
+          "blessing": null,
+          "samples": 4,
+          "min": 3270581.219541995,
+          "median": 6193672.594994033,
+          "max": 9300167.788877342,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 5169450.710578756
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    },
+    {
+      "id": "rc3.routes.legacy_rule_033",
+      "target": "皇帝国度",
+      "candidate": {
+        "anchorDelta": 6.6
+      },
+      "field": "rc3/calibration.json",
+      "runtime": "scripts/prepare-v59-rc1.mjs#researchRoutes",
+      "comparison": [
+        {
+          "seed": 20261140,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 1756304.2430203166,
+          "candidate": 6590501.0271807145,
+          "healingBefore": 14002.75533596334,
+          "healingAfter": 9146.378597066414,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261127,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 1096056.860433422,
+          "candidate": 3197047.8024518266,
+          "healingBefore": 11986.96395680013,
+          "healingAfter": 12722.483827066675,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261138,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 1558273.8556387443,
+          "candidate": 5447140.979133517,
+          "healingBefore": 9393.92740720005,
+          "healingAfter": 5833.058049000008,
+          "bossSeconds": 60
+        },
+        {
+          "seed": 20261206,
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "old": 935831.1763240304,
+          "candidate": 4716737.36100926,
+          "healingBefore": 13715.834058748338,
+          "healingAfter": 9132.780790851675,
+          "bossSeconds": 60
+        }
+      ],
+      "battleEvidence": [
+        {
+          "route": "legacy_rule_033",
+          "blessing": null,
+          "samples": 4,
+          "min": 3197047.8024518266,
+          "median": 5081939.170071388,
+          "max": 6590501.0271807145,
+          "passed": 4,
+          "triggered": 4,
+          "pairedMedianDelta": 3834886.654090001
+        }
+      ],
+      "risk": "OBSERVED_AT_STANDARD_FLOOR",
+      "reason": "通过既有机制提高300层成熟收益，表内单独列出300层后成长",
+      "confirmed": false
+    }
+  ],
+  "bossBlockers": [
+    "singleRoutes"
+  ],
+  "technicalEvidenceSha256": "5b46d2b260ec913b24f8664a7f6ebdcd680ce4e0c02274c77bfa9b1b17663ce5"
+}

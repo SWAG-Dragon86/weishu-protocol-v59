@@ -1,0 +1,2619 @@
+{
+  "candidateDigest": "34b30b89b8b7d57b91281c0943a49fd43c54af86697f131b2afbd6c684ecba2c",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "upstreamPin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "preservedRuntime": [
+    "data/chess.json",
+    "data/bonds.json",
+    "data/garrisons.json",
+    "data/effects.json",
+    "data/tokens.json",
+    "data/enemies.json",
+    "data/bands.json",
+    "server/sim/attack/health.js",
+    "server/sim/content/enemies.js",
+    "server/match/weishuV57.mjs",
+    "test/e2e/fastServer.mjs",
+    "data/choices.json",
+    "server/sim/content/garrisons/meta.js",
+    "server/match/effectsMeta.js",
+    "server/sim/content/garrisons/battle.js",
+    "server/sim/content/garrisons/weishu-trait-v12.mjs",
+    "server/sim/battle/economy.js",
+    "server/sim/content/support/index.js",
+    "server/match/player/economy.js",
+    "server/match/gamedata.js",
+    "server/match/player/acquire.js"
+  ],
+  "preservedFiles": 20,
+  "regression": true,
+  "regressionDetails": {
+    "engineering": {
+      "tests": 339,
+      "pass": 339,
+      "fail": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    "upstream": {
+      "tests": 75,
+      "pass": 75,
+      "fail": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    "nativeRoutes": {
+      "tests": 57,
+      "pass": 57,
+      "fail": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    "curve": {
+      "tests": 3,
+      "pass": 3,
+      "fail": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  },
+  "network": true,
+  "browser": {
+    "soak": {
+      "passed": true,
+      "source": "results\\v59-browser-IOYiP5\\report.json",
+      "steps": [
+        "created-room",
+        "joined-ready",
+        "joined-ready",
+        "joined-ready",
+        "reloaded-retained-seat-and-ready",
+        "server-started-four-player-match",
+        "all-four-chose-and-entered-prep",
+        "opened-route-panel-locked-at-round-one",
+        "bought-from-shop",
+        "bought-from-shop",
+        "bought-from-shop",
+        "bought-from-shop",
+        "deployed-from-hand",
+        "deployed-from-hand",
+        "deployed-from-hand",
+        "deployed-from-hand",
+        "sold-operator",
+        "paid-refresh",
+        "native-battle-settled-into-round-two",
+        "reconnected-during-match",
+        "four-browser-soak-completed",
+        "all-four-received-settlement",
+        "all-four-returned-to-lobby",
+        "started-a-second-four-player-match"
+      ],
+      "observed": 243.565,
+      "soak": {
+        "requestedSeconds": 240,
+        "observedSeconds": 243.565,
+        "samples": [
+          {
+            "seconds": 2.118,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "PREP",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 32317512,
+                "heapTotalBytes": 36884480
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "PREP",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 31769472,
+                "heapTotalBytes": 36360192
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "PREP",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 33195836,
+                "heapTotalBytes": 38195200
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "PREP",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 19235716,
+                "heapTotalBytes": 21155840
+              }
+            ]
+          },
+          {
+            "seconds": 7.127,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 33122800,
+                "heapTotalBytes": 66244608
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 45042740,
+                "heapTotalBytes": 65458176
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 51389100,
+                "heapTotalBytes": 102944768
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 43261828,
+                "heapTotalBytes": 66244608
+              }
+            ]
+          },
+          {
+            "seconds": 12.141,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 46985752,
+                "heapTotalBytes": 66506752
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 40748816,
+                "heapTotalBytes": 65982464
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 72475612,
+                "heapTotalBytes": 108187648
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 44987188,
+                "heapTotalBytes": 68866048
+              }
+            ]
+          },
+          {
+            "seconds": 17.145,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 39818248,
+                "heapTotalBytes": 66768896
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 42023256,
+                "heapTotalBytes": 67031040
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 80879732,
+                "heapTotalBytes": 123916288
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "COMBAT",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 43745336,
+                "heapTotalBytes": 96653312
+              }
+            ]
+          },
+          {
+            "seconds": 22.147,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 42372328,
+                "heapTotalBytes": 96391168
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 60612764,
+                "heapTotalBytes": 97177600
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 56253600,
+                "heapTotalBytes": 121032704
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 49073296,
+                "heapTotalBytes": 99274752
+              }
+            ]
+          },
+          {
+            "seconds": 27.161,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 43776308,
+                "heapTotalBytes": 98488320
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 39165064,
+                "heapTotalBytes": 97439744
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 79196944,
+                "heapTotalBytes": 121556992
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 63915392,
+                "heapTotalBytes": 102158336
+              }
+            ]
+          },
+          {
+            "seconds": 32.174,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 46301340,
+                "heapTotalBytes": 100061184
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 41628836,
+                "heapTotalBytes": 97439744
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 77724332,
+                "heapTotalBytes": 127848448
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 50989720,
+                "heapTotalBytes": 103731200
+              }
+            ]
+          },
+          {
+            "seconds": 37.181,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 66654288,
+                "heapTotalBytes": 100585472
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 62649060,
+                "heapTotalBytes": 97439744
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 93258992,
+                "heapTotalBytes": 143314944
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "UNITE",
+                "round": 2,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 54486792,
+                "heapTotalBytes": 104517632
+              }
+            ]
+          },
+          {
+            "seconds": 42.189,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "ROUND_START",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 62272992,
+                "heapTotalBytes": 105828352
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "ROUND_START",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 53294648,
+                "heapTotalBytes": 103469056
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "ROUND_START",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 127290852,
+                "heapTotalBytes": 166121472
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "ROUND_START",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 60404984,
+                "heapTotalBytes": 108974080
+              }
+            ]
+          },
+          {
+            "seconds": 47.205,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 52303692,
+                "heapTotalBytes": 106614784
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 57853960,
+                "heapTotalBytes": 103469056
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 150295692,
+                "heapTotalBytes": 183947264
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 61158528,
+                "heapTotalBytes": 109236224
+              }
+            ]
+          },
+          {
+            "seconds": 52.216,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 53986276,
+                "heapTotalBytes": 106614784
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 39399012,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 56162420,
+                "heapTotalBytes": 159567872
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 72232164,
+                "heapTotalBytes": 109236224
+              }
+            ]
+          },
+          {
+            "seconds": 57.228,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 57051400,
+                "heapTotalBytes": 106614784
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 48471248,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 88017984,
+                "heapTotalBytes": 159567872
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 40480984,
+                "heapTotalBytes": 109236224
+              }
+            ]
+          },
+          {
+            "seconds": 62.239,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 59399932,
+                "heapTotalBytes": 106614784
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 55766632,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 94796040,
+                "heapTotalBytes": 159567872
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 50861092,
+                "heapTotalBytes": 109760512
+              }
+            ]
+          },
+          {
+            "seconds": 67.251,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 62242012,
+                "heapTotalBytes": 106614784
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 37078380,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 101512400,
+                "heapTotalBytes": 160354304
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 34646244,
+                "heapTotalBytes": 109760512
+              }
+            ]
+          },
+          {
+            "seconds": 72.26,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 64354252,
+                "heapTotalBytes": 106614784
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 44769980,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 132678256,
+                "heapTotalBytes": 177393664
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 44626324,
+                "heapTotalBytes": 109760512
+              }
+            ]
+          },
+          {
+            "seconds": 77.282,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 66276504,
+                "heapTotalBytes": 106614784
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 51683108,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 46129340,
+                "heapTotalBytes": 161665024
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 53767184,
+                "heapTotalBytes": 92721152
+              }
+            ]
+          },
+          {
+            "seconds": 82.286,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 68427116,
+                "heapTotalBytes": 106614784
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 59730504,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 79389260,
+                "heapTotalBytes": 161665024
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 38651624,
+                "heapTotalBytes": 92721152
+              }
+            ]
+          },
+          {
+            "seconds": 87.298,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 73069268,
+                "heapTotalBytes": 106614784
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 42943984,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 93509504,
+                "heapTotalBytes": 161665024
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 53461204,
+                "heapTotalBytes": 92721152
+              }
+            ]
+          },
+          {
+            "seconds": 92.303,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 51058016,
+                "heapTotalBytes": 107663360
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 51572528,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 102657204,
+                "heapTotalBytes": 161665024
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 37416088,
+                "heapTotalBytes": 93245440
+              }
+            ]
+          },
+          {
+            "seconds": 97.324,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 53999096,
+                "heapTotalBytes": 107663360
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 61051732,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 134015284,
+                "heapTotalBytes": 175558656
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 50502712,
+                "heapTotalBytes": 93245440
+              }
+            ]
+          },
+          {
+            "seconds": 102.334,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 56104480,
+                "heapTotalBytes": 107663360
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 45231552,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 139791604,
+                "heapTotalBytes": 194170880
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 38678984,
+                "heapTotalBytes": 93245440
+              }
+            ]
+          },
+          {
+            "seconds": 107.352,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 53447540,
+                "heapTotalBytes": 108187648
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 45532504,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 75286252,
+                "heapTotalBytes": 167170048
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 43199760,
+                "heapTotalBytes": 93245440
+              }
+            ]
+          },
+          {
+            "seconds": 112.368,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 35945480,
+                "heapTotalBytes": 65458176
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 51131740,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 55871124,
+                "heapTotalBytes": 119197696
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 51656972,
+                "heapTotalBytes": 93507584
+              }
+            ]
+          },
+          {
+            "seconds": 117.378,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 43059736,
+                "heapTotalBytes": 59953152
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 57645736,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 67871008,
+                "heapTotalBytes": 127324160
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "SP_DRAFT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 35235464,
+                "heapTotalBytes": 93507584
+              }
+            ]
+          },
+          {
+            "seconds": 123.264,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "PREP",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 40882180,
+                "heapTotalBytes": 64671744
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "PREP",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 58307336,
+                "heapTotalBytes": 103731200
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "PREP",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 100996176,
+                "heapTotalBytes": 145412096
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "PREP",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 51500948,
+                "heapTotalBytes": 93245440
+              }
+            ]
+          },
+          {
+            "seconds": 128.278,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 40118992,
+                "heapTotalBytes": 71487488
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 37468824,
+                "heapTotalBytes": 106352640
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 113270580,
+                "heapTotalBytes": 169791488
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 39268836,
+                "heapTotalBytes": 102682624
+              }
+            ]
+          },
+          {
+            "seconds": 133.289,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 57109172,
+                "heapTotalBytes": 91672576
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 51428512,
+                "heapTotalBytes": 107925504
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 48573236,
+                "heapTotalBytes": 151703552
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 39426448,
+                "heapTotalBytes": 104517632
+              }
+            ]
+          },
+          {
+            "seconds": 138.296,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 57790876,
+                "heapTotalBytes": 92459008
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 57793088,
+                "heapTotalBytes": 109236224
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 50188204,
+                "heapTotalBytes": 110546944
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 52948764,
+                "heapTotalBytes": 104517632
+              }
+            ]
+          },
+          {
+            "seconds": 143.301,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 56124792,
+                "heapTotalBytes": 93769728
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 61294080,
+                "heapTotalBytes": 109498368
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 66336808,
+                "heapTotalBytes": 113168384
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "COMBAT",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 40142892,
+                "heapTotalBytes": 104517632
+              }
+            ]
+          },
+          {
+            "seconds": 148.312,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 39996508,
+                "heapTotalBytes": 96129024
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 35596100,
+                "heapTotalBytes": 112906240
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 76969680,
+                "heapTotalBytes": 133091328
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 54355716,
+                "heapTotalBytes": 105566208
+              }
+            ]
+          },
+          {
+            "seconds": 153.318,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 56119852,
+                "heapTotalBytes": 96391168
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 50672288,
+                "heapTotalBytes": 112906240
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 87396844,
+                "heapTotalBytes": 150654976
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 49232300,
+                "heapTotalBytes": 105566208
+              }
+            ]
+          },
+          {
+            "seconds": 158.325,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 64470264,
+                "heapTotalBytes": 97439744
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 58803656,
+                "heapTotalBytes": 112906240
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 113243628,
+                "heapTotalBytes": 165597184
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 39684652,
+                "heapTotalBytes": 106090496
+              }
+            ]
+          },
+          {
+            "seconds": 163.34,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 57887612,
+                "heapTotalBytes": 97701888
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 53339560,
+                "heapTotalBytes": 112906240
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 56459936,
+                "heapTotalBytes": 156946432
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "UNITE",
+                "round": 3,
+                "result": false,
+                "alive": true,
+                "heapUsedBytes": 43250592,
+                "heapTotalBytes": 107663360
+              }
+            ]
+          },
+          {
+            "seconds": 168.356,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 56102512,
+                "heapTotalBytes": 97964032
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 57168940,
+                "heapTotalBytes": 112906240
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 55351644,
+                "heapTotalBytes": 115789824
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 55851196,
+                "heapTotalBytes": 105828352
+              }
+            ]
+          },
+          {
+            "seconds": 173.37,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31204120,
+                "heapTotalBytes": 92459008
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 58877688,
+                "heapTotalBytes": 112906240
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 57059036,
+                "heapTotalBytes": 115789824
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31523916,
+                "heapTotalBytes": 103731200
+              }
+            ]
+          },
+          {
+            "seconds": 178.383,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31214288,
+                "heapTotalBytes": 92459008
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30599832,
+                "heapTotalBytes": 33214464
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30288332,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31068088,
+                "heapTotalBytes": 35049472
+              }
+            ]
+          },
+          {
+            "seconds": 183.397,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31082444,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30621452,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30314168,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30536956,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 188.402,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31092612,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30629628,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30326200,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30547356,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 193.414,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31127888,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30666256,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30332344,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30559800,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 198.432,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31135872,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30676860,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30366940,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30568312,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 203.435,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31155564,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30691584,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30384616,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30587020,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 208.439,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31161580,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30700028,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30397216,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30598168,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 213.441,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31169628,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30711096,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30403348,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30606448,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 218.445,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31180080,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30717228,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30414748,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30615564,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 223.459,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31197524,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30732500,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30431792,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30638016,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 228.468,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31205572,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30745100,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30442360,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30650592,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 233.475,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31218056,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30753264,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30452556,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30655412,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          },
+          {
+            "seconds": 238.48,
+            "players": [
+              {
+                "player": "p_ff08ccad07",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 31226104,
+                "heapTotalBytes": 35311616
+              },
+              {
+                "player": "p_b41d3b425c",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30759396,
+                "heapTotalBytes": 33476608
+              },
+              {
+                "player": "p_1a5f94e7b4",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30460720,
+                "heapTotalBytes": 32952320
+              },
+              {
+                "player": "p_f43ad25133",
+                "phase": "RESULT",
+                "round": 3,
+                "result": true,
+                "alive": true,
+                "heapUsedBytes": 30668592,
+                "heapTotalBytes": 32428032
+              }
+            ]
+          }
+        ],
+        "readies": [
+          {
+            "player": "p_ff08ccad07",
+            "round": 2
+          },
+          {
+            "player": "p_b41d3b425c",
+            "round": 2
+          },
+          {
+            "player": "p_1a5f94e7b4",
+            "round": 2
+          },
+          {
+            "player": "p_f43ad25133",
+            "round": 2
+          },
+          {
+            "player": "p_1a5f94e7b4",
+            "round": 3
+          },
+          {
+            "player": "p_b41d3b425c",
+            "round": 3
+          },
+          {
+            "player": "p_ff08ccad07",
+            "round": 3
+          },
+          {
+            "player": "p_f43ad25133",
+            "round": 3
+          }
+        ],
+        "networkStates": [
+          [
+            "connecting",
+            "handshaking",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "connecting",
+            "handshaking",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online"
+          ],
+          [
+            "online",
+            "connecting",
+            "handshaking",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "connecting",
+            "handshaking",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online"
+          ],
+          [
+            "connecting",
+            "handshaking",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "connecting",
+            "handshaking",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online"
+          ],
+          [
+            "connecting",
+            "handshaking",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "connecting",
+            "handshaking",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online",
+            "online"
+          ]
+        ],
+        "heapAfterWarmup": [
+          {
+            "label": "Host",
+            "bytes": 31655504
+          },
+          {
+            "label": "GuestA",
+            "bytes": 31528100
+          },
+          {
+            "label": "GuestB",
+            "bytes": 31312984
+          },
+          {
+            "label": "GuestC",
+            "bytes": 19045196
+          }
+        ],
+        "heapAtEnd": [
+          {
+            "label": "Host",
+            "bytes": 30458684
+          },
+          {
+            "label": "GuestA",
+            "bytes": 30575100
+          },
+          {
+            "label": "GuestB",
+            "bytes": 30253412
+          },
+          {
+            "label": "GuestC",
+            "bytes": 30219596
+          }
+        ],
+        "commerce": [
+          {
+            "round": 2,
+            "player": "p_ff08ccad07",
+            "purchase": {
+              "player": "p_ff08ccad07",
+              "price": 3,
+              "hand": 1
+            },
+            "sale": {
+              "uid": 5,
+              "refund": 1
+            }
+          },
+          {
+            "round": 2,
+            "player": "p_1a5f94e7b4",
+            "purchase": {
+              "player": "p_1a5f94e7b4",
+              "price": 3,
+              "hand": 1
+            },
+            "sale": {
+              "uid": 7,
+              "refund": 1
+            }
+          },
+          {
+            "round": 2,
+            "player": "p_b41d3b425c",
+            "purchase": {
+              "player": "p_b41d3b425c",
+              "price": 3,
+              "hand": 1
+            },
+            "sale": {
+              "uid": 6,
+              "refund": 1
+            }
+          },
+          {
+            "round": 2,
+            "player": "p_f43ad25133",
+            "purchase": {
+              "player": "p_f43ad25133",
+              "price": 3,
+              "hand": 1
+            },
+            "sale": {
+              "uid": 8,
+              "refund": 1
+            }
+          },
+          {
+            "round": 3,
+            "player": "p_1a5f94e7b4",
+            "purchase": {
+              "player": "p_1a5f94e7b4",
+              "price": 3,
+              "hand": 1
+            },
+            "sale": {
+              "uid": 14,
+              "refund": 1
+            }
+          },
+          {
+            "round": 3,
+            "player": "p_b41d3b425c",
+            "purchase": {
+              "player": "p_b41d3b425c",
+              "price": 3,
+              "hand": 1
+            },
+            "sale": {
+              "uid": 13,
+              "refund": 1
+            }
+          },
+          {
+            "round": 3,
+            "player": "p_f43ad25133",
+            "purchase": {
+              "player": "p_f43ad25133",
+              "price": 3,
+              "hand": 1
+            },
+            "sale": {
+              "uid": 16,
+              "refund": 1
+            }
+          },
+          {
+            "round": 3,
+            "player": "p_ff08ccad07",
+            "purchase": {
+              "player": "p_ff08ccad07",
+              "price": 3,
+              "hand": 1
+            },
+            "sale": {
+              "uid": 15,
+              "refund": 1
+            }
+          }
+        ],
+        "reconnects": [
+          {
+            "player": "p_ff08ccad07",
+            "round": 2,
+            "statePreserved": true
+          },
+          {
+            "player": "p_b41d3b425c",
+            "round": 2,
+            "statePreserved": true
+          },
+          {
+            "player": "p_1a5f94e7b4",
+            "round": 2,
+            "statePreserved": true
+          },
+          {
+            "player": "p_f43ad25133",
+            "round": 2,
+            "statePreserved": true
+          },
+          {
+            "player": "p_1a5f94e7b4",
+            "round": 3,
+            "statePreserved": true
+          },
+          {
+            "player": "p_b41d3b425c",
+            "round": 3,
+            "statePreserved": true
+          },
+          {
+            "player": "p_ff08ccad07",
+            "round": 3,
+            "statePreserved": true
+          },
+          {
+            "player": "p_f43ad25133",
+            "round": 3,
+            "statePreserved": true
+          }
+        ]
+      },
+      "error": null
+    },
+    "combat": {
+      "passed": true,
+      "source": "results\\v59-final-browser-wkQOlA\\report.json",
+      "steps": [
+        "four-browsers-in-boss-prep",
+        "reconnected-seat-0",
+        "reconnected-seat-1",
+        "reconnected-seat-2",
+        "reconnected-seat-3",
+        "four-combat-reconnects-recovered-ammo-shield-wolf-module-and-shared-pool"
+      ],
+      "observed": null,
+      "soak": null,
+      "error": null
+    },
+    "closing": {
+      "passed": true,
+      "source": "results\\v59-final-browser-TUm0oe\\report.json",
+      "steps": [
+        "four-browsers-in-boss-prep",
+        "both-route-buttons-clicked-and-locks-synced",
+        "four-browsers-ready",
+        "native-cannon-fired-and-country-appeared-on-browser",
+        "combat-reconnect-restored-both-battle-states-and-equipment",
+        "reconnected-browser-matches-server-snapshot-for-active-skills"
+      ],
+      "observed": null,
+      "soak": null,
+      "error": null
+    },
+    "optionalCommerce": {
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  },
+  "routeIsolation": true,
+  "cleanWindows": true,
+  "cleanWindowsEvidence": {
+    "passed": true,
+    "candidateDigest": "34b30b89b8b7d57b91281c0943a49fd43c54af86697f131b2afbd6c684ecba2c",
+    "launcher": "启动RC3校准.cmd",
+    "healthStatus": 200,
+    "homeStatus": 200,
+    "simModuleStatus": 200,
+    "traitModuleStatus": 200,
+    "pin": "55f528e9fc4872388360ee85e13eca8594856204"
+  }
+}

@@ -8,19 +8,21 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const next = process.argv.includes('--next');
 const rc2 = process.argv.includes('--rc2');
 const rc3Pilot = process.argv.includes('--rc3-pilot');
-const rc3 = rc3Pilot || process.argv.includes('--rc3-final-balance');
+const rc3Calibration = process.argv.includes('--rc3-calibration');
+const rc3 = rc3Pilot || rc3Calibration || process.argv.includes('--rc3-final-balance');
 const cross = rc3 || process.argv.includes('--trait-crossover');
 const trait = cross || process.argv.includes('--trait-v12');
 const final = trait || process.argv.includes('--rc2-final');
 const traitReport = path.join(root,'reports','v59-trait-v12');
-const output = path.join(root, 'reports', rc3?(rc3Pilot?'v59-rc3':'v59-rc3-delivery'):cross?'v59-trait-v12-crossover':trait?'v59-trait-v12':final?'v59-rc2-final':rc2 ? 'v59-rc2' : next ? 'v59-rc1-next' : 'v59-rc1');
+const output = path.join(root, 'reports', rc3?(rc3Pilot?'v59-rc3':rc3Calibration?'v59-rc3-calibration':'v59-rc3-delivery'):
+  cross?'v59-trait-v12-crossover':trait?'v59-trait-v12':final?'v59-rc2-final':rc2?'v59-rc2':next?'v59-rc1-next':'v59-rc1');
 const results = path.join(root, 'results');
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (file, value) => fs.writeFileSync(path.join(output, file), JSON.stringify(value, null, 2) + '\n');
 const diff = read(path.join(cross&&!rc3?traitReport:output, 'runtime-diff.json'));
 const cohorts = final && !cross ? read(path.join(output,'cohorts.json')).groups : null;
 const finalData=final?Object.fromEntries(['chess','garrisons','items'].map(name=>[name,
-  read(path.join(root,'运行环境',rc3?(rc3Pilot?'v59-rc3-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
+  read(path.join(root,'运行环境',rc3?(rc3Pilot?'v59-rc3-engine':rc3Calibration?'v59-rc3-calibration-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
     trait?'v59-trait-v12-engine':'v59-rc2-final-engine','data',name+'.json'))])):null;
 assert.equal(diff.rcDigest, rcDigest);
 const cards = new Map(diff.operators.flatMap(row => row.forms.map(form => [form.id, form])));

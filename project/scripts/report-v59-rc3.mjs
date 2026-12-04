@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
-import { candidateDigest, engine, root, rc3Balance, traitDigest, reportFolder } from './prepare-v59-rc1.mjs';
+import { calibrationProfile, candidateDigest, engine, root, rc3Balance, rc3Calibration, traitDigest, reportFolder } from './prepare-v59-rc1.mjs';
 import { anchorAdjustment, levels } from '../rc3/curve.mjs';
+import { frozenRoutes } from '../rc3/calibration.mjs';
 import { rcRouteValue, covenants } from '../src/v59-rc1-data.mjs';
 
 assert.ok(rc3Balance);
@@ -24,9 +25,17 @@ assert.equal(manifest.candidateDigest,candidateDigest);
 assert.equal(numeric.candidateDigest,candidateDigest);
 assert.equal(built.weishuTraitV12.digest,traitDigest);
 const change=get(path.join(root,'rc3','candidate.json'));
+const previousDir=path.join(root,'reports','v59-rc3-delivery');
+const previous=rc3Calibration?get(path.join(previousDir,'runtime-config','config.json')).weishuRC1:null;
+const rowIdentity=r=>JSON.stringify([r.source,r.target,r.route,r.blessing]);
+const reference=new Map((rc3Calibration?jsonl(/^standard-\d+\.jsonl$/,previousDir):[])
+  .map(r=>[rowIdentity(r),r.credit]));
+const probes=rc3Calibration?jsonl(/^calibrate-\d+\.jsonl$/):[];
 const routeNames=new Map(get(path.join(root,'data','routes.json')).routes.map(r=>[r.id,r]));
 const bondNames=new Map(covenants.map(b=>[b.bondId,b.covenant]));
 const study=jsonl(/^standard-\d+\.jsonl$/);
+const layoutAcceptance=jsonl(/^layout-acceptance-\d+\.jsonl$/);
+const layoutStress=jsonl(/^layout-stress-\d+\.jsonl$/);
 const history=jsonl(/^history-\d+\.jsonl$/);
 const team=jsonl(/^team-\d+\.jsonl$/);
 const freshTeam=jsonl(/^fresh-team-\d+\.jsonl$/);
@@ -36,7 +45,7 @@ const search=jsonl(/^search-\d+\.jsonl$/,pilot);
 const refined=jsonl(/^refine-\d+\.jsonl$/,pilot);
 const admission=local('admission.json');
 assert.equal(admission.candidateDigest,candidateDigest);
-for(const row of [...study,...history,...team,...freshTeam,...stress,...bosses]){
+for(const row of [...study,...history,...team,...freshTeam,...stress,...bosses,...layoutAcceptance,...layoutStress]){
   assert.equal(row.candidateDigest,candidateDigest,'Mixed candidate battle logs');
 }
 const rank=x=>x.slice().sort((a,b)=>a-b);
@@ -51,21 +60,30 @@ const stat=(r,k)=>sum(r.results.flatMap(f=>f.operators.filter(u=>u.owner===r.tar
 const groupKey=r=>JSON.stringify([r.route,r.blessing??null]);
 const routeStudy=Object.entries(Object.groupBy(study.filter(r=>r.route),groupKey)).map(([key,rows])=>{
   const [route,blessing]=JSON.parse(key), spec=routeNames.get(route);
-  const values=rows.map(r=>r.credit), matched=rows.filter(r=>r.auditOriginalCredit!==null&&
+  const baseCredit=r=>rc3Calibration?reference.get(rowIdentity(r)):r.auditOriginalCredit;
+  const values=rows.map(r=>r.credit), matched=rows.filter(r=>Number.isFinite(baseCredit(r))&&
     (route!=='legacy_rule_023'||r.sameHistory));
   const historicalCostRequired=['legacy_rule_015','legacy_rule_022','legacy_rule_023'].includes(route);
   const actualHistory=[...new Set([...rows,...history.filter(r=>groupKey(r)===key)]
     .filter(r=>r.sameHistory&&r.meetsSingleFloor&&fired(r)).map(r=>r.seed))].sort();
+  const historicalBasis=rc3Calibration&&route==='legacy_rule_022'
+    ?history.filter(r=>groupKey(r)===key&&r.sameHistory&&r.layout==='carry-chain'):[];
+  const layoutBasis=rc3Calibration&&route==='legacy_rule_030'
+    ?layoutAcceptance.filter(r=>groupKey(r)===key&&r.layout==='RIGHT'):[];
+  const qualifyingRows=historicalBasis.length?historicalBasis:layoutBasis.length?layoutBasis:rows;
+  const qualified=new Set(qualifyingRows.map(r=>r.seed)).size>=4&&qualifyingRows.every(r=>r.meetsSingleFloor&&fired(r))&&
+    (!historicalCostRequired||actualHistory.length>=4);
   return {route,blessing,name:spec.name,major:spec.covenant,seeds:[...new Set(rows.map(r=>r.seed))].sort(),
     samples:rows.length,seconds:rows.map(r=>r.seconds),min:Math.min(...values),median:median(values),max:Math.max(...values),
     meanDps:sum(values)/rows.length/60,passed:rows.filter(r=>r.meetsSingleFloor).length,
     triggered:rows.filter(fired).length,triggeredAndPassed:rows.filter(r=>r.meetsSingleFloor&&fired(r)).length,
-    beforeMedian:median(matched.map(r=>r.auditOriginalCredit)),pairedMedianDelta:median(matched.map(r=>r.credit-r.auditOriginalCredit)),
+    beforeMedian:median(matched.map(baseCredit)),pairedMedianDelta:median(matched.map(r=>r.credit-baseCredit(r))),
     meanHealing:sum(rows.map(r=>stat(r,'heal')))/rows.length,
     meanReceivedDamage:sum(rows.map(r=>stat(r,'taken')))/rows.length,
-    historicalCostRequired,actualHistory,qualified:new Set(rows.map(r=>r.seed)).size>=4&&
-      rows.every(r=>r.meetsSingleFloor&&fired(r))&&
-      (!historicalCostRequired||actualHistory.length>=4),
+    historicalCostRequired,actualHistory,qualified,
+    qualificationBasis:historicalBasis.length?'RECORDED_ROUTE_WITH_FACING_ONLY':
+      layoutBasis.length?'UNIFORM_NATIVE_FACING_ON_SAME_ROSTER':'STRATIFIED_MATURE_SAMPLES',
+    qualifyingSources:qualifyingRows.map(r=>({seed:r.seed,source:r.source,credit:r.credit,meets:r.meetsSingleFloor,layout:r.layout??null})),
     sources:rows.map(x=>({seed:x.seed,source:x.source,player:x.target,credit:x.credit,meets:x.meetsSingleFloor,
       history:x.sameHistory,routeEvents:x.results.find(f=>f.players.includes(x.target))?.routes?.[x.target]?.[x.route]??{}}))};
 });
@@ -131,6 +149,15 @@ const growth=priorGrowth.bonds.map(b=>{
 });
 const protectedRoutes=['legacy_rule_016','legacy_rule_017'];
 for(const id of protectedRoutes)assert.deepEqual(numeric.routes[id],base.routes[id]);
+if(previous){
+  assert.deepEqual(numeric.bonds,previous.bonds);
+  for(const id of frozenRoutes){
+    assert.deepEqual(numeric.routes[id],previous.routes[id],id);
+    for(const row of study.filter(r=>r.route===id)){
+      assert.equal(row.credit,reference.get(rowIdentity(row)),`Cross-impact on ${id}, seed ${row.seed}`);
+    }
+  }
+}
 const diff=[];
 for(const category of ['bonds','routes']){
   for(const [id,prior] of Object.entries(base[category])){
@@ -138,16 +165,20 @@ for(const category of ['bonds','routes']){
     const value=L=>isRoute?rcRouteValue(prior,L):covenants.find(b=>b.bondId===id).oldAt200+(L-200)*prior.slope;
     const points=levels.map(layers=>({layers,before:value(layers),after:value(layers)+anchorAdjustment(next,layers,prior.perLayer??prior.slope)}));
     assert.ok(points.every((p,i)=>p.before>=0&&p.after>=0&&(!i||p.after>=points[i-1].after)),id);
-    const byProbe=[...search,...refined].filter(r=>r.major!=='叙拉古'&&r.probe?.family===category&&
-      r.probe.id===id&&r.probe.anchorDelta===next.rc3?.anchorDelta);
+    const currentCal=calibrationProfile?.routes[id];
+    const byProbe=(currentCal?probes:[...search,...refined]).filter(r=>(currentCal||r.major!=='叙拉古')&&
+      r.probe?.family===category&&r.probe.id===id&&r.probe.anchorDelta===next.rc3?.anchorDelta&&
+      (!currentCal?.cooldownConversionRatio||r.probe.fields?.cooldownConversionRatio===currentCal.cooldownConversionRatio)&&
+      (!currentCal||id!=='legacy_rule_022'||r.sameHistory&&r.layout==='carry-chain'));
     const comparison=byProbe.map(r=>{
-      const old=(refined.includes(r)?refined:search).find(s=>!s.probe&&s.source===r.source&&s.target===r.target&&s.route===r.route&&s.blessing===r.blessing);
+      const old=(currentCal?probes:refined.includes(r)?refined:search).find(s=>!s.probe&&s.source===r.source&&s.target===r.target&&s.route===r.route&&s.blessing===r.blessing);
       return {seed:r.seed,route:r.route,blessing:r.blessing,old:old?.credit??null,candidate:r.credit,
         healingBefore:old?stat(old,'heal'):null,healingAfter:stat(r,'heal'),bossSeconds:r.seconds};
     });
     diff.push({id,category,name:isRoute?routeNames.get(id).name:bondNames.get(id),
       code:isRoute?'scripts/prepare-v59-rc1.mjs#researchRoutes':'scripts/prepare-v59-rc1.mjs#coreBonds',
-      parameterFile:'rc3/candidate.json',current:prior,candidate:next,points,comparison,changed:Object.hasOwn(change[category],id)});
+      parameterFile:currentCal?'rc3/calibration.json':'rc3/candidate.json',current:prior,candidate:next,points,comparison,
+      changed:Boolean(currentCal)||Object.hasOwn(change[category],id)});
   }
 }
 const releaseChecks=local('release-checks.json');
@@ -164,21 +195,24 @@ const technical={
   singleRoutes:routeStudy.length===24&&routeStudy.every(r=>r.qualified),
   naturalFourSeats:fresh.length>0,
   tenBosses:bosses.length===10&&uncancelled(bosses)&&bosses.every(r=>r.bossForms.length&&r.errors===0&&r.recursion===0),
-  highLayers:stress.length===22*7&&uncancelled(stress)&&stress.every(r=>r.errors===0&&r.recursion===0),
+  highLayers:stress.length===22*7&&(!rc3Calibration||layoutStress.length===7)&&uncancelled([...stress,...layoutStress])&&
+    [...stress,...layoutStress].every(r=>r.errors===0&&r.recursion===0),
   scenarioMatrix:Boolean(scenariosVerified),
   regression:releaseChecks.regression,network:releaseChecks.network,cleanWindows:releaseChecks.cleanWindows,
+  ...(rc3Calibration?{uiFixtures:releaseChecks.browser.optionalCommerce.passed,routeIsolation:releaseChecks.routeIsolation}:{}),
 };
 const changed=diff.filter(x=>x.changed);
 const report={scope:'RC3_RESEARCH_ONLY',candidateDigest,traitDigest,formalAccepted:0,
   counts:{search:search.length,refinement:refined.length,standard:study.length,history:history.length,stress:stress.length,bosses:bosses.length,
     snapshotTeam:team.length,freshTeam:freshTeam.length,scenarios:scenarios?.rows.length??0,
-    natural:admission.runs.length,naturalTechnical:fresh.length},
+    natural:admission.runs.length,naturalTechnical:fresh.length,calibrationProbes:probes.length,
+    layoutAcceptance:layoutAcceptance.length,layoutStress:layoutStress.length},
   scenariosPath,
   technical,canAcceptAfterApproval:Object.values(technical).every(Boolean),routes:routeStudy,
   bossScenarios:bosses.map(r=>({bossId:r.bossId,forms:r.bossForms,credit:r.credit,pool:r.pool,seconds:r.seconds,
     terrain:r.terrain,recursion:r.recursion})),freshNatural:fresh.map(r=>({source:r.source,seed:r.seed,expected:r.expected}))};
 save('validation.json',report);
-save('candidate-parameters.json',{candidateDigest,traitDigest,profile:change,changes:changed,
+save('candidate-parameters.json',{candidateDigest,traitDigest,profile:change,calibration:calibrationProfile,changes:changed,
   fullBonds:numeric.bonds,fullRoutes:numeric.routes,evidence:'validation.json'});
 save('approval.json',{schema:'weishu.v59.rc3.approval-package/1',candidateDigest,traitDigest,formalAccepted:0,
   runtimeManifestSha256:hash(path.join(engine,'rc1-build.json')),
@@ -203,9 +237,19 @@ save('growth.json',{scope:'RC3_OBSERVED_AND_PREVIOUS_BASELINE',candidateDigest,b
 csv('parameter-diff.csv',[['分类','ID','对象','旧值','候选值',...levels.flatMap(L=>[L+'层旧值',L+'层候选值'])],
   ...diff.map(r=>[r.category,r.id,r.name,JSON.stringify(r.current),JSON.stringify(r.candidate),
     ...r.points.flatMap(point=>[point.before,point.after])])]);
-csv('route-value.csv',[['路线','ID','祝福','样本','最低伤害','中位伤害','最高伤害','平均DPS','达标','触发','真实同路线历史达标种子','合格'],
+if(previous){
+  const value=(spec,layers)=>rcRouteValue(spec,layers)+anchorAdjustment(spec,layers,spec.perLayer);
+  csv('calibration-diff.csv',[['路线','ID','86c23c3参数','本轮参数','300层灼燃冷却转化率',
+    ...levels.flatMap(L=>[L+'层调整前',L+'层调整后'])],
+    ...Object.entries(numeric.routes).map(([id,next])=>{
+      const prior=previous.routes[id];
+      return [routeNames.get(id).name,id,JSON.stringify(prior),JSON.stringify(next),next.rc3?.cooldownConversionRatio,
+        ...levels.flatMap(L=>[value(prior,L),value(next,L)])];
+    })]);
+}
+csv('route-value.csv',[['路线','ID','祝福','分层样本','分层最低伤害','分层中位伤害','分层最高伤害','分层平均DPS','分层达标','分层触发','真实同路线历史达标种子','准入口径','准入样本数','准入达标数','合格'],
   ...routeStudy.map(r=>[r.name,r.route,r.blessing,r.samples,r.min,r.median,r.max,r.meanDps,r.passed,
-    r.triggered,r.actualHistory.join(' '),r.qualified])]);
+    r.triggered,r.actualHistory.join(' '),r.qualificationBasis,r.qualifyingSources.length,r.qualifyingSources.filter(s=>s.meets).length,r.qualified])]);
 csv('devour-cost.csv',[['种子','来源','无进化扣血','极限吞噬扣血','被吞噬干员无进化扣血贡献','被吞噬干员在本路线扣血贡献','继承事件','被吞噬干员死亡后再部署','被吞噬身份'],
   ...devourCosts.map(r=>[r.seed,r.source,r.control,r.credit,r.victimDamageControl,r.victimDamageWithRoute,
     r.inheritances,r.redeploys,r.victims.map(v=>v.id).join(' ')])]);

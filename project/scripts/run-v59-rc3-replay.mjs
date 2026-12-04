@@ -2,13 +2,14 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { engine, root, candidateDigest, traitDigest, rc3Balance, reportFolder } from './prepare-v59-rc1.mjs';
+import { engine, root, candidateDigest, traitDigest, rc3Balance, rc3Calibration, reportFolder } from './prepare-v59-rc1.mjs';
 import { measureBattle } from '../src/v59-battle-measurement.mjs';
 
 assert.ok(rc3Balance, 'Use --rc3-final-balance');
 const load = file => import(pathToFileURL(path.join(engine,file)));
-const [{getData},{makeMatch},{GameData},{setGameData}] = await Promise.all([
-  load('server/data.js'),load('test/match/harness.js'),load('server/match/gamedata.js'),load('server/sim/content/support/index.js'),
+const [{getData},{makeMatch},{GameData},{setGameData},{DIR_VEC:facings}] = await Promise.all([
+  load('server/data.js'),load('test/match/harness.js'),load('server/match/gamedata.js'),
+  load('server/sim/content/support/index.js'),load('server/sim/dir.js'),
 ]);
 const data=getData(), numeric=data.config.weishuRC1;
 assert.equal(numeric.candidateDigest,candidateDigest);
@@ -21,7 +22,10 @@ const [part,parts]=(process.argv.find(x=>x.startsWith('--part='))?.slice(7)??'0/
 assert.ok(Number.isInteger(part)&&Number.isInteger(parts)&&part>=0&&part<parts);
 const outputIndex=Number(process.argv.find(x=>x.startsWith('--output-index='))?.slice('--output-index='.length)??part);
 assert.ok(Number.isSafeInteger(outputIndex)&&outputIndex>=0);
-assert.ok(['search','refine','standard','bosses','team','fresh-team','stress','history'].includes(mode),mode);
+assert.ok(['search','refine','standard','bosses','team','fresh-team','stress','history','calibrate','main-off',
+  'layout-acceptance','layout-stress'].includes(mode),mode);
+const grid=process.argv.find(x=>x.startsWith('--grid='))?.slice('--grid='.length)??'rc3/calibration-grid.json';
+const calibration=mode==='calibrate'?read(grid):{};
 const records=read(input), baseline=JSON.parse(fs.readFileSync(path.join(root,auditFolder,'44席_140场独立对照.json')));
 const originalByKey=new Map(baseline.rows.map(r=>[JSON.stringify([r.source,r.target,r.route,r.blessing]),r]));
 const rosterSources=new Map();
@@ -62,12 +66,29 @@ const refinement={'legacy_rule_018':[.85,1.1],'legacy_rule_019':[38000,44000],
 const sum=(rows,fn)=>rows.reduce((n,x)=>n+fn(x),0);
 const buildFor=(probe)=>{
   if(!probe)return data;
-  const {family,id,anchorDelta}=probe;
+  const {family,id,anchorDelta,fields}=probe;
+  const original=numeric[family][id];
   return {...data,config:{...data.config,weishuRC1:{...numeric,[family]:{...numeric[family],
-    [id]:{...numeric[family][id],rc3:{anchorDelta}}}}}};
+    [id]:{...original,...fields,rc3:{...original.rc3,anchorDelta:anchorDelta??original.rc3?.anchorDelta}}}}}};
 };
+function faceDevourChain(units) {
+  const pieces=units.filter(unit=>unit.kind==='chess');
+  const tiles=new Map(pieces.map(unit=>[`${unit.row}/${unit.col}`,unit]));
+  const first=pieces.find(unit=>unit.chessId==='chess_char_4_09_b');
+  if(!first)return;
+  function pathFrom(unit,visited) {
+    const options=Object.entries(facings).flatMap(([dir,[dr,dc]])=>{
+      const next=tiles.get(`${unit.row+dr}/${unit.col+dc}`);
+      if(!next||visited.has(next.uid))return [];
+      return [[{unit,dir},...pathFrom(next,new Set([...visited,next.uid]))]];
+    });
+    return options.sort((a,b)=>b.length-a.length)[0]??[];
+  }
+  for(const {unit,dir} of pathFrom(first,new Set([first.uid])))unit.dir=dir;
+}
 function run(rec,trial){
-  const {route=null,blessing=null,probe=null,layers=300,bossId='boss_5',team=false,natural=false}=trial;
+  const {route=null,blessing=null,probe=null,layers=300,bossId='boss_5',team=false,natural=false,noMajor=false}=trial;
+  const layout=trial.layout??probe?.layout??null;
   const bundle=buildFor(probe);
   setGameData(bundle);
   const h=makeMatch({data:bundle,mode:'coop',difficulty:'ABYSS',humans:4,bots:0,seed:rec.seed,
@@ -85,9 +106,19 @@ function run(rec,trial){
     const historicalRoute=selected?.weishuResearchRoutes?.find(r=>r.bondId===rec.bondId);
     const sameHistory=Boolean(historicalRoute?.routeId===route&&
       (route!=='legacy_rule_015'||historicalRoute?.blessing===blessing));
+    const originalFacing=selected?.units.filter(u=>u.kind==='chess').map(({uid,row,col,dir})=>({uid,row,col,dir}))??[];
     if(!team){
       assert.ok(selected?.bonds[rec.bondId]?.count>=6);
       assert.ok(selected.units.filter(u=>u.kind==='chess').length===8);
+    }
+    if(layout){
+      if(layout==='carry-chain'){
+        assert.ok(rec.bondId==='egirShip'&&(route==='legacy_rule_022'||route===null));
+        faceDevourChain(selected.units);
+      }else{
+        assert.ok(Object.hasOwn(facings,layout),'Unknown facing '+layout);
+        for(const unit of selected.units.filter(u=>u.kind==='chess'))unit.dir=layout;
+      }
     }
     for(const player of players){
       const receipt=rec.seats.find(x=>x.player===player.playerId);
@@ -97,6 +128,7 @@ function run(rec,trial){
         if(!natural)player.bonds[receipt.bondId].layers=layers;
       }else if(player===selected){
         player.bonds[rec.bondId].layers=layers;
+        if(noMajor)Object.assign(player.bonds[rec.bondId],{active:false,count:0,tier:0,layers:0});
         player.weishuResearchRoutes=route?[{bondId:rec.bondId,routeId:route,
           ...(blessing?{blessing,members:player.bonds[rec.bondId].count}:{})}]:[];
         if(!sameHistory)player.weishuGrowth=[];
@@ -112,13 +144,26 @@ function run(rec,trial){
       const b=native.call(this,{...options,players:actual},other), measure=measureBattle(b);
       fields.push({b,measure,id:options.fieldId,players:actual.map(p=>p.playerId)});
       b.on('hpChanged',e=>{
-        if(!e.target?.isBoss||e.hpRemoved<=0)return;
+        if(e.hpRemoved<=0)return;
+        if(e.dmg?.tags?.includes('bond:egir:devour')){
+          lifecycle.push({t:b.time,field:options.fieldId,owner:e.target.ownerId,uid:e.target.uid,
+            unit:e.target.defId,kind:'devour-hp-loss',hpRemoved:e.hpRemoved,actorUid:e.credit?.uid,
+            hpAfter:e.target.hp,def:e.target.s.def});
+        }
+        if(!e.target?.isBoss)return;
         bossForms.add(e.target.defId);
         hits.push({t:b.time,owner:e.credit?.side==='ally'?e.credit.ownerId:null,actor:e.credit?.defId??null,
+          actorUid:e.credit?.uid??null,source:e.source?.defId??null,sourceKind:e.source?.kind??null,
+          actorAlive:e.credit?.alive??null,actorDeployed:e.credit?.deployed??null,
           target:e.target.defId,damage:e.hpRemoved,type:e.dmg?.type??null,tags:e.dmg?.tags??[]});
       });
-      b.on('weishuDevourInheritance',e=>inheritance.push({owner:e.playerId,unit:e.unit?.defId,uid:e.unit?.uid,
-        victims:e.targets?.map(v=>({uid:v.uid,id:v.defId,atk:v.base.atk})),mods:{...e.mods}}),{priority:-1000});
+      const beforeInheritance=new WeakMap();
+      b.on('weishuDevourInheritance',e=>beforeInheritance.set(e.mods,{...e.mods}),{priority:1000});
+      b.on('weishuDevourInheritance',e=>inheritance.push({owner:e.playerId,unit:e.unit?.defId,uid:e.unit?.uid,t:b.time,
+        inheritor:{atk:e.unit.s.atk,maxHp:e.unit.s.maxHp,def:e.unit.s.def},
+        victims:e.targets.map(v=>({uid:v.uid,id:v.defId,atk:v.base.atk,maxHp:v.base.maxHp,def:v.base.def,
+          currentHp:v.hp,currentDef:v.s.def})),nativeMods:beforeInheritance.get(e.mods),
+        mods:{...e.mods}}),{priority:-1000});
       for(const kind of ['deploy','death'])b.on(kind,({unit,reason})=>{
         if(unit.kind==='op'&&unit.side==='ally')lifecycle.push({t:b.time,field:options.fieldId,owner:unit.ownerId,
           uid:unit.uid,unit:unit.defId,kind,reason});
@@ -146,15 +191,20 @@ function run(rec,trial){
     const credit=team?sum(Object.values(totals),x=>x):totals[rec.target];
     const original=originalByKey.get(JSON.stringify([rec.source,rec.target,route,blessing]));
     return {candidateDigest,seed:rec.seed,source:rec.source,strategy:rec.strategy,major:rec.major,target:rec.target??null,
-      route,blessing,probe,bossId,team,natural,layers:natural?null:layers,sameHistory,historyRoute:historicalRoute?.routeId??null,
+      route,blessing,probe,layout,bossId,team,natural,noMajor,layers:natural?null:layers,sameHistory,historyRoute:historicalRoute?.routeId??null,
+      ...(layout?{facingChanges:originalFacing.flatMap(row=>{
+        const facing=selected.units.find(u=>u.uid===row.uid).dir;
+        return facing===row.dir?[]:[{...row,to:facing}];
+      })}:{}),
       seconds:runner.time,pool:pool.maxHp,remaining:pool.hp,credit,credits:totals,terrain,damage,errors,recursion,
-      meetsSingleFloor:!team&&runner.time>=60-1e-6&&credit>=3000000,dpsOverStandardWindow:credit/60,
+      meetsSingleFloor:!team&&(runner.time>=60-1e-6||pool.hp===0)&&credit>=3000000,dpsOverStandardWindow:credit/60,
       auditOriginalCredit:original?.credits[rec.target]??null,
       bossForms:[...bossForms],results,inheritance,lifecycle,hits};
   }finally{match.dispose();}
 }
 
 const blessings=route=> route==='legacy_rule_015'?['martial','forge','harvest']:[null];
+const candidateLayout=route=>rc3Calibration&&route==='legacy_rule_022'?'carry-chain':null;
 const jobs=[];
 for(const [index,record] of records.entries()){
   if(mode==='team'||mode==='fresh-team'){
@@ -164,11 +214,34 @@ for(const [index,record] of records.entries()){
   }else if(mode==='stress'){
     if(records.findIndex(x=>x.bondId===record.bondId)!==index)continue;
     for(const route of record.routes)for(const layers of [200,300,1001,1600,2200,3000,10000]){
-      jobs.push([record,{route,layers,blessing:blessings(route)[0]}]);
+      jobs.push([record,{route,layers,blessing:blessings(route)[0],layout:candidateLayout(route)}]);
     }
   }else if(mode==='history'){
     assert.equal(record.routes.length,1);
-    jobs.push([record,{route:record.routes[0],blessing:record.historicalBlessing}]);
+    const [route]=record.routes;
+    const layout=candidateLayout(route);
+    if(layout)jobs.push([record,{layout}]);
+    jobs.push([record,{route,blessing:record.historicalBlessing,layout}]);
+  }else if(mode==='main-off'){
+    jobs.push([record,{noMajor:true}]);
+  }else if(mode==='layout-acceptance'||mode==='layout-stress'){
+    assert.ok(rc3Calibration);
+    const route='legacy_rule_030';
+    if(!record.routes.includes(route))continue;
+    if(mode==='layout-acceptance')jobs.push([record,{route,layout:'RIGHT'}]);
+    else if(records.findIndex(x=>x.bondId===record.bondId)===index){
+      for(const layers of [200,300,1001,1600,2200,3000,10000])jobs.push([record,{route,layers,layout:'RIGHT'}]);
+    }
+  }else if(mode==='calibrate'){
+    for(const route of record.routes){
+      if(!calibration[route])continue;
+      for(const blessing of record.historicalBlessing?[record.historicalBlessing]:blessings(route)){
+        jobs.push([record,{route,blessing}]);
+        for(const {anchorDelta,fields,layout} of calibration[route]){
+          jobs.push([record,{route,blessing,probe:{family:'routes',id:route,anchorDelta,fields,layout}}]);
+        }
+      }
+    }
   }else{
     if(mode==='search'){
       const everyBond=records.filter(r=>r.bondId===record.bondId);
@@ -177,7 +250,7 @@ for(const [index,record] of records.entries()){
     jobs.push([record,{}]);
     for(const route of record.routes)for(const blessing of blessings(route)){
       if(mode==='refine'&&!refinement[route])continue;
-      const cfg={route,blessing};
+      const cfg={route,blessing,layout:mode==='standard'?candidateLayout(route):null};
       jobs.push([record,cfg]);
       if(mode==='refine')for(const anchorDelta of refinement[route]){
         jobs.push([record,{...cfg,probe:{family:'routes',id:route,anchorDelta}}]);
@@ -191,7 +264,7 @@ for(const [index,record] of records.entries()){
     }
   }
 }
-const reportDir=path.join(root,'reports',reportFolder);
+const reportDir=path.join(root,'reports',mode==='calibrate'?'v59-rc3-calibration':reportFolder);
 const output=path.join(reportDir,mode+'-'+outputIndex+'.jsonl');
 try{
   const writer=fs.openSync(output,'wx');

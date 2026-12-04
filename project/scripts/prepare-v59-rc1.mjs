@@ -9,21 +9,28 @@ import { getData } from '../Stronghold-Protocol/server/data.js';
 import { applyTraitV12 } from '../trait-v12/trait-data.mjs';
 import { installTraitV12 } from '../trait-v12/native-install.mjs';
 import { anchorAdjustment, validateAnchor } from '../rc3/curve.mjs';
+import { applyCalibration, installCalibrationRuntime } from '../rc3/calibration.mjs';
 
 export const root=fileURLToPath(new URL('../',import.meta.url));
 export const rc3Pilot=process.argv.includes('--rc3-pilot');
-export const rc3Balance=rc3Pilot||process.argv.includes('--rc3-final-balance');
+export const rc3Calibration=process.argv.includes('--rc3-calibration');
+export const rc3Balance=rc3Pilot||rc3Calibration||process.argv.includes('--rc3-final-balance');
+assert.ok(!(rc3Pilot&&rc3Calibration),'Choose one RC3 configuration');
 export const traitRedesign=rc3Balance||process.env.WEISHU_TRAIT_V12==='1'||process.argv.includes('--trait-v12');
 const finalCandidate=traitRedesign||process.env.WEISHU_RC2_FINAL==='1'||process.argv.includes('--rc2-final');
-export const engineFolder=rc3Balance?(rc3Pilot?'v59-rc3-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
+export const engineFolder=rc3Balance?(rc3Pilot?'v59-rc3-engine':rc3Calibration?'v59-rc3-calibration-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
   traitRedesign?'v59-trait-v12-engine':finalCandidate?'v59-rc2-final-engine':'v59-rc1-engine';
 export const engine=path.join(root,'运行环境',engineFolder);
-export const reportFolder=rc3Balance?(rc3Pilot?'v59-rc3':'v59-rc3-delivery'):traitRedesign?'v59-trait-v12':finalCandidate?'v59-rc2-final':'v59-rc1';
+export const reportFolder=rc3Balance?(rc3Pilot?'v59-rc3':rc3Calibration?'v59-rc3-calibration':'v59-rc3-delivery'):
+  traitRedesign?'v59-trait-v12':finalCandidate?'v59-rc2-final':'v59-rc1';
 const finalProfile=finalCandidate?JSON.parse(fs.readFileSync(path.join(root,'rc2','final-candidate.json'))):null;
 const priorDigest=finalProfile?createHash('sha256').update(JSON.stringify(finalProfile)).digest('hex'):null;
 const rc3Profile=rc3Balance?JSON.parse(fs.readFileSync(path.join(root,'rc3',rc3Pilot?'pilot.json':'candidate.json'))):null;
-export const candidateDigest=rc3Balance?createHash('sha256').update(priorDigest).update(JSON.stringify(rc3Profile))
+export const calibrationProfile=rc3Calibration?JSON.parse(fs.readFileSync(path.join(root,'rc3','calibration.json'))):null;
+const rc3Digest=rc3Balance?createHash('sha256').update(priorDigest).update(JSON.stringify(rc3Profile))
   .update(fs.readFileSync(new URL('../rc3/curve.mjs',import.meta.url),'utf8').replaceAll('\r\n','\n')).digest('hex'):priorDigest;
+export const candidateDigest=rc3Calibration?createHash('sha256').update(rc3Digest).update(JSON.stringify(calibrationProfile))
+  .update(fs.readFileSync(new URL('../rc3/calibration.mjs',import.meta.url),'utf8').replaceAll('\r\n','\n')).digest('hex'):rc3Digest;
 export const traitDigest=traitRedesign?createHash('sha256').update(priorDigest).update([
   'trait-data.mjs','native-install.mjs','battle-installers.mjs','交接原件/trait-overlay.mjs',
   '交接原件/native-hooks.mjs','交接原件/trait-plan-v12.json',
@@ -264,6 +271,7 @@ export function prepareRc1({reportName=reportFolder} = {}) {
       validateAnchor(balance[section][id]);
     }
   }
+  if(calibrationProfile)applyCalibration(balance,calibrationProfile);
   if(traitRedesign){
     const overlay=applyTraitV12(data,getData());
     data=overlay.data;
@@ -281,6 +289,10 @@ export function prepareRc1({reportName=reportFolder} = {}) {
   coreBonds();
   researchRoutes();
   const rc3Files=rc3Balance?[installRc3Curves()]:[];
+  if(rc3Calibration){
+    const runtime=path.join(engine,'server/sim/weishuResearchEvolution.js');
+    fs.writeFileSync(runtime,installCalibrationRuntime(fs.readFileSync(runtime,'utf8')));
+  }
   patched('server/sim/attack/health.js',[
     ['export function leaderHitCancelled(battle, target, amount) {',
       'export function leaderHitCancelled(battle, target, amount) {\n  if (battle.data.raw.config?.weishuRC1) return false;'],
@@ -314,6 +326,17 @@ export function prepareRc1({reportName=reportFolder} = {}) {
     }`],
   ]);
   const traitFiles=traitRedesign?installTraitV12(engine):[];
+  if(rc3Calibration){
+    const old='server/sim/content/garrisons/weishu-trait-v12.mjs';
+    const index=traitFiles.indexOf(old);
+    assert.ok(index>=0,old);
+    const browserFile=old.replace(/mjs$/,'js');
+    fs.renameSync(path.join(engine,old),path.join(engine,browserFile));
+    const installer=path.join(engine,'server/sim/content/garrisons/battle.js');
+    fs.writeFileSync(installer,replace(fs.readFileSync(installer,'utf8'),
+      './weishu-trait-v12.mjs','./weishu-trait-v12.js'));
+    traitFiles[index]=browserFile;
+  }
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
     'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js','server/sim/content/enemies.js',
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
