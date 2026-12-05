@@ -2,12 +2,12 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { engine, root, candidateDigest, traitDigest, convergenceProfile, rc3Balance, rc3Calibration, rc3Convergence, reportFolder } from './prepare-v59-rc1.mjs';
+import { engine, root, candidateDigest, traitDigest, convergenceProfile, rc3Balance, rc3Calibration, rc3Convergence, rc3Playtest, reportFolder } from './prepare-v59-rc1.mjs';
 import { measureBattle } from '../src/v59-battle-measurement.mjs';
 
 assert.ok(rc3Balance, 'Use --rc3-final-balance');
 const load = file => import(pathToFileURL(path.join(engine,file)));
-const [{getData},{makeMatch},{GameData},{setGameData},{DIR_VEC:facings}] = await Promise.all([
+const [{getData},{makeMatch},{GameData},{setGameData,itemsOf},{DIR_VEC:facings}] = await Promise.all([
   load('server/data.js'),load('test/match/harness.js'),load('server/match/gamedata.js'),
   load('server/sim/content/support/index.js'),load('server/sim/dir.js'),
 ]);
@@ -24,7 +24,9 @@ const outputIndex=Number(process.argv.find(x=>x.startsWith('--output-index='))?.
 assert.ok(Number.isSafeInteger(outputIndex)&&outputIndex>=0);
 assert.ok(['search','refine','standard','bosses','team','fresh-team','stress','history','calibrate','main-off',
   'layout-acceptance','layout-stress','convergence-training','convergence-holdout','convergence-stress',
-  'devour-diagnosis','boss-credit'].includes(mode),mode);
+  'devour-diagnosis','boss-credit','playtest-fixed','playtest-detail','playtest-growth'].includes(mode),mode);
+const playtestEvidence=mode.startsWith('playtest-');
+if(playtestEvidence)assert.ok(rc3Convergence && (rc3Playtest||mode==='playtest-fixed'));
 const grid=process.argv.find(x=>x.startsWith('--grid='))?.slice('--grid='.length)??'rc3/calibration-grid.json';
 const calibration=mode==='calibrate'?read(grid):{};
 const records=read(input), baseline=JSON.parse(fs.readFileSync(path.join(root,auditFolder,'44席_140场独立对照.json')));
@@ -87,6 +89,51 @@ function faceDevourChain(units) {
   }
   for(const {unit,dir} of pathFrom(first,new Set([first.uid])))unit.dir=dir;
 }
+function observePlaytest(battle, owner) {
+  const byUnit = new Map();
+  const controls = {};
+  const get = unit => {
+    if (!byUnit.has(unit.uid)) byUnit.set(unit.uid, { aliveSeconds:0, deployedSeconds:0,
+      enemyInAttackRangeSeconds:0, bossInAttackRangeSeconds:0, skillActiveSeconds:0, covenantBuffSeconds:0,
+      skillStarts:[], allEnemyHpRemoved:0, bossHpRemoved:0, startStats:null });
+    return byUnit.get(unit.uid);
+  };
+  const isOwned = unit => unit?.kind==='op' && unit.side==='ally' && unit.ownerId===owner;
+  battle.on('skillStart', ({unit,skill}) => {
+    if(isOwned(unit))get(unit).skillStarts.push({time:battle.time,id:skill.id});
+  });
+  battle.on('statusApplied', ({source,target,status,duration,entered}) => {
+    if(target?.side!=='enemy'||!isOwned(source))return;
+    const row=controls[status]??={applications:0,entered:0,reportedDuration:0};
+    row.applications++;
+    if(entered)row.entered++;
+    if(Number.isFinite(duration))row.reportedDuration+=duration;
+  });
+  battle.on('hpChanged', event => {
+    const actor=event.credit?.kind==='token'?event.credit.ownerUnit:event.credit;
+    if(!isOwned(actor)||event.target.side!=='enemy'||!(event.hpRemoved>0))return;
+    const row=get(actor);
+    row.allEnemyHpRemoved+=event.hpRemoved;
+    if(event.target.isBoss)row.bossHpRemoved+=event.hpRemoved;
+  });
+  battle.on('tick', ({dt}) => {
+    for(const unit of battle.allyUnits){
+      if(!isOwned(unit)||!unit.alive)continue;
+      const time=get(unit);
+      time.aliveSeconds+=dt;
+      if(!unit.deployed)continue;
+      const {atk,maxHp,def,res,aspd}=unit.s;
+      time.startStats??={atk,maxHp,def,res,aspd};
+      time.deployedSeconds+=dt;
+      if(unit.skill?.active)time.skillActiveSeconds+=dt;
+      if(unit.buffs.some(buff=>/^(bond:|custom:(kazimierz|evolution|kjerag)|weishu:)/.test(buff.key)))time.covenantBuffSeconds+=dt;
+      const enemies=battle.enemiesInKeys(unit.rangeKeys,unit,unit.profile);
+      if(enemies.length)time.enemyInAttackRangeSeconds+=dt;
+      if(enemies.some(enemy=>enemy.isBoss))time.bossInAttackRangeSeconds+=dt;
+    }
+  }, {priority:-1000});
+  return {get,controls};
+}
 function run(rec,trial){
   const {route=null,blessing=null,probe=null,layers=300,bossId='boss_5',team=false,natural=false,noMajor=false,
     creditControl=false}=trial;
@@ -144,7 +191,8 @@ function run(rec,trial){
       const actual=options.players.map(mapped=>({...players.find(p=>p.playerId===mapped.playerId),
         side:mapped.side,colOffset:mapped.colOffset,lpForBoss:mapped.lpForBoss}));
       const b=native.call(this,{...options,players:actual},other), measure=measureBattle(b);
-      fields.push({b,measure,id:options.fieldId,players:actual.map(p=>p.playerId)});
+      fields.push({b,measure,id:options.fieldId,players:actual.map(p=>p.playerId),
+        observation:playtestEvidence?observePlaytest(b,rec.target):null});
       if(creditControl){
         const dealDamage=b.dealDamage.bind(b);
         b.dealDamage=(...args)=>{
@@ -167,7 +215,8 @@ function run(rec,trial){
         hits.push({t:b.time,owner:e.credit?.side==='ally'?e.credit.ownerId:null,actor:e.credit?.defId??null,
           actorUid:e.credit?.uid??null,source:e.source?.defId??null,sourceKind:e.source?.kind??null,
           actorAlive:e.credit?.alive??null,actorDeployed:e.credit?.deployed??null,
-          target:e.target.defId,damage:e.hpRemoved,type:e.dmg?.type??null,tags:e.dmg?.tags??[]});
+          target:e.target.defId,damage:e.hpRemoved,type:e.dmg?.type??null,tags:e.dmg?.tags??[],
+          ...(playtestEvidence?{bossHpAfter:e.target.bossPool?.hp??null,requestAmount:e.dmg?.amount??null}:{} )});
       });
       const beforeInheritance=new WeakMap();
       b.on('weishuDevourInheritance',e=>beforeInheritance.set(e.mods,{...e.mods}),{priority:1000});
@@ -194,15 +243,19 @@ function run(rec,trial){
     assert.ok(Math.abs(sum(hits,x=>x.damage)-damage)<.05);
     for(const [id,value] of Object.entries(totals))assert.ok(Math.abs((pool.byPlayer.get(id)??0)-value)<.05,id);
     if(!team)assert.ok(Object.entries(totals).every(([id,value])=>id===rec.target||value===0));
-    const results=fields.map(({b,measure,id,players})=>({id,players,measured:measure(),routes:b.weishuResearchStats??{},
+    const results=fields.map(({b,measure,id,players,observation})=>({id,players,measured:measure(),routes:b.weishuResearchStats??{},
+      ...(observation?{controls:observation.controls}:{}),
       operators:b.allyUnits.filter(u=>u.kind==='op').map(u=>({owner:u.ownerId,uid:u.uid,id:u.defId,
         alive:u.alive,deployed:u.deployed,atk:u.s.atk,maxHp:u.s.maxHp,def:u.s.def,res:u.s.res,
-        damage:u.stats.dmg,taken:u.stats.taken,heal:u.stats.heal,attacks:u.stats.attacks}))}));
+        damage:u.stats.dmg,taken:u.stats.taken,heal:u.stats.heal,attacks:u.stats.attacks,
+        ...(observation?{gear:itemsOf(u),skillId:u.skill?.id??null,aspd:u.s.aspd,...observation.get(u)}:{})}))}));
     const errors=match.errorCount+runner.crashes+sum(results,r=>r.measured.errors), recursion=sum(results,r=>r.measured.nestedExtra);
     assert.equal(errors+recursion,0);
     const credit=team?sum(Object.values(totals),x=>x):totals[rec.target];
     const original=originalByKey.get(JSON.stringify([rec.source,rec.target,route,blessing]));
     return {candidateDigest,seed:rec.seed,source:rec.source,strategy:rec.strategy,major:rec.major,target:rec.target??null,
+      ...(playtestEvidence?{group:rec.group,rate:rec.rate,layersAdded:rec.layersAdded,expected:rec.expected,prediction:rec.prediction,
+        killSeconds:hits.find(hit=>hit.bossHpAfter===0)?.t??null}:{}),
       route,blessing,probe,layout,bossId,team,natural,noMajor,...(mode==='boss-credit'?{creditControl}:{}),
       layers:natural?null:layers,sameHistory,historyRoute:historicalRoute?.routeId??null,
       ...(layout?{facingChanges:originalFacing.flatMap(row=>{
@@ -221,7 +274,12 @@ const candidateLayout=route=>rc3Calibration&&route==='legacy_rule_022'?'carry-ch
 const convergenceLayout=route=>convergenceProfile?.facing?.[route]??(route==='legacy_rule_030'?'RIGHT':candidateLayout(route));
 const jobs=[];
 for(const [index,record] of records.entries()){
-  if(mode==='team'||mode==='fresh-team'){
+  if(playtestEvidence){
+    const probe=record.trial.probe;
+    if(probe)assert.ok(mode==='playtest-detail'&&record.group==='devour-23-research'&&record.trial.route==='legacy_rule_022'&&
+      probe.family==='routes'&&probe.id==='legacy_rule_022'&&probe.anchorDelta===23&&Object.keys(probe).length===3);
+    jobs.push([record,record.trial]);
+  }else if(mode==='team'||mode==='fresh-team'){
     jobs.push([record,{team:true}],[record,{team:true,natural:true}]);
   }else if(mode==='boss-credit'){
     assert.ok(rc3Convergence);
@@ -296,8 +354,9 @@ for(const [index,record] of records.entries()){
     }
   }
 }
-const reportDir=path.join(root,'reports',mode==='calibrate'&&!rc3Convergence?'v59-rc3-calibration':reportFolder);
-const output=path.join(reportDir,mode+'-'+outputIndex+'.jsonl');
+const reportDir=path.join(root,'reports',playtestEvidence?'v59-rc3-fixed-playtest':
+  mode==='calibrate'&&!rc3Convergence?'v59-rc3-calibration':reportFolder);
+const output=path.join(reportDir,mode+(playtestEvidence&&!rc3Playtest?'-baseline':'')+'-'+outputIndex+'.jsonl');
 try{
   const writer=fs.openSync(output,'wx');
   try{

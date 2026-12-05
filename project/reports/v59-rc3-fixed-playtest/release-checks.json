@@ -1,0 +1,95 @@
+{
+  "candidateDigest": "38b71c4edaa0a7eb3a0ab783c9f96d83285df25d2a5201d618342646751d4053",
+  "formalAccepted": 0,
+  "regression": {
+    "engineering": {
+      "tests": 342,
+      "pass": 342,
+      "fail": 0,
+      "skipped": 0,
+      "failures": [],
+      "evidence": "engineering.log"
+    },
+    "upstream": {
+      "tests": 75,
+      "pass": 75,
+      "fail": 0,
+      "skipped": 0,
+      "failures": [],
+      "evidence": "upstream.log"
+    },
+    "nativeRoutes": {
+      "tests": 57,
+      "pass": 57,
+      "fail": 0,
+      "skipped": 0,
+      "failures": [],
+      "evidence": "native-routes.log"
+    },
+    "nativeMechanics": {
+      "tests": 89,
+      "pass": 87,
+      "fail": 2,
+      "skipped": 0,
+      "failures": [
+        "not ok 20 - income = min(3 + r, 12) in every mode; funds are lost at prep end (band_cannot keeps them)",
+        "not ok 22 - shop slots per level (+ the item slot), buy prices by tier, SOLD_OUT, NO_FUNDS, HAND_FULL"
+      ],
+      "evidence": "native-mechanics.log"
+    },
+    "baseline": {
+      "tests": 89,
+      "pass": 87,
+      "fail": 2,
+      "skipped": 0,
+      "failures": [
+        "not ok 20 - income = min(3 + r, 12) in every mode; funds are lost at prep end (band_cannot keeps them)",
+        "not ok 22 - shop slots per level (+ the item slot), buy prices by tier, SOLD_OUT, NO_FUNDS, HAND_FULL"
+      ],
+      "evidence": "native-mechanics-baseline.log"
+    },
+    "newNativeFailures": []
+  },
+  "browser": {
+    "coop": true,
+    "boss": true,
+    "bossResult": {
+      "name": "four-browsers-observed-native-boss-outcome",
+      "endless": true,
+      "seats": [
+        {
+          "player": "p_4942cb939c",
+          "phase": "PREP",
+          "round": 15,
+          "alive": true,
+          "result": false
+        },
+        {
+          "player": "p_74edb556ec",
+          "phase": "PREP",
+          "round": 15,
+          "alive": true,
+          "result": false
+        },
+        {
+          "player": "p_869998d0a4",
+          "phase": "PREP",
+          "round": 15,
+          "alive": true,
+          "result": false
+        },
+        {
+          "player": "p_45a11a6ba7",
+          "phase": "PREP",
+          "round": 15,
+          "alive": true,
+          "result": false
+        }
+      ]
+    },
+    "market": true,
+    "actualFourDeviceSession": false
+  },
+  "temporaryArt": true,
+  "legacyEconomyTests": "Two stock upstream economy assertions are already red on the unchanged RC3 baseline."
+}

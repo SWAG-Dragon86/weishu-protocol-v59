@@ -15,6 +15,8 @@ const out = fs.mkdtempSync(path.join(root, 'results', 'v59-browser-route-choices
 const catalog = loadSSOT().routes.routes;
 const marketOnly = process.argv.includes('--market-only');
 const replaceMarketGear = marketOnly && process.argv.includes('--replacement');
+const nativeMarket = marketOnly && process.argv.includes('--server-frames');
+const requestedPort = Number(process.env.WEISHU_V59_MARKET_PORT);
 const marketOperator = { base:'chess_char_3_19_a', elite:'chess_char_3_19_b',
   skill:0, module:'uniequip_003_vigil', gear:'chess_item_1_01_e_a' };
 process.env.CHROME_PATH ||= 'C:/Program Files/Google/Chrome/Application/chrome.exe';
@@ -159,11 +161,12 @@ async function verifyMarketBattle(host, clients, market) {
   await host.page.evaluate(async () => {
     const { battleRunner } = await import('/js/battle/runner.js');
     const net = globalThis.__SP__.net;
-    globalThis.__marketBattle = { specs:[], fields:[], spawns:[] };
+    globalThis.__marketBattle = { specs:[], fields:[], spawns:[], nativeFrames:[] };
     net.on('b.start', message => {
       if (message.spec?.players) globalThis.__marketBattle.specs.push(message.spec);
     });
     net.on('m.field', field => globalThis.__marketBattle.fields.push(field));
+    net.on('b.snap', frame => globalThis.__marketBattle.nativeFrames.push({ fieldId:frame.fieldId, units:frame.units }));
     battleRunner.on('field', field => globalThis.__marketBattle.fields.push(field));
     battleRunner.on('ev', frame => {
       for (const [type, unit] of frame.ev) {
@@ -180,27 +183,37 @@ async function verifyMarketBattle(host, clients, market) {
     if (view.personalChoice) await ask(client, 'g.choice', { idx:0, choiceId:view.personalChoice.id });
     await ask(client, 'g.ready', { ready:true });
   }));
-  await wait(host, ({ owner, eliteUid, tokenUid, tokenId, module, skill, gear }) => {
-    const { specs, fields, spawns } = globalThis.__marketBattle;
+  await wait(host, ({ owner, eliteUid, tokenUid, tokenId, module, skill, gear }, serverFrames) => {
+    const { specs, fields, spawns, nativeFrames } = globalThis.__marketBattle;
+    const elite = unit => unit.uid === eliteUid && unit.ownerId === owner && unit.skillIndex === skill &&
+      unit.moduleId === module && unit.items?.includes(gear);
+    const token = unit => unit.kind === 'token' && unit.uid === tokenUid && unit.ownerId === owner && unit.defId === tokenId;
+    if (serverFrames) return fields.some(field => {
+      if (!field.live || field.prep) return false;
+      const operator = field.units?.find(elite);
+      const summoned = field.units?.find(token);
+      return operator && summoned && nativeFrames.some(frame => frame.fieldId === field.fieldId &&
+        frame.units.some(unit => unit[0] === operator.id) && frame.units.some(unit => unit[0] === summoned.id));
+    });
     const spec = specs.some(spec => spec.players.some(player => player.playerId === owner &&
       player.units.some(row => row.uid === eliteUid && row.skillIndex === skill && row.moduleId === module && row.items.includes(gear)) &&
       player.units.some(row => row.uid === tokenUid && row.tokenId === tokenId && row.ownerUid === eliteUid)));
     const units = spawns.concat(fields.flatMap(field => field.live ? field.units ?? [] : []));
-    return spec && units.some(unit => unit.kind === 'token' && unit.uid === tokenUid &&
-      unit.ownerId === owner && unit.defId === tokenId) && units.some(unit => unit.uid === eliteUid &&
-      unit.ownerId === owner && unit.skillIndex === skill && unit.moduleId === module && unit.items?.includes(gear));
-  }, market);
-  return { nativeSpecAndBrowserSummon:true, phase:(await host.st()).phase };
+    return spec && units.some(token) && units.some(elite);
+  }, market, nativeMarket);
+  return { browserSummon:true, ...(nativeMarket?{nativeFieldAndSnapshots:true}:{nativeSpecAndBrowserSummon:true}),
+    phase:(await host.st()).phase };
 }
 
 async function runGroup(group) {
   const report = { seed:group.seed, edition:group.edition, planned:group.routes.map(route => route.id), clicks:[] };
   study.cases.push(report);
   const first = group.routes[0].ids;
-  const server = await startRealServer({ env:{ SP_VERSION_DEFAULT:'act2autochess', SP_VERSIONS:'act2autochess',
+  const server = await startRealServer({ port:Number.isInteger(requestedPort)?requestedPort:undefined,
+    env:{ SP_VERSION_DEFAULT:'act2autochess', SP_VERSIONS:'act2autochess',
     SP_WEISHU_V54:'1', SP_WEISHU_V57:'1', SP_WEISHU_V58:'1', SP_WEISHU_V59_ROUTES:'research',
     SP_TEST_MODE:'1', SP_V59_TEST_SEED:String(group.seed), SP_V59_TEST_ROUTE_BONDS:group.routes.map(r=>r.bondId).join(','),
-    SP_V59_TEST_ROUTE_EDITION:group.edition, SP_ASSET_INDEX:'0', SP_STUDIO:'off', SP_COMBAT:'client',
+    SP_V59_TEST_ROUTE_EDITION:group.edition, SP_ASSET_INDEX:'0', SP_STUDIO:'off', SP_COMBAT:nativeMarket?'server':'client',
   }, fast:{ startRound:1, autoPlace:true, ...(marketOnly ? { level:3 } : {}),
     kits:Array.from({length:4}, (_, seat) => seat === 0 && marketOnly ? first.slice(0,4) : group.routes[seat]?.ids ?? first) } });
   const clients = Array.from({ length:4 }, (_, seat) => new Client(puppeteer, server.base, 'Matrix' + seat,
@@ -280,7 +293,8 @@ async function runGroup(group) {
       report.combatReadout = await clients[0]?.page?.evaluate(() => {
         const match = globalThis.__SP__?.store.get().match;
         const observed = globalThis.__marketBattle;
-        return { phase:match?.public?.phase ?? null, spawns:observed?.spawns ?? [], fields:observed?.fields?.map(field => ({
+        return { phase:match?.public?.phase ?? null, spawns:observed?.spawns ?? [], nativeFrameCount:observed?.nativeFrames?.length??0,
+          fields:observed?.fields?.map(field => ({
           fieldId:field.fieldId, tokens:field.units?.filter(unit => unit.kind === 'token'),
         })) ?? [], specs:observed?.specs?.map(spec => ({
           fieldId:spec.fieldId, players:spec.players.map(player => ({ playerId:player.playerId, units:player.units })),
@@ -298,7 +312,7 @@ try {
   const scenarios = replaceMarketGear ? [groups[0], groups[0]] : marketOnly ? groups.slice(0,1) : groups;
   for (const group of scenarios) await runGroup(group);
   if (marketOnly) {
-    assert.ok(study.cases.every(row => row.market?.confirmedAfterReconnect && row.marketBattle?.nativeSpecAndBrowserSummon));
+    assert.ok(study.cases.every(row => row.market?.confirmedAfterReconnect && row.marketBattle?.browserSummon));
   }
   else assert.equal(new Set(study.cases.flatMap(row => row.clicks.map(click => click.route))).size, catalog.length);
   study.passed = true;

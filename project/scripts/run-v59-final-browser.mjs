@@ -20,6 +20,7 @@ const out = fs.mkdtempSync(path.join(root, 'results', 'v59-final-browser-'));
 const closingRoutes = process.argv.includes('--closing-routes');
 const snapshotStates = process.argv.includes('--snapshot-states');
 const mixedRoutes = process.argv.includes('--mixed-routes');
+const playtestBossFlow = process.argv.includes('--playtest-boss-flow');
 const snapshotLayers = Number(process.env.WEISHU_V59_BROWSER_LAYERS ?? 1001);
 assert.ok(Number.isSafeInteger(snapshotLayers) && snapshotLayers >= 200);
 const report = { pin, status:'RESEARCH_PRESET_BROWSER', seed:closingRoutes ? 20261120 : 20261126,
@@ -261,6 +262,15 @@ async function checkMixedRouteReconnect() {
   }
   assert.equal(new Set(roomSeats.map(r=>r.player)).size,4);
   step('two-laterano-choices-separated-after-four-reconnects',{roomSeats});
+  if(playtestBossFlow){
+    const finished=await Promise.all(clients.map(client=>client.waitFor(state=>
+      state.result||(state.phase==='PREP'&&state.round>=15),'native Boss settlement or endless',100000)));
+    const endless=finished.every(state=>state.phase==='PREP'&&state.round>=15);
+    assert.ok(endless||finished.every(state=>state.result));
+    step('four-browsers-observed-native-boss-outcome',{endless,seats:finished.map(state=>({
+      player:state.me,phase:state.phase,round:state.round,alive:state.alive,result:state.result,
+    }))});
+  }
 }
 
 async function readyAll() {

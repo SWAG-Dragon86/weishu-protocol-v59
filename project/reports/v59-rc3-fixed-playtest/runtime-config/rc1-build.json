@@ -1,0 +1,62 @@
+{
+  "scope": "RC3_RESEARCH_ONLY",
+  "internalPlaytest": true,
+  "formalAccepted": 0,
+  "baselineDigest": "f5983ff6e7de42908dc0c61714bb31e8fcc5b288af63c240c55fe198ce6d2476",
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "rcDigest": "8246410630d2f4371ace8b4f3cb3b7401b498f465ddb7fcc53867dc4f8919e62",
+  "candidateDigest": "38b71c4edaa0a7eb3a0ab783c9f96d83285df25d2a5201d618342646751d4053",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "sha256": {
+    "data/config.json": "09b3b0df5501e3a021de85041ccfe3de78c2051eb9846217de67acaaa7cc093c",
+    "data/chess.json": "c65416aaf4575beda7f3bbe2c68fa1ba335b372dfbcc47d0a8df43c93a29c4d7",
+    "data/bonds.json": "98d9e2841df5c59ef6974eaf500d2ba54b8bbed5affeb0662860413ba392c08f",
+    "data/garrisons.json": "eab3493334faab9999fdc111e6f23eea940ffa154ff07b8164090c98234fbd87",
+    "data/effects.json": "f037b5df86c77235c256f349d42838dc6f60ac13baeacca858c0040ab40afe47",
+    "data/tokens.json": "f0a69385f5209c1a5d380d57afbad8f1184bdb488a8af969dc351ae9829a5800",
+    "data/enemies.json": "4b1f090ea5f55da0962fb4db800b04f41a0de5f46f01947ae920c6f2b45d5d5f",
+    "data/bands.json": "112025191b015f55935d917ab4ac51b0d26c6c802fd6f30535f9aecee3c5535a",
+    "server/sim/attack/health.js": "eb63598ed06ee9209d50b65b153f0bd35b1c03d3fc077ff5dde40610d9c34ebe",
+    "server/sim/content/enemies.js": "28df1f0b53ccc16e8ae431b8dc34c4fc4bfc3d8bd2422fa38a7c1a6490384a8e",
+    "server/sim/weishuResearchEvolution.js": "d069fd3a5d611721dde15fab2b39ee8745b0dee85fa2a7746264fc8696d9b19e",
+    "server/sim/content/bonds/core.js": "04884ca8b4ac691dd0d36ea4dc7dcab7445952f928bb8c7546301988b092562b",
+    "server/sim/content/bonds/regulation.js": "69a34735bbf0183467970392661adf0e28231f695188cd3e71cdd6fc1b3e0f7b",
+    "server/match/weishuV57.mjs": "5139f493fcd127315d5511d5a0dc6bdd4bcd8d9123dcf54e80174c170932e07e",
+    "test/e2e/fastServer.mjs": "56bc69281a65fecae7f43b485aff1e5af8f44f95e316f4738f7b67872d3af902",
+    "data/choices.json": "e45cc5e0dfd1fbe62419f04fb2ea46c4dcf4c80ffe8c85432a2e0d3535db0a84",
+    "server/sim/content/garrisons/meta.js": "6c987f2788b2856c1e6ac3401ed1bedbdae98e6b6990ec937d27d5f8d9603a4d",
+    "server/match/effectsMeta.js": "ddf9b9e5a8d5a82a09f30dddc1a9b4e1c3540b05730bda8d9618e9a3cecb0e82",
+    "server/sim/content/garrisons/battle.js": "51eb2e03125fa889893e97be83da675ca6e1c31d0097e624cc3dc55286a6aa61",
+    "server/sim/content/garrisons/weishu-trait-v12.js": "eca78d61e0c1a485d6ad4cabdb1e1f5869f2436a53c95bc82b6d5c3637e1ea13",
+    "server/sim/battle/economy.js": "70e2510e5b3e835d864a2909debd18403f08a6e65cc6bef19a6c45ee443bb90d",
+    "server/sim/content/support/index.js": "74d19a397d744128eeb328273efecd0b3fea5f19d45d58e0d8ed5d449963a3c2",
+    "server/match/player/economy.js": "5a4115be691541b9c7237b9e00b129a10f892bd62e7103d232cf323e99bc73dc",
+    "server/match/gamedata.js": "8fe4dc6dfa50c1d16af5af675df8f503bd40ca61feabbff180986ada4fa279e6",
+    "server/match/player/acquire.js": "af3cfd980d8082c277670bd3d0c413e4fc2a97249cbf9dc8a0b643887dc5ce0a",
+    "server/sim/weishuRc3Curve.js": "d8ffd35fd1d3c9885cdb57d347f21146bda4e246a5de8cded9cf89e70687e0de",
+    "public/assets/rc3-playtest/temporary-art.png": "013e5f022bad7e0aef8d324908c7304964c257b0a876245131888b0e91e90e89",
+    "public/fonts/fonts.css": "c2edfa5bed7d94a233d383578ce9260f2f64f010e31dd7dfca452230b3c3c905",
+    "public/js/render/app/view.js": "28f18d126a2ec97f3aa1790389a5c1bc2690a611c82acc80186d49b73b048b38",
+    "public/index.html": "002bac0137fa4ccb801fcdfbaa63542d6e31a68edea6090d9463e75a5a391c18",
+    "server/http/static.js": "7c227659cbd520932d36e061ccd8ed0ab4d10d530e2c9d294d1a5898f1557539"
+  },
+  "counts": {
+    "operators": 123,
+    "covenants": 11,
+    "routes": 22
+  },
+  "conflicts": [
+    {
+      "id": "op_063",
+      "field": "pocaDistinctTargetsLayerLifetime",
+      "requested": "本场临时层数",
+      "kept": "正常战斗结算永久层数",
+      "reason": "用户先前确认同次技能按不同敌人叠永久层。同次不重复计数，沿用原生结算。"
+    },
+    {
+      "id": "op_095",
+      "field": "native-loadout",
+      "resolution": "固定期次缺此卡。从客户端表导入守护者S2与GUA-Y，深沉回响沿用既有研究成长。盾保留现有8秒研究持续时间。"
+    }
+  ]
+}

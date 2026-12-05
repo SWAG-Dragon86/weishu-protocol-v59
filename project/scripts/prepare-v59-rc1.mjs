@@ -14,17 +14,18 @@ import { applyConvergence, installConvergenceNumbers } from '../rc3/convergence.
 
 export const root=fileURLToPath(new URL('../',import.meta.url));
 export const rc3Pilot=process.argv.includes('--rc3-pilot');
-export const rc3Convergence=process.argv.includes('--rc3-convergence');
+export const rc3Playtest=process.argv.includes('--rc3-playtest');
+export const rc3Convergence=rc3Playtest||process.argv.includes('--rc3-convergence');
 export const rc3Calibration=rc3Convergence||process.argv.includes('--rc3-calibration');
 export const rc3Balance=rc3Pilot||rc3Calibration||process.argv.includes('--rc3-final-balance');
 assert.ok(!(rc3Pilot&&rc3Calibration),'Choose one RC3 configuration');
 export const traitRedesign=rc3Balance||process.env.WEISHU_TRAIT_V12==='1'||process.argv.includes('--trait-v12');
 const finalCandidate=traitRedesign||process.env.WEISHU_RC2_FINAL==='1'||process.argv.includes('--rc2-final');
-export const engineFolder=rc3Balance?(rc3Pilot?'v59-rc3-engine':rc3Convergence?'v59-rc3-convergence-engine':
+export const engineFolder=rc3Balance?(rc3Pilot?'v59-rc3-engine':rc3Playtest?'v59-rc3-fixed-playtest-engine':rc3Convergence?'v59-rc3-convergence-engine':
   rc3Calibration?'v59-rc3-calibration-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
   traitRedesign?'v59-trait-v12-engine':finalCandidate?'v59-rc2-final-engine':'v59-rc1-engine';
 export const engine=path.join(root,'运行环境',engineFolder);
-export const reportFolder=rc3Balance?(rc3Pilot?'v59-rc3':rc3Convergence?'v59-rc3-convergence':rc3Calibration?'v59-rc3-calibration':'v59-rc3-delivery'):
+export const reportFolder=rc3Balance?(rc3Pilot?'v59-rc3':rc3Playtest?'v59-rc3-fixed-playtest':rc3Convergence?'v59-rc3-convergence':rc3Calibration?'v59-rc3-calibration':'v59-rc3-delivery'):
   traitRedesign?'v59-trait-v12':finalCandidate?'v59-rc2-final':'v59-rc1';
 const finalProfile=finalCandidate?JSON.parse(fs.readFileSync(path.join(root,'rc2','final-candidate.json'))):null;
 const priorDigest=finalProfile?createHash('sha256').update(JSON.stringify(finalProfile)).digest('hex'):null;
@@ -35,8 +36,11 @@ const rc3Digest=rc3Balance?createHash('sha256').update(priorDigest).update(JSON.
 const calibrationDigest=rc3Calibration?createHash('sha256').update(rc3Digest).update(JSON.stringify(calibrationProfile))
   .update(fs.readFileSync(new URL('../rc3/calibration.mjs',import.meta.url),'utf8').replaceAll('\r\n','\n')).digest('hex'):rc3Digest;
 export const convergenceProfile=rc3Convergence?JSON.parse(fs.readFileSync(path.join(root,'rc3','convergence.json'))):null;
-export const candidateDigest=convergenceProfile?createHash('sha256').update(calibrationDigest).update(JSON.stringify(convergenceProfile))
+const convergenceDigest=convergenceProfile?createHash('sha256').update(calibrationDigest).update(JSON.stringify(convergenceProfile))
   .update(fs.readFileSync(new URL('../rc3/convergence.mjs',import.meta.url),'utf8').replaceAll('\r\n','\n')).digest('hex'):calibrationDigest;
+export const fixedPlaytest=rc3Playtest?JSON.parse(fs.readFileSync(path.join(root,'reports',reportFolder,'calculation','RC3_完整试玩候选配置.json'),'utf8')):null;
+export const candidateDigest=fixedPlaytest?createHash('sha256').update(convergenceDigest)
+  .update(JSON.stringify({bonds:fixedPlaytest.fullBonds,routes:fixedPlaytest.fullRoutes})).digest('hex'):convergenceDigest;
 export const traitDigest=traitRedesign?createHash('sha256').update(priorDigest).update([
   'trait-data.mjs','native-install.mjs','battle-installers.mjs','交接原件/trait-overlay.mjs',
   '交接原件/native-hooks.mjs','交接原件/trait-plan-v12.json',
@@ -253,6 +257,36 @@ function researchRoutes() {
   ]);
 }
 
+function installPlaytestAssets() {
+  const publicDir=path.join(engine,'public');
+  const art='public/assets/rc3-playtest/temporary-art.png';
+  fs.mkdirSync(path.join(publicDir,'assets','rc3-playtest'),{recursive:true});
+  fs.copyFileSync(path.join(root,'rc3','playtest-assets','temporary-art.png'),path.join(engine,art));
+  const fonts='public/fonts/fonts.css';
+  if(!fs.existsSync(path.join(engine,fonts))){
+    fs.mkdirSync(path.join(publicDir,'fonts'),{recursive:true});
+    fs.writeFileSync(path.join(engine,fonts),'/* RC3 internal playtest uses the system fallbacks in theme.css. */\n');
+  }
+  patched('public/js/render/app/view.js',[
+    ['  const v = q || opt;', "  const v = q || (opt && opt !== 'auto' ? opt : '2d');"],
+  ]);
+  patched('public/index.html',[
+    ['  <title>卫戍协议：盟约 · STRONGHOLD PROTOCOL</title>',
+      '  <title>卫戍协议 · RC3 内部试玩（临时占位资源）</title>'],
+  ]);
+  patched('server/http/static.js',[
+    ['      if (e && e.code === \'ENOENT\' && mount.name === \'data\' && segments.length === 1 && LOCAL_ART_MANIFESTS.has(segments[0])) {',
+      `      if (e?.code === 'ENOENT' && mount.name === 'public' &&
+          /^\\/assets\\/(ui|char|item|equip)\\/.+\\.(png|jpe?g|webp)$/i.test(decoded)) {
+        const fallback = path.join(publicDir, 'assets/rc3-playtest/temporary-art.png');
+        const fallbackStat = await fsp.stat(fallback);
+        await serveFile(req, res, fallback, fallbackStat, 'public', ['assets','rc3-playtest','temporary-art.png'],
+          query, gzipCache, log, { cacheControl: 'no-cache', headers: { 'X-Weishu-Playtest-Art': 'temporary' } });
+      } else if (e && e.code === 'ENOENT' && mount.name === 'data' && segments.length === 1 && LOCAL_ART_MANIFESTS.has(segments[0])) {`],
+  ]);
+  return [art,fonts,'public/js/render/app/view.js','public/index.html','server/http/static.js'];
+}
+
 function installRc3Curves() {
   const name='server/sim/weishuRc3Curve.js';
   const curve=fs.readFileSync(path.join(root,'rc3','curve.mjs'),'utf8').replaceAll('\r\n','\n');
@@ -292,6 +326,21 @@ export function prepareRc1({reportName=reportFolder} = {}) {
   }
   if(calibrationProfile)applyCalibration(balance,calibrationProfile);
   if(convergenceProfile)applyConvergence(balance,convergenceProfile);
+  if(fixedPlaytest){
+    assert.equal(fixedPlaytest.sourceCandidateDigest,convergenceDigest);
+    assert.equal(fixedPlaytest.sourceTraitDigest,traitDigest);
+    assert.deepEqual(balance.bonds,fixedPlaytest.fullBonds);
+    const upgrades=[
+      [balance.routes.legacy_rule_017,'rc2Slope200To300',0.42,0.5],
+      [balance.routes.legacy_rule_025.rc3,'anchorDelta',12,21],
+      [balance.routes.legacy_rule_027.rc3,'anchorDelta',52,58],
+    ];
+    for(const [object,key,before,after] of upgrades){
+      assert.equal(object[key],before,key);
+      object[key]=after;
+    }
+    assert.deepEqual(balance.routes,fixedPlaytest.fullRoutes);
+  }
   if(traitRedesign){
     const overlay=applyTraitV12(data,getData());
     data=overlay.data;
@@ -359,12 +408,14 @@ export function prepareRc1({reportName=reportFolder} = {}) {
       './weishu-trait-v12.mjs','./weishu-trait-v12.js'));
     traitFiles[index]=browserFile;
   }
+  const playtestFiles=rc3Playtest?installPlaytestAssets():[];
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
     'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js','server/sim/content/enemies.js',
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
-    'server/match/weishuV57.mjs','test/e2e/fastServer.mjs',...(traitRedesign?['data/choices.json']:[]),...traitFiles,...rc3Files];
+    'server/match/weishuV57.mjs','test/e2e/fastServer.mjs',...(traitRedesign?['data/choices.json']:[]),...traitFiles,...rc3Files,...playtestFiles];
   const sha256=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex')]));
-  const result={scope:rc3Balance?'RC3_RESEARCH_ONLY':traitRedesign?'TRAIT_V12_RESEARCH_ONLY':finalProfile?finalProfile.status:'RC1_CANDIDATE',pin,rcDigest,candidateDigest,traitDigest,
+  const result={scope:rc3Balance?'RC3_RESEARCH_ONLY':traitRedesign?'TRAIT_V12_RESEARCH_ONLY':finalProfile?finalProfile.status:'RC1_CANDIDATE',
+    ...(rc3Playtest?{internalPlaytest:true,formalAccepted:0,baselineDigest:convergenceDigest}:{}),pin,rcDigest,candidateDigest,traitDigest,
     sha256,counts:{operators:changes.length+Number(traitRedesign),covenants:covenants.length,routes:routes.length},conflicts};
   fs.writeFileSync(stamp,JSON.stringify(result,null,2)+'\n');
   fs.writeFileSync(path.join(reports,'runtime-diff.json'),JSON.stringify({...result,operators:changes,

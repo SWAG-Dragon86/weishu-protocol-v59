@@ -11,9 +11,9 @@ const [mode,...commandArgs]=process.argv.slice(2);
 const auditArg=commandArgs.find(arg=>arg.startsWith('--rc2-policy='));
 const rc2Policy=auditArg?.split('=')[1]??(traitRedesign&&mode==='natural'?'transition':undefined);
 assert.ok(!auditArg || (mode==='natural' && ['fixed','transition'].includes(rc2Policy)));
-const args=commandArgs.filter(arg=>arg!==auditArg && !['--rc2-final','--trait-v12','--rc3-final-balance','--rc3-calibration','--rc3-convergence','--rc3-pilot'].includes(arg));
-assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','verify'].includes(mode),
-  'Choose prepare, natural, routes, marginal, browser, browser-combat or verify');
+const args=commandArgs.filter(arg=>arg!==auditArg && !['--rc2-final','--trait-v12','--rc3-final-balance','--rc3-calibration','--rc3-convergence','--rc3-playtest','--rc3-pilot'].includes(arg));
+assert.ok(['prepare','natural','routes','marginal','browser','browser-combat','browser-market','verify'].includes(mode),
+  'Choose prepare, natural, routes, marginal, browser, browser-combat, browser-market or verify');
 function readManifest() {
   const built=JSON.parse(fs.readFileSync(path.join(engine,'rc1-build.json'),'utf8'));
   assert.equal(built.rcDigest,rcDigest,'Rebuild after changes to RC1 source data');
@@ -35,7 +35,7 @@ if (mode==='prepare') {
   }
   const manifest=readManifest();
   const files={natural:'run-v59-native-paired.mjs',routes:'run-v59-combat-matrix.mjs',marginal:'run-v59-combat-matrix.mjs',
-    browser:'run-v59-browser-coop.mjs','browser-combat':'run-v59-final-browser.mjs'};
+    browser:'run-v59-browser-coop.mjs','browser-combat':'run-v59-final-browser.mjs','browser-market':'run-v59-browser-route-choices.mjs'};
   const relative='运行环境/'+engineFolder;
   const parent=path.join(root,'scripts');
   let code=fs.readFileSync(path.join(parent,files[mode]),'utf8').replaceAll('\r\n','\n');
@@ -151,6 +151,9 @@ if (mode==='prepare') {
   if(mode==='browser-combat') {
     code=code.replace("const report = { pin,", "const report = { pin, rc1Digest:'"+manifest.rcDigest+"', candidateDigest:"+JSON.stringify(candidateDigest)+", traitDigest:"+JSON.stringify(traitDigest)+",");
   }
+  if(mode==='browser-market'){
+    code=code.replace("const study = { pin,", "const study = { pin, candidateDigest:"+JSON.stringify(candidateDigest)+",");
+  }
   const script=path.join(parent,'.rc1-exec-'+mode+'-'+process.pid+'.mjs');
   fs.writeFileSync(script,code,{flag:'wx'});
   try {
@@ -158,7 +161,8 @@ if (mode==='prepare') {
       '--mature-bridge','--reuse-gear','--adaptive-rosters','--adapt-layout','--boss-preview','--approved-loadouts']:
       mode==='routes'&&args.includes('--role-value')?(args.includes('--route-endurance')?[]:['--route-acceptance']):
       mode==='routes'&&!args.includes('--eternal-probe')?['--route-endurance']:
-      mode==='browser-combat'&&!args.includes('--closing-routes')?['--snapshot-states']:[];
+      mode==='browser-combat'&&!args.includes('--closing-routes')?['--snapshot-states']:
+      mode==='browser-market'?['--market-only','--replacement','--server-frames']:[];
     const run=spawnSync(process.execPath,[script,...defaults,...args],{cwd:root,stdio:'inherit'});
     if(run.error)throw run.error;
     process.exitCode=run.status ?? 1;

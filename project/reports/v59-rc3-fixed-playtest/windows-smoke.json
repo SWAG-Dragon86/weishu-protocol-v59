@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "scope": "SOURCE_WINDOWS_LAUNCHER",
+  "candidateDigest": "38b71c4edaa0a7eb3a0ab783c9f96d83285df25d2a5201d618342646751d4053",
+  "formalAccepted": 0,
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "port": 27590,
+  "health": 200,
+  "page": 200,
+  "temporaryArt": [
+    "temporary"
+  ],
+  "font": 200,
+  "numericModule": 200,
+  "servedConfig": 200,
+  "fixedParametersVerified": true,
+  "lan": {
+    "checked": true,
+    "localInterface": true,
+    "status": 200
+  },
+  "physicalFourDevicePlaytest": false
+}

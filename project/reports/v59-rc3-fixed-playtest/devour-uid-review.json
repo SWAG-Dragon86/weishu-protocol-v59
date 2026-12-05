@@ -1,0 +1,721 @@
+{
+  "mechanicsChanged": false,
+  "observations": [
+    {
+      "seed": 20261134,
+      "source": "results/v59-rc3-delivery-egir-devour/20261134-mature-bridge-adaptive-layout.json",
+      "group": "calibration",
+      "anchor": 20,
+      "credit": 7351762.271662992,
+      "records": 6,
+      "victimReferences": 19,
+      "uniqueVictims": 5,
+      "sameRecipientRepeats": [],
+      "sharedRecipients": [
+        [
+          {
+            "recipient": 254,
+            "victim": 58
+          },
+          {
+            "recipient": 108,
+            "victim": 58
+          },
+          {
+            "recipient": 125,
+            "victim": 58
+          },
+          {
+            "recipient": 226,
+            "victim": 58
+          },
+          {
+            "recipient": 269,
+            "victim": 58
+          }
+        ],
+        [
+          {
+            "recipient": 58,
+            "victim": 73
+          },
+          {
+            "recipient": 254,
+            "victim": 73
+          },
+          {
+            "recipient": 108,
+            "victim": 73
+          },
+          {
+            "recipient": 125,
+            "victim": 73
+          },
+          {
+            "recipient": 226,
+            "victim": 73
+          },
+          {
+            "recipient": 269,
+            "victim": 73
+          }
+        ],
+        [
+          {
+            "recipient": 108,
+            "victim": 226
+          },
+          {
+            "recipient": 125,
+            "victim": 226
+          },
+          {
+            "recipient": 269,
+            "victim": 226
+          }
+        ],
+        [
+          {
+            "recipient": 108,
+            "victim": 254
+          },
+          {
+            "recipient": 125,
+            "victim": 254
+          },
+          {
+            "recipient": 226,
+            "victim": 254
+          },
+          {
+            "recipient": 269,
+            "victim": 254
+          }
+        ]
+      ],
+      "nativeAttackMatches": true,
+      "devourHpRemoved": 52764.263999999996
+    },
+    {
+      "seed": 20261211,
+      "source": "results/v59-rc3-convergence-forge/20261211-mature-bridge-adaptive-layout.json",
+      "group": "independent",
+      "anchor": 20,
+      "credit": 2632512.6376391314,
+      "records": 5,
+      "victimReferences": 14,
+      "uniqueVictims": 4,
+      "sameRecipientRepeats": [],
+      "sharedRecipients": [
+        [
+          {
+            "recipient": 121,
+            "victim": 69
+          },
+          {
+            "recipient": 113,
+            "victim": 69
+          },
+          {
+            "recipient": 138,
+            "victim": 69
+          },
+          {
+            "recipient": 161,
+            "victim": 69
+          },
+          {
+            "recipient": 259,
+            "victim": 69
+          }
+        ],
+        [
+          {
+            "recipient": 138,
+            "victim": 113
+          },
+          {
+            "recipient": 161,
+            "victim": 113
+          },
+          {
+            "recipient": 259,
+            "victim": 113
+          }
+        ],
+        [
+          {
+            "recipient": 113,
+            "victim": 121
+          },
+          {
+            "recipient": 138,
+            "victim": 121
+          },
+          {
+            "recipient": 161,
+            "victim": 121
+          },
+          {
+            "recipient": 259,
+            "victim": 121
+          }
+        ],
+        [
+          {
+            "recipient": 138,
+            "victim": 161
+          },
+          {
+            "recipient": 259,
+            "victim": 161
+          }
+        ]
+      ],
+      "nativeAttackMatches": true,
+      "devourHpRemoved": 33603.096000000005
+    },
+    {
+      "seed": 20261140,
+      "source": "results/v59-rc3-delivery-egir-devour/20261140-mature-bridge-adaptive-layout.json",
+      "group": "calibration",
+      "anchor": 20,
+      "credit": 4995755.177914047,
+      "records": 5,
+      "victimReferences": 15,
+      "uniqueVictims": 5,
+      "sameRecipientRepeats": [],
+      "sharedRecipients": [
+        [
+          {
+            "recipient": 118,
+            "victim": 111
+          },
+          {
+            "recipient": 143,
+            "victim": 111
+          }
+        ],
+        [
+          {
+            "recipient": 118,
+            "victim": 177
+          },
+          {
+            "recipient": 143,
+            "victim": 177
+          },
+          {
+            "recipient": 111,
+            "victim": 177
+          },
+          {
+            "recipient": 260,
+            "victim": 177
+          }
+        ],
+        [
+          {
+            "recipient": 118,
+            "victim": 260
+          },
+          {
+            "recipient": 143,
+            "victim": 260
+          },
+          {
+            "recipient": 111,
+            "victim": 260
+          }
+        ],
+        [
+          {
+            "recipient": 118,
+            "victim": 292
+          },
+          {
+            "recipient": 143,
+            "victim": 292
+          },
+          {
+            "recipient": 111,
+            "victim": 292
+          },
+          {
+            "recipient": 260,
+            "victim": 292
+          },
+          {
+            "recipient": 177,
+            "victim": 292
+          }
+        ]
+      ],
+      "nativeAttackMatches": true,
+      "devourHpRemoved": 49597.335999999996
+    },
+    {
+      "seed": 20261224,
+      "source": "results/v59-rc3-convergence-forge/20261224-mature-bridge-adaptive-layout.json",
+      "group": "independent",
+      "anchor": 20,
+      "credit": 5852319.425996518,
+      "records": 7,
+      "victimReferences": 25,
+      "uniqueVictims": 6,
+      "sameRecipientRepeats": [],
+      "sharedRecipients": [
+        [
+          {
+            "recipient": 133,
+            "victim": 63
+          },
+          {
+            "recipient": 106,
+            "victim": 63
+          },
+          {
+            "recipient": 92,
+            "victim": 63
+          },
+          {
+            "recipient": 283,
+            "victim": 63
+          },
+          {
+            "recipient": 127,
+            "victim": 63
+          }
+        ],
+        [
+          {
+            "recipient": 283,
+            "victim": 92
+          },
+          {
+            "recipient": 127,
+            "victim": 92
+          }
+        ],
+        [
+          {
+            "recipient": 106,
+            "victim": 133
+          },
+          {
+            "recipient": 92,
+            "victim": 133
+          },
+          {
+            "recipient": 283,
+            "victim": 133
+          },
+          {
+            "recipient": 127,
+            "victim": 133
+          }
+        ],
+        [
+          {
+            "recipient": 262,
+            "victim": 259
+          },
+          {
+            "recipient": 63,
+            "victim": 259
+          },
+          {
+            "recipient": 133,
+            "victim": 259
+          },
+          {
+            "recipient": 106,
+            "victim": 259
+          },
+          {
+            "recipient": 92,
+            "victim": 259
+          },
+          {
+            "recipient": 283,
+            "victim": 259
+          },
+          {
+            "recipient": 127,
+            "victim": 259
+          }
+        ],
+        [
+          {
+            "recipient": 63,
+            "victim": 262
+          },
+          {
+            "recipient": 133,
+            "victim": 262
+          },
+          {
+            "recipient": 106,
+            "victim": 262
+          },
+          {
+            "recipient": 92,
+            "victim": 262
+          },
+          {
+            "recipient": 283,
+            "victim": 262
+          },
+          {
+            "recipient": 127,
+            "victim": 262
+          }
+        ]
+      ],
+      "nativeAttackMatches": true,
+      "devourHpRemoved": 61403.95999999999
+    },
+    {
+      "seed": 20261124,
+      "source": "results/v59-rc3-delivery-egir-devour/20261124-mature-bridge-adaptive-layout.json",
+      "group": "calibration",
+      "anchor": 20,
+      "credit": 4547857.731312668,
+      "records": 6,
+      "victimReferences": 21,
+      "uniqueVictims": 6,
+      "sameRecipientRepeats": [],
+      "sharedRecipients": [
+        [
+          {
+            "recipient": 278,
+            "victim": 82
+          },
+          {
+            "recipient": 149,
+            "victim": 82
+          },
+          {
+            "recipient": 169,
+            "victim": 82
+          },
+          {
+            "recipient": 109,
+            "victim": 82
+          },
+          {
+            "recipient": 178,
+            "victim": 82
+          },
+          {
+            "recipient": 137,
+            "victim": 82
+          }
+        ],
+        [
+          {
+            "recipient": 149,
+            "victim": 109
+          },
+          {
+            "recipient": 169,
+            "victim": 109
+          },
+          {
+            "recipient": 178,
+            "victim": 109
+          },
+          {
+            "recipient": 137,
+            "victim": 109
+          }
+        ],
+        [
+          {
+            "recipient": 178,
+            "victim": 149
+          },
+          {
+            "recipient": 137,
+            "victim": 149
+          }
+        ],
+        [
+          {
+            "recipient": 149,
+            "victim": 169
+          },
+          {
+            "recipient": 178,
+            "victim": 169
+          },
+          {
+            "recipient": 137,
+            "victim": 169
+          }
+        ],
+        [
+          {
+            "recipient": 149,
+            "victim": 278
+          },
+          {
+            "recipient": 169,
+            "victim": 278
+          },
+          {
+            "recipient": 109,
+            "victim": 278
+          },
+          {
+            "recipient": 178,
+            "victim": 278
+          },
+          {
+            "recipient": 137,
+            "victim": 278
+          }
+        ]
+      ],
+      "nativeAttackMatches": true,
+      "devourHpRemoved": 59328.898
+    },
+    {
+      "seed": 20261201,
+      "source": "results/v59-rc3-delivery-coverage-devour/20261201-mature-bridge-adaptive-layout.json",
+      "group": "calibration",
+      "anchor": 20,
+      "credit": 3813666.5963312257,
+      "records": 5,
+      "victimReferences": 15,
+      "uniqueVictims": 5,
+      "sameRecipientRepeats": [],
+      "sharedRecipients": [
+        [
+          {
+            "recipient": 103,
+            "victim": 66
+          },
+          {
+            "recipient": 197,
+            "victim": 66
+          },
+          {
+            "recipient": 81,
+            "victim": 66
+          },
+          {
+            "recipient": 142,
+            "victim": 66
+          },
+          {
+            "recipient": 236,
+            "victim": 66
+          }
+        ],
+        [
+          {
+            "recipient": 142,
+            "victim": 81
+          },
+          {
+            "recipient": 236,
+            "victim": 81
+          }
+        ],
+        [
+          {
+            "recipient": 197,
+            "victim": 103
+          },
+          {
+            "recipient": 81,
+            "victim": 103
+          },
+          {
+            "recipient": 142,
+            "victim": 103
+          },
+          {
+            "recipient": 236,
+            "victim": 103
+          }
+        ],
+        [
+          {
+            "recipient": 81,
+            "victim": 197
+          },
+          {
+            "recipient": 142,
+            "victim": 197
+          },
+          {
+            "recipient": 236,
+            "victim": 197
+          }
+        ]
+      ],
+      "nativeAttackMatches": true,
+      "devourHpRemoved": 47048.064000000006
+    },
+    {
+      "seed": 20261213,
+      "source": "results/v59-rc3-convergence-forge/20261213-mature-bridge-adaptive-layout.json",
+      "group": "independent",
+      "anchor": 20,
+      "credit": 7372051.293743184,
+      "records": 5,
+      "victimReferences": 14,
+      "uniqueVictims": 4,
+      "sameRecipientRepeats": [],
+      "sharedRecipients": [
+        [
+          {
+            "recipient": 68,
+            "victim": 32
+          },
+          {
+            "recipient": 127,
+            "victim": 32
+          },
+          {
+            "recipient": 177,
+            "victim": 32
+          },
+          {
+            "recipient": 137,
+            "victim": 32
+          }
+        ],
+        [
+          {
+            "recipient": 127,
+            "victim": 68
+          },
+          {
+            "recipient": 177,
+            "victim": 68
+          },
+          {
+            "recipient": 137,
+            "victim": 68
+          }
+        ],
+        [
+          {
+            "recipient": 32,
+            "victim": 95
+          },
+          {
+            "recipient": 68,
+            "victim": 95
+          },
+          {
+            "recipient": 127,
+            "victim": 95
+          },
+          {
+            "recipient": 177,
+            "victim": 95
+          },
+          {
+            "recipient": 137,
+            "victim": 95
+          }
+        ],
+        [
+          {
+            "recipient": 127,
+            "victim": 177
+          },
+          {
+            "recipient": 137,
+            "victim": 177
+          }
+        ]
+      ],
+      "nativeAttackMatches": true,
+      "devourHpRemoved": 33891.076
+    },
+    {
+      "seed": 20261211,
+      "source": "results/v59-rc3-convergence-forge/20261211-mature-bridge-adaptive-layout.json",
+      "group": "devour-23-research",
+      "anchor": 23,
+      "credit": 2982215.973769307,
+      "records": 5,
+      "victimReferences": 14,
+      "uniqueVictims": 4,
+      "sameRecipientRepeats": [],
+      "sharedRecipients": [
+        [
+          {
+            "recipient": 121,
+            "victim": 69
+          },
+          {
+            "recipient": 113,
+            "victim": 69
+          },
+          {
+            "recipient": 138,
+            "victim": 69
+          },
+          {
+            "recipient": 161,
+            "victim": 69
+          },
+          {
+            "recipient": 259,
+            "victim": 69
+          }
+        ],
+        [
+          {
+            "recipient": 138,
+            "victim": 113
+          },
+          {
+            "recipient": 161,
+            "victim": 113
+          },
+          {
+            "recipient": 259,
+            "victim": 113
+          }
+        ],
+        [
+          {
+            "recipient": 113,
+            "victim": 121
+          },
+          {
+            "recipient": 138,
+            "victim": 121
+          },
+          {
+            "recipient": 161,
+            "victim": 121
+          },
+          {
+            "recipient": 259,
+            "victim": 121
+          }
+        ],
+        [
+          {
+            "recipient": 138,
+            "victim": 161
+          },
+          {
+            "recipient": 259,
+            "victim": 161
+          }
+        ]
+      ],
+      "nativeAttackMatches": true,
+      "devourHpRemoved": 33603.096000000005
+    }
+  ]
+}

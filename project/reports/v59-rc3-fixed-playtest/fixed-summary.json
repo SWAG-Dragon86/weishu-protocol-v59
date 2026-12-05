@@ -1,0 +1,170 @@
+{
+  "candidateDigest": "38b71c4edaa0a7eb3a0ab783c9f96d83285df25d2a5201d618342646751d4053",
+  "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
+  "formalAccepted": 0,
+  "fixedSummary": [
+    {
+      "route": "legacy_rule_017",
+      "cases": 7,
+      "baselineReproduced": 7,
+      "above3000000": 7,
+      "regressed": 0,
+      "lowestBefore": 2842305.1549821924,
+      "lowestAfter": 3062285.676182192,
+      "lowestForecast": 3062285.6761821928,
+      "inForecastBand": 7,
+      "errors": [
+        {
+          "seed": 20261130,
+          "error": 2921.5962261548266
+        },
+        {
+          "seed": 20261124,
+          "error": -1.30385160446167e-8
+        },
+        {
+          "seed": 20261213,
+          "error": 2.7939677238464355e-9
+        },
+        {
+          "seed": 20261224,
+          "error": -9.313225746154785e-10
+        },
+        {
+          "seed": 20261131,
+          "error": -9.313225746154785e-10
+        },
+        {
+          "seed": 20261146,
+          "error": 3.725290298461914e-9
+        },
+        {
+          "seed": 20261211,
+          "error": 2.7939677238464355e-9
+        }
+      ],
+      "shatterCurve": [
+        {
+          "layers": 200,
+          "before": 38,
+          "after": 38
+        },
+        {
+          "layers": 300,
+          "before": 80,
+          "after": 88
+        },
+        {
+          "layers": 1001,
+          "before": 269.27,
+          "after": 277.27
+        },
+        {
+          "layers": 1600,
+          "before": 431,
+          "after": 439
+        },
+        {
+          "layers": 2200,
+          "before": 593,
+          "after": 601
+        },
+        {
+          "layers": 3000,
+          "before": 809,
+          "after": 817
+        },
+        {
+          "layers": 10000,
+          "before": 2699,
+          "after": 2707
+        }
+      ],
+      "maxArchivedEventDelta": 0,
+      "maxCandidateEventDelta": 0
+    },
+    {
+      "route": "legacy_rule_025",
+      "cases": 7,
+      "baselineReproduced": 7,
+      "above3000000": 7,
+      "regressed": 0,
+      "lowestBefore": 2036061.4926990103,
+      "lowestAfter": 3237885.4926990103,
+      "lowestForecast": 3300244.511306275,
+      "inForecastBand": 7,
+      "errors": [
+        {
+          "seed": 20261132,
+          "error": -92537.96120536327
+        },
+        {
+          "seed": 20261138,
+          "error": -119674.71832884382
+        },
+        {
+          "seed": 20261215,
+          "error": -62359.01860726485
+        },
+        {
+          "seed": 20261124,
+          "error": -94677.90155824367
+        },
+        {
+          "seed": 20261134,
+          "error": -92815.57508898154
+        },
+        {
+          "seed": 20261208,
+          "error": -99061.88747034362
+        },
+        {
+          "seed": 20261218,
+          "error": -71404.60431509
+        }
+      ]
+    },
+    {
+      "route": "legacy_rule_027",
+      "cases": 7,
+      "baselineReproduced": 7,
+      "above3000000": 6,
+      "regressed": 0,
+      "lowestBefore": 2857386.400248049,
+      "lowestAfter": 2995975.1538480464,
+      "lowestForecast": 3050648.2617696878,
+      "inForecastBand": 5,
+      "errors": [
+        {
+          "seed": 20261203,
+          "error": -45425.63073815871
+        },
+        {
+          "seed": 20261202,
+          "error": -37445.18771831505
+        },
+        {
+          "seed": 20261224,
+          "error": -39933.365924637765
+        },
+        {
+          "seed": 20261211,
+          "error": -54673.10792164132
+        },
+        {
+          "seed": 20261124,
+          "error": -57486.44241203461
+        },
+        {
+          "seed": 20261146,
+          "error": -42279.849918986205
+        },
+        {
+          "seed": 20261213,
+          "error": -58152.43476976082
+        }
+      ]
+    }
+  ],
+  "protectedFiles": 20
+}
