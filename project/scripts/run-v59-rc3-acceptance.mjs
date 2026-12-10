@@ -4,7 +4,8 @@ import path from 'node:path';
 import { createHash, randomUUID } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 
-assert.ok(!process.argv.includes('--rc3-playtest'), 'The internal playtest has its own research results and cannot enter formal acceptance');
+assert.ok(!['--rc3-playtest','--rc3-human-playtest'].some(flag=>process.argv.includes(flag)),
+  'The internal playtest has its own research results and cannot enter formal acceptance');
 import { engine, root, rc3Balance, rc3Pilot, rc3Calibration, rc3Convergence, reportFolder, candidateDigest, traitDigest, prepareRc1 } from './prepare-v59-rc1.mjs';
 
 assert.ok(rc3Balance&&!rc3Pilot,'Use --rc3-final-balance');

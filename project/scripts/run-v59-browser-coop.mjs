@@ -21,6 +21,7 @@ const combatMode = process.env.WEISHU_V59_COMBAT_MODE ?? 'server';
 const soakSeconds = Number(process.env.WEISHU_V59_SOAK_SECONDS ?? 0);
 const stressMarket = process.env.WEISHU_V59_STRESS === '1';
 const resultReplay = process.env.WEISHU_V59_RESULT_REPLAY === '1';
+const humanPlaytest = process.argv.includes('--human-economy');
 assert.ok(['server', 'client'].includes(combatMode), 'WEISHU_V59_COMBAT_MODE must be server or client');
 assert.ok(Number.isSafeInteger(soakSeconds) && soakSeconds >= 0 && soakSeconds <= 1800);
 assert.ok(!stressMarket || soakSeconds >= 60, 'Stress mode needs at least 60 seconds');
@@ -55,14 +56,51 @@ async function readyRoom(client) {
   });
 }
 
-async function buy(client) {
+async function buy(client, slot = null) {
   const before = await client.st();
-  await client.click('.shopbar__cards .scard:not(.scard--sold):not(.is-disabled)');
+  const selector = slot === null ? '.shopbar__cards .scard:not(.scard--sold):not(.is-disabled)' :
+    `.shopbar__cards .scard[data-shop-slot="${slot}"]:not(.scard--sold):not(.is-disabled)`;
+  await client.click(selector);
   await client.page.waitForSelector('.scard.is-armed');
   assert.equal((await client.st()).funds, before.funds);
   await client.click('.scard.is-armed');
   const after = await client.waitFor(s => s.funds < before.funds && s.hand > before.hand, 'purchase paid and delivered', 12000);
   return { player: after.me, price: before.funds - after.funds, hand: after.hand };
+}
+
+async function checkRoundOneMarket(client, index) {
+  const read = () => client.page.evaluate(() => {
+    const { funds, shop } = globalThis.__SP__.store.get().match.private;
+    const slots = shop.slots.flatMap((slot, i) => slot?.kind === 'chess' && slot.price === 3 && !slot.sold ? [i] : []);
+    return {funds, slots, price:shop.upgradePrice};
+  });
+  const before = await read();
+  assert.equal(before.funds,6);
+  assert.equal(before.price,5);
+  assert.ok(before.slots.length>=2);
+  if (!index) {
+    await client.page.screenshot({path:path.join(out,'round-one-shop.png')});
+    await client.click(`.shopbar__cards .scard[data-shop-slot="${before.slots[0]}"]`,null,{button:'right'});
+    await client.page.waitForSelector('.dpanel--chess');
+    await client.page.screenshot({path:path.join(out,'operator-detail.png')});
+    await client.click('.dpanel__close');
+    if (await client.click('.shopbar__item .scard--item',null,{button:'right',optional:true,timeout:1200})) {
+      await client.page.waitForSelector('.dpanel--item');
+      await client.page.screenshot({path:path.join(out,'equipment-detail.png')});
+      await client.click('.dpanel__close');
+    }
+    await client.click('.lvcard:not(.is-disabled)');
+    await client.page.waitForSelector('.lvcard.is-armed');
+    await client.page.screenshot({path:path.join(out,'round-one-upgrade.png')});
+    await client.page.keyboard.press('Escape');
+    assert.equal((await read()).funds,6);
+  }
+  const records = [];
+  for (const slot of before.slots.slice(0,2)) {
+    records.push({...await buy(client,slot), funds:(await read()).funds});
+  }
+  assert.deepEqual(records.map(row=>[row.price,row.funds]),[[3,3],[3,0]]);
+  step('round-one-two-ordinary-purchases',{ player:records[0].player, initial:before.funds, records });
 }
 
 async function deploy(client) {
@@ -90,7 +128,7 @@ async function deploy(client) {
   return { uid: piece.uid, row: placed.row, col: placed.col };
 }
 
-async function sell(client, uid) {
+async function sell(client, uid, { shortcut = false } = {}) {
   const before = await client.st();
   const selection = await waitState(client, targetUid => {
     const view = globalThis.__SP_VIEW__;
@@ -106,7 +144,13 @@ async function sell(client, uid) {
   const point = await selection.jsonValue();
   await selection.dispose();
   await client.page.mouse.click(point.x, point.y);
-  await client.click(`.uframe[data-uid="${uid}"] .uframe__btn--sell`);
+  const button = `.uframe[data-uid="${uid}"] .uframe__btn--sell`;
+  if (shortcut) {
+    await client.page.waitForSelector(button);
+    await client.page.keyboard.press('KeyX');
+  } else {
+    await client.click(button);
+  }
   const removed = await waitState(client, (soldUid,round) => {
     const { public:state,private:view } = globalThis.__SP__.store.get().match;
     return state?.round === round && view &&
@@ -287,13 +331,35 @@ try {
   assert.equal(await host.page.$$eval('.ws58-picks button', buttons => buttons.filter(button => !button.disabled).length), 0);
   await host.click('.ws58-panel [aria-label="关闭"]');
   step('opened-route-panel-locked-at-round-one');
+  if (humanPlaytest) {
+    await host.click('.weishu-info-button');
+    await host.page.waitForSelector('.weishu-info-panel');
+    assert.equal(await host.page.$$eval('.weishu-info-panel option',options=>options.length),27);
+    const routeCount = await host.page.evaluate(async () =>
+      Object.keys((await import('/js/data.js')).data.get('config').weishuHumanPlaytest.information.routes).length);
+    assert.equal(routeCount,22);
+    const routeDetails = await host.page.evaluate(async () => {
+      const { data } = await import('/js/data.js');
+      const { routeNumberAt } = await import('/js/human-covenant-info.js');
+      const config = data.get('config');
+      const shatter = config.weishuRC1.routes.legacy_rule_017;
+      return {at200:routeNumberAt(shatter,200),at300:routeNumberAt(shatter,300),after300:shatter.perLayer};
+    });
+    assert.deepEqual(routeDetails,{at200:38,at300:88,after300:0.27});
+    step('shatter-ui-reads-compiled-values',routeDetails);
+    await host.page.screenshot({path:path.join(out,'covenant-info.png')});
+    await host.click('.weishu-info-panel [aria-label="关闭盟约详情"]');
+    await Promise.all(clients.map(checkRoundOneMarket));
+  }
 
   await Promise.all(clients.map(async client => {
-    step('bought-from-shop', await buy(client));
+    if (!humanPlaytest) step('bought-from-shop', await buy(client));
     step('deployed-from-hand', { player: (await client.st()).me, ...await deploy(client) });
     if (client === host) {
-      const [sold] = await host.boardPieces();
-      step('sold-operator', { player: (await host.st()).me, ...await sell(host, sold.uid) });
+      const [sold] = await (humanPlaytest ? host.handPieces('chess') : host.boardPieces());
+      const sale = await sell(host, sold.uid, {shortcut:humanPlaytest});
+      if (humanPlaytest) assert.equal(sale.refund,1);
+      step('sold-operator', { player: (await host.st()).me, ...sale });
       const beforeRefresh = await host.st();
       const freeBefore = await host.page.evaluate(() => globalThis.__SP__.store.get().match.private.shop.freeRefreshes ?? 0);
       await host.click('.shopbar .toolbtn--amber:not(:disabled)');
@@ -309,11 +375,17 @@ try {
   }));
   await Promise.all(clients.map(client => client.waitFor(state => state.phase === 'PREP' && state.round === 2, 'native battle settled into round two', 90000)));
   step('native-battle-settled-into-round-two');
+  const r2Funds = humanPlaytest ? (await reconnect.st()).funds : null;
   await reconnect.page.reload({ waitUntil: 'domcontentloaded' });
   await waitState(reconnect, (player, code) => {
     const s = globalThis.__SP__?.store.get();
     return s?.me.playerId === player && s.room?.code === code && s.match.public?.round === 2;
   }, former, room.code);
+  if (humanPlaytest) {
+    await reconnect.waitFor(s=>s.funds===r2Funds,'round-two funds after reconnect');
+    assert.equal(r2Funds,7);
+    step('round-two-funds-reconnected',{ funds:r2Funds });
+  }
   step('reconnected-during-match', { player: former, round: 2 });
   if (soakSeconds) await soak();
   if (resultReplay) {
@@ -325,6 +397,7 @@ try {
       await client.waitFor(s => s.round === resultRound && s.phase === 'RESULT' && s.result, 'native settlement', 90000);
     }));
     step('all-four-received-settlement', { round:resultRound, fixture:true });
+    if (humanPlaytest) await host.page.screenshot({path:path.join(out,'settlement.png')});
   }
   const exits = [];
   for (const client of [...guests, host]) exits.push(await returnToLobby(client));

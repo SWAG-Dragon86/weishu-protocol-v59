@@ -11,21 +11,26 @@ import { installTraitV12 } from '../trait-v12/native-install.mjs';
 import { anchorAdjustment, validateAnchor } from '../rc3/curve.mjs';
 import { applyCalibration, installCalibrationRuntime } from '../rc3/calibration.mjs';
 import { applyConvergence, installConvergenceNumbers } from '../rc3/convergence.mjs';
+import { applyHumanPlaytestEconomy, addHumanCovenantCatalog } from '../rc3/human-playtest.mjs';
+import { installHumanPlaytestAssets } from '../rc3/human-playtest-assets.mjs';
 
 export const root=fileURLToPath(new URL('../',import.meta.url));
 export const rc3Pilot=process.argv.includes('--rc3-pilot');
-export const rc3Playtest=process.argv.includes('--rc3-playtest');
+export const rc3HumanPlaytest=process.argv.includes('--rc3-human-playtest');
+export const rc3Playtest=rc3HumanPlaytest||process.argv.includes('--rc3-playtest');
 export const rc3Convergence=rc3Playtest||process.argv.includes('--rc3-convergence');
 export const rc3Calibration=rc3Convergence||process.argv.includes('--rc3-calibration');
 export const rc3Balance=rc3Pilot||rc3Calibration||process.argv.includes('--rc3-final-balance');
 assert.ok(!(rc3Pilot&&rc3Calibration),'Choose one RC3 configuration');
 export const traitRedesign=rc3Balance||process.env.WEISHU_TRAIT_V12==='1'||process.argv.includes('--trait-v12');
 const finalCandidate=traitRedesign||process.env.WEISHU_RC2_FINAL==='1'||process.argv.includes('--rc2-final');
-export const engineFolder=rc3Balance?(rc3Pilot?'v59-rc3-engine':rc3Playtest?'v59-rc3-fixed-playtest-engine':rc3Convergence?'v59-rc3-convergence-engine':
+export const engineFolder=rc3Balance?(rc3Pilot?'v59-rc3-engine':rc3HumanPlaytest?'v59-rc3-human-playtest-engine':
+  rc3Playtest?'v59-rc3-fixed-playtest-engine':rc3Convergence?'v59-rc3-convergence-engine':
   rc3Calibration?'v59-rc3-calibration-engine':'v59-rc3-delivery-engine')+'/v59-trait-v12-engine':
   traitRedesign?'v59-trait-v12-engine':finalCandidate?'v59-rc2-final-engine':'v59-rc1-engine';
 export const engine=path.join(root,'运行环境',engineFolder);
-export const reportFolder=rc3Balance?(rc3Pilot?'v59-rc3':rc3Playtest?'v59-rc3-fixed-playtest':rc3Convergence?'v59-rc3-convergence':rc3Calibration?'v59-rc3-calibration':'v59-rc3-delivery'):
+export const reportFolder=rc3Balance?(rc3Pilot?'v59-rc3':rc3HumanPlaytest?'v59-rc3-human-playtest':
+  rc3Playtest?'v59-rc3-fixed-playtest':rc3Convergence?'v59-rc3-convergence':rc3Calibration?'v59-rc3-calibration':'v59-rc3-delivery'):
   traitRedesign?'v59-trait-v12':finalCandidate?'v59-rc2-final':'v59-rc1';
 const finalProfile=finalCandidate?JSON.parse(fs.readFileSync(path.join(root,'rc2','final-candidate.json'))):null;
 const priorDigest=finalProfile?createHash('sha256').update(JSON.stringify(finalProfile)).digest('hex'):null;
@@ -38,7 +43,7 @@ const calibrationDigest=rc3Calibration?createHash('sha256').update(rc3Digest).up
 export const convergenceProfile=rc3Convergence?JSON.parse(fs.readFileSync(path.join(root,'rc3','convergence.json'))):null;
 const convergenceDigest=convergenceProfile?createHash('sha256').update(calibrationDigest).update(JSON.stringify(convergenceProfile))
   .update(fs.readFileSync(new URL('../rc3/convergence.mjs',import.meta.url),'utf8').replaceAll('\r\n','\n')).digest('hex'):calibrationDigest;
-export const fixedPlaytest=rc3Playtest?JSON.parse(fs.readFileSync(path.join(root,'reports',reportFolder,'calculation','RC3_完整试玩候选配置.json'),'utf8')):null;
+export const fixedPlaytest=rc3Playtest?JSON.parse(fs.readFileSync(path.join(root,'reports','v59-rc3-fixed-playtest','calculation','RC3_完整试玩候选配置.json'),'utf8')):null;
 export const candidateDigest=fixedPlaytest?createHash('sha256').update(convergenceDigest)
   .update(JSON.stringify({bonds:fixedPlaytest.fullBonds,routes:fixedPlaytest.fullRoutes})).digest('hex'):convergenceDigest;
 export const traitDigest=traitRedesign?createHash('sha256').update(priorDigest).update([
@@ -267,12 +272,13 @@ function installPlaytestAssets() {
     fs.mkdirSync(path.join(publicDir,'fonts'),{recursive:true});
     fs.writeFileSync(path.join(engine,fonts),'/* RC3 internal playtest uses the system fallbacks in theme.css. */\n');
   }
-  patched('public/js/render/app/view.js',[
+  if(!rc3HumanPlaytest)patched('public/js/render/app/view.js',[
     ['  const v = q || opt;', "  const v = q || (opt && opt !== 'auto' ? opt : '2d');"],
   ]);
   patched('public/index.html',[
     ['  <title>卫戍协议：盟约 · STRONGHOLD PROTOCOL</title>',
-      '  <title>卫戍协议 · RC3 内部试玩（临时占位资源）</title>'],
+      rc3HumanPlaytest?'  <title>卫戍协议 · RC3 真人试玩</title>':
+        '  <title>卫戍协议 · RC3 内部试玩（临时占位资源）</title>'],
   ]);
   patched('server/http/static.js',[
     ['      if (e && e.code === \'ENOENT\' && mount.name === \'data\' && segments.length === 1 && LOCAL_ART_MANIFESTS.has(segments[0])) {',
@@ -284,7 +290,61 @@ function installPlaytestAssets() {
           query, gzipCache, log, { cacheControl: 'no-cache', headers: { 'X-Weishu-Playtest-Art': 'temporary' } });
       } else if (e && e.code === 'ENOENT' && mount.name === 'data' && segments.length === 1 && LOCAL_ART_MANIFESTS.has(segments[0])) {`],
   ]);
-  return [art,fonts,'public/js/render/app/view.js','public/index.html','server/http/static.js'];
+  return [art,fonts,...(rc3HumanPlaytest?[]:['public/js/render/app/view.js']),'public/index.html','server/http/static.js'];
+}
+
+function installHumanCovenantInfo() {
+  const file='public/js/human-covenant-info.js';
+  fs.copyFileSync(path.join(root,'rc3','human-covenant-info.js'),path.join(engine,file));
+  patched('server/match/weishuV58.mjs',[
+    ['  const oldHandle=m.handle,oldPublic=m.publicView;',
+      `  const oldHandle=m.handle,oldPublic=m.publicView;
+  const catalog=m.gd.raw.config.weishuHumanPlaytest?.information.majors;
+  const ids=catalog&&Object.fromEntries(Object.entries(catalog).map(([id,row])=>[row.name,id]));`],
+    ["registeredEffectHandlers:this._v57Routes.ledger.handlers.size,",
+      `registeredEffectHandlers:this._v57Routes.ledger.handlers.size,
+      ...(ids?{
+        permanentLayers:Object.fromEntries(m.order.map(ps=>[ps.playerId,{...ps.layers}])),
+        publicStates:Object.fromEntries(m.order.map(ps=>[ps.playerId,Object.fromEntries(routesForPlayer(m,ps.playerId)
+          .map(row=>[ids[row.major],{layers:row.layers,memberCount:row.memberCount,chosen:row.chosen,
+            effectsPaused:row.effectsPaused,eligibility:row.eligibility}]))])),
+      }:{}),`],
+  ]);
+  patched('public/js/main.js',[
+    ["import { WeishuRouteHost } from './weishu-routes.js';",''],
+    ['    <${WeishuRouteHost} />',''],
+  ]);
+  patched('public/js/weishu-routes.js',[
+    ["import { isCombatPhase } from './ui/gameLogic/phases.js';",
+      "import { isCombatPhase } from './ui/gameLogic/phases.js';\nimport { RouteDescription } from './human-covenant-info.js';"],
+    ['export function WeishuRouteHost() {','export function WeishuRouteHost({ watchOwner = null } = {}) {'],
+    ["  if (!feature?.enabled || game?.phase!=='PREP' || !own?.weishuEvolution) return null;",
+      "  if (!feature?.enabled || game?.phase!=='PREP' || !own?.weishuEvolution || (watchOwner && watchOwner !== own.weishuEvolution.playerId)) return null;"],
+    ['        <header><b>${m.major}</b><small>${m.layers}层 · ${m.memberCount}人</small></header>',
+      `        <header><b>${'${m.major}'}</b><small>${'${m.layers}'}层 · ${'${m.memberCount}'}人</small></header>
+        ${'${(m.chosen ? m.routes.filter(r=>r.id===m.chosen.id) : m.routes).map(r=>html`<details key=${r.id}><summary>${r.name} · 效果说明</summary><${RouteDescription} id=${r.id} layers=${m.layers} /></details>`)}'}
+        ${'${m.chosen ? null : html`<p>六名不同盟约干员与 200 层 · 进化后永久锁定</p>`}'}`],
+  ]);
+  patched('public/js/screens/game.js',[
+    ["import { screenStrip, playerBonds, playerLayer, detailBondOwner, toggleBond, popupView } from '../ui/watchBonds.js';",
+      "import { screenStrip, playerBonds, playerLayer, detailBondOwner, toggleBond, popupView } from '../ui/watchBonds.js';\n"+
+      "import { WeishuCovenantInfo } from '../human-covenant-info.js';\nimport { WeishuRouteHost } from '../weishu-routes.js';"],
+    ['    <div class="gm__vignette" aria-hidden="true"></div>',
+      '    <div class="gm__vignette" aria-hidden="true"></div>\n'+
+      '    <${WeishuRouteHost} watchOwner=${strip.ownerId} />\n'+
+      '    <${WeishuCovenantInfo} key=${strip.ownerId} strip=${strip} pub=${pub} live=${liveLayers} />'],
+  ]);
+  const css=path.join(engine,'public/css/weishu-routes.css');
+  fs.appendFileSync(css,[
+    '', '.weishu-covenant-info { position:fixed; right:158px; top:calc(env(safe-area-inset-top,0px) + 70px); z-index:8501; }',
+    '.weishu-info-panel { position:absolute; right:-142px; top:42px; max-height:70vh; width:min(420px,calc(100vw - 32px)); overflow:auto; }',
+    '@media(max-width:650px) { .weishu-covenant-info { right:146px; top:calc(env(safe-area-inset-top,0px) + 55px); } }',
+    '.weishu-info-panel select { color:inherit; background:#19242a; margin:0 0 8px 6px; }',
+    '.weishu-info-panel details, .ws58-panel details { margin:6px 0; }',
+    '.weishu-info-panel summary, .ws58-panel summary { cursor:pointer; }',
+    '.weishu-info-panel header img { margin-right:8px; object-fit:contain; }',
+  ].join('\n')+'\n');
+  return [file,'server/match/weishuV58.mjs','public/js/main.js','public/js/weishu-routes.js','public/js/screens/game.js','public/css/weishu-routes.css'];
 }
 
 function installRc3Curves() {
@@ -346,6 +406,10 @@ export function prepareRc1({reportName=reportFolder} = {}) {
     data=overlay.data;
     data.config.weishuTraitV12.digest=traitDigest;
     assert.deepEqual(data.config.weishuRC1,balance);
+  }
+  if(rc3HumanPlaytest){
+    applyHumanPlaytestEconomy(data,root);
+    addHumanCovenantCatalog(data,root);
   }
   fs.mkdirSync(reports,{recursive:true});
   fs.cpSync(source,engine,{recursive:true,filter:file=>!(path.basename(file)==='node_modules')});
@@ -409,13 +473,15 @@ export function prepareRc1({reportName=reportFolder} = {}) {
     traitFiles[index]=browserFile;
   }
   const playtestFiles=rc3Playtest?installPlaytestAssets():[];
+  if(rc3HumanPlaytest)playtestFiles.push(...installHumanPlaytestAssets(root,engine),...installHumanCovenantInfo());
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
     'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js','server/sim/content/enemies.js',
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
     'server/match/weishuV57.mjs','test/e2e/fastServer.mjs',...(traitRedesign?['data/choices.json']:[]),...traitFiles,...rc3Files,...playtestFiles];
   const sha256=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex')]));
   const result={scope:rc3Balance?'RC3_RESEARCH_ONLY':traitRedesign?'TRAIT_V12_RESEARCH_ONLY':finalProfile?finalProfile.status:'RC1_CANDIDATE',
-    ...(rc3Playtest?{internalPlaytest:true,formalAccepted:0,baselineDigest:convergenceDigest}:{}),pin,rcDigest,candidateDigest,traitDigest,
+    ...(rc3Playtest?{internalPlaytest:true,formalAccepted:0,baselineDigest:convergenceDigest}:{}),
+    ...(rc3HumanPlaytest?{humanPlaytest:true,economyDigest:data.config.weishuHumanPlaytest.economyDigest}:{}),pin,rcDigest,candidateDigest,traitDigest,
     sha256,counts:{operators:changes.length+Number(traitRedesign),covenants:covenants.length,routes:routes.length},conflicts};
   fs.writeFileSync(stamp,JSON.stringify(result,null,2)+'\n');
   fs.writeFileSync(path.join(reports,'runtime-diff.json'),JSON.stringify({...result,operators:changes,

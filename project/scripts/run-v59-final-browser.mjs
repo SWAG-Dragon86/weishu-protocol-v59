@@ -20,6 +20,7 @@ const out = fs.mkdtempSync(path.join(root, 'results', 'v59-final-browser-'));
 const closingRoutes = process.argv.includes('--closing-routes');
 const snapshotStates = process.argv.includes('--snapshot-states');
 const mixedRoutes = process.argv.includes('--mixed-routes');
+const humanInfo = process.argv.includes('--human-info');
 const playtestBossFlow = process.argv.includes('--playtest-boss-flow');
 const snapshotLayers = Number(process.env.WEISHU_V59_BROWSER_LAYERS ?? 1001);
 assert.ok(Number.isSafeInteger(snapshotLayers) && snapshotLayers >= 200);
@@ -239,14 +240,53 @@ async function checkMixedRouteReconnect() {
     await wait(client,()=>globalThis.__SP__.store.get().match.private.weishuEvolution.majors
       .some(row=>row.major==='拉特兰'&&row.eligibility?.eligible));
     await client.click('.ws58-open');
+    if (humanInfo && index===0) {
+      await client.page.waitForSelector('.ws58-panel [data-route-detail="legacy_rule_012"]');
+      await client.page.$eval('.ws58-panel details',details=>{details.open=true;});
+      await client.page.screenshot({path:path.join(out,'evolution-choice.png')});
+    }
     await client.click('.ws58-picks button',choice.name);
     await wait(client,id=>globalThis.__SP__.store.get().match.private.weishuEvolution.majors
       .some(row=>row.major==='拉特兰'&&row.chosen?.id===id),choice.id);
     roomSeats.push({player:(await client.st()).me,choice:choice.id});
   }
+  if (humanInfo) {
+    const [host] = clients;
+    const openInfo = async (player, choice, name) => {
+      await wait(host, id=>document.querySelector('.weishu-covenant-info')?.dataset.infoOwner===id,player);
+      await host.click('.weishu-info-button');
+      await host.page.select('.weishu-info-panel select','lateranoShip');
+      const snapshot = await host.page.$eval('.weishu-info-panel',panel=>({
+        title:panel.querySelector('.ws58-heading strong').textContent,
+        chosen:[...panel.querySelectorAll('details[open]')].map(row=>row.dataset.evolutionCard),
+        layers:Number(panel.querySelector('[data-permanent]').dataset.permanent),
+      }));
+      assert.match(snapshot.title,new RegExp(name));
+      assert.deepEqual(snapshot.chosen,[choice]);
+      const permanent = await host.page.evaluate(id=>globalThis.__SP__.store.get().match.public
+        .weishuEvolution.permanentLayers[id].lateranoShip,player);
+      assert.equal(snapshot.layers,permanent);
+      return snapshot;
+    };
+    await host.click('.ws58-panel [aria-label="关闭"]',null,{optional:true,timeout:1200});
+    const own = await openInfo(roomSeats[0].player,roomSeats[0].choice,'我的盟约');
+    await host.page.screenshot({path:path.join(out,'evolution-selected.png')});
+    const guestSelector = await host.page.$$eval('.team__row', rows =>
+      rows.findIndex(row=>row.querySelector('.team__name')?.textContent==='RouteB'));
+    assert.ok(guestSelector>=0);
+    await host.click('.team__row .team__btn',null,{nth:guestSelector});
+    await host.click('.team__row.is-open .team__ob',null,{optional:true,timeout:1200});
+    const watched = await openInfo(roomSeats[1].player,roomSeats[1].choice,'RouteB');
+    assert.equal(await host.page.$('.ws58-routes button.ws58-open'),null,'Spectating cannot open personal route controls');
+    await host.page.screenshot({path:path.join(out,'evolution-watched.png')});
+    await host.click('.team__row.is-self .team__btn');
+    await wait(host,id=>document.querySelector('.weishu-covenant-info')?.dataset.infoOwner===id,roomSeats[0].player);
+    step('same-bond-different-evolutions-on-screen',{ own,watched });
+  }
   await readyAll();
   const hasBoss=()=>globalThis.__nativeSnapshots?.frames.some(f=>f.boss?.hp<f.boss?.max);
   await Promise.all(clients.map(client=>wait(client,hasBoss)));
+  if (humanInfo) await clients[0].page.screenshot({path:path.join(out,'boss.png')});
   for(const [index,client] of clients.entries()){
     const seat=roomSeats[index];
     await client.page.reload({waitUntil:'domcontentloaded'});
