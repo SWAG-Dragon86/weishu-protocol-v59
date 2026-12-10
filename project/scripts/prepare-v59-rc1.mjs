@@ -336,9 +336,10 @@ function installHumanCovenantInfo() {
   ]);
   const css=path.join(engine,'public/css/weishu-routes.css');
   fs.appendFileSync(css,[
-    '', '.weishu-covenant-info { position:fixed; right:158px; top:calc(env(safe-area-inset-top,0px) + 70px); z-index:8501; }',
+    '', '.weishu-covenant-info, .ws58-routes:not([aria-label]) { top:calc(env(safe-area-inset-top,0px) + 152px); }',
+    '.weishu-covenant-info { position:fixed; right:158px; z-index:8501; }',
     '.weishu-info-panel { position:absolute; right:-142px; top:42px; max-height:70vh; width:min(420px,calc(100vw - 32px)); overflow:auto; }',
-    '@media(max-width:650px) { .weishu-covenant-info { right:146px; top:calc(env(safe-area-inset-top,0px) + 55px); } }',
+    '@media(max-width:650px) { .weishu-covenant-info, .ws58-routes:not([aria-label]) { top:calc(env(safe-area-inset-top,0px) + 110px); } .weishu-covenant-info { right:146px; } }',
     '.weishu-info-panel select { color:inherit; background:#19242a; margin:0 0 8px 6px; }',
     '.weishu-info-panel details, .ws58-panel details { margin:6px 0; }',
     '.weishu-info-panel summary, .ws58-panel summary { cursor:pointer; }',

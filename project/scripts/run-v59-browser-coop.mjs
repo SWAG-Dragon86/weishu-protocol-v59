@@ -332,6 +332,16 @@ try {
   await host.click('.ws58-panel [aria-label="关闭"]');
   step('opened-route-panel-locked-at-round-one');
   if (humanPlaytest) {
+    const coverReady = await host.page.evaluate(() => {
+      const ready = document.querySelector('.readybtn')?.getBoundingClientRect();
+      if (!ready) return true;
+      return ['.weishu-info-button','.ws58-routes button.ws58-open'].some(selector => {
+        const button = document.querySelector(selector)?.getBoundingClientRect();
+        return button && button.left < ready.right && button.right > ready.left &&
+          button.top < ready.bottom && button.bottom > ready.top;
+      });
+    });
+    assert.equal(coverReady,false,'Covenant controls must leave the Ready button clear');
     await host.click('.weishu-info-button');
     await host.page.waitForSelector('.weishu-info-panel');
     assert.equal(await host.page.$$eval('.weishu-info-panel option',options=>options.length),27);
