@@ -1,0 +1,9 @@
+node_modules/
+.cache/
+.git/
+.railway/
+*.log
+*.zip
+plugins/.studio-key
+.env
+.env.*

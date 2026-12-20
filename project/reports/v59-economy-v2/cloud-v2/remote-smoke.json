@@ -1,0 +1,483 @@
+{
+  "base": "https://game-production-b6a3b1f3.up.railway.app",
+  "started": "2026-12-19T15:05:49.939Z",
+  "files": [
+    {
+      "url": "/data/config.json",
+      "actual": "2c81e676dab49160ad52ffe168c68e451b41109e3f1a96d0641f303f16951cdb",
+      "expected": "2c81e676dab49160ad52ffe168c68e451b41109e3f1a96d0641f303f16951cdb",
+      "match": true
+    },
+    {
+      "url": "/manifest.json",
+      "actual": "20d2cf01d4c9eff88f8c6bbbbec0eed712949efadcba41a6da14dfecd24e6e1d",
+      "expected": "20d2cf01d4c9eff88f8c6bbbbec0eed712949efadcba41a6da14dfecd24e6e1d",
+      "match": true
+    },
+    {
+      "url": "/assets/local/fx/index.json",
+      "actual": "7a2c862413640f102b5c7f889bf58579f60693a4e827deb59dd6f3c40f078e8e",
+      "expected": "7a2c862413640f102b5c7f889bf58579f60693a4e827deb59dd6f3c40f078e8e",
+      "match": true
+    }
+  ],
+  "steps": [
+    {
+      "name": "health",
+      "value": {
+        "ok": true,
+        "version": 1,
+        "app": "0.4.0",
+        "uptimeSec": 19,
+        "build": "e04550be11ec",
+        "content": {
+          "vanilla": "46ee614fde3172ac36bca57e2d02f07cf6f83a44399d349a03703d62de2d51ef",
+          "sets": 0
+        },
+        "sockets": 0,
+        "sessions": 0,
+        "rooms": 0,
+        "matches": 0,
+        "humans": 0,
+        "bots": 0,
+        "spectators": 0
+      }
+    },
+    {
+      "name": "runtime files",
+      "value": [
+        {
+          "url": "/data/config.json",
+          "match": true
+        },
+        {
+          "url": "/manifest.json",
+          "match": true
+        },
+        {
+          "url": "/assets/local/fx/index.json",
+          "match": true
+        }
+      ]
+    },
+    {
+      "name": "mobile lobby",
+      "value": {
+        "me": null,
+        "room": null,
+        "phase": null,
+        "round": 0,
+        "bossRound": null,
+        "status": null,
+        "alive": true,
+        "camera": null,
+        "ready": false,
+        "canReady": true,
+        "funds": null,
+        "level": null,
+        "frozen": false,
+        "lp": null,
+        "kills": null,
+        "leaks": null,
+        "upgradePrice": null,
+        "refreshPrice": null,
+        "deployCap": 8,
+        "deployCount": 0,
+        "reward": false,
+        "hand": 0,
+        "temp": 0,
+        "board": 0,
+        "result": false,
+        "field": null,
+        "fields": [],
+        "sp": null,
+        "draft": null
+      }
+    },
+    {
+      "name": "mobile briefing",
+      "value": {
+        "me": "p_bf259194e6",
+        "room": {
+          "code": "XBMH",
+          "inMatch": true,
+          "mode": "solo"
+        },
+        "phase": "INFO_CHECK",
+        "round": 0,
+        "bossRound": 9,
+        "status": "deciding",
+        "alive": true,
+        "camera": null,
+        "ready": false,
+        "canReady": false,
+        "funds": 0,
+        "level": 1,
+        "frozen": false,
+        "lp": 0,
+        "kills": 0,
+        "leaks": 0,
+        "upgradePrice": 5,
+        "refreshPrice": 1,
+        "deployCap": 8,
+        "deployCount": 0,
+        "reward": false,
+        "hand": 0,
+        "temp": 0,
+        "board": 0,
+        "result": false,
+        "field": null,
+        "fields": [],
+        "sp": null,
+        "draft": null
+      }
+    },
+    {
+      "name": "mobile prep R1",
+      "value": {
+        "me": "p_bf259194e6",
+        "room": {
+          "code": "XBMH",
+          "inMatch": true,
+          "mode": "solo"
+        },
+        "phase": "PREP",
+        "round": 1,
+        "bossRound": 9,
+        "status": "acting",
+        "alive": true,
+        "camera": "prep",
+        "ready": false,
+        "canReady": true,
+        "funds": 6,
+        "level": 1,
+        "frozen": false,
+        "lp": 28,
+        "kills": 0,
+        "leaks": 0,
+        "upgradePrice": 5,
+        "refreshPrice": 1,
+        "deployCap": 8,
+        "deployCount": 0,
+        "reward": false,
+        "hand": 0,
+        "temp": 0,
+        "board": 0,
+        "result": false,
+        "field": null,
+        "fields": [],
+        "sp": null,
+        "draft": null
+      }
+    },
+    {
+      "name": "mobile purchase",
+      "value": {
+        "before": {
+          "me": "p_bf259194e6",
+          "room": {
+            "code": "XBMH",
+            "inMatch": true,
+            "mode": "solo"
+          },
+          "phase": "PREP",
+          "round": 1,
+          "bossRound": 9,
+          "status": "acting",
+          "alive": true,
+          "camera": "prep",
+          "ready": false,
+          "canReady": true,
+          "funds": 6,
+          "level": 1,
+          "frozen": false,
+          "lp": 28,
+          "kills": 0,
+          "leaks": 0,
+          "upgradePrice": 5,
+          "refreshPrice": 1,
+          "deployCap": 8,
+          "deployCount": 0,
+          "reward": false,
+          "hand": 0,
+          "temp": 0,
+          "board": 0,
+          "result": false,
+          "field": null,
+          "fields": [],
+          "sp": null,
+          "draft": null
+        },
+        "after": {
+          "me": "p_bf259194e6",
+          "room": {
+            "code": "XBMH",
+            "inMatch": true,
+            "mode": "solo"
+          },
+          "phase": "PREP",
+          "round": 1,
+          "bossRound": 9,
+          "status": "acting",
+          "alive": true,
+          "camera": "prep",
+          "ready": false,
+          "canReady": true,
+          "funds": 3,
+          "level": 1,
+          "frozen": false,
+          "lp": 28,
+          "kills": 0,
+          "leaks": 0,
+          "upgradePrice": 5,
+          "refreshPrice": 1,
+          "deployCap": 8,
+          "deployCount": 0,
+          "reward": false,
+          "hand": 1,
+          "temp": 0,
+          "board": 0,
+          "result": false,
+          "field": null,
+          "fields": [],
+          "sp": null,
+          "draft": null
+        }
+      }
+    },
+    {
+      "name": "mobile deployment",
+      "value": {
+        "me": "p_bf259194e6",
+        "room": {
+          "code": "XBMH",
+          "inMatch": true,
+          "mode": "solo"
+        },
+        "phase": "PREP",
+        "round": 1,
+        "bossRound": 9,
+        "status": "acting",
+        "alive": true,
+        "camera": "prep",
+        "ready": false,
+        "canReady": true,
+        "funds": 3,
+        "level": 1,
+        "frozen": false,
+        "lp": 28,
+        "kills": 0,
+        "leaks": 0,
+        "upgradePrice": 5,
+        "refreshPrice": 1,
+        "deployCap": 8,
+        "deployCount": 1,
+        "reward": false,
+        "hand": 0,
+        "temp": 0,
+        "board": 1,
+        "result": false,
+        "field": null,
+        "fields": [],
+        "sp": null,
+        "draft": null
+      }
+    },
+    {
+      "name": "mobile native combat",
+      "value": {
+        "me": "p_bf259194e6",
+        "room": {
+          "code": "XBMH",
+          "inMatch": true,
+          "mode": "solo"
+        },
+        "phase": "COMBAT",
+        "round": 1,
+        "bossRound": 9,
+        "status": "combat",
+        "alive": true,
+        "camera": "normal",
+        "ready": true,
+        "canReady": false,
+        "funds": 0,
+        "level": 1,
+        "frozen": false,
+        "lp": 28,
+        "kills": 0,
+        "leaks": 0,
+        "upgradePrice": 5,
+        "refreshPrice": 1,
+        "deployCap": 8,
+        "deployCount": 1,
+        "reward": false,
+        "hand": 0,
+        "temp": 0,
+        "board": 1,
+        "result": false,
+        "field": "n:p_bf259194e6",
+        "fields": [
+          "n:p_bf259194e6:normal:1"
+        ],
+        "sp": null,
+        "draft": null
+      }
+    },
+    {
+      "name": "combat view",
+      "value": {
+        "fps": 36,
+        "frameMs": 27.79,
+        "cpuMs": 0.34,
+        "renderMs": 0.42,
+        "mode": "battle",
+        "units": 4,
+        "impostor": 0,
+        "impostorAtlas": {
+          "pages": 1,
+          "slots": 0,
+          "drawn": 0,
+          "full": 0
+        },
+        "boardArt": true,
+        "board3d": {
+          "on": false,
+          "error": null,
+          "recovering": false,
+          "losses": 0
+        },
+        "pen": 0,
+        "penHidden": true,
+        "prepField": null,
+        "lod": 0,
+        "culled": 0,
+        "particles": 0,
+        "projectiles": 0,
+        "numbers": 0,
+        "rings": 0,
+        "auras": 0,
+        "locks": 0,
+        "flames": 0,
+        "promotions": 0,
+        "officialFx": {
+          "tier": "off",
+          "available": true,
+          "effects": 0,
+          "pending": 0,
+          "particles": 0,
+          "reused": 0,
+          "systems": 0,
+          "dropped": 0,
+          "draws": 0,
+          "programs": 0,
+          "textures": 0,
+          "texMB": 0
+        },
+        "spine": {
+          "size": 3,
+          "ready": 3,
+          "loading": 0,
+          "failed": 0,
+          "refs": 1,
+          "holds": 1,
+          "weight": 2048348,
+          "idleWeight": 762092,
+          "active": 0,
+          "queued": 0,
+          "unloading": 0
+        },
+        "renderT": 7.6077122110350945,
+        "rate": 2.008430607900494,
+        "buffered": 52,
+        "camera": {
+          "tx": 6,
+          "ty": 10.92664825042527,
+          "tz": 0,
+          "tilt": 30,
+          "dist": 9.65329650085054,
+          "scale": 55.5000146060412,
+          "cx": 422,
+          "cy": 195
+        }
+      }
+    },
+    {
+      "name": "mobile V2 upgrade",
+      "value": {
+        "before": {
+          "me": "p_bf259194e6",
+          "room": {
+            "code": "XBMH",
+            "inMatch": true,
+            "mode": "solo"
+          },
+          "phase": "PREP",
+          "round": 2,
+          "bossRound": 9,
+          "status": "acting",
+          "alive": true,
+          "camera": "prep",
+          "ready": false,
+          "canReady": true,
+          "funds": 7,
+          "level": 1,
+          "frozen": false,
+          "lp": 28,
+          "kills": 4,
+          "leaks": 0,
+          "upgradePrice": 4,
+          "refreshPrice": 1,
+          "deployCap": 8,
+          "deployCount": 1,
+          "reward": false,
+          "hand": 0,
+          "temp": 0,
+          "board": 1,
+          "result": false,
+          "field": "n:p_bf259194e6",
+          "fields": [],
+          "sp": null,
+          "draft": null
+        },
+        "after": {
+          "me": "p_bf259194e6",
+          "room": {
+            "code": "XBMH",
+            "inMatch": true,
+            "mode": "solo"
+          },
+          "phase": "PREP",
+          "round": 2,
+          "bossRound": 9,
+          "status": "acting",
+          "alive": true,
+          "camera": "prep",
+          "ready": false,
+          "canReady": true,
+          "funds": 3,
+          "level": 2,
+          "frozen": false,
+          "lp": 28,
+          "kills": 4,
+          "leaks": 0,
+          "upgradePrice": 7,
+          "refreshPrice": 1,
+          "deployCap": 8,
+          "deployCount": 1,
+          "reward": false,
+          "hand": 0,
+          "temp": 0,
+          "board": 1,
+          "result": false,
+          "field": "n:p_bf259194e6",
+          "fields": [],
+          "sp": null,
+          "draft": null
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "finished": "2026-12-19T15:06:35.879Z"
+}

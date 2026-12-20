@@ -1,0 +1,58 @@
+{
+  "schema": "weishu.v59.match-layer-policy/1",
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "files": {
+    "shared/constants.js": {
+      "before": "c619e10e89aede04a9bebd6877412a93cfb12f0472b48892e2bb6478f36453da",
+      "after": "5ecc72999dd65766b9073e6c61fec1da8c7dfcaac440645517241c1b0493eb48"
+    },
+    "server/match/player/economy.js": {
+      "before": "3c479d68aefc451d486d3d989fabeafd6d694707b45b6144a0707fd5ebaac591",
+      "after": "7a73d69113a4a2a3078d42c4efaeaaaa856308db756840a4684d5fd338b6d94c"
+    },
+    "server/match/bondsMeta.js": {
+      "before": "2f051bb77ded3db9f68ca49ed8708b88b90863b80993c2d2cb186a6aab469649",
+      "after": "0cb5e5261aaeb1d05297b7e42ebc5936aee3da0a24470414e9f8ebff5c43885c"
+    },
+    "server/match/player/round.js": {
+      "before": "9515b4f00619bba89eae222abcdd7c9a1f173f288cc65b5c18fba0cdd41e2bbc",
+      "after": "ae9abde18f2b0b9e440923698415a80a9dc0a61093ddee45534d65d6157638e8"
+    },
+    "server/match/match/settle.js": {
+      "before": "2a4517f429bf264702165992c7370393640aaea179e81f7b38f1ec66b7c4e047",
+      "after": "8a1f8854d1b419c206f9b7a8ffc14a0fefcab4b5c9df7f887719a30ddf0eeef3"
+    },
+    "server/match/unite.js": {
+      "before": "1421dee683cc110839b6180a8ec05faecbe0a757453a700b614a428d796c7acb",
+      "after": "7d65b7e9892b73b21556bc2f3bf17d923b956be40d9dd0277d3e616fd3e3e682"
+    },
+    "server/match/invariants.js": {
+      "before": "5dfc89096e9a3f08f4f48a00f7845f316e28a289c05a14df3be9d68d9bb1b053",
+      "after": "20f622dfdea2738f815d4076a391fd183d8c337529423c64ff5d15712c718ba3"
+    },
+    "server/match/match/combat.js": {
+      "before": "acb45e9b65575b65115fb12b555d3fffe9d736b76a25f87d4c5db7af25ef4112",
+      "after": "6db07898cc97a7c3b51cb0e9f6eeb022aa53b4010c984f7daa6b25a1d940dd19"
+    },
+    "server/match/match/intents.js": {
+      "before": "381d6008a12d96bec6df8aa4bb3adc92198aba115983d4a6a829d67b80079f82",
+      "after": "73f11853b014782c60be03f8596f62c01c89a4cc4ce788228a653475f78d7cbd"
+    },
+    "server/match/match/testCommands.js": {
+      "before": "80252e8ea74da422d6b8953d3dce96b326ee36ca9bcd40cb4557648db263d272",
+      "after": "bd502c1df6644b558cbb6a9483c0574b93728638054fc2b4c268a10ef301964b"
+    },
+    "server/match/fields.js": {
+      "before": "a080559cde9a2ef1cf7e90eee20b126d259ed93c234b4f5f97619baa6620bc4f",
+      "after": "47ab43489f101b8ca844ab3074dd1543ca8f3a3f94f135e696f248ec0234c8f8"
+    },
+    "server/sim/battle/economy.js": {
+      "before": "e69514a80fdb99e3cc7ba6b320160b55d9a3f82333cd3aecfca5b968e0a61fa2",
+      "after": "5fb54284a4f972a1aa642c6025759cdf6302c24677c4e5965cc89b8c1b60a369"
+    },
+    "public/js/ui/watchBonds.js": {
+      "before": "5a27925ef57ec0a804dbcbc896265e1864ca0460db825d1fdef8f564a8680bc3",
+      "after": "c46d4c2d7a3d23ae75dae7904b5bd5a024478936763ff1a6baf0fa8e4978cca9"
+    }
+  }
+}

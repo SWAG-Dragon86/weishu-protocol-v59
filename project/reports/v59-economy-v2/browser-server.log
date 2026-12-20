@@ -1,0 +1,16 @@
+[V5.9 ECONOMY V2 RESEARCH] 45a2f61fe09b53dfafba71eaadde0cfb0d1fe4da509f03bdb8256202942a4d1d
+[content] vanilla 2882b501fb8a3d5f (439 code files, 16 data files)
+[packs] lang en (English), lang ja (日本語), lang ko (한국어), lang zh-TW (繁體中文)
+[versions] enabled: act2autochess (第二期下半, default)
+[http] limits: rooms 1000 (16/network), matches 8/network, sockets 2000 (64/network)
+
+  卫戍协议：盟约 · Stronghold Protocol: Alliance v0.4.0
+  Local:   http://127.0.0.1:27592
+  Internet: cloudflared tunnel --url http://localhost:27592
+
+[lobby] SVDE created (solo/FUNNY) by CloudMobile
+[lobby] SVDE match #1 starting (solo/FUNNY, 1 seats, seed 3986486561)
+[V5.4-P0] {"phase":"COMBAT","round":1,"stats":{"nativeServerConstructed":1,"fakeServerConstructed":0,"otherServerConstructed":0,"nativeResultCalls":0,"fakeResultCalls":0,"clientReportsAccepted":0,"clientReportsRejected":0,"errors":0},"trace":[{"t":"pool-attached","round":0,"cards":106},{"t":"match-finished","round":1,"reason":"abandoned","victory":false}]}
+[lobby] SVDE match #1 ended
+[lobby] SVDE disposed (empty)
+[lobby] AVLS created (coop/FUNNY) by CloudHost

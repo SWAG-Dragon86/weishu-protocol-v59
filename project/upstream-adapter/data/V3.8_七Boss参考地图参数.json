@@ -1,0 +1,355 @@
+{
+  "metadata": {
+    "data_source": "sganggs/Stronghold-Protocol docs/research/05-enemies.json; 05-maps.json; server/sim/content/bosses.js",
+    "extracted_utc_date": "2026-11-17",
+    "official_game_boss_stat_scope": "raw level 0, before mode scaling; simulation uses these as a transparent fixed input only",
+    "map": "act1autochess_m01",
+    "map_source": "stages.act1autochess_m01.bossDeployTiles.left",
+    "source_sha": "05-enemies-levels:1e58e41008cf945913e903e3f16b67174d27cafb; bosses.js:08cb10828b3ea0fee9b49ed278f3e99db66d59c4",
+    "form_status": "TEST_FORMATION_NOT_FINAL",
+    "readme": "Source cooldowns are official blackboards; effective movement, other special control effects and some attack-class animation semantics remain conditional.",
+    "bosses_js_note": "kitShell使用killed.duration=10作为爆炸眩晕及DOT时间；killed.stun=2.1是另一个raw键，不能替代。"
+  },
+  "formation": {
+    "雪猎": [
+      3,
+      7
+    ],
+    "初雪": [
+      5,
+      5
+    ],
+    "极光": [
+      2,
+      8
+    ],
+    "灵知": [
+      4,
+      7
+    ],
+    "银灰": [
+      3,
+      6
+    ],
+    "凛御银灰": [
+      4,
+      6
+    ],
+    "圣聆初雪": [
+      5,
+      7
+    ],
+    "锏": [
+      3,
+      8
+    ]
+  },
+  "valid_left_tiles": [
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      8
+    ]
+  ],
+  "bosses": {
+    "假想敌：胄": {
+      "attack": 650,
+      "defense": 1000,
+      "res": 25,
+      "interval": 4.0,
+      "anchor": [
+        3,
+        10
+      ],
+      "target": "random",
+      "skills": {
+        "shell": {
+          "initial_cd": 20,
+          "cooldown": 25
+        },
+        "drone": {
+          "initial_cd": 0,
+          "cooldown": 50
+        }
+      },
+      "params": {
+        "shell_stun": 10.0,
+        "shell_dot_s": 400,
+        "shell_dot_duration": 10,
+        "shell_hits": 8,
+        "shell_speed_world": 0.25,
+        "drone_boss_hp_ratio": 0.02,
+        "shell_extra_stun_blackboard": 2.1
+      }
+    },
+    "假想敌：铳": {
+      "attack": 750,
+      "defense": 1100,
+      "res": 60,
+      "interval": 4.5,
+      "anchor": [
+        4,
+        10
+      ],
+      "target": "highest_def",
+      "skills": {
+        "charge": {
+          "initial_cd": 10,
+          "cooldown": 30
+        }
+      },
+      "params": {
+        "charge_move_speed_add": 2.0,
+        "charge_damage_scale": 1.2,
+        "charge_duration_cap": 15,
+        "charge_radius": 0.35,
+        "same_target_aspd": 80,
+        "max_aspd_stacks": 5,
+        "attack_erosion_ratio": 0.4
+      }
+    },
+    "假想敌：管": {
+      "attack": 300,
+      "defense": 700,
+      "res": 50,
+      "interval": 3.0,
+      "anchor": [
+        3,
+        10
+      ],
+      "target": "echo",
+      "skills": {
+        "triple": {
+          "initial_cd": 40,
+          "cooldown": 50
+        },
+        "echo": {
+          "initial_cd": 0,
+          "cooldown": 40
+        }
+      },
+      "params": {
+        "echo_interval": 40,
+        "echo_low_hp_interval": 20,
+        "triple_hits": 3,
+        "triple_gap": 0.4,
+        "triple_radius": 0.8,
+        "triple_apoptosis_ratio": 0.25
+      }
+    },
+    "盐风主教昆图斯": {
+      "attack": 380,
+      "defense": 500,
+      "res": 50,
+      "interval": 3.5,
+      "anchor": [
+        3,
+        10
+      ],
+      "target": "top2_def",
+      "skills": {
+        "rockfall": {
+          "initial_cd": 37,
+          "cooldown": 40
+        },
+        "tide": {
+          "initial_cd": 45,
+          "cooldown": 40
+        },
+        "tentacle": {
+          "initial_cd": 50,
+          "cooldown": 40
+        }
+      },
+      "params": {
+        "grow_lost_thresholds": [
+          0.33,
+          0.66
+        ],
+        "attack_pct_by_stage": [
+          0,
+          0.4,
+          0.7
+        ],
+        "rockfall_scale": 1.4,
+        "rockfall_delay": 1,
+        "rockfall_n": [
+          2,
+          4,
+          8
+        ],
+        "tide_scale": 0.5,
+        "tide_ep_ratio": 0.5,
+        "tide_duration": 1.667,
+        "tentacle_stun": 5,
+        "tentacle_radius": 1
+      }
+    },
+    "卢西恩，“猩红血钻”": {
+      "attack": 1500,
+      "defense": 600,
+      "res": 40,
+      "interval": 3.0,
+      "anchor": [
+        4,
+        10
+      ],
+      "target": "blocker",
+      "skills": {
+        "aoe": {
+          "initial_cd": 5,
+          "cooldown": 10
+        },
+        "blink": {
+          "initial_cd": 10,
+          "cooldown": 15
+        }
+      },
+      "params": {
+        "aoe_radius": 2,
+        "aoe_scale": 0.8,
+        "aoe_neural_ratio": 0.2,
+        "blink_distance": 1.5,
+        "dodge_unblocked": 0.4,
+        "def_ignore_pct": 0.4,
+        "attack_neural_ratio": 0.2
+      }
+    },
+    "阿利斯泰尔，帝国余晖": {
+      "attack": 820,
+      "defense": 1030,
+      "res": 20,
+      "interval": 8.2,
+      "anchor": [
+        3,
+        10
+      ],
+      "target": "front",
+      "skills": {
+        "equip": {
+          "initial_cd": 25,
+          "cooldown": 25
+        }
+      },
+      "params": {
+        "equip_sp_cost": 25,
+        "equip_sp_gain_s": 1,
+        "equip_scale": 2,
+        "animate_delay": 2,
+        "animate_sword_scale": 2,
+        "vest_shield": 5000,
+        "vest_damage_reduction": 0.8,
+        "wand_disarm": 3,
+        "phase_at_most": 0.5,
+        "phase_def_pct": 1,
+        "phase_res_flat": 45
+      }
+    },
+    "“萨米的意志”": {
+      "attack": 800,
+      "defense": 800,
+      "res": 40,
+      "interval": 6.0,
+      "anchor": [
+        3,
+        10
+      ],
+      "target": "column",
+      "skills": {
+        "lasso": {
+          "initial_cd": 40,
+          "cooldown": 60
+        }
+      },
+      "params": {
+        "lasso_dot_scale_s": 0.2,
+        "lasso_stun_duration": 10,
+        "damage_taken_mul_low": 0.4,
+        "phase_below": 0.5
+      }
+    }
+  }
+}

@@ -8,6 +8,8 @@ import { pngSize } from '../Stronghold-Protocol/tools/assets/formats.mjs';
 import { localSpineMeta } from '../Stronghold-Protocol/tools/assets/spine.mjs';
 import { spineEntry } from '../Stronghold-Protocol/public/js/assets.js';
 
+import { mergeAlchemyAssets, mergeCombatFxAssets, mergeRosterFxAssets, mergeSummonEnemyFxAssets, mergeRemainingShaderFxAssets, mergeAllShaderFxAssets, mergeUnitMetadataFxAssets, recordFxAssets } from './merge-v59-human-alchemy-assets.mjs';
+
 const root = fileURLToPath(new URL('../', import.meta.url));
 const stage = path.join(root,'运行环境/v59-rc3-asset-stage');
 const bundle = path.join(root,'运行环境/v59-rc3-human-assets');
@@ -60,6 +62,34 @@ for (const id of ['char_4109_baslin','char_291_aglina','char_1012_skadi2']) {
   }
 }
 assert.equal(supplement.filter(row=>row.id==='char_4109_baslin').length,2);
+// The local-client operators exporter supplies these default models and portraits.
+const december = path.join(stage,'december-operator-art');
+if (fs.existsSync(path.join(december,'local-assets.json'))) {
+  const {chars,skills = {}} = read(december,'local-assets.json');
+  function copyLocal(file) {
+    assert.ok(file.startsWith('/assets/local/'),file);
+    const bytes = fs.readFileSync(path.join(december,'public',file));
+    const destination = path.join(bundle,'public',file);
+    fs.mkdirSync(path.dirname(destination),{recursive:true});
+    fs.writeFileSync(destination,bytes);
+    return {bytes:bytes.length,sha256:rawHash(bytes)};
+  }
+  for (const [id,art] of Object.entries(chars)) {
+    const files = [art.avatar,art.avatarE2,art.portrait,art.portraitE2];
+    for (const side of ['front','back']) {
+      const spine = art.spine[side];
+      assert.ok(Object.keys(spine.animations).length,id);
+      files.push(spine.atlas,spine.skel,...spine.textures);
+    }
+    const sources = Object.fromEntries(files.map(file=>[file,copyLocal(file)]));
+    manifest.chars[id] = {...manifest.chars[id],...art};
+    supplement.push({id,source:`local-client:chararts/${id}.ab and spritepack`,sources});
+  }
+  for (const [id,file] of Object.entries(skills)) {
+    supplement.push({id,source:'local-client:spritepack/skill_icons',sources:{[file]:copyLocal(file)}});
+    manifest.skills[id] = file;
+  }
+}
 manifest.stats.chars = Object.keys(manifest.chars).length;
 manifest.stats.charsWithBack = Object.values(manifest.chars).filter(row=>row.spine?.back).length;
 manifest.hash = rawHash(JSON.stringify({...manifest,hash:null})).slice(0,12);
@@ -84,8 +114,9 @@ const operators = Object.values(lookup('chess')).filter(card=>card.weishuRC1Id).
     skillIcon:fileExists(manifest.skills[card.skill?.iconId || card.skill?.skillId]),
     front:checkSpine(art?.spine?.front), back:checkSpine(art?.spine?.back) };
 });
-assert.equal(operators.length,246);
-assert.equal(new Set(operators.map(row=>row.cardId)).size,123);
+const expectedOperators = read(engine,'rc1-build.json').counts.operators;
+assert.equal(operators.length,expectedOperators*2);
+assert.equal(new Set(operators.map(row=>row.cardId)).size,expectedOperators);
 
 function mapUnit(record,type) {
   const id = record.spine || record.assets?.spine || record.key || record.tokenId;
@@ -110,6 +141,13 @@ const icons = Object.fromEntries(['skills','items','bonds','ui','modules'].map(k
   const missing = rows.filter(([,value])=>!fileExists(value)).map(([id,url])=>({id,url}));
   return [kind,{indexed:rows.length,present:rows.length-missing.length,missing}];
 }));
+const alchemy = mergeAlchemyAssets(stage, bundle);
+const combatFx = mergeCombatFxAssets(stage, bundle);
+const rosterFx = mergeRosterFxAssets(stage, bundle);
+const summonEnemyFx = mergeSummonEnemyFxAssets(stage, bundle);
+const remainingShaderFx = mergeRemainingShaderFxAssets(stage, bundle);
+const allShaderFx = mergeAllShaderFxAssets(stage, bundle);
+const unitMetadataFx = mergeUnitMetadataFxAssets(stage, bundle);
 const inventory = {};
 for (const dir of ['data','public']) {
   const files = fs.readdirSync(path.join(bundle,dir),{recursive:true,withFileTypes:true});
@@ -120,8 +158,16 @@ for (const dir of ['data','public']) {
     inventory[relative] = {bytes:bytes.length,sha256:rawHash(bytes)};
   }
 }
-json(path.join(bundle,'asset-bundle.json'),{version:1,
-  pin:fs.readFileSync(path.join(stage,'.yoshu-source-revision'),'utf8').trim(),supplement,inventory});
+const receipt = {version:1,
+  pin:fs.readFileSync(path.join(stage,'.yoshu-source-revision'),'utf8').trim(),supplement,inventory};
+recordFxAssets(bundle, receipt, 'alchemy', alchemy);
+recordFxAssets(bundle, receipt, 'combatFx', combatFx);
+recordFxAssets(bundle, receipt, 'rosterFx', rosterFx);
+recordFxAssets(bundle, receipt, 'summonEnemyFx', summonEnemyFx);
+recordFxAssets(bundle, receipt, 'remainingShaderFx', remainingShaderFx);
+recordFxAssets(bundle, receipt, 'allShaderFx', allShaderFx);
+recordFxAssets(bundle, receipt, 'unitMetadataFx', unitMetadataFx);
+json(path.join(bundle,'asset-bundle.json'),receipt);
 const localCoverage = rows => rows.filter(row=>row.local?.state==='present' || row.web.state==='present').length;
 const summary = {assets:Object.keys(inventory).length,bytes:Object.values(inventory).reduce((sum,row)=>sum+row.bytes,0),
   operators:operators.length,front:operators.filter(row=>row.front.state==='present').length,

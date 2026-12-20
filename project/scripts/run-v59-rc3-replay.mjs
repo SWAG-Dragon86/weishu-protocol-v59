@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { engine, root, candidateDigest, traitDigest, convergenceProfile, rc3Balance, rc3Calibration, rc3Convergence, rc3Playtest, reportFolder } from './prepare-v59-rc1.mjs';
+import { engine, root, candidateDigest, traitDigest, convergenceProfile, rc3Balance, rc3Calibration, rc3Convergence, rc3Playtest, rc3SargonFury, reportFolder } from './prepare-v59-rc1.mjs';
 import { measureBattle } from '../src/v59-battle-measurement.mjs';
 
 assert.ok(rc3Balance, 'Use --rc3-final-balance');
@@ -30,6 +30,7 @@ if(playtestEvidence)assert.ok(rc3Convergence && (rc3Playtest||mode==='playtest-f
 const grid=process.argv.find(x=>x.startsWith('--grid='))?.slice('--grid='.length)??'rc3/calibration-grid.json';
 const calibration=mode==='calibrate'?read(grid):{};
 const records=read(input), baseline=JSON.parse(fs.readFileSync(path.join(root,auditFolder,'44席_140场独立对照.json')));
+const researchBossScale=data.config.weishuHumanPlaytest?.sargonResearchBossScale;
 const originalByKey=new Map(baseline.rows.map(r=>[JSON.stringify([r.source,r.target,r.route,r.blessing]),r]));
 const rosterSources=new Map();
 for(const row of records){
@@ -99,6 +100,19 @@ function observePlaytest(battle, owner) {
     return byUnit.get(unit.uid);
   };
   const isOwned = unit => unit?.kind==='op' && unit.side==='ally' && unit.ownerId===owner;
+  for (const event of ['weishuSargonFuryCharge','weishuSargonFuryStarted']) {
+    battle.on(event, ({unit,source,amount,points,overflow,until}) => {
+      if (!isOwned(unit)) return;
+      const row=get(unit);
+      (row.furyEvents??=[]).push({time:battle.time,source,amount,points,overflow,until,atk:unit.s.atk,aspd:unit.s.aspd});
+    });
+  }
+  battle.on('weishuSargonFuryLifesteal',({unit,requested,restored})=>{
+    if (!isOwned(unit)) return;
+    const row=get(unit);
+    row.furyLifestealRequested=(row.furyLifestealRequested??0)+requested;
+    row.furyLifestealRestored=(row.furyLifestealRestored??0)+restored;
+  });
   battle.on('skillStart', ({unit,skill}) => {
     if(isOwned(unit))get(unit).skillStarts.push({time:battle.time,id:skill.id});
   });
@@ -125,6 +139,7 @@ function observePlaytest(battle, owner) {
       const {atk,maxHp,def,res,aspd}=unit.s;
       time.startStats??={atk,maxHp,def,res,aspd};
       time.deployedSeconds+=dt;
+      if(unit.findBuff('weishu:sargon:fury:rage'))time.furySeconds=(time.furySeconds??0)+dt;
       if(unit.skill?.active)time.skillActiveSeconds+=dt;
       if(unit.buffs.some(buff=>/^(bond:|custom:(kazimierz|evolution|kjerag)|weishu:)/.test(buff.key)))time.covenantBuffSeconds+=dt;
       const enemies=battle.enemiesInKeys(unit.rangeKeys,unit,unit.profile);
@@ -136,9 +151,20 @@ function observePlaytest(battle, owner) {
 }
 function run(rec,trial){
   const {route=null,blessing=null,probe=null,layers=300,bossId='boss_5',team=false,natural=false,noMajor=false,
-    creditControl=false}=trial;
+    creditControl=false,sargonBand=null,sargonLegacy=false}=trial;
   const layout=trial.layout??probe?.layout??null;
-  const bundle=buildFor(probe);
+  let bundle=buildFor(probe);
+  if (rc3SargonFury) {
+    assert.ok(sargonBand === null || ['plain','sandy'].includes(sargonBand));
+    assert.ok(!sargonLegacy || route === 'legacy_rule_020');
+    const id='mode_multi_abyss';
+    const config=bundle.config;
+    bundle={...bundle,config:{...config,bossHpScale:researchBossScale.base,
+      modes:{...config.modes,[id]:{...config.modes[id],bossHpScale:researchBossScale.mode}},
+      weishuHumanPlaytest:{...config.weishuHumanPlaytest,
+        sargonFury:sargonLegacy ? undefined : config.weishuHumanPlaytest.sargonFury},
+    }};
+  }
   setGameData(bundle);
   const h=makeMatch({data:bundle,mode:'coop',difficulty:'ABYSS',humans:4,bots:0,seed:rec.seed,
     fake:false,clientCombat:false,instant:true,captureFrames:false});
@@ -152,6 +178,11 @@ function run(rec,trial){
     match.bossWaves=null;
     const players=structuredClone(rec.inputs.flatMap(field=>field.players));
     const selected=players.find(p=>p.playerId===rec.target);
+    if (rc3SargonFury && sargonBand) {
+      selected.bondEffectOverrides={...selected.bondEffectOverrides};
+      if(sargonBand==='sandy')selected.bondEffectOverrides.sargonShip='bondeffect_sargon_2';
+      else delete selected.bondEffectOverrides.sargonShip;
+    }
     const historicalRoute=selected?.weishuResearchRoutes?.find(r=>r.bondId===rec.bondId);
     const sameHistory=Boolean(historicalRoute?.routeId===route&&
       (route!=='legacy_rule_015'||historicalRoute?.blessing===blessing));
@@ -257,6 +288,7 @@ function run(rec,trial){
       ...(playtestEvidence?{group:rec.group,rate:rec.rate,layersAdded:rec.layersAdded,expected:rec.expected,prediction:rec.prediction,
         killSeconds:hits.find(hit=>hit.bossHpAfter===0)?.t??null}:{}),
       route,blessing,probe,layout,bossId,team,natural,noMajor,...(mode==='boss-credit'?{creditControl}:{}),
+      ...(rc3SargonFury?{sargonBand,sargonLegacy}:{}),
       layers:natural?null:layers,sameHistory,historyRoute:historicalRoute?.routeId??null,
       ...(layout?{facingChanges:originalFacing.flatMap(row=>{
         const facing=selected.units.find(u=>u.uid===row.uid).dir;
@@ -354,7 +386,7 @@ for(const [index,record] of records.entries()){
     }
   }
 }
-const reportDir=path.join(root,'reports',playtestEvidence?'v59-rc3-fixed-playtest':
+const reportDir=path.join(root,'reports',rc3SargonFury?reportFolder:playtestEvidence?'v59-rc3-fixed-playtest':
   mode==='calibrate'&&!rc3Convergence?'v59-rc3-calibration':reportFolder);
 const output=path.join(reportDir,mode+(playtestEvidence&&!rc3Playtest?'-baseline':'')+'-'+outputIndex+'.jsonl');
 try{

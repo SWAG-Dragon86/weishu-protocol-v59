@@ -1,0 +1,17 @@
+{
+  "name": "07_true_high_cold3",
+  "status": "仅研究候选，不能定稿",
+  "purpose": "测试终结斩3秒施寒的敏感性",
+  "break": {
+    "damageType": "true",
+    "kAt200": 65,
+    "growthPerLayer": 0.45
+  },
+  "eternal": {
+    "dpsAt200": 60000,
+    "growthPerLayer": 300
+  },
+  "virtualFreeze": {
+    "degenFinisherColdSeconds": 3.0
+  }
+}

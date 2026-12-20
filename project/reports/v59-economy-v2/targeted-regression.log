@@ -1,0 +1,578 @@
+TAP version 13
+# Subtest: a level-up opens the new level's operator slot EMPTY; the cards shown stay in place; a refresh fills it
+ok 1 - a level-up opens the new level's operator slot EMPTY; the cards shown stay in place; a refresh fills it
+  ---
+  duration_ms: 40.4159
+  type: 'test'
+  ...
+# Subtest: a bought card stays sold; the empty new slot has nothing to freeze; the round start fills the shop to the new level
+ok 2 - a bought card stays sold; the empty new slot has nothing to freeze; the round start fills the shop to the new level
+  ---
+  duration_ms: 22.1058
+  type: 'test'
+  ...
+# Subtest: every mode's slot table: a level-up opens exactly the new positions, empty (标准: 3,4,4,4,4,5)
+ok 3 - every mode's slot table: a level-up opens exactly the new positions, empty (标准: 3,4,4,4,4,5)
+  ---
+  duration_ms: 41.7157
+  type: 'test'
+  ...
+# Subtest: 3 copies (board + hand + bought) merge into 1 elite on the board copy's tile; equipment returns; reward offer of tier level+1
+not ok 4 - 3 copies (board + hand + bought) merge into 1 elite on the board copy's tile; equipment returns; reward offer of tier level+1
+  ---
+  duration_ms: 45.7549
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\merge.test.js:26:1'
+  failureType: 'testCodeFailure'
+  error: 'equipment returned to the hand'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/merge.test.js:50:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: elites never merge; 风丸 merges with 2 copies; a full hand refuses the merge-completing copy too (GitHub \#82)
+ok 5 - elites never merge; 风丸 merges with 2 copies; a full hand refuses the merge-completing copy too (GitHub \#82)
+  ---
+  duration_ms: 23.7259
+  type: 'test'
+  ...
+# Subtest: merge from two board copies with a full hand (a gained copy; a purchase is refused): the elite takes the copy that deploys first (no overflow, one tile freed)
+ok 6 - merge from two board copies with a full hand (a gained copy; a purchase is refused): the elite takes the copy that deploys first (no overflow, one tile freed)
+  ---
+  duration_ms: 12.1892
+  type: 'test'
+  ...
+# Subtest: a promotion offer left unpicked stays queued into the next round and can be taken there (2026-10-15)
+ok 7 - a promotion offer left unpicked stays queued into the next round and can be taken there (2026-10-15)
+  ---
+  duration_ms: 92.7792
+  type: 'test'
+  ...
+# Subtest: merge whose copies are not deployed (temp) with a full hand overflows the elite into temp (blocks ready until resolved)
+ok 8 - merge whose copies are not deployed (temp) with a full hand overflows the elite into temp (blocks ready until resolved)
+  ---
+  duration_ms: 11.7499
+  type: 'test'
+  ...
+# Subtest: displayed operator rewards survive stock exhaustion, respect a full hand and stay queued past the prep end
+ok 9 - displayed operator rewards survive stock exhaustion, respect a full hand and stay queued past the prep end
+  ---
+  duration_ms: 81.2537
+  type: 'test'
+  ...
+# Subtest: equipment: max 2 (a third replaces the oldest), identical normal items merge into golden — also when equipped
+not ok 10 - equipment: max 2 (a third replaces the oldest), identical normal items merge into golden — also when equipped
+  ---
+  duration_ms: 10.4497
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\merge.test.js:200:1'
+  failureType: 'testCodeFailure'
+  error: 'golden item in the hand'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/merge.test.js:215:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 变形同构体 grants the bond of the other equipped item (bond counting)
+ok 11 - 变形同构体 grants the bond of the other equipped item (bond counting)
+  ---
+  duration_ms: 7.3332
+  type: 'test'
+  ...
+# Subtest: 缪尔赛思 wearing 变形同构体 + 维式重锤 counts twice for 维多利亚: the granted member + 调和's +1
+not ok 12 - 缪尔赛思 wearing 变形同构体 + 维式重锤 counts twice for 维多利亚: the granted member + 调和's +1
+  ---
+  duration_ms: 8.4947
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\merge.test.js:257:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    调和 is active with one 调和 operator on the board
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/merge.test.js:265:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: consume-on-equip built-ins: 盟约之币 funds, 随身身份牌 layers, 人事部文档 cap 9, 博士投影 promote; Arts limit
+not ok 13 - consume-on-equip built-ins: 盟约之币 funds, 随身身份牌 layers, 人事部文档 cap 9, 博士投影 promote; Arts limit
+  ---
+  duration_ms: 55.181
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\merge.test.js:276:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    invariants violated (PREP R2):
+      p_0: equipment in the character hand
+    + actual - expected
+    
+    + [
+    +   'p_0: equipment in the character hand'
+    + ]
+    - []
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0: 'p_0: equipment in the character hand'
+  operator: 'deepStrictEqual'
+  stack: |-
+    checkInvariants (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/harness.js:191:10)
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/merge.test.js:325:3)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: item merge with a full visible bench: the golden item waits in the overflow queue
+not ok 14 - item merge with a full visible bench: the golden item waits in the overflow queue
+  ---
+  duration_ms: 8.6533
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\merge.test.js:329:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    invariants violated (PREP R1):
+      p_0: invalid equipment row
+    + actual - expected
+    
+    + [
+    +   'p_0: invalid equipment row'
+    + ]
+    - []
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0: 'p_0: invalid equipment row'
+  operator: 'deepStrictEqual'
+  stack: |-
+    checkInvariants (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/harness.js:191:10)
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/merge.test.js:349:3)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: a merge completed during SETTLE (突变细胞) keeps its reward offer for the next prep; the elite takes a deployed copy's tile (never the carrier's) or goes to the hand
+not ok 15 - a merge completed during SETTLE (突变细胞) keeps its reward offer for the next prep; the elite takes a deployed copy's tile (never the carrier's) or goes to the hand
+  ---
+  duration_ms: 43.6462
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\merge.test.js:353:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    invariants violated (PREP R2):
+      p_0: equipment in the character hand
+    + actual - expected
+    
+    + [
+    +   'p_0: equipment in the character hand'
+    + ]
+    - []
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0: 'p_0: equipment in the character hand'
+  operator: 'deepStrictEqual'
+  stack: |-
+    checkInvariants (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/harness.js:191:10)
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/merge.test.js:412:5)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: withdrawing a summoner with a full hand: its own summon stack frees the slot (onto the stack or anywhere)
+not ok 16 - withdrawing a summoner with a full hand: its own summon stack frees the slot (onto the stack or anywhere)
+  ---
+  duration_ms: 7.9728
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\merge.test.js:421:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    invariants violated (PREP R1):
+      p_0: equipment in the character hand
+    + actual - expected
+    
+    + [
+    +   'p_0: equipment in the character hand'
+    + ]
+    - []
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0: 'p_0: equipment in the character hand'
+  operator: 'deepStrictEqual'
+  stack: |-
+    checkInvariants (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/harness.js:191:10)
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/merge.test.js:438:5)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: equipment: the replace dialog picks WHICH equipped item a third one destroys (g.equip replaceUid); equipped items are otherwise locked (g.destroy refused)
+ok 17 - equipment: the replace dialog picks WHICH equipped item a third one destroys (g.equip replaceUid); equipped items are otherwise locked (g.destroy refused)
+  ---
+  duration_ms: 7.0203
+  type: 'test'
+  ...
+# Subtest: equipment: a consume-on-equip item on a full carrier replaces the picked item first and leaves the slot free; a refused 博士投影 keeps both (GitHub \#263)
+ok 18 - equipment: a consume-on-equip item on a full carrier replaces the picked item first and leaves the slot free; a refused 博士投影 keeps both (GitHub \#263)
+  ---
+  duration_ms: 12.61
+  type: 'test'
+  ...
+# Subtest: \#5 real match (client-side combat): boss_1 seed 12 — the leader dies as soon as the shared pool is empty, victory, no overtime
+ok 19 - \#5 real match (client-side combat): boss_1 seed 12 — the leader dies as soon as the shared pool is empty, victory, no overtime
+  ---
+  duration_ms: 7340.4723
+  type: 'test'
+  ...
+# Subtest: \#5 real match (client-side combat): boss_2 seed 12 — the leader dies as soon as the shared pool is empty, victory, no overtime
+ok 20 - \#5 real match (client-side combat): boss_2 seed 12 — the leader dies as soon as the shared pool is empty, victory, no overtime
+  ---
+  duration_ms: 6360.5357
+  type: 'test'
+  ...
+# Subtest: \#5 real match (client-side combat): boss_3 seed 11 — the leader dies as soon as the shared pool is empty, victory, no overtime
+ok 21 - \#5 real match (client-side combat): boss_3 seed 11 — the leader dies as soon as the shared pool is empty, victory, no overtime
+  ---
+  duration_ms: 6196.4283
+  type: 'test'
+  ...
+# Subtest: \#5 real match (client-side combat): boss_10 seed 12 — the leader dies as soon as the shared pool is empty, victory, no overtime
+ok 22 - \#5 real match (client-side combat): boss_10 seed 12 — the leader dies as soon as the shared pool is empty, victory, no overtime
+  ---
+  duration_ms: 6050.3702
+  type: 'test'
+  ...
+# Subtest: \#5 real match (server-run combat, SP_COMBAT=server): the Final Assault ends when the pool empties, never on float dust
+ok 23 - \#5 real match (server-run combat, SP_COMBAT=server): the Final Assault ends when the pool empties, never on float dust
+  ---
+  duration_ms: 6749.2457
+  type: 'test'
+  ...
+# Subtest: \#5 client-side combat: a boss dps whose per-player credits used to leave 1.5e-11 in the pool ends the fight when the pool empties
+ok 24 - \#5 client-side combat: a boss dps whose per-player credits used to leave 1.5e-11 in the pool ends the fight when the pool empties
+  ---
+  duration_ms: 186.8234
+  type: 'test'
+  ...
+# Subtest: \#5 verdict: once the team LP runs out the run is lost — a boss field's final result can never credit damage or turn it into a victory
+ok 25 - \#5 verdict: once the team LP runs out the run is lost — a boss field's final result can never credit damage or turn it into a victory
+  ---
+  duration_ms: 71.0843
+  type: 'test'
+  ...
+# Subtest: co-op pool doubles the measured single-player capacities; only visible, unbanned chess enter
+not ok 26 - co-op pool doubles the measured single-player capacities; only visible, unbanned chess enter
+  ---
+  duration_ms: 4.6724
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\pool.test.js:11:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    127 !== 112
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 112
+  actual: 127
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/pool.test.js:16:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: take/give never go below 0 or above the cap
+ok 27 - take/give never go below 0 or above the cap
+  ---
+  duration_ms: 1.0986
+  type: 'test'
+  ...
+# Subtest: odds sanity: level L rolls only tiers ≤ L; level 1 only tier 1; shares ≈ research table
+not ok 28 - odds sanity: level L rolls only tiers ≤ L; level 1 only tier 1; shares ≈ research table
+  ---
+  duration_ms: 132.5013
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\pool.test.js:47:1'
+  failureType: 'testCodeFailure'
+  error: 'T1 0.11296534017971759'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/pool.test.js:65:45)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: rolls are copy-weighted: an exhausted chess never rolls; tier/filter options work
+ok 29 - rolls are copy-weighted: an exhausted chess never rolls; tier/filter options work
+  ---
+  duration_ms: 13.0938
+  type: 'test'
+  ...
+# Subtest: item slot: tier ≤ level, shop-eligible normal equipment only
+ok 30 - item slot: tier ≤ level, shop-eligible normal equipment only
+  ---
+  duration_ms: 15.8949
+  type: 'test'
+  ...
+# Subtest: effect-only items are never shop items: not in shopItemsByTier, never in the item slot, the pools or the 机变 supply
+not ok 31 - effect-only items are never shop items: not in shopItemsByTier, never in the item slot, the pools or the 机变 supply
+  ---
+  duration_ms: 1.3187
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\pool.test.js:101:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    56 normal equipment − 5 effect-only
+    
+    78 !== 51
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 51
+  actual: 78
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/pool.test.js:110:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 维多利亚 25-layer reward: the 4 special 维式重锤 (and nothing else)
+ok 32 - 维多利亚 25-layer reward: the 4 special 维式重锤 (and nothing else)
+  ---
+  duration_ms: 17.878
+  type: 'test'
+  ...
+# Subtest: 洛洛 and 焰尾 use the measured eight-item and 10/10/3 subsets; exhausted shop items are excluded
+ok 33 - 洛洛 and 焰尾 use the measured eight-item and 10/10/3 subsets; exhausted shop items are excluded
+  ---
+  duration_ms: 31.0861
+  type: 'test'
+  ...
+# Subtest: per-match disabled bonds: 3 core + 4 add-on (NORMAL+), FUNNY static + 0 + 1; weight-0 never drawn; subset ban rule
+not ok 34 - per-match disabled bonds: 3 core + 4 add-on (NORMAL+), FUNNY static + 0 + 1; weight-0 never drawn; subset ban rule
+  ---
+  duration_ms: 12.1156
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\pool.test.js:177:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    mode_multi_funny addon
+    
+    2 !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 2
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/pool.test.js:184:14)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: the match pool excludes banned chess; m.public lists disabled bonds and banned chess
+not ok 35 - the match pool excludes banned chess; m.public lists disabled bonds and banned chess
+  ---
+  duration_ms: 10.9027
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\pool.test.js:202:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    127 !== 112
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 112
+  actual: 127
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/pool.test.js:208:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: selling and elimination return copies; elites return 3
+ok 36 - selling and elimination return copies; elites return 3
+  ---
+  duration_ms: 29.3855
+  type: 'test'
+  ...
+# Subtest: §37.41: 博士投影 is bought for a deployed tier-4+ normal operator and worn by it
+ok 37 - §37.41: 博士投影 is bought for a deployed tier-4+ normal operator and worn by it
+  ---
+  duration_ms: 73.2106
+  type: 'test'
+  ...
+# Subtest: §37.41: no 博士投影 for a board of tier ≤ 3, nor in the Final Assault prep
+ok 38 - §37.41: no 博士投影 for a board of tier ≤ 3, nor in the Final Assault prep
+  ---
+  duration_ms: 66.4956
+  type: 'test'
+  ...
+# Subtest: §37.41: 拟态物质 is bought for a tier-4+ pair with copies left, not for a tier-3 pair
+ok 39 - §37.41: 拟态物质 is bought for a tier-4+ pair with copies left, not for a tier-3 pair
+  ---
+  duration_ms: 46.5168
+  type: 'test'
+  ...
+# Subtest: §37.41: 精打细算玩偶 while five rounds remain, 见钱眼开玩偶 before the Final Assault prep, each destroyed at once
+ok 40 - §37.41: 精打细算玩偶 while five rounds remain, 见钱眼开玩偶 before the Final Assault prep, each destroyed at once
+  ---
+  duration_ms: 125.8962
+  type: 'test'
+  ...
+# Subtest: §37.41: with 炎 the focus one 炎国短刀 is bought from R6 and held; a 叙拉古 focus buys no 叙拉古正装
+not ok 41 - §37.41: with 炎 the focus one 炎国短刀 is bought from R6 and held; a 叙拉古 focus buys no 叙拉古正装
+  ---
+  duration_ms: 29.181
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\shop-items.test.js:114:1'
+  failureType: 'testCodeFailure'
+  error: 'held in the hand for a 变形同构体'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/shop-items.test.js:120:22)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: §37.41: 缪尔赛思 wears her 变形同构体 with the held 炎国短刀 — 8 deployed, 9 炎
+not ok 42 - §37.41: 缪尔赛思 wears her 变形同构体 with the held 炎国短刀 — 8 deployed, 9 炎
+  ---
+  duration_ms: 6.1277
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\shop-items.test.js:124:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    7 炎 + 调和
+    
+    7 !== 8
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 8
+  actual: 7
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/shop-items.test.js:132:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: §37.41: holding the 炎 bond item makes 缪尔赛思 worth two 炎 members; a 叙拉古 item does not
+not ok 43 - §37.41: holding the 炎 bond item makes 缪尔赛思 worth two 炎 members; a 叙拉古 item does not
+  ---
+  duration_ms: 5.2963
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\match\\shop-items.test.js:138:1'
+  failureType: 'testCodeFailure'
+  error: 'yanShip: 21.5 → 21.5'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/match/shop-items.test.js:145:22)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: §37.41: between as many 炎 as 谢拉格 members the focus is 谢拉格 (the prior from the bots' results)
+ok 44 - §37.41: between as many 炎 as 谢拉格 members the focus is 谢拉格 (the prior from the bots' results)
+  ---
+  duration_ms: 3.0902
+  type: 'test'
+  ...
+1..44
+# tests 44
+# suites 0
+# pass 29
+# fail 15
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 35289.4393

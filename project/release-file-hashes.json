@@ -1,0 +1,1008 @@
+{
+  "version": "V5.2.2",
+  "created": "2026-11-18",
+  "priorManifest": "history/V5.2_原始release-file-hashes.json",
+  "priorOriginalEntries": 158,
+  "priorFilesRemoved": [],
+  "priorFilesChanged": [
+    "README_开始这里.md",
+    "results/V5.0_native-14-plan-only.log",
+    "results/V5.0_node-tests.log",
+    "results/V5.0_synthetic-economy-e2e.log",
+    "upstream-adapter/bin/run-native-v52.mjs"
+  ],
+  "priorCanonicalDataUnchanged": true,
+  "originalV52UserEvidenceSha256": "8c5f1427a0c5501ad9040f32d238df4cc9539e33784ad14705d6a0a86e8585e4",
+  "actualLocalNodeTestsPassed": 99,
+  "nativeNewBattlesExecutedHere": 0,
+  "nativeNewBattlesPlanned": 28,
+  "actualOriginalV52NativeBattles": 910,
+  "formalAccepted": 0,
+  "files": [
+    {
+      "file": "README_开始这里.md",
+      "size": 6397,
+      "sha256": "ac8a1f04a5e6b09e1d1ab9d56647eff9d0805b36d882849336cbba336e6f3ee3"
+    },
+    {
+      "file": "data/canonical.lock.json",
+      "size": 2013,
+      "sha256": "7a86e011a87ebb6ac5bfcf650fb53a594875996b9fbaa848b1c44e60b79645bc"
+    },
+    {
+      "file": "data/cards.json",
+      "size": 230466,
+      "sha256": "c6b0a1612e4c76edd92c43cc24afb10c4756bb06a72c8fb0ac2432b0d732590e"
+    },
+    {
+      "file": "data/conflicts.json",
+      "size": 848,
+      "sha256": "00236851a06b7187f7acbbb9380ec5f250de42060c8d9bb4e02b4236ecdc24c3"
+    },
+    {
+      "file": "data/covenants.json",
+      "size": 4673,
+      "sha256": "d886f39a6b203f02d34f33ffb30d7ce1bbe4330593eb258788d98f384a923f8c"
+    },
+    {
+      "file": "data/mechanisms.json",
+      "size": 58174,
+      "sha256": "c7f21f2f6693155919662e8cc45833e84c4b2a411c888d5fcab36b822a902168"
+    },
+    {
+      "file": "data/minor-covenants.json",
+      "size": 9719,
+      "sha256": "4add253c62ef4869e1bb8c77159330a442ec38ed58649e860d6ddbdc01bf3e1f"
+    },
+    {
+      "file": "data/rejections.json",
+      "size": 1409,
+      "sha256": "9feff05e95c6006861bb14f54d00aab3e6a0f36f79c75d6579540847312e552c"
+    },
+    {
+      "file": "data/routes.json",
+      "size": 14593,
+      "sha256": "fec6b8155bfc66d102be98a068873f9ad4500748e510e67f6a48bb8bd187bf1f"
+    },
+    {
+      "file": "data/rules.json",
+      "size": 4129,
+      "sha256": "8396f5316263cec0c241618f7a9f427c4cd660c4e93892745993e5214e2837d6"
+    },
+    {
+      "file": "data/source-provenance.json",
+      "size": 1261,
+      "sha256": "20d578dc7298b5fc4a6dfa0d60f1a81fa4247ce042014df9452156f65192c628"
+    },
+    {
+      "file": "data/v44-audit-input.json",
+      "size": 139534,
+      "sha256": "94a4ff2e2ce8f5a4f24897a7f8e2692ab32ef8632956194a213bccdd8d3b5d9a"
+    },
+    {
+      "file": "docs/Codex_V5.1_下一步开发交接.md",
+      "size": 1501,
+      "sha256": "666620451f416d06119a12132e68ec6bca65cbe9cfd9d80961bc1e307ab6d5aa"
+    },
+    {
+      "file": "docs/Codex_V5.2_下一步实施任务.md",
+      "size": 1583,
+      "sha256": "11287f99d9bf28930c20f25307467ba5218d3e3360519bd9976e6f5ab6e1ce64"
+    },
+    {
+      "file": "docs/Codex_正式开发交接.md",
+      "size": 4118,
+      "sha256": "292ecec6f84a9275fc20e7cac65ad1e36b26bd627520a817a2e69be761186607"
+    },
+    {
+      "file": "docs/V4.4_288000差额根因与复核口径.md",
+      "size": 1877,
+      "sha256": "104f68a86284b8fca44f2e0bcf9ce5c3fe4a73cef55098d385e228ba9e0658b8"
+    },
+    {
+      "file": "docs/V5.0.1_启动器回归修复说明.md",
+      "size": 1919,
+      "sha256": "1632c4e5e9b8f31de54c70e39ff7616dd83703172afc4a67ba84969929e0c3bb"
+    },
+    {
+      "file": "docs/V5.0_Windows启动修复说明.md",
+      "size": 1194,
+      "sha256": "a7cf7ea95b64f05a5dd2bd2a7fc5ba60901adf8cd9cc5474536ef16aaa6c03ef"
+    },
+    {
+      "file": "docs/V5.0_变更日志.md",
+      "size": 1294,
+      "sha256": "52a00ddde0595288f6ad47ec633aacdc70cd7380b54414a25b62b9d737938ab8"
+    },
+    {
+      "file": "docs/V5.0_规则优先级与审计口径.md",
+      "size": 1237,
+      "sha256": "0cbf78062ea370dc62bbad250c3da2f45fd36e510181df2ce7ee7ff4fc3d1948"
+    },
+    {
+      "file": "docs/V5.1_测试范围与阶段限制.md",
+      "size": 4404,
+      "sha256": "b99fb1fbe0a9f48750078e62781c4e052570f0dea7954da2ac3f3aab3601fed7"
+    },
+    {
+      "file": "docs/V5.2.1_攻击力修复与缺失构筑补测说明.md",
+      "size": 3562,
+      "sha256": "afbb4c87ded6cbe1a9225240d619aaed2bd9229064f7313f1d2392a0209897d7"
+    },
+    {
+      "file": "docs/V5.2.2_攻强Buff失败根因与补跑.md",
+      "size": 1307,
+      "sha256": "07142d8327a19c66cace9622845fbb7ba56952137e40db49912a5b1159cee829"
+    },
+    {
+      "file": "docs/V5.2_构筑与高层压力测试说明.md",
+      "size": 6205,
+      "sha256": "a038a18f8b29e9e23d3f9d184ec7d8df1906219c2d933740d046a450c27f1b1d"
+    },
+    {
+      "file": "evidence/V4.4_一次性全套结果_发给ChatGPT.zip",
+      "size": 2238633,
+      "sha256": "c1a05a2113bf2220ae51b8554cdf01aee27d5a58c5db48c4c4e580a8c5e66ba6"
+    },
+    {
+      "file": "evidence/V5.1_用户实测868场_原始结果_只读.zip",
+      "size": 1920229,
+      "sha256": "ef42c51d6a94071bf18d9c4a63f99920529cdd7a81f20c3b1222365ee5a43608"
+    },
+    {
+      "file": "evidence/V5.2_用户原生910场_20261118/V5.2_Windows_最终执行状态.json",
+      "size": 629,
+      "sha256": "1c2d617b0f1cb8fe1f61016f4b1263ed481be10f8c53d6b4e8648dce81acc366"
+    },
+    {
+      "file": "evidence/V5.2_用户原生910场_20261118/V5.2_实际执行状态.json",
+      "size": 540,
+      "sha256": "7eb37b7be4dceeeb9cdca07d7e3da75573bfc902f81260e12f6db43433cfed5e"
+    },
+    {
+      "file": "evidence/V5.2_用户原生910场_20261118/V5.2_批次状态.json",
+      "size": 7777,
+      "sha256": "9b9abc56e110a3b3858c6fb17f3d0611a117a5981441db0e60fb76830c1879a7"
+    },
+    {
+      "file": "evidence/V5.2_用户原生910场_20261118/V5.2_构筑与层数统计.json",
+      "size": 8320,
+      "sha256": "72d55a509eeea4c7210e2a2957c8dffabbcce75a586db4be7aa3a041b308fb64"
+    },
+    {
+      "file": "evidence/V5.2_用户原生910场_20261118/V5.2_逐场结果.csv",
+      "size": 204544,
+      "sha256": "3f8c4da6484caf49924ee62aabe478e8710b578676f1cefdef7edaf94e5915e4"
+    },
+    {
+      "file": "history/V5.0.1_原始交付记录/README_开始这里.md",
+      "size": 4698,
+      "sha256": "69767b4c1a4cba287499b0a10fc107dbf56906767ad003763de7a390ac3be530"
+    },
+    {
+      "file": "history/V5.0.1_原始交付记录/V5.0.1_原始release-file-hashes.json",
+      "size": 24146,
+      "sha256": "27c2419406a41d60b77b308dbe2b5903aa691685e16604b68da38b872d40b72a"
+    },
+    {
+      "file": "history/V5.0.1_原始交付记录/V5.0.1_原始本地执行日志_只读.zip",
+      "size": 4362,
+      "sha256": "55105bf9e53e4eacad55a70147bf98f409776908be890e86a346b925bcb79d52"
+    },
+    {
+      "file": "history/V5.0.1_原始交付记录/scripts/run-all.mjs",
+      "size": 1667,
+      "sha256": "27d9a29eb58f51c046ef44fdbaa329073cb5658d1c44423fc98a1ded1d5c1fdf"
+    },
+    {
+      "file": "history/V5.1_原始交付清单/release-file-hashes.json",
+      "size": 20976,
+      "sha256": "a2194dbd186af6663f4ef4381a0ad535ed2218c45fb9d8edeabd95a80936c9ad"
+    },
+    {
+      "file": "history/V5.2.1_用户实测140场原始结果_原包保持原样.zip",
+      "size": 893007,
+      "sha256": "4866e09efac12918c54385738c7bded3697eb3725c23bb1a52a5a0113d76c127"
+    },
+    {
+      "file": "history/V5.2_原始release-file-hashes.json",
+      "size": 23655,
+      "sha256": "882c81678dd9cee0e3e202515d471363240013f6da400577529857f78c08ccde"
+    },
+    {
+      "file": "history/V5.2_用户真实910场原生结果_原包保持原样.zip",
+      "size": 2263438,
+      "sha256": "8c5f1427a0c5501ad9040f32d238df4cc9539e33784ad14705d6a0a86e8585e4"
+    },
+    {
+      "file": "legacy/V4.4_完整项目与112场一键测试包_只读.zip",
+      "size": 2953097,
+      "sha256": "1500a176df487bc2f56f551a2ebb334224cd22c0490a477f45bd2ac2feaa93eb"
+    },
+    {
+      "file": "reports/V5.0_六阶122卡逐卡核验台账.csv",
+      "size": 21300,
+      "sha256": "49905b98b695377c650bb313d75b17cc365f4f44e0facbe047f3e5316de3882b"
+    },
+    {
+      "file": "reports/V5.0_六阶核验分布.json",
+      "size": 1519,
+      "sha256": "3f018ee3e706f5275bcf1a8772d1bf6a135b7eaf472a3ced8daefd59b92b466e"
+    },
+    {
+      "file": "reports/V5.0_阶段进展及阻塞说明.md",
+      "size": 1535,
+      "sha256": "ad15cd964f03ceacb30fc969380eefe0e4eca3e0e6ffc1e5289e775ea1839349"
+    },
+    {
+      "file": "reports/V5.1_24组参数独立核对.csv",
+      "size": 852,
+      "sha256": "10d7ca31cc3d3baadc66d0e20003bacb5cf56a172230abdadc63eaf70d36a857"
+    },
+    {
+      "file": "reports/V5.1_八精锐原生技能备选来源核验.json",
+      "size": 2477,
+      "sha256": "ab766d77dc759aa4b13798cbdc002fb0f6fbdd5e5291a2f8dfe5b220182733a7"
+    },
+    {
+      "file": "reports/V5.1_用户实测独立核验报告.md",
+      "size": 4707,
+      "sha256": "4630ecf6ef9caaa20afad959d171bd692a52d3fe011ca1083e603e0c202fbe36"
+    },
+    {
+      "file": "reports/V5.2.1_实测140场审计与V5.2.2修复报告.md",
+      "size": 2232,
+      "sha256": "12daa86d3f69313ec1c8bfd74318569882a5e2c158ecd37511bde4c36ee305e5"
+    },
+    {
+      "file": "reports/V5.2.1_本地验证与变更报告.md",
+      "size": 1482,
+      "sha256": "3d8fa2e040fce8675a2521e96a9f781444edac896ff8b1350f63b5b1908b0a81"
+    },
+    {
+      "file": "results/V5.0_112场三账本复核.json",
+      "size": 68524,
+      "sha256": "faf48869514bc3b7f1d7b388bd5b2f60eb352a2b753064643db2da1200d51614"
+    },
+    {
+      "file": "results/V5.0_canonical-and-112-audit.log",
+      "size": 442,
+      "sha256": "b58ae3c0a7ac2ecaae3297272192d857c6bb94beeff6ba7691ff3484714f3a7e"
+    },
+    {
+      "file": "results/V5.0_native-14-plan-only.log",
+      "size": 190,
+      "sha256": "95cf06333153edfa63a77ae1121ca6f7592bd1c6807252b462c970f8cd065f17"
+    },
+    {
+      "file": "results/V5.0_node-tests.log",
+      "size": 20361,
+      "sha256": "2660a8919b3530e24fe8350d8b92ecd261440d24439e3a83562b63f5b68d89b4"
+    },
+    {
+      "file": "results/V5.0_synthetic-economy-e2e.log",
+      "size": 1106,
+      "sha256": "6e31fa55cc2153320bfc9f0a441883b71220113d31d2ce44c372e9dba8984956"
+    },
+    {
+      "file": "results/V5.0_v51-economic-source-audit.log",
+      "size": 107,
+      "sha256": "b3bf0b92311d4a7227133dc513e982fbbfa72b33c04b72d0f5958f26fc0b4e41"
+    },
+    {
+      "file": "results/V5.0_唯一数据源校验.json",
+      "size": 247,
+      "sha256": "dd37302cc026e5bf80358ae1644a6a70c1f49bf51867f718b7a2c0c0846f2d9b"
+    },
+    {
+      "file": "results/V5.0_本机运行总报告.json",
+      "size": 732,
+      "sha256": "911913eab1a0d7023a952cf95621de02ef77309a734622012cb4d053808ed63a"
+    },
+    {
+      "file": "results/V5.0_谢拉格经济到Boss准入_合成事件回放.json",
+      "size": 16480,
+      "sha256": "1d49376e135209912917a3c8ce77fe5d8ae2f896e5b076cbbba0a65f04d36510"
+    },
+    {
+      "file": "results/V5.2_本地测试完整日志.txt",
+      "size": 17903,
+      "sha256": "e2bf2fffaef5659ba14e35a849b4d00163416eb35df2771237adaf302adccd64"
+    },
+    {
+      "file": "results/native-plan/14场原生模拟任务与阻塞.csv",
+      "size": 5397,
+      "sha256": "4a14e29757e9fd3e96efaf45935c41c89a7413cd5c3cc22279985da4886c5be5"
+    },
+    {
+      "file": "results/native-plan/14场原生模拟任务与阻塞.json",
+      "size": 9269,
+      "sha256": "17bd3aada5ba5a7ea75d10a9024cc3a32c9c10ff8b3e2c29f2b6f6024080d716"
+    },
+    {
+      "file": "results/v51/V5.1_全部测试任务_待执行.csv",
+      "size": 127282,
+      "sha256": "171e4d166ecec962f0645dffea77be9a6ff91e65bea7bf0e3ca814903e1019d2"
+    },
+    {
+      "file": "results/v51/V5.1_实际运行状态.json",
+      "size": 127,
+      "sha256": "950cfd76d28e3fe23021ae785193affc5eb1ace3d0688c2976f41ad195d54a7c"
+    },
+    {
+      "file": "results/v51/V5.1_测试方案与参数.json",
+      "size": 6161,
+      "sha256": "4fcbb730b666f53449d1b19828b3cfb1328b237ab8430035c2f75e9ce3f56a8d"
+    },
+    {
+      "file": "results/v51/V5.1_装备经济合法性审计.json",
+      "size": 6889,
+      "sha256": "0f31658defd040132849f049bf3c9c0269101d08c1b4e59bf4ce674ec6e319a8"
+    },
+    {
+      "file": "results/v51-plan/V5.1_全部测试任务_待执行.csv",
+      "size": 127282,
+      "sha256": "171e4d166ecec962f0645dffea77be9a6ff91e65bea7bf0e3ca814903e1019d2"
+    },
+    {
+      "file": "results/v51-plan/V5.1_实际运行状态.json",
+      "size": 127,
+      "sha256": "950cfd76d28e3fe23021ae785193affc5eb1ace3d0688c2976f41ad195d54a7c"
+    },
+    {
+      "file": "results/v51-plan/V5.1_测试方案与参数.json",
+      "size": 6161,
+      "sha256": "4fcbb730b666f53449d1b19828b3cfb1328b237ab8430035c2f75e9ce3f56a8d"
+    },
+    {
+      "file": "results/v52/V5.2_30种经济回放摘要.csv",
+      "size": 2069,
+      "sha256": "e838f6d4cdc3d6bc7338f60884c8c36c050b4118afb6a4ff3913bc286adfeae9"
+    },
+    {
+      "file": "results/v52/V5.2_30种经济约束回放_明确合成.json",
+      "size": 45314,
+      "sha256": "6cc8e83a546aeb3a3704ea8b4123b9ec0e02bd83ca0ed1a331dd7d2a383de7a6"
+    },
+    {
+      "file": "results/v52/V5.2_938场原生任务清单.csv",
+      "size": 108847,
+      "sha256": "9b8094ae8d1589507c5542b8c67ee5ee73dd197edc6639364194e0b6b876b26f"
+    },
+    {
+      "file": "results/v52/V5.2_实际执行状态.json",
+      "size": 96,
+      "sha256": "df751ef478d49e38a928407812078d3e27350a8e260776cda21c0cc5321023f2"
+    },
+    {
+      "file": "results/v52/V5.2_测试方案与限制.json",
+      "size": 2745,
+      "sha256": "f68e412efe7f6ccf723375579a1feff20673c5aa448a7308ab39c991938b6b75"
+    },
+    {
+      "file": "results/v52/V5.2_计划生成状态.json",
+      "size": 99,
+      "sha256": "7e761096a87c912cd4ecd64eb1607eabf15c10aab8ec5e031be4a2319cf09c78"
+    },
+    {
+      "file": "results/v521/V5.2.1_168场原生补测任务.csv",
+      "size": 20271,
+      "sha256": "92ec0c27ba51dbac38b2a76d1820916b2f75ab063ead235d66d658f1791d4506"
+    },
+    {
+      "file": "results/v521/V5.2.1_Windows_168场原生测试日志.txt",
+      "size": 1530,
+      "sha256": "0e73f8fb029b3cdbc75348edc0e76de792374885f52a2ed714faa50719818944"
+    },
+    {
+      "file": "results/v521/V5.2.1_Windows_30次合成经济约束日志.txt",
+      "size": 240,
+      "sha256": "de572e816dac7422bb1458e454a1d4be8520459d1169df22ce8fa70125cf0483"
+    },
+    {
+      "file": "results/v521/V5.2.1_Windows_任务清单生成日志.txt",
+      "size": 282,
+      "sha256": "22787e11893d0d21cfdcd73af99a7ecf0a550f7ec3bb012dfe8f2a26c388273d"
+    },
+    {
+      "file": "results/v521/V5.2.1_Windows_启动日志.txt",
+      "size": 1727,
+      "sha256": "9b930da1646cb01329985db8ee48bdc562e815501c2e9c97c8d7c49d9ae9b397"
+    },
+    {
+      "file": "results/v521/V5.2.1_Windows_最终执行状态.json",
+      "size": 662,
+      "sha256": "3c9277b044f89f56d4c0b6db09153342466c7ac6d73e89effc280f2e776b4fd1"
+    },
+    {
+      "file": "results/v521/V5.2.1_Windows_本地回归日志.txt",
+      "size": 268,
+      "sha256": "eb8c474f9671ecf34a9b605094a88edf417f5efcf940db613f1510fc3f1f8702"
+    },
+    {
+      "file": "results/v521/V5.2.1_增量测试方案与限制.json",
+      "size": 2016,
+      "sha256": "b52d0a9b8ab78ff9152f80cd6f776cb52b9eae0c9084d57da54eaeb0ad4b6595"
+    },
+    {
+      "file": "results/v521/V5.2.1_实际执行状态.json",
+      "size": 540,
+      "sha256": "239dbb1e18380cdef3d5391d87000f19d07295ed818f2591cbe37937eadd86eb"
+    },
+    {
+      "file": "results/v521/V5.2.1_批次状态.json",
+      "size": 1435,
+      "sha256": "67936e644c6e50ee30eab11b64f3c08410745bc763586528da863c8a305aab67"
+    },
+    {
+      "file": "results/v521/V5.2.1_构筑与层数统计.json",
+      "size": 1147,
+      "sha256": "fc98e07abb943c76b07eb9f1af7f2070b2c9d9405bd72d9fe405ba183ddcd30a"
+    },
+    {
+      "file": "results/v521/V5.2.1_计划生成状态.json",
+      "size": 99,
+      "sha256": "69922f3322da8637a34266edea8fcafc45d7784d711b27bcd5e4cbfb031e8ad7"
+    },
+    {
+      "file": "results/v521/V5.2.1_逐场结果.csv",
+      "size": 33594,
+      "sha256": "30ef66f9ccf9a0ac4f1df688a2f7afeba7ddd9bd538db4804f05aef262ee084e"
+    },
+    {
+      "file": "results/v522/V5.2.2_28场原生补测任务.csv",
+      "size": 2911,
+      "sha256": "a5294f9851f280366f309e76c31edada8b20ee644c67904ab1333de5dda129a6"
+    },
+    {
+      "file": "results/v522/V5.2.2_增量测试方案与限制.json",
+      "size": 1960,
+      "sha256": "4ec87eb57dcfaaad4c449c9eb24f0fa643f3df9e0b334653f51980726fcf83ca"
+    },
+    {
+      "file": "results/v522/V5.2.2_计划生成状态.json",
+      "size": 98,
+      "sha256": "808f75f05079bfd41f2c6ebf918c78c0f91802042aa7c5d27cc4ed5ebbccdb72"
+    },
+    {
+      "file": "scripts/Start-OneFolder-Windows.ps1",
+      "size": 14689,
+      "sha256": "d004aa63643e42e36529a161c715f6654a9ff08a0bb673f55bbd206ce26fab6a"
+    },
+    {
+      "file": "scripts/Start-V5.0-Windows.ps1",
+      "size": 12268,
+      "sha256": "386b33f19254eaab3006e1bcac9126421a746cd5535826436d0965a6cb2424b0"
+    },
+    {
+      "file": "scripts/Start-V5.1-Windows.ps1",
+      "size": 12999,
+      "sha256": "399a50d66d942c5ded8e8fa0af88277c597a7c6388a2867ce2b0293e1a622d2c"
+    },
+    {
+      "file": "scripts/Start-V5.2-Windows.ps1",
+      "size": 13512,
+      "sha256": "8c8641e704523f64df1c97b0a3595a2b795d9f30a05459294ded3bebda5409b7"
+    },
+    {
+      "file": "scripts/Start-V5.2.1-Windows.ps1",
+      "size": 13578,
+      "sha256": "452db3e35201055f53ada25395fc947083537d0f39ea85dc72993d20c089aeaf"
+    },
+    {
+      "file": "scripts/Start-V5.2.2-Windows.ps1",
+      "size": 13855,
+      "sha256": "9ad7ea5811ed0eaa0f3ce9f86a3b6bfe913d00d257f03fd86f194a374025b113"
+    },
+    {
+      "file": "scripts/build-ssot.py",
+      "size": 12107,
+      "sha256": "230cfea71769d563c5462c77672decb3ff867f721aa6033a42aba277a3f22fb0"
+    },
+    {
+      "file": "scripts/card-audit.py",
+      "size": 2607,
+      "sha256": "12e2b03036cea12db6a2e096740cdb8979a50dfbcd389782e9d3d05ab72bb27a"
+    },
+    {
+      "file": "scripts/demo-e2e.mjs",
+      "size": 2456,
+      "sha256": "5564ad5435869552cc85cab3ae3de66c7006d789d254026bf549a55883075a96"
+    },
+    {
+      "file": "scripts/extract-v44-evidence.py",
+      "size": 1535,
+      "sha256": "66099f2e7fe630ae30b5269fb2dde5fae7a98b168c324071f9030f5ca12cd161"
+    },
+    {
+      "file": "scripts/harvest-original-data.mjs",
+      "size": 809,
+      "sha256": "15d0edb4072a8016e9089f10a09c7dfdd546c20cc3af4b7f40153fcfb0a84f8a"
+    },
+    {
+      "file": "scripts/run-all.mjs",
+      "size": 1737,
+      "sha256": "cc4f1fca3a20bd2ad04e1dd968577ea11ad2b0350a66d238455df1592b42a8dd"
+    },
+    {
+      "file": "scripts/run-audits.mjs",
+      "size": 897,
+      "sha256": "51d967e61d0190f71006ba5d6e4cf431faa6a4ccb2683574515afd200d052477"
+    },
+    {
+      "file": "scripts/run-v51-economy-audit.mjs",
+      "size": 2630,
+      "sha256": "454b65ff0774b6db9640f16385e7f490967749d52e3d1972f8566434a101fce5"
+    },
+    {
+      "file": "scripts/run-v51-sweep.mjs",
+      "size": 9310,
+      "sha256": "c6c3a2b76a1f5bfc424ae64d7514621f3c36af18ca4ddb8a249cd11e5de7e935"
+    },
+    {
+      "file": "scripts/run-v52-economy.mjs",
+      "size": 4074,
+      "sha256": "d772d112534d52a35a7bec0f14499bb1524fa985c4a781a3c417d4e432f2d7bd"
+    },
+    {
+      "file": "scripts/run-v52-tests.mjs",
+      "size": 8863,
+      "sha256": "8e887fee5c724171fe1c0fbdbfff53cd0b6a27af817ab1b77638446adaf6977a"
+    },
+    {
+      "file": "scripts/run-v521-tests.mjs",
+      "size": 8924,
+      "sha256": "facebce605bd415e3fcbece2351d3cb4f09a21c891c674412545f64eec697e06"
+    },
+    {
+      "file": "scripts/run-v522-attr.mjs",
+      "size": 9016,
+      "sha256": "4707245da206f3d918118deb15908abce855a8e34b2baaf77e728924fd9cb2e0"
+    },
+    {
+      "file": "scripts/seal-ssot.mjs",
+      "size": 431,
+      "sha256": "9cf368e7d9b1b4244a88c4fea87c13a037dcbea29ffd34d939236891bda6db5d"
+    },
+    {
+      "file": "scripts/validate-ssot.mjs",
+      "size": 130,
+      "sha256": "27adf405c070d8ed757be0a698e10c6ed5681630d0bd62ae49e8397e40646ad4"
+    },
+    {
+      "file": "sources/V5.0.1_16件实验装备商店约束_原生记录.json",
+      "size": 3383,
+      "sha256": "bd3a8c10f04a19e82d762d9431a6b8f6e224744c58f41b69880ce7958ded1337"
+    },
+    {
+      "file": "sources/卫戍协议_v0.6_可追溯单卡输入.csv",
+      "size": 39614,
+      "sha256": "ddd902445eb1147251102d946396cf08085c6d3a8a9d4a5d0bbfbdedb6ef2979"
+    },
+    {
+      "file": "sources/卫戍协议_v3.2_已完成机制逐项审计.csv",
+      "size": 28852,
+      "sha256": "49f7ca9d1c4aebc33d0d652b86f7a24fe2ed6861eaf1ac774a7f5da72f74350f"
+    },
+    {
+      "file": "sources/卫戍协议_新对话完整交接_2026-11-16.txt",
+      "size": 21106,
+      "sha256": "a6cc327ef14cf4b0ccfc061a96a6d04cf42f9eb6c15fc60acbe704f5f65593cd"
+    },
+    {
+      "file": "sources/卫戍协议_逐阶单卡平衡阶段报告_v0.6.md",
+      "size": 11501,
+      "sha256": "e8ff3c929262f09db7af9b6ae03fbb51091649d1af479399cc1968353c3c2cb3"
+    },
+    {
+      "file": "src/audit-v44.mjs",
+      "size": 2273,
+      "sha256": "423582345bf3064e5db396ea8dd11ab2480d083728daf96168c181cd6ae050de"
+    },
+    {
+      "file": "src/economy.mjs",
+      "size": 9107,
+      "sha256": "ae91c211dd43e1749ab55c0b2e2250c623ef35a097bc91833b3fc5485fd7d018"
+    },
+    {
+      "file": "src/native-ledger.mjs",
+      "size": 3731,
+      "sha256": "b27445c6f1dc9a71f235e49bbcb9e2c0dbbe62c9b3d1779102d18843971f10bc"
+    },
+    {
+      "file": "src/source-harvest.mjs",
+      "size": 2804,
+      "sha256": "2d045316825d423e61f93319886ac8c3cbc4b42001ea51099a78754870f1ce94"
+    },
+    {
+      "file": "src/ssot.mjs",
+      "size": 4521,
+      "sha256": "180ab1c5e5311db4bc975c413acbd9979d87483c1f79c1da1ec483c9eb3555ad"
+    },
+    {
+      "file": "src/v51-grid.mjs",
+      "size": 4625,
+      "sha256": "95f2eea56ebe4d7ebb959793a11dfb2ac573d30a2a98bc5a89c9c7cd5819160f"
+    },
+    {
+      "file": "src/v52-grid.mjs",
+      "size": 6051,
+      "sha256": "4ffce525af4aa8c7ace239d6c7d4a6bc3155ac911c82ad3d959221b9d47d9a87"
+    },
+    {
+      "file": "src/v521-grid.mjs",
+      "size": 4735,
+      "sha256": "69091cf647a079fcf990f47235a7c9c5aa0fbc397e9b0ca68be1da4ae0fd75ea"
+    },
+    {
+      "file": "test/V5.0.1_windows_launcher_static.test.mjs",
+      "size": 642,
+      "sha256": "4674cf7c49cbaca17d870e52807b874c7523d59712f8b7989f2fea7e30051ed1"
+    },
+    {
+      "file": "test/v50.test.mjs",
+      "size": 11182,
+      "sha256": "0de60ac48e9bb5fcad5844bbedafa61cc64ab0fe03e9fb75c47d82564f01126b"
+    },
+    {
+      "file": "test/v51-grid.test.mjs",
+      "size": 4370,
+      "sha256": "629a610187187835a5bdd987bb035603cbc01c0e9c0a4cc6066d36156618aeec"
+    },
+    {
+      "file": "test/v52-grid.test.mjs",
+      "size": 5092,
+      "sha256": "fc622627419d997d77fc93002f9403b60dbd03b58f4e6215690e97b54b84ac80"
+    },
+    {
+      "file": "test/v521-increment.test.mjs",
+      "size": 5473,
+      "sha256": "48b41d4f90edb156e7bc6126c148edd5ae3058e3990a9e94c8717eaa795ef7d0"
+    },
+    {
+      "file": "test/v522-regression.test.mjs",
+      "size": 1218,
+      "sha256": "e447578077a9984d26fe5ee1473fd76721444ea0e89175ed838f5c50c5831434"
+    },
+    {
+      "file": "upstream-adapter/README_开始这里.md",
+      "size": 4649,
+      "sha256": "30273810cfd9733cf3ebbebc6c29695ebee8351eb2c526c771e5f797ac581bee"
+    },
+    {
+      "file": "upstream-adapter/bin/audit-sources.mjs",
+      "size": 2548,
+      "sha256": "b04b767afd1453453b16de8ac9d8d9822750fa936546d89fa3e186be737dfcad"
+    },
+    {
+      "file": "upstream-adapter/bin/patch-upstream.mjs",
+      "size": 4655,
+      "sha256": "55a3e64e66128d6125e3a4ad069a90b3002f730cea6ce0dc6af7a8b9255753ac"
+    },
+    {
+      "file": "upstream-adapter/bin/run-native-v42.mjs",
+      "size": 21393,
+      "sha256": "7529710b59da3f3428c138d2a65b652fff83b628ec318d0e12d1c87ceff8c693"
+    },
+    {
+      "file": "upstream-adapter/bin/run-native-v43.mjs",
+      "size": 25746,
+      "sha256": "6a9ed9063d16288bbce75dedf7a6bccf44e6c1484e0f93d83bdd18296e200b8c"
+    },
+    {
+      "file": "upstream-adapter/bin/run-native-v44.mjs",
+      "size": 29785,
+      "sha256": "c8ea059cfcfe1afb8b4e1bd10e930c3f44581bdb73d4223f406c7d0927626242"
+    },
+    {
+      "file": "upstream-adapter/bin/run-native-v50.mjs",
+      "size": 31049,
+      "sha256": "aeb88ac2bc654708b952de484b1bf0458c78eccd7dba3772ddc17af49d82ab0a"
+    },
+    {
+      "file": "upstream-adapter/bin/run-native-v51.mjs",
+      "size": 30723,
+      "sha256": "f0a30febc5467e895d17a956fbcde94b921dc7a3283174f41ef68a06faed1bac"
+    },
+    {
+      "file": "upstream-adapter/bin/run-native-v52.mjs",
+      "size": 38697,
+      "sha256": "f46e25a4c7adc86d586ca59b377352d9016d0fd78eeef8dfce237afd3678abaa"
+    },
+    {
+      "file": "upstream-adapter/bin/run-native.mjs",
+      "size": 16190,
+      "sha256": "084a011b2c5a4d85e9f3a5fa09f98cda359e3ab83c3db0347363022f019603d1"
+    },
+    {
+      "file": "upstream-adapter/bin/v44-summarize.mjs",
+      "size": 8661,
+      "sha256": "fa7023bcad08e70f09b399dd74093534e856445188074f5b8c9ee6243f7ed69d"
+    },
+    {
+      "file": "upstream-adapter/data/V3.6_八精锐基线.json",
+      "size": 6723,
+      "sha256": "b8ba1e7e64a0659f853e30f746856fe1862e7e35e58c41eea99c5518156dd660"
+    },
+    {
+      "file": "upstream-adapter/data/V3.8_七Boss参考地图参数.json",
+      "size": 6475,
+      "sha256": "eb87178b02f5af58a7056d0a714a7f4fe4a2a4994cfd75e9c9f6288776f12cfd"
+    },
+    {
+      "file": "upstream-adapter/data/V3.8_两路线历史状态.json",
+      "size": 1282,
+      "sha256": "9f19574024f000712c1e9e94b5d7210198e723af575b59138cd8176b0fa2af03"
+    },
+    {
+      "file": "upstream-adapter/data/V4.1_8卡实际技能与模组数值摘录.json",
+      "size": 4539,
+      "sha256": "e00220c6d1370d0c61613171d62a66ba2f11ade7eee629f0e168b9bfe6bab442"
+    },
+    {
+      "file": "upstream-adapter/data/V4.3_候选装备_研究用途.json",
+      "size": 2305,
+      "sha256": "47e62e5535c23d402ba2f5de7c9ebe89e15d8d09c250778bcecb875f995040b1"
+    },
+    {
+      "file": "upstream-adapter/data/V4.3_用户原生真实记录_保持原样.json",
+      "size": 129359,
+      "sha256": "b222d77daec488a33d60d5912eeae84675aec40c830e6f0ab0db95dc28da613a"
+    },
+    {
+      "file": "upstream-adapter/data/V4.3_用户原生装配审计_保持原样.json",
+      "size": 1196,
+      "sha256": "a855dca1840eb2ea058db645cfa2db747286d4ca1ac8f0c100365cc91cea6a32"
+    },
+    {
+      "file": "upstream-adapter/data/V4.3_用户原生逐事件账本_保持原样.json",
+      "size": 274886,
+      "sha256": "76beb44782c3d1a09b060170a6e7c34b6774d410a6419ac07502649e39beca63"
+    },
+    {
+      "file": "upstream-adapter/data/V4.4_一键112场测试清单.json",
+      "size": 3581,
+      "sha256": "82683602a974979427714d775826b5746cbb06124787b5c98b66ad8bc52ba3e2"
+    },
+    {
+      "file": "upstream-adapter/data/V4.4_数值敏感度_禁止自动定稿/01_phys_low.json",
+      "size": 343,
+      "sha256": "424057ef349ad1ff0723f2f7e3b2913c129c6d53792c0f07401e54b258720329"
+    },
+    {
+      "file": "upstream-adapter/data/V4.4_数值敏感度_禁止自动定稿/02_arts_mid.json",
+      "size": 344,
+      "sha256": "accdabeb0ed8cddf00d80067923574a1c0d5216a7ba1fcf88f51c5ee6b58f7e2"
+    },
+    {
+      "file": "upstream-adapter/data/V4.4_数值敏感度_禁止自动定稿/03_true_high.json",
+      "size": 345,
+      "sha256": "8ce1c0cc980d1f39fa9b4082b58be7886ddee356faa756a4178ef02bef650db9"
+    },
+    {
+      "file": "upstream-adapter/data/V4.4_数值敏感度_禁止自动定稿/04_aurora_silver.json",
+      "size": 361,
+      "sha256": "e7b79fd289bc6eb95449b8a63baeb6933d403c9ce48bcf39d776f0d01b27a6b7"
+    },
+    {
+      "file": "upstream-adapter/data/V4.4_数值敏感度_禁止自动定稿/05_aurora_degen.json",
+      "size": 357,
+      "sha256": "2f4e42292c3406466094b35a4042222005b7b37b43af29a2913b4116b00a4932"
+    },
+    {
+      "file": "upstream-adapter/data/V4.4_数值敏感度_禁止自动定稿/06_true_high_seed2.json",
+      "size": 369,
+      "sha256": "6468be6c23dda2baa87eb2de68975ac9ae67bc917186fa9346de66e293b222d1"
+    },
+    {
+      "file": "upstream-adapter/data/V4.4_数值敏感度_禁止自动定稿/07_true_high_cold3.json",
+      "size": 355,
+      "sha256": "9c9412f44bf2a9dd6812348a697b2289df02d5773253949c7bae3cdf39bbe9bc"
+    },
+    {
+      "file": "upstream-adapter/data/project-rules.json",
+      "size": 3237,
+      "sha256": "dce0d9d2efc213e9dd98577a4312d58c16caf113220caab2a7feac26c22f79d1"
+    },
+    {
+      "file": "upstream-adapter/data/upstream-audit-20261117.json",
+      "size": 9836,
+      "sha256": "b419f79743caf6341b70cd71480556413f12bc394adb024f85687dd98e33341f"
+    },
+    {
+      "file": "upstream-adapter/docs/V3.9_机制核验与原生引擎迁移报告.md",
+      "size": 7261,
+      "sha256": "9744a235f43781f8234d6015db398eb5626dc30e803b738ca1412f1b96725404"
+    },
+    {
+      "file": "upstream-adapter/docs/V4.0_阶段验证报告.md",
+      "size": 4237,
+      "sha256": "522078a0be06ae30a479a1e11f455612beadc89d42cb648e41d7ea26b6a2dff4"
+    },
+    {
+      "file": "upstream-adapter/docs/V4.1_审计与下一步.md",
+      "size": 6505,
+      "sha256": "8e851d2f2ae98e31094c3d85cb6921bd6551454ce0239ce038926ee4f6ddcd1f"
+    },
+    {
+      "file": "upstream-adapter/history/V3.9_原始完整阶段包.zip",
+      "size": 645839,
+      "sha256": "12d50d3fa0fe02c9ae4f0fb7ceb743f5fb4587537b29c3b386dd7b18db907dc3"
+    },
+    {
+      "file": "upstream-adapter/history/V4.0_原始阶段包.zip",
+      "size": 700202,
+      "sha256": "64890730215cdef667796885729d8eba5493e9a41760a6a49b957367c6fc054b"
+    },
+    {
+      "file": "upstream-adapter/legacy/v3.9/kjerag-native.mjs",
+      "size": 11689,
+      "sha256": "6b6eaca65909417c5c0450b7b8ee55093c6be2b67faf0667d1fe8573a5c6bc3b"
+    },
+    {
+      "file": "upstream-adapter/legacy/v3.9/run-native.mjs",
+      "size": 13490,
+      "sha256": "dc9c69d2657328c3449c81add3e955ca28d0635edd09226d9c98a9650e9c7e43"
+    },
+    {
+      "file": "upstream-adapter/results/14场原生模拟任务与阻塞.csv",
+      "size": 5397,
+      "sha256": "4a14e29757e9fd3e96efaf45935c41c89a7413cd5c3cc22279985da4886c5be5"
+    },
+    {
+      "file": "upstream-adapter/results/14场原生模拟任务与阻塞.json",
+      "size": 9269,
+      "sha256": "17bd3aada5ba5a7ea75d10a9024cc3a32c9c10ff8b3e2c29f2b6f6024080d716"
+    },
+    {
+      "file": "upstream-adapter/results/V4.0_离线21项回归测试.log",
+      "size": 4641,
+      "sha256": "f958ddb8893e629fc607bd080d602764a1f49b0ba5e3fa3ace4086e30936d9c8"
+    },
+    {
+      "file": "upstream-adapter/results/V4.1_28项离线检查.log",
+      "size": 6157,
+      "sha256": "e267b5c05f9df668d5cad47df70d1a4db8c767a5cd1f404a7f8a1b985fa090e5"
+    },
+    {
+      "file": "upstream-adapter/results/V4.1_8精锐来源技能模组.csv",
+      "size": 1179,
+      "sha256": "d0197c2cacc36fdf3f21d914bfe1da65b3b04d8b9eb17ab3f98e601ee179bf1c"
+    },
+    {
+      "file": "upstream-adapter/results/V4.1_已核查8人精锐来源与阻塞.json",
+      "size": 6037,
+      "sha256": "44a8c8e1d98180ab0e0d8e6b83d474978df46400e0bef761323f6eebc757d302"
+    },
+    {
+      "file": "upstream-adapter/results/V4.1_文件校验清单.json",
+      "size": 5496,
+      "sha256": "012a784ae2ffc4308081061bec42fd1bfcaa8cd4969c5c6a9a6feb6b7987ddd4"
+    },
+    {
+      "file": "upstream-adapter/results/离线单元测试日志.txt",
+      "size": 3076,
+      "sha256": "a8b9bc9b0ea2dac7708568481505943ac2f6a3547158e3953fb47fee531a9106"
+    },
+    {
+      "file": "upstream-adapter/results/计划生成记录.txt",
+      "size": 122,
+      "sha256": "65c2c628cc54be8ee0bfece6482fc72e3785dfbf41c294a32fc42270d09f3f60"
+    },
+    {
+      "file": "upstream-adapter/scripts/Run-Native-Windows.ps1",
+      "size": 2705,
+      "sha256": "0fd9407b5e6b801ff5e738e92c839847b5db022e184fd6eb682534661ab3184f"
+    },
+    {
+      "file": "upstream-adapter/scripts_modify_v40.py",
+      "size": 6424,
+      "sha256": "93f83a28d94e9be9356c1c74ccfeee7d975d45a5389b317c99f7252b47da7162"
+    },
+    {
+      "file": "upstream-adapter/src/kjerag-native.mjs",
+      "size": 13981,
+      "sha256": "138f45927b3d50c56035359174ea2ae1127dc025b6efc5cc7587c665ccb57e6b"
+    },
+    {
+      "file": "upstream-adapter/src/source-ledger.mjs",
+      "size": 5863,
+      "sha256": "91e129a2d3b631213a611189d5e21e3211d0275fc9bf3799b5071cde989e553f"
+    },
+    {
+      "file": "upstream-adapter/src/v44-telemetry.mjs",
+      "size": 6883,
+      "sha256": "7513ca6237b6ee05fb01937a75a1ba38ee13bca0c69de3e86a2e0721805f0c23"
+    },
+    {
+      "file": "upstream-adapter/src/v50-native-ledger.mjs",
+      "size": 3731,
+      "sha256": "b27445c6f1dc9a71f235e49bbcb9e2c0dbbe62c9b3d1779102d18843971f10bc"
+    },
+    {
+      "file": "upstream-adapter/test/kjerag-native.test.mjs",
+      "size": 9164,
+      "sha256": "72b9efe494b3e38cefd9fc2c78790c34444dda068c1846ec5d55443d0d5610fe"
+    },
+    {
+      "file": "upstream-adapter/test/kjerag-v40.test.mjs",
+      "size": 6571,
+      "sha256": "95d36d849e8bb30e40a64f019ada35802907a731ee13326062ab5488315bc001"
+    },
+    {
+      "file": "upstream-adapter/test/source-ledger.test.mjs",
+      "size": 3935,
+      "sha256": "4e4885b0ce5ec13538c9a43b5b1a0f06046d38cb7d6771bc5b0817ab229f33eb"
+    },
+    {
+      "file": "upstream-adapter/test/v43-gear-profile.test.mjs",
+      "size": 905,
+      "sha256": "794f89ed0729254c648fa68bfa7056a5b171fef0d01c01f84199af4cf2b43d7d"
+    },
+    {
+      "file": "upstream-adapter/test/v44-telemetry.test.mjs",
+      "size": 5335,
+      "sha256": "1bececa5ad9042db1d210060126778ed37c6b2255d31470def2838135a742d3e"
+    },
+    {
+      "file": "双击这里_V5.0_一键测试全部.cmd",
+      "size": 374,
+      "sha256": "af8b99dbf6846393193031814986ddc80e6eb5ccb170e7873a15163461c138c6"
+    },
+    {
+      "file": "双击这里_V5.0_仅运行本地检查.cmd",
+      "size": 378,
+      "sha256": "c58c6f6c6760ea80e4f3b835eeae178c4246f6ae79e3a0fa8b75f3280b9110ee"
+    },
+    {
+      "file": "双击这里_V5.0_执行原生测试.cmd",
+      "size": 396,
+      "sha256": "42439f7d216cd5df8a9aed74621eac9f44a20b6efddb7d9448c8e6b18d44c114"
+    },
+    {
+      "file": "双击这里_V5.0_校验并生成报告.cmd",
+      "size": 374,
+      "sha256": "af8b99dbf6846393193031814986ddc80e6eb5ccb170e7873a15163461c138c6"
+    },
+    {
+      "file": "双击这里_V5.1_仅本地检查.cmd",
+      "size": 282,
+      "sha256": "22e86651c03973750a85d3ed0fb74ca79e0c2d30a8baf232b9aa58fbb8c211b0"
+    },
+    {
+      "file": "双击这里_V5.1_运行全部测试.cmd",
+      "size": 280,
+      "sha256": "7b9b0487e562c5b56d6a656e3b2476934c1e42bf32bc34c3dc3a75768a6b9f25"
+    },
+    {
+      "file": "双击这里_V5.2.1_仅本地验证.cmd",
+      "size": 286,
+      "sha256": "7e6dd523466780fe9d54911fbabade3ac77897724d0652ff5dff3a4b8c2518c1"
+    },
+    {
+      "file": "双击这里_V5.2.1_运行168场增量测试.cmd",
+      "size": 284,
+      "sha256": "625fbd73a29dc260be87a89a2d0834e08478549e1e802373fb07b4c2ad3135cd"
+    },
+    {
+      "file": "双击这里_V5.2_仅本地验证.cmd",
+      "size": 272,
+      "sha256": "ced0f32017e7ff3e86b7c4cea8853de7ec7e7334685f9becc407bcb2a08ff645"
+    },
+    {
+      "file": "双击这里_V5.2_运行968项测试.cmd",
+      "size": 270,
+      "sha256": "08151e3a2fdda0fe77a683580a20176a7e2008b458444a59197ecbc3d99c20fc"
+    }
+  ],
+  "actualV521AdditionalNativeBattles": 140,
+  "V521OriginalUserEvidenceSha256": "4866e09efac12918c54385738c7bded3697eb3725c23bb1a52a5a0113d76c127",
+  "changesV522": [
+    "upstream-adapter/bin/run-native-v52.mjs (native start/ATK timing and strict guard)",
+    "scripts/run-v522-attr.mjs (28 ATK-only retry)",
+    "scripts/Start-V5.2.2-Windows.ps1",
+    "scripts/Start-OneFolder-Windows.ps1",
+    "test/v522-regression.test.mjs"
+  ],
+  "V521ArchivedValidNativeBattles": 140
+}

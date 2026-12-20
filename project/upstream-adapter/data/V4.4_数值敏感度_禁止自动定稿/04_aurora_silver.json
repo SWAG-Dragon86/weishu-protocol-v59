@@ -1,0 +1,17 @@
+{
+  "name": "04_aurora_silver",
+  "status": "仅研究候选，不能定稿",
+  "purpose": "仅交换极光与银灰，查明射程影响",
+  "break": {
+    "damageType": "arts",
+    "kAt200": 35,
+    "growthPerLayer": 0.25
+  },
+  "eternal": {
+    "dpsAt200": 35000,
+    "growthPerLayer": 200
+  },
+  "virtualFreeze": {
+    "degenFinisherColdSeconds": 1.5
+  }
+}

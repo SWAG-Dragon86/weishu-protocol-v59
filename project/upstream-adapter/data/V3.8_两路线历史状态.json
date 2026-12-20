@@ -1,0 +1,31 @@
+{
+  "project_scope": "300层8人口全精锐60秒对四人Boss总血25%",
+  "status": "未定稿参数保持null，不使用拟合值反推改数值",
+  "confirmed": {
+    "two_cold_apply_virtual_freeze": true,
+    "boss_can_act_while_virtual_frozen": true,
+    "break_half_factor": 0.5,
+    "break_full_factor": 1.0,
+    "break_only_from_direct_hit": true,
+    "extra_damage_nonrecursive": true,
+    "eternal_is_true_damage": true,
+    "eternal_does_not_gain_unit_buff": true,
+    "routes_mutually_exclusive_after_200": true
+  },
+  "unconfirmed": {
+    "break_damage_type": null,
+    "break_K_at_200": null,
+    "break_K_at_300": null,
+    "break_K_growth": null,
+    "eternal_D_at_200_per_second": null,
+    "eternal_slope_per_layer": null,
+    "v32_legacy_cold_multiplier_adopted": null,
+    "project_boss_300k_single_hit_cancellation": null,
+    "current_custom_elite_stats_all_8_verified": false,
+    "skill_and_module_custom_delta_all_8_verified": false
+  },
+  "formal_equations": {
+    "break": "effective = DamagePipeline(ATK_current * K(S) * (0.5 if cold else 1 if virtual_frozen else 0), damage_type, boss_state)",
+    "eternal": "E(S)=E200 + k*(S-200), S>=200; while virtual_frozen apply E(S) true damage per real second without operator/fragile damage multipliers"
+  }
+}

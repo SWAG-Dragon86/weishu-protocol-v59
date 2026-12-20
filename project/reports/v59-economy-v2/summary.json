@@ -1,0 +1,71 @@
+{
+  "runs": 32,
+  "executed": 32,
+  "failed": 0,
+  "profiles": {
+    "cap14": {
+      "runs": 2,
+      "R14Cleared": 2,
+      "R50": 2,
+      "nativeBattle": 397
+    },
+    "cap16": {
+      "runs": 2,
+      "R14Cleared": 2,
+      "R50": 2,
+      "nativeBattle": 397
+    },
+    "cap19": {
+      "runs": 2,
+      "R14Cleared": 2,
+      "R50": 2,
+      "nativeBattle": 397
+    },
+    "free3": {
+      "runs": 2,
+      "R14Cleared": 2,
+      "R50": 2,
+      "nativeBattle": 396
+    },
+    "free4": {
+      "runs": 2,
+      "R14Cleared": 2,
+      "R50": 2,
+      "nativeBattle": 396
+    },
+    "old": {
+      "runs": 6,
+      "R14Cleared": 6,
+      "R50": 6,
+      "nativeBattle": 1179
+    },
+    "original": {
+      "runs": 6,
+      "R14Cleared": 6,
+      "R50": 6,
+      "nativeBattle": 1210
+    },
+    "v2": {
+      "runs": 6,
+      "R14Cleared": 6,
+      "R50": 6,
+      "nativeBattle": 1211
+    },
+    "v2-strict": {
+      "runs": 2,
+      "R14Cleared": 2,
+      "R50": 0,
+      "nativeBattle": 125
+    },
+    "v2-strict-all": {
+      "runs": 2,
+      "R14Cleared": 2,
+      "R50": 0,
+      "nativeBattle": 121
+    }
+  },
+  "nativeBattles": 5829,
+  "fakeBattles": 0,
+  "roundRows": 5824,
+  "ssot": true
+}

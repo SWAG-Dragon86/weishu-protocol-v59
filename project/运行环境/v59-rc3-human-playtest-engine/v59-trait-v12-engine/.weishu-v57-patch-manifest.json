@@ -1,0 +1,15 @@
+{
+  "schema": "weishu.v57.route-transaction-patch/1",
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "patchedMatchSha256": "3e4bb10904b4cfc1d537db7ed408a6487324a43cbdf4c24863fe5e2c0e3321c6",
+  "modules": {
+    "server/match/v57-catalog.mjs": "6f5ab9a5429f832961c59cbdc82b46db1c1823e048789be09b8d57ad227c2621",
+    "server/match/weishuV57.mjs": "8db1b91bfb3b53c6c144a9f3feaaa69de1277aae893cc2124ee297e01957ccc5"
+  },
+  "builtFromCanonicalRouteCount": 22,
+  "installedBattleEffectHandlers": 0,
+  "defaultGameplayEffectsRemainDisabled": true,
+  "execution": "Only with SP_WEISHU_V57=1; server-side choice shell, no C2S protocol or UI supplied",
+  "originalEngineFolderUntouched": true,
+  "additivePatch": "V58 guarded live route transport"
+}

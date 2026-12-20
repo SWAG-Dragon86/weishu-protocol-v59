@@ -1,0 +1,15 @@
+/* V5.8 add-on only; does not override existing game CSS selectors. */
+.ws58-routes{position:fixed;top:calc(env(safe-area-inset-top,0px) + 70px);right:14px;z-index:8500;font-family:inherit;color:#e9f1ee}
+.ws58-open{background:#182620eb;color:#dcf5e9;border:1px solid #587565;padding:9px 15px;cursor:pointer;border-radius:7px;font-size:13px}
+.ws58-panel{position:absolute;top:42px;right:0;width:min(360px,calc(100vw - 28px));max-height:70vh;overflow:auto;background:#111c18f7;border:1px solid #4a6256;box-shadow:0 12px 48px #0009;border-radius:9px;padding:15px;text-align:left}
+.ws58-heading{display:flex;justify-content:space-between;align-items:center;font-size:16px}
+.ws58-heading button{color:#e9f1ee;background:transparent;border:0;cursor:pointer;font-size:21px}
+.ws58-panel p{font-size:12px;line-height:1.6;opacity:.82;margin:9px 0}
+.ws58-panel section{border-top:1px solid #394c42;padding:12px 0 4px}
+.ws58-panel section header{display:flex;justify-content:space-between;align-items:center}
+.ws58-panel small{color:#9bb7a5;font-size:11px}
+.ws58-picks{display:flex;gap:8px;margin-top:8px}
+.ws58-picks button{flex:1;text-align:left;min-width:0;color:#e9f1ee;border:1px solid #637968;background:#23362b;border-radius:6px;padding:9px;cursor:pointer;font-size:13px}
+.ws58-picks button small{display:block;margin-top:5px}
+.ws58-picks button:disabled{opacity:.48;cursor:default}
+@media(max-width:650px){.ws58-routes{top:calc(env(safe-area-inset-top,0px) + 55px);right:8px}}

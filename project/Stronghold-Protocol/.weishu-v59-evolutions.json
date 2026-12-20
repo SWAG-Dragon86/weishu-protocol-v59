@@ -1,0 +1,47 @@
+{
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "schema": "weishu.v59.research-evolutions/1",
+  "files": {
+    "server/sim/content/kits/ops/chess_char_4_09-mizuki.js": {
+      "before": "df99ecaea6509ca4bdf2227510d75a0349e3f9a4c59731c067fc04d651d30aa5",
+      "after": "9b7eff59c0fa95c93327bdaa606f88bf766df58bf94f10f6efcacef051dd1dd9"
+    },
+    "server/sim/skills.js": {
+      "before": "211bb1ab4ec904b8ad528b44f68d764f1e552aa8214e9d50448a4335ee1a2bb3",
+      "after": "be310377be769e1fde94938fa03a25ba85fc96dab417325f658392bb06d49751"
+    },
+    "server/sim/battle/events.js": {
+      "before": "e81eb25e3b9388628a1dfae9920b3a711ad7f824cb02b8e68a2be0e78f1990b0",
+      "after": "455e10e0dc5095fee2db971424a372fc034550401d1acf73b1c2fa546b5f046f"
+    },
+    "server/sim/Battle.js": {
+      "before": "a57ccf8694cce07ebd47d2105cb25f5cfb11ce1f608308a652200222d551b7c5",
+      "after": "309e4527b53ddbdf90b9e6dcb72a747f4904ba14454c33a14454646e58e99120"
+    },
+    "server/sim/content/devices.js": {
+      "before": "82d1af91ce02f0dd56d7cd4b4bb8d401c2a49d18cb55564a9ffa5e1f6f4e0a81",
+      "after": "78d13fa9244b4bf1804d57cf7fcbe0fb3d8a1858aeef4bd140181a7451e2aeca"
+    },
+    "server/sim/content/tokens.js": {
+      "before": "76c071c35b759edaee65f2321f2711f6c2391d12c8a4122e565ec2014bc41439",
+      "after": "3d5cb4ea659e86d8512d8adaec2fc44e784d49b86cc40d72e4cd1660e31712b8"
+    },
+    "server/sim/ai.js": {
+      "before": "ef443c11e04cbaaec7b0c5b881acd910598753eac56353727009f5610c035bb5",
+      "after": "6a7a91ed3eafe4a0115ca0e068c650ddcd8e2d9cc3f8fd15b8ec74f893c2e42b"
+    },
+    "server/sim/battle/lifecycle.js": {
+      "before": "420a8aa03c8b615b14b2aaba9c76b719bee96973301b239c14ae2e9942c09c1f",
+      "after": "f94430fcfc1b659a6b8c95efc1ccd2e4327e912c4dd1e909a7a581ac887788e8"
+    },
+    "server/sim/content/bonds/core.js": {
+      "before": "698266bbaa45903fc70fe35fdcfca1be92d5916a9ecfecae6b93159a8a3be805",
+      "after": "d394fb59e9461e7b43e1a4d66385254b35b3435c2188462890c529fc5fcad308"
+    },
+    "server/sim/content/bonds/regulation.js": {
+      "before": "7d047f6559d08fcaece22081be4075a6c8f400a4395d061208f1c61c776db49a",
+      "after": "387a0ce5cd165ac1ab89cde63301d58dc8e66bd09e32ac58d5801032ab0deb8d"
+    }
+  },
+  "module": "d0b8111d3b5112a4ea7526c1d1f1c9eb3e763bfc0500fe0238d506103ecdd426"
+}

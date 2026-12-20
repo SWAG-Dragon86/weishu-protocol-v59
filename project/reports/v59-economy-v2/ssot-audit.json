@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "errors": [],
+  "counts": {
+    "cards": 122,
+    "major": 11,
+    "minor": 16,
+    "routes": 22,
+    "memberships": 122,
+    "sourceMechanisms": 96,
+    "tierConfirmed": 18,
+    "panelVerified": 34,
+    "eliteApproved": 0
+  }
+}

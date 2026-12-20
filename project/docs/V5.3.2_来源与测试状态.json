@@ -1,0 +1,28 @@
+{
+  "version": "V5.3.2",
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "researchRules": {
+    "holdingModifiesWeight": false,
+    "saleBaseWeightMultiplierCandidate": 1.05,
+    "saleBonusPerPlayerOnly": true,
+    "saleBonusStacks": false,
+    "restoreOnBuy": true,
+    "freeRefreshFromRound": 15,
+    "freeRefreshPerPlayerPerRound": 5
+  },
+  "sourceManifest": {
+    "cards.json": "c6b0a1612e4c76edd92c43cc24afb10c4756bb06a72c8fb0ac2432b0d732590e",
+    "covenants.json": "d886f39a6b203f02d34f33ffb30d7ce1bbe4330593eb258788d98f384a923f8c",
+    "rules.json": "8396f5316263cec0c241618f7a9f427c4cd660c4e93892745993e5214e2837d6",
+    "minor-covenants.json": "4add253c62ef4869e1bb8c77159330a442ec38ed58649e860d6ddbdc01bf3e1f",
+    "routes.json": "fec6b8155bfc66d102be98a068873f9ad4500748e510e67f6a48bb8bd187bf1f",
+    "mechanisms.json": "c7f21f2f6693155919662e8cc45833e84c4b2a411c888d5fcab36b822a902168"
+  },
+  "previousOutputSHA256": "aac3b032be08c94354515a3421e8c6f19801a978f0e0a09cc776b4a0b0b24a01",
+  "offlineRegressionTests": 123,
+  "offlineRegressionPassed": true,
+  "actualNativeMatchSyntheticPrepTests": 0,
+  "fullNativeMatchesTo300": 0,
+  "realBossTests": 0,
+  "notes": "Native engine only loads and runs on user Windows environment; no upstream repo in local execution environment."
+}

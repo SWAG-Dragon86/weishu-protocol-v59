@@ -1,0 +1,441 @@
+{
+  "snapshot_date": "2026-11-17",
+  "repo": "sganggs/Stronghold-Protocol",
+  "branch": "master",
+  "commit": "55f528e9fc4872388360ee85e13eca8594856204",
+  "sources": {
+    "current": {
+      "path": "data/chess.json",
+      "blobSha": "20ab6aeecd4e210daf4200e1d0944c96fcbf942b"
+    },
+    "act2": {
+      "path": "data/versions/act2autochess-v2_1/chess.json",
+      "blobSha": "81223240482e08188cfd8f1e14b9769fac0cfb01"
+    },
+    "act1": {
+      "path": "data/versions/act1autochess/chess.json",
+      "blobSha": "4d1af6ebd88634a245a2a4a3381ba658365b2ef2"
+    }
+  },
+  "comment": "Only selected attributes are reproduced from GitHub content at pinned revision. The fixtures serve offline schema/preflight tests; they must NEVER replace full data/chess.json in real Battle.",
+  "operatorCandidates": [
+    {
+      "source": "current",
+      "name": "雪猎",
+      "chessId": "chess_char_3_11_b",
+      "tier": 3,
+      "charId": "char_4211_snhunt",
+      "stats": {
+        "atk": 1023,
+        "maxHp": 1750,
+        "def": 211,
+        "res": 0
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_snhunt_2",
+      "moduleId": "uniequip_002_snhunt",
+      "moduleLevel": 1
+    },
+    {
+      "source": "current",
+      "name": "初雪",
+      "chessId": "chess_char_3_14_b",
+      "tier": 3,
+      "charId": "char_174_slbell",
+      "stats": {
+        "atk": 411,
+        "maxHp": 1615,
+        "def": 99,
+        "res": 33
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_slbell_2",
+      "moduleId": "uniequip_002_slbell",
+      "moduleLevel": 1
+    },
+    {
+      "source": "current",
+      "name": "灵知",
+      "chessId": "chess_char_4_13_b",
+      "tier": 4,
+      "charId": "char_206_gnosis",
+      "stats": {
+        "atk": 477,
+        "maxHp": 1989,
+        "def": 142,
+        "res": 25
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_gnosis_2",
+      "moduleId": "uniequip_002_gnosis",
+      "moduleLevel": 1
+    },
+    {
+      "source": "current",
+      "name": "银灰",
+      "chessId": "chess_char_4_22_b",
+      "tier": 4,
+      "charId": "char_172_svrash",
+      "stats": {
+        "atk": 738,
+        "maxHp": 2569,
+        "def": 374,
+        "res": 10
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_svrash_3",
+      "moduleId": "uniequip_002_svrash",
+      "moduleLevel": 1
+    },
+    {
+      "source": "current",
+      "name": "凛御银灰",
+      "chessId": "chess_char_5_14_b",
+      "tier": 5,
+      "charId": "char_1045_svash2",
+      "stats": {
+        "atk": 581,
+        "maxHp": 2174,
+        "def": 395,
+        "res": 15
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_svash2_2",
+      "moduleId": "uniequip_002_svash2",
+      "moduleLevel": 1
+    },
+    {
+      "source": "current",
+      "name": "圣聆初雪",
+      "chessId": "chess_char_6_02_b",
+      "tier": 6,
+      "charId": "char_1046_sbell2",
+      "stats": {
+        "atk": 905,
+        "maxHp": 1933,
+        "def": 292,
+        "res": 15
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 3
+      },
+      "skillId": "skchr_sbell2_3",
+      "moduleId": "uniequip_002_sbell2",
+      "moduleLevel": 3
+    },
+    {
+      "source": "current",
+      "name": "锏",
+      "chessId": "chess_char_6_19_b",
+      "tier": 6,
+      "charId": "char_4116_blkkgt",
+      "stats": {
+        "atk": 661,
+        "maxHp": 2767,
+        "def": 367,
+        "res": 0
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 3
+      },
+      "skillId": "skchr_blkkgt_3",
+      "moduleId": "uniequip_002_blkkgt",
+      "moduleLevel": 3
+    },
+    {
+      "source": "act2",
+      "name": "雪猎",
+      "chessId": "chess_char_3_11_b",
+      "tier": 3,
+      "charId": "char_4211_snhunt",
+      "stats": {
+        "atk": 1023,
+        "maxHp": 1750,
+        "def": 211,
+        "res": 0
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_snhunt_2",
+      "moduleId": "uniequip_002_snhunt",
+      "moduleLevel": 1
+    },
+    {
+      "source": "act2",
+      "name": "初雪",
+      "chessId": "chess_char_3_14_b",
+      "tier": 3,
+      "charId": "char_174_slbell",
+      "stats": {
+        "atk": 411,
+        "maxHp": 1615,
+        "def": 99,
+        "res": 33
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_slbell_2",
+      "moduleId": "uniequip_002_slbell",
+      "moduleLevel": 1
+    },
+    {
+      "source": "act2",
+      "name": "灵知",
+      "chessId": "chess_char_4_13_b",
+      "tier": 4,
+      "charId": "char_206_gnosis",
+      "stats": {
+        "atk": 477,
+        "maxHp": 1989,
+        "def": 142,
+        "res": 25
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_gnosis_2",
+      "moduleId": "uniequip_002_gnosis",
+      "moduleLevel": 1
+    },
+    {
+      "source": "act2",
+      "name": "凛御银灰",
+      "chessId": "chess_char_5_14_b",
+      "tier": 5,
+      "charId": "char_1045_svash2",
+      "stats": {
+        "atk": 581,
+        "maxHp": 2174,
+        "def": 395,
+        "res": 15
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 0
+      },
+      "skillId": "skchr_svash2_2",
+      "moduleId": null,
+      "moduleLevel": 0
+    },
+    {
+      "source": "act2",
+      "name": "圣聆初雪",
+      "chessId": "chess_char_6_02_b",
+      "tier": 6,
+      "charId": "char_1046_sbell2",
+      "stats": {
+        "atk": 905,
+        "maxHp": 1933,
+        "def": 292,
+        "res": 15
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 3
+      },
+      "skillId": "skchr_sbell2_3",
+      "moduleId": "uniequip_002_sbell2",
+      "moduleLevel": 3
+    },
+    {
+      "source": "act2",
+      "name": "锏",
+      "chessId": "chess_char_6_19_b",
+      "tier": 6,
+      "charId": "char_4116_blkkgt",
+      "stats": {
+        "atk": 661,
+        "maxHp": 2767,
+        "def": 367,
+        "res": 0
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 3
+      },
+      "skillId": "skchr_blkkgt_3",
+      "moduleId": "uniequip_002_blkkgt",
+      "moduleLevel": 3
+    },
+    {
+      "source": "act1",
+      "name": "极光",
+      "chessId": "chess_char_3_02_b",
+      "tier": 3,
+      "charId": "char_422_aurora",
+      "stats": {
+        "atk": 922,
+        "maxHp": 4042,
+        "def": 635,
+        "res": 0
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_aurora_2",
+      "moduleId": "uniequip_002_aurora",
+      "moduleLevel": 1
+    },
+    {
+      "source": "act1",
+      "name": "雪猎",
+      "chessId": "chess_char_3_11_b",
+      "tier": 3,
+      "charId": "char_4211_snhunt",
+      "stats": {
+        "atk": 1023,
+        "maxHp": 1750,
+        "def": 211,
+        "res": 0
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_snhunt_2",
+      "moduleId": "uniequip_002_snhunt",
+      "moduleLevel": 1
+    },
+    {
+      "source": "act1",
+      "name": "初雪",
+      "chessId": "chess_char_4_03_b",
+      "tier": 4,
+      "charId": "char_174_slbell",
+      "stats": {
+        "atk": 411,
+        "maxHp": 1615,
+        "def": 99,
+        "res": 33
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_slbell_2",
+      "moduleId": "uniequip_002_slbell",
+      "moduleLevel": 1
+    },
+    {
+      "source": "act1",
+      "name": "灵知",
+      "chessId": "chess_char_4_13_b",
+      "tier": 4,
+      "charId": "char_206_gnosis",
+      "stats": {
+        "atk": 477,
+        "maxHp": 1989,
+        "def": 142,
+        "res": 25
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_gnosis_2",
+      "moduleId": "uniequip_002_gnosis",
+      "moduleLevel": 1
+    },
+    {
+      "source": "act1",
+      "name": "银灰",
+      "chessId": "chess_char_5_14_b",
+      "tier": 5,
+      "charId": "char_172_svrash",
+      "stats": {
+        "atk": 738,
+        "maxHp": 2569,
+        "def": 374,
+        "res": 10
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "skillId": "skchr_svrash_3",
+      "moduleId": "uniequip_002_svrash",
+      "moduleLevel": 1
+    },
+    {
+      "source": "act1",
+      "name": "锏",
+      "chessId": "chess_char_6_02_b",
+      "tier": 6,
+      "charId": "char_4116_blkkgt",
+      "stats": {
+        "atk": 655,
+        "maxHp": 2747,
+        "def": 361,
+        "res": 0
+      },
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 2
+      },
+      "skillId": "skchr_blkkgt_3",
+      "moduleId": "uniequip_002_blkkgt",
+      "moduleLevel": 2
+    }
+  ]
+}

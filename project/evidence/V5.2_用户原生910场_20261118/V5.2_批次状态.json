@@ -1,0 +1,398 @@
+[
+  {
+    "id": "CON_B0_REF_20261117",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B0_REF_20261118",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B0_REF_20261119",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B0_REF_20261120",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B0_REF_20261121",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B1_POSITION_AS_20261117",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B1_POSITION_AS_20261118",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B1_POSITION_AS_20261119",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B1_POSITION_AS_20261120",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B1_POSITION_AS_20261121",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B2_POSITION_AD_20261117",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B2_POSITION_AD_20261118",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B2_POSITION_AD_20261119",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B2_POSITION_AD_20261120",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B2_POSITION_AD_20261121",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B3_SKILL_GNOSIS_20261117",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B3_SKILL_GNOSIS_20261118",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B3_SKILL_GNOSIS_20261119",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B3_SKILL_GNOSIS_20261120",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B3_SKILL_GNOSIS_20261121",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B4_SKILL_SBELL_20261117",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B4_SKILL_SBELL_20261118",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B4_SKILL_SBELL_20261119",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B4_SKILL_SBELL_20261120",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B4_SKILL_SBELL_20261121",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B5_GEAR_GS_20261117",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B5_GEAR_GS_20261118",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B5_GEAR_GS_20261119",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B5_GEAR_GS_20261120",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B5_GEAR_GS_20261121",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B6_TACTIC_20261117",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B6_TACTIC_20261118",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B6_TACTIC_20261119",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B6_TACTIC_20261120",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "CON_B6_TACTIC_20261121",
+    "kind": "construction",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B0_REF_20261117",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B0_REF_20261118",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B0_REF_20261119",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B0_REF_20261120",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B0_REF_20261121",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B6_TACTIC_20261117",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B6_TACTIC_20261118",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B6_TACTIC_20261119",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B6_TACTIC_20261120",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L200_B6_TACTIC_20261121",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B0_REF_20261117",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B0_REF_20261118",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B0_REF_20261119",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B0_REF_20261120",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B0_REF_20261121",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B6_TACTIC_20261117",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B6_TACTIC_20261118",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B6_TACTIC_20261119",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B6_TACTIC_20261120",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L300_B6_TACTIC_20261121",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B0_REF_20261117",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B0_REF_20261118",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B0_REF_20261119",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B0_REF_20261120",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B0_REF_20261121",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B6_TACTIC_20261117",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B6_TACTIC_20261118",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B6_TACTIC_20261119",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B6_TACTIC_20261120",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "L500_B6_TACTIC_20261121",
+    "kind": "layer",
+    "verified": true,
+    "reusedCache": false
+  },
+  {
+    "id": "ATK_1p15",
+    "kind": "attribute",
+    "verified": false,
+    "reusedCache": false
+  }
+]

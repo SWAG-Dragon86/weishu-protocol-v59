@@ -1,0 +1,79 @@
+{
+  "schema": "weishu.v43.exploratory-equipment.v1",
+  "name": "冰冻联动优先_纯探索配装",
+  "status": "研究候选，未确认经济可得性，严禁当作300层定稿装备",
+  "itemSource": "sganggs/Stronghold-Protocol data/items.json sha 493826075d04207c61579791bca7436ff720dc47",
+  "assumptions": [
+    "八人均可持有两件装备",
+    "研究测试允许使用金色装备上限",
+    "不假定实际对局能获得如此多的六阶金装",
+    "未设定破冰和永冻任何伤害系数",
+    "不更改用户原有八干员、技能、模组、站位和Boss测试"
+  ],
+  "equipment": {
+    "雪猎": [
+      "chess_item_5_02_e_b",
+      "chess_item_3_10_e_b"
+    ],
+    "初雪": [
+      "chess_item_6_06_e_b",
+      "chess_item_5_02_e_b"
+    ],
+    "极光": [
+      "chess_item_3_09_e_b",
+      "chess_item_6_06_e_b"
+    ],
+    "灵知": [
+      "chess_item_6_06_e_b",
+      "chess_item_5_02_e_b"
+    ],
+    "银灰": [
+      "chess_item_3_10_e_b",
+      "chess_item_3_05_e_b"
+    ],
+    "凛御银灰": [
+      "chess_item_6_06_e_b",
+      "chess_item_5_02_e_b"
+    ],
+    "圣聆初雪": [
+      "chess_item_6_06_e_b",
+      "chess_item_5_02_e_b"
+    ],
+    "锏": [
+      "chess_item_5_02_e_b",
+      "chess_item_3_10_e_b"
+    ]
+  },
+  "items": {
+    "chess_item_5_02_e_b": {
+      "name": "谢拉格不融冰",
+      "desc": "攻击时20%概率施加1.5秒寒冷",
+      "tier": 5
+    },
+    "chess_item_6_06_e_b": {
+      "name": "耶拉冈德之泪",
+      "desc": "谢拉格敌方寒冷/冻结时每秒法术伤害，搭配不融冰提升到100%自身攻击力",
+      "tier": 6,
+      "requiresBondId": "kjeragShip"
+    },
+    "chess_item_3_10_e_b": {
+      "name": "加速维式重锤",
+      "desc": "攻击力+45%，攻击速度+30",
+      "tier": 3,
+      "shopExcluded": true,
+      "note": "来源中标记商店排除，实际取得途径必须单独审计"
+    },
+    "chess_item_3_09_e_b": {
+      "name": "坚固维式重锤",
+      "desc": "攻击力+45%，受到致命伤害时一次短时不死",
+      "tier": 3,
+      "shopExcluded": true,
+      "note": "需要审核合成路径"
+    },
+    "chess_item_3_05_e_b": {
+      "name": "迅捷作战粮",
+      "desc": "部署时获得SP并根据同盟约干员数量追加SP",
+      "tier": 3
+    }
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "雪猎",
+    "items": [
+      "chess_item_5_02_e_b",
+      "chess_item_3_10_e_b"
+    ],
+    "valid": true,
+    "problems": []
+  },
+  {
+    "name": "初雪",
+    "items": [
+      "chess_item_6_06_e_b",
+      "chess_item_5_02_e_b"
+    ],
+    "valid": true,
+    "problems": []
+  },
+  {
+    "name": "极光",
+    "items": [
+      "chess_item_3_09_e_b",
+      "chess_item_6_06_e_b"
+    ],
+    "valid": true,
+    "problems": []
+  },
+  {
+    "name": "灵知",
+    "items": [
+      "chess_item_6_06_e_b",
+      "chess_item_5_02_e_b"
+    ],
+    "valid": true,
+    "problems": []
+  },
+  {
+    "name": "银灰",
+    "items": [
+      "chess_item_3_10_e_b",
+      "chess_item_3_05_e_b"
+    ],
+    "valid": true,
+    "problems": []
+  },
+  {
+    "name": "凛御银灰",
+    "items": [
+      "chess_item_6_06_e_b",
+      "chess_item_5_02_e_b"
+    ],
+    "valid": true,
+    "problems": []
+  },
+  {
+    "name": "圣聆初雪",
+    "items": [
+      "chess_item_6_06_e_b",
+      "chess_item_5_02_e_b"
+    ],
+    "valid": true,
+    "problems": []
+  },
+  {
+    "name": "锏",
+    "items": [
+      "chess_item_5_02_e_b",
+      "chess_item_3_10_e_b"
+    ],
+    "valid": true,
+    "problems": []
+  }
+]

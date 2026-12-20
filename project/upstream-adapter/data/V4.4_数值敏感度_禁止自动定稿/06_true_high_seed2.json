@@ -1,0 +1,17 @@
+{
+  "name": "06_true_high_seed2",
+  "status": "仅研究候选，不能定稿",
+  "purpose": "不同随机种子检查上限结果的可复现性",
+  "break": {
+    "damageType": "true",
+    "kAt200": 65,
+    "growthPerLayer": 0.45
+  },
+  "eternal": {
+    "dpsAt200": 60000,
+    "growthPerLayer": 300
+  },
+  "virtualFreeze": {
+    "degenFinisherColdSeconds": 1.5
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "weishu.v58.live-evolution-transport/1",
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "files": {
+    "server/match/Match.js": "3e4bb10904b4cfc1d537db7ed408a6487324a43cbdf4c24863fe5e2c0e3321c6",
+    "shared/protocol.js": "19d17988f27f0dba8b0ad3815524b3c04d613d7a36305bc860a89b0cde8966cc",
+    "public/js/main.js": "bc92e476d945f401895636e4c5cef7c584b967e3d1f3b6ecc48258ecab18c8fa",
+    "public/index.html": "b1227a3203754d89b9ab46f6142f83ed8261bf8ec8d431779562d86ebcda68d0",
+    "server/lobby.js": "a1a81609ff891e80ab238e827b97df359ff0ab1e23dfd4de2a82683b9634970f",
+    "server/match/weishuV58.mjs": "7946d769a3e9ee5065b9b64c42650ac334d1b38e50181db2416c2a0add34cdae",
+    "public/js/weishu-routes.js": "74408b196d05d9de9fac573549c15bccd9e1d24e38296b51cfd1b28b9d9b5bf8",
+    "public/css/weishu-routes.css": "4a1718ee25023bf4bb684cb8a656da540c3dc298b261a516b1e343ceab2c1efe"
+  },
+  "addedClientControls": true,
+  "officialBattleEffectCount": 0,
+  "mutatesV50SSOT": false,
+  "mode": "strict live (research shell optional, explicitly effect-free)",
+  "status": "Executable GUI/protocol/server choice integration; unapproved numeric effects intentionally not registered"
+}

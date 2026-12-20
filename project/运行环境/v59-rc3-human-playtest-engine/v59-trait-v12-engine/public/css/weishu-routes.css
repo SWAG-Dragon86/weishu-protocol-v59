@@ -1,0 +1,49 @@
+/* V5.8 add-on only; does not override existing game CSS selectors. */
+.ws58-routes{position:fixed;top:calc(env(safe-area-inset-top,0px) + 70px);right:14px;z-index:8500;font-family:inherit;color:#e9f1ee}
+.ws58-open{background:#182620eb;color:#dcf5e9;border:1px solid #587565;padding:9px 15px;cursor:pointer;border-radius:7px;font-size:13px}
+.ws58-panel{position:absolute;top:42px;right:0;width:min(360px,calc(100vw - 28px));max-height:70vh;overflow:auto;background:#111c18f7;border:1px solid #4a6256;box-shadow:0 12px 48px #0009;border-radius:9px;padding:15px;text-align:left}
+.ws58-heading{display:flex;justify-content:space-between;align-items:center;font-size:16px}
+.ws58-heading button{color:#e9f1ee;background:transparent;border:0;cursor:pointer;font-size:21px}
+.ws58-panel p{font-size:12px;line-height:1.6;opacity:.82;margin:9px 0}
+.ws58-panel section{border-top:1px solid #394c42;padding:12px 0 4px}
+.ws58-panel section header{display:flex;justify-content:space-between;align-items:center}
+.ws58-panel small{color:#9bb7a5;font-size:11px}
+.ws58-picks{display:flex;gap:8px;margin-top:8px}
+.ws58-picks button{flex:1;text-align:left;min-width:0;color:#e9f1ee;border:1px solid #637968;background:#23362b;border-radius:6px;padding:9px;cursor:pointer;font-size:13px}
+.ws58-picks button small{display:block;margin-top:5px}
+.ws58-picks button:disabled{opacity:.48;cursor:default}
+@media(max-width:650px){.ws58-routes{top:calc(env(safe-area-inset-top,0px) + 55px);right:8px}}
+
+.weishu-covenant-info, .ws58-routes:not([aria-label]) { top:calc(env(safe-area-inset-top,0px) + 152px); }
+.weishu-covenant-info { position:fixed; right:158px; z-index:8501; }
+.weishu-info-panel { position:absolute; right:-142px; top:42px; max-height:70vh; width:min(420px,calc(100vw - 32px)); overflow:auto; }
+@media(max-width:650px) { .weishu-covenant-info, .ws58-routes:not([aria-label]) { top:calc(env(safe-area-inset-top,0px) + 110px); } .weishu-covenant-info { right:146px; } }
+.weishu-info-panel select { color:inherit; background:#19242a; margin:0 0 8px 6px; }
+.weishu-info-panel details, .ws58-panel details { margin:6px 0; }
+.weishu-info-panel summary, .ws58-panel summary { cursor:pointer; }
+.weishu-info-panel header img { margin-right:8px; object-fit:contain; }
+.weishu-bond-units { display:flex; flex-wrap:wrap; gap:8px 14px; margin-top:8px; }
+.weishu-bond-units span { display:inline-flex; align-items:center; gap:5px; font-size:12px; }
+.weishu-bond-units img { object-fit:contain; }
+.ws-bond-pending { display:block; color:#b8f2df; font-size:11px; text-align:center; }
+
+.ws58-routes:has(.ws-evolution-choice) { z-index:8502; }
+.ws-evolution-choice.spov { position:fixed; inset:0; z-index:160; pointer-events:auto; overflow:auto; color:#f2f5f3; }
+.ws-evolution-choice .spov__inner { position:relative; inset:auto; width:min(920px,calc(100% - 32px)); min-height:0; margin:7vh auto; padding:22px 24px; background:#141d1b; border:1px solid #54bfa5; }
+.ws-evolution-choice .spov__head { position:static; min-height:0; margin:0; gap:16px; }
+.ws-evolution-choice .spov__veil { position:fixed; inset:0; background:#050909db; }
+.ws-evolution-major { margin-top:18px; }
+.ws-evolution-major select { margin-inline-start:8px; }
+.ws-evolution-major > p { margin:8px 0 14px; }
+.ws-evolution-card h4 { margin:0 0 8px; }
+.ws-evolution-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.ws-evolution-choice .ws-evolution-card { display:flex; flex-direction:column; min-height:0; gap:8px; padding:16px; font-size:14px; text-align:left; }
+.ws-evolution-choice .ws-evolution-card.is-armed,.ws-evolution-choice .ws-evolution-card.is-armed:hover { transform:none; outline:2px solid #65d9bd; }
+.ws-evolution-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; }
+.ws-evolution-actions [aria-pressed="true"] { border-color:#65edc5; background:#194439; }
+.ws-evolution-choice footer { margin-top:16px; text-align:right; }
+.ws-evolution-choice footer p { margin:0 0 8px; }
+.ws-evolution-choice [data-testid="evolution-confirm"]:enabled { background:#65d9bd; color:#082620; font-weight:700; }
+@media(max-width:620px) { .ws-evolution-grid { grid-template-columns:1fr; } .ws-evolution-choice .spov__inner { padding:14px; } }
+
+.ff-piece .ff-piece__items { right:auto; bottom:auto; top:-12%; left:50%; transform:translateX(-50%); }

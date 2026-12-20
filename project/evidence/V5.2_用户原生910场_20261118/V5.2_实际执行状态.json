@@ -1,0 +1,20 @@
+{
+  "version": "V5.2",
+  "status": "PARTIAL_ERROR",
+  "plannedBatches": 67,
+  "attemptedBatches": 66,
+  "nativeBattlesPlanned": 938,
+  "nativeBattlesExecuted": 910,
+  "buildBattles": 490,
+  "layerBattles": 420,
+  "attributeBattles": 0,
+  "errors": 1,
+  "resumed": 0,
+  "allNativeComplete": false,
+  "sourceFingerprint": "ecbacbb8aaa89115c8e5dcddcc27aa63bf9c396540ab71ecd47590b78239db86",
+  "formalAccepted": 0,
+  "approvedEconomy": false,
+  "approvedBoss500Growth": false,
+  "approvedCandidateCoefficients": false,
+  "leaksScored": false
+}

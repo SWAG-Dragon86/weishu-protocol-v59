@@ -1,0 +1,105 @@
+{
+  "schema": "v44.stress",
+  "sourceSHA": "55f528e9fc4872388360ee85e13eca8594856204",
+  "scope": "仅谢拉格14场8个研究场景，总计112次战斗",
+  "formalAcceptanceStatus": "0/14，等待用户数值及经济定稿",
+  "scenarios": [
+    {
+      "scenario": "00_original",
+      "routeCount": 2,
+      "bossCount": 7,
+      "expectedRuns": 14,
+      "formationVariant": "reference",
+      "seed": 20261117,
+      "experimentFile": null,
+      "purpose": "重算V4.3且记录全量技能与伤害",
+      "warning": "无任何自定义增伤",
+      "formalAccepted": false
+    },
+    {
+      "scenario": "01_phys_low",
+      "routeCount": 2,
+      "bossCount": 7,
+      "expectedRuns": 14,
+      "formationVariant": "reference",
+      "seed": 20261117,
+      "experimentFile": "data/V4.4_数值敏感度_禁止自动定稿/01_phys_low.json",
+      "purpose": "物理破冰低值与永冻低值",
+      "warning": "测试候选，不构成认可",
+      "formalAccepted": false
+    },
+    {
+      "scenario": "02_arts_mid",
+      "routeCount": 2,
+      "bossCount": 7,
+      "expectedRuns": 14,
+      "formationVariant": "reference",
+      "seed": 20261117,
+      "experimentFile": "data/V4.4_数值敏感度_禁止自动定稿/02_arts_mid.json",
+      "purpose": "法术破冰中值与永冻中值",
+      "warning": "测试候选，不构成认可",
+      "formalAccepted": false
+    },
+    {
+      "scenario": "03_true_high",
+      "routeCount": 2,
+      "bossCount": 7,
+      "expectedRuns": 14,
+      "formationVariant": "reference",
+      "seed": 20261117,
+      "experimentFile": "data/V4.4_数值敏感度_禁止自动定稿/03_true_high.json",
+      "purpose": "真实破冰高值与永冻高值",
+      "warning": "上限探索，不构成认可",
+      "formalAccepted": false
+    },
+    {
+      "scenario": "04_aurora_silver",
+      "routeCount": 2,
+      "bossCount": 7,
+      "expectedRuns": 14,
+      "formationVariant": "aurora-silver",
+      "seed": 20261117,
+      "experimentFile": "data/V4.4_数值敏感度_禁止自动定稿/04_aurora_silver.json",
+      "purpose": "仅交换极光与银灰，查明射程影响",
+      "warning": "候选站位，可逆，不能覆盖原站位",
+      "formalAccepted": false
+    },
+    {
+      "scenario": "05_aurora_degen",
+      "routeCount": 2,
+      "bossCount": 7,
+      "expectedRuns": 14,
+      "formationVariant": "aurora-degen",
+      "seed": 20261117,
+      "experimentFile": "data/V4.4_数值敏感度_禁止自动定稿/05_aurora_degen.json",
+      "purpose": "仅交换极光与锏，查明射程影响",
+      "warning": "候选站位，可逆，不能覆盖原站位",
+      "formalAccepted": false
+    },
+    {
+      "scenario": "06_true_high_seed2",
+      "routeCount": 2,
+      "bossCount": 7,
+      "expectedRuns": 14,
+      "formationVariant": "reference",
+      "seed": 20261118,
+      "experimentFile": "data/V4.4_数值敏感度_禁止自动定稿/06_true_high_seed2.json",
+      "purpose": "不同随机种子检查上限结果的可复现性",
+      "warning": "不能仅凭2种子正式定稿",
+      "formalAccepted": false
+    },
+    {
+      "scenario": "07_true_high_cold3",
+      "routeCount": 2,
+      "bossCount": 7,
+      "expectedRuns": 14,
+      "formationVariant": "reference",
+      "seed": 20261117,
+      "experimentFile": "data/V4.4_数值敏感度_禁止自动定稿/07_true_high_cold3.json",
+      "purpose": "测试终结斩3秒施寒的敏感性",
+      "warning": "持续时间仍未用户定稿",
+      "formalAccepted": false
+    }
+  ],
+  "totalExpectedRuns": 112
+}

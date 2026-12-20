@@ -1,0 +1,6 @@
+# Preserve the exact bytes covered by canonical and runtime SHA-256 manifests.
+/project/data/** -text
+/project/运行环境/v59-economy-v2-engine/** -text
+/project/运行环境/v59-rc3-human-playtest-engine/** -text
+/project/运行环境/v59-rc3-cloud-r22/** -text
+/project/运行环境/v59-rc3-cloud-r22-upload/** -text

@@ -1,0 +1,2682 @@
+{
+  "source": {
+    "version": "V3_1_1",
+    "archive": "https://github.com/Kengxxiao/ArknightsGameData/tree/master/zh_CN/gamedata/excel"
+  },
+  "chess": {
+    "chess_char_1_20_a": {
+      "chessId": "chess_char_1_20_a",
+      "baseId": "chess_char_1_20_a",
+      "goldenId": "chess_char_1_20_b",
+      "isGolden": false,
+      "tier": 1,
+      "identifier": 286,
+      "isHidden": false,
+      "isDiy": false,
+      "visible": true,
+      "chessType": "PRESET",
+      "backup": {
+        "charId": "char_4169_caledo",
+        "tmplId": null,
+        "skillIndex": 1,
+        "uniEquipId": "uniequip_002_caledo",
+        "potRank": 0
+      },
+      "shopSortId": 20,
+      "charId": "char_4169_caledo",
+      "name": "镜匠",
+      "appellation": "Caleido",
+      "rarity": 5,
+      "profession": "TANK",
+      "subProfessionId": "primprotector",
+      "subProfessionName": "本源铁卫",
+      "position": "MELEE",
+      "nationId": "rhodes",
+      "bonds": [
+        "emptyShip"
+      ],
+      "garrisonIds": [
+        "garrison_252_a"
+      ],
+      "price": 2,
+      "sellPrice": 1,
+      "upgradeNum": 3,
+      "upgradeChessId": "chess_char_1_20_b",
+      "status": {
+        "phase": 1,
+        "level": 55,
+        "skillLevel": 4,
+        "equipLevel": 0
+      },
+      "stats": {
+        "maxHp": 2454,
+        "atk": 475,
+        "def": 352,
+        "res": 10,
+        "cost": 21,
+        "blockCnt": 3,
+        "bat": 1.6,
+        "aspd": 100,
+        "respawnTime": 66,
+        "spRecovery": 1,
+        "hpRecoveryPerSec": 0,
+        "moveSpeed": 1,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "deployLimit": 1,
+        "deckStack": 0
+      },
+      "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+      },
+      "rangeId": "0-1",
+      "rangeGrid": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dmgType": "phys",
+      "attackKind": "melee",
+      "projectile": "none",
+      "canHitFly": false,
+      "targetPriority": null,
+      "trait": {
+        "desc": "能够阻挡三个敌人，可以造成元素损伤",
+        "descRaw": "能够阻挡三个敌人，可以造成元素损伤",
+        "bb": {},
+        "bbStr": {},
+        "rangeGrid": null
+      },
+      "skill": {
+        "skillId": "skchr_caledo_2",
+        "iconId": "skchr_caledo_2",
+        "name": "“多面镜”",
+        "level": 4,
+        "desc": "攻击力+70%，生命上限+60%，将受到的物理与法术伤害的30%转化为一半的狂躁损伤，同时攻击阻挡的所有敌人，每次攻击额外造成相当于攻击力25%的狂躁损伤",
+        "descRaw": "攻击力<@ba.vup>+70%</>，生命上限<@ba.vup>+60%</>，将受到的物理与法术伤害的<@ba.vup>30%</>转化为一半的<$ba.dt.rampage>狂躁损伤</>，同时攻击阻挡的所有敌人，每次攻击额外造成相当于攻击力<@ba.vup>25%</>的<$ba.dt.rampage2>狂躁损伤</>",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "duration": 35,
+        "spType": "INCREASE_WITH_TIME",
+        "spCost": 58,
+        "initSp": 33,
+        "maxChargeTime": 1,
+        "increment": 1,
+        "bb": {
+          "atk": 0.7,
+          "max_hp": 0.6,
+          "damage_resistance": 0.3,
+          "attack@ep_damage_ratio": 0.25,
+          "ep_damage_ratio": 0.15
+        },
+        "bbStr": {},
+        "rangeId": null,
+        "rangeGrid": null,
+        "prefabId": "skchr_caledo_2",
+        "trigger": {
+          "rule": "TAKE_DAMAGE",
+          "rawRule": "TAKE_DAMAGE",
+          "customRangeGrid": null
+        },
+        "index": 1,
+        "overrideTokenKey": null
+      },
+      "talents": [
+        {
+          "index": 0,
+          "name": "工匠的素养",
+          "desc": "自身处于元素损伤爆发期间，每秒回复自身2%的最大生命值，若为狂躁损伤爆发，则改为5%（+2%）的最大生命值",
+          "descRaw": "自身处于元素损伤爆发期间，每秒回复自身2%的最大生命值，若为<$ba.dt.rampage>狂躁损伤</>爆发，则改为5%<@ba.talpu>（+2%）</>的最大生命值",
+          "bb": {
+            "max_hp": 0,
+            "hp_ratio_1": 0.02,
+            "hp_ratio_2": 0.05
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        }
+      ],
+      "tokens": [],
+      "module": {
+        "id": "uniequip_002_caledo",
+        "name": "“啊哈！”",
+        "type": "PRP-X",
+        "level": 0,
+        "active": false
+      },
+      "assets": {
+        "avatar": "char_4169_caledo",
+        "portrait": "char_4169_caledo_1",
+        "spine": "char_4169_caledo",
+        "skillIcon": "skchr_caledo_2",
+        "subProfIcon": "sub_primprotector_icon"
+      },
+      "skills": [
+        {
+          "skillId": "skchr_caledo_1",
+          "iconId": "skchr_caledo_1",
+          "name": "无公差切割",
+          "level": 4,
+          "desc": "下次攻击对阻挡的所有敌人造成相当于攻击力220%的物理伤害，并造成相当于攻击力50%的狂躁损伤",
+          "descRaw": "下次攻击对阻挡的所有敌人造成相当于攻击力<@ba.vup>220%</>的物理伤害，并造成相当于攻击力<@ba.vup>50%</>的<$ba.dt.rampage2>狂躁损伤</>",
+          "skillType": "AUTO",
+          "durationType": "NONE",
+          "duration": -1,
+          "spType": "INCREASE_WHEN_TAKEN_DAMAGE",
+          "spCost": 7,
+          "initSp": 0,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk_scale": 2.2,
+            "ep_damage_ratio": 0.5
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_caledo_1",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 0,
+          "overrideTokenKey": null,
+          "isDefault": false
+        },
+        {
+          "skillId": "skchr_caledo_2",
+          "iconId": "skchr_caledo_2",
+          "name": "“多面镜”",
+          "level": 4,
+          "desc": "攻击力+70%，生命上限+60%，将受到的物理与法术伤害的30%转化为一半的狂躁损伤，同时攻击阻挡的所有敌人，每次攻击额外造成相当于攻击力25%的狂躁损伤",
+          "descRaw": "攻击力<@ba.vup>+70%</>，生命上限<@ba.vup>+60%</>，将受到的物理与法术伤害的<@ba.vup>30%</>转化为一半的<$ba.dt.rampage>狂躁损伤</>，同时攻击阻挡的所有敌人，每次攻击额外造成相当于攻击力<@ba.vup>25%</>的<$ba.dt.rampage2>狂躁损伤</>",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 35,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 58,
+          "initSp": 33,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk": 0.7,
+            "max_hp": 0.6,
+            "damage_resistance": 0.3,
+            "attack@ep_damage_ratio": 0.25,
+            "ep_damage_ratio": 0.15
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_caledo_2",
+          "trigger": {
+            "rule": "TAKE_DAMAGE",
+            "rawRule": "TAKE_DAMAGE",
+            "customRangeGrid": null
+          },
+          "index": 1,
+          "overrideTokenKey": null,
+          "isDefault": true
+        }
+      ]
+    },
+    "chess_char_1_20_b": {
+      "chessId": "chess_char_1_20_b",
+      "baseId": "chess_char_1_20_a",
+      "goldenId": "chess_char_1_20_b",
+      "isGolden": true,
+      "tier": 1,
+      "identifier": 287,
+      "isHidden": false,
+      "isDiy": false,
+      "visible": true,
+      "chessType": "PRESET",
+      "backup": {
+        "charId": "char_4169_caledo",
+        "tmplId": null,
+        "skillIndex": 1,
+        "uniEquipId": "uniequip_002_caledo",
+        "potRank": 0
+      },
+      "shopSortId": 20,
+      "charId": "char_4169_caledo",
+      "name": "镜匠",
+      "appellation": "Caleido",
+      "rarity": 5,
+      "profession": "TANK",
+      "subProfessionId": "primprotector",
+      "subProfessionName": "本源铁卫",
+      "position": "MELEE",
+      "nationId": "rhodes",
+      "bonds": [
+        "emptyShip"
+      ],
+      "garrisonIds": [
+        "garrison_252_b"
+      ],
+      "price": 2,
+      "sellPrice": 1,
+      "upgradeNum": 0,
+      "upgradeChessId": null,
+      "status": {
+        "phase": 2,
+        "level": 50,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "stats": {
+        "maxHp": 3221,
+        "atk": 600,
+        "def": 478,
+        "res": 10,
+        "cost": 23,
+        "blockCnt": 3,
+        "bat": 1.6,
+        "aspd": 100,
+        "respawnTime": 66,
+        "spRecovery": 1,
+        "hpRecoveryPerSec": 0,
+        "moveSpeed": 1,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "deployLimit": 1,
+        "deckStack": 0
+      },
+      "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+      },
+      "rangeId": "0-1",
+      "rangeGrid": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dmgType": "phys",
+      "attackKind": "melee",
+      "projectile": "none",
+      "canHitFly": false,
+      "targetPriority": null,
+      "trait": {
+        "desc": "能够阻挡三个敌人，可以造成元素损伤",
+        "descRaw": "能够阻挡三个敌人，可以造成元素损伤",
+        "bb": {
+          "ep_damage_scale": 1.15
+        },
+        "bbStr": {},
+        "rangeGrid": null,
+        "moduleDesc": "阻挡敌人时，自身造成的元素损伤提升15%",
+        "moduleDescRaw": "阻挡敌人时，自身造成的元素损伤提升<@ba.kw>15%</>"
+      },
+      "skill": {
+        "skillId": "skchr_caledo_2",
+        "iconId": "skchr_caledo_2",
+        "name": "“多面镜”",
+        "level": 7,
+        "desc": "攻击力+90%，生命上限+70%，将受到的物理与法术伤害的30%转化为一半的狂躁损伤，同时攻击阻挡的所有敌人，每次攻击额外造成相当于攻击力25%的狂躁损伤",
+        "descRaw": "攻击力<@ba.vup>+90%</>，生命上限<@ba.vup>+70%</>，将受到的物理与法术伤害的<@ba.vup>30%</>转化为一半的<$ba.dt.rampage>狂躁损伤</>，同时攻击阻挡的所有敌人，每次攻击额外造成相当于攻击力<@ba.vup>25%</>的<$ba.dt.rampage2>狂躁损伤</>",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "duration": 35,
+        "spType": "INCREASE_WITH_TIME",
+        "spCost": 55,
+        "initSp": 35,
+        "maxChargeTime": 1,
+        "increment": 1,
+        "bb": {
+          "atk": 0.9,
+          "max_hp": 0.7,
+          "damage_resistance": 0.3,
+          "attack@ep_damage_ratio": 0.25,
+          "ep_damage_ratio": 0.15
+        },
+        "bbStr": {},
+        "rangeId": null,
+        "rangeGrid": null,
+        "prefabId": "skchr_caledo_2",
+        "trigger": {
+          "rule": "TAKE_DAMAGE",
+          "rawRule": "TAKE_DAMAGE",
+          "customRangeGrid": null
+        },
+        "index": 1,
+        "overrideTokenKey": null
+      },
+      "talents": [
+        {
+          "index": 0,
+          "name": "工匠的素养",
+          "desc": "自身处于元素损伤爆发期间，每秒回复自身2%的最大生命值，若为狂躁损伤爆发，则改为8%（+2%）的最大生命值",
+          "descRaw": "自身处于元素损伤爆发期间，每秒回复自身2%的最大生命值，若为<$ba.dt.rampage>狂躁损伤</>爆发，则改为8%<@ba.talpu>（+2%）</>的最大生命值",
+          "bb": {
+            "max_hp": 0,
+            "hp_ratio_1": 0.02,
+            "hp_ratio_2": 0.08
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        }
+      ],
+      "tokens": [],
+      "module": {
+        "id": "uniequip_002_caledo",
+        "name": "“啊哈！”",
+        "type": "PRP-X",
+        "level": 1,
+        "active": true
+      },
+      "assets": {
+        "avatar": "char_4169_caledo_2",
+        "portrait": "char_4169_caledo_2",
+        "spine": "char_4169_caledo",
+        "skillIcon": "skchr_caledo_2",
+        "subProfIcon": "sub_primprotector_icon"
+      },
+      "skills": [
+        {
+          "skillId": "skchr_caledo_1",
+          "iconId": "skchr_caledo_1",
+          "name": "无公差切割",
+          "level": 7,
+          "desc": "下次攻击对阻挡的所有敌人造成相当于攻击力250%的物理伤害，并造成相当于攻击力50%的狂躁损伤",
+          "descRaw": "下次攻击对阻挡的所有敌人造成相当于攻击力<@ba.vup>250%</>的物理伤害，并造成相当于攻击力<@ba.vup>50%</>的<$ba.dt.rampage2>狂躁损伤</>",
+          "skillType": "AUTO",
+          "durationType": "NONE",
+          "duration": -1,
+          "spType": "INCREASE_WHEN_TAKEN_DAMAGE",
+          "spCost": 6,
+          "initSp": 0,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk_scale": 2.5,
+            "ep_damage_ratio": 0.5
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_caledo_1",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 0,
+          "overrideTokenKey": null,
+          "isDefault": false
+        },
+        {
+          "skillId": "skchr_caledo_2",
+          "iconId": "skchr_caledo_2",
+          "name": "“多面镜”",
+          "level": 7,
+          "desc": "攻击力+90%，生命上限+70%，将受到的物理与法术伤害的30%转化为一半的狂躁损伤，同时攻击阻挡的所有敌人，每次攻击额外造成相当于攻击力25%的狂躁损伤",
+          "descRaw": "攻击力<@ba.vup>+90%</>，生命上限<@ba.vup>+70%</>，将受到的物理与法术伤害的<@ba.vup>30%</>转化为一半的<$ba.dt.rampage>狂躁损伤</>，同时攻击阻挡的所有敌人，每次攻击额外造成相当于攻击力<@ba.vup>25%</>的<$ba.dt.rampage2>狂躁损伤</>",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 35,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 55,
+          "initSp": 35,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk": 0.9,
+            "max_hp": 0.7,
+            "damage_resistance": 0.3,
+            "attack@ep_damage_ratio": 0.25,
+            "ep_damage_ratio": 0.15
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_caledo_2",
+          "trigger": {
+            "rule": "TAKE_DAMAGE",
+            "rawRule": "TAKE_DAMAGE",
+            "customRangeGrid": null
+          },
+          "index": 1,
+          "overrideTokenKey": null,
+          "isDefault": true
+        }
+      ],
+      "statsBase": {
+        "maxHp": 3221,
+        "atk": 575,
+        "def": 463,
+        "res": 10,
+        "cost": 23,
+        "blockCnt": 3,
+        "bat": 1.6,
+        "aspd": 100,
+        "respawnTime": 66,
+        "spRecovery": 1,
+        "hpRecoveryPerSec": 0,
+        "moveSpeed": 1,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "deployLimit": 1,
+        "deckStack": 0
+      },
+      "traitBase": {
+        "desc": "能够阻挡三个敌人，可以造成元素损伤",
+        "descRaw": "能够阻挡三个敌人，可以造成元素损伤",
+        "bb": {},
+        "bbStr": {},
+        "rangeGrid": null
+      },
+      "talentsBase": [
+        {
+          "index": 0,
+          "name": "工匠的素养",
+          "desc": "自身处于元素损伤爆发期间，每秒回复自身2%的最大生命值，若为狂躁损伤爆发，则改为8%（+2%）的最大生命值",
+          "descRaw": "自身处于元素损伤爆发期间，每秒回复自身2%的最大生命值，若为<$ba.dt.rampage>狂躁损伤</>爆发，则改为8%<@ba.talpu>（+2%）</>的最大生命值",
+          "bb": {
+            "max_hp": 0,
+            "hp_ratio_1": 0.02,
+            "hp_ratio_2": 0.08
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        }
+      ],
+      "modules": [
+        {
+          "uniEquipId": "uniequip_002_caledo",
+          "name": "“啊哈！”",
+          "typeName": "PRP-X",
+          "typeIcon": "prp-x",
+          "icon": "uniequip_002_caledo",
+          "isDefault": true,
+          "level": 1,
+          "attr": {
+            "atk": 25,
+            "def": 15
+          },
+          "traitOverride": {
+            "desc": "能够阻挡三个敌人，可以造成元素损伤",
+            "descRaw": "能够阻挡三个敌人，可以造成元素损伤",
+            "bb": {
+              "ep_damage_scale": 1.15
+            },
+            "bbStr": {},
+            "rangeGrid": null,
+            "moduleDesc": "阻挡敌人时，自身造成的元素损伤提升15%",
+            "moduleDescRaw": "阻挡敌人时，自身造成的元素损伤提升<@ba.kw>15%</>"
+          },
+          "talentChanges": []
+        }
+      ]
+    },
+    "chess_char_2_24_a": {
+      "chessId": "chess_char_2_24_a",
+      "baseId": "chess_char_2_24_a",
+      "goldenId": "chess_char_2_24_b",
+      "isGolden": false,
+      "tier": 2,
+      "identifier": 282,
+      "isHidden": false,
+      "isDiy": false,
+      "visible": true,
+      "chessType": "PRESET",
+      "backup": {
+        "charId": "char_4078_bdhkgt",
+        "tmplId": null,
+        "skillIndex": 0,
+        "uniEquipId": "uniequip_002_bdhkgt",
+        "potRank": 0
+      },
+      "shopSortId": 24,
+      "charId": "char_4078_bdhkgt",
+      "name": "截云",
+      "appellation": "Jieyun",
+      "rarity": 5,
+      "profession": "SNIPER",
+      "subProfessionId": "aoesniper",
+      "subProfessionName": "炮手",
+      "position": "RANGED",
+      "nationId": "yan",
+      "bonds": [
+        "yanShip",
+        "preciShip"
+      ],
+      "garrisonIds": [
+        "garrison_35_a"
+      ],
+      "price": 3,
+      "sellPrice": 1,
+      "upgradeNum": 3,
+      "upgradeChessId": "chess_char_2_24_b",
+      "status": {
+        "phase": 1,
+        "level": 60,
+        "skillLevel": 4,
+        "equipLevel": 0
+      },
+      "stats": {
+        "maxHp": 1282,
+        "atk": 632,
+        "def": 94,
+        "res": 0,
+        "cost": 25,
+        "blockCnt": 1,
+        "bat": 2.8,
+        "aspd": 100,
+        "respawnTime": 70,
+        "spRecovery": 1,
+        "hpRecoveryPerSec": 0,
+        "moveSpeed": 1,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "deployLimit": 1,
+        "deckStack": 0
+      },
+      "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+      },
+      "rangeId": "3-8",
+      "rangeGrid": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          -1,
+          3
+        ]
+      ],
+      "dmgType": "phys",
+      "attackKind": "ranged",
+      "projectile": "arrow",
+      "canHitFly": true,
+      "targetPriority": null,
+      "trait": {
+        "desc": "攻击造成群体物理伤害",
+        "descRaw": "攻击造成<@ba.kw>群体物理伤害</>",
+        "bb": {},
+        "bbStr": {},
+        "rangeGrid": null
+      },
+      "skill": {
+        "skillId": "skchr_bdhkgt_1",
+        "iconId": "skchr_bdhkgt_1",
+        "name": "探前路",
+        "level": 4,
+        "desc": "攻击力+40%，攻击速度+20",
+        "descRaw": "攻击力<@ba.vup>+40%</>，攻击速度<@ba.vup>+20</>",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "duration": 30,
+        "spType": "INCREASE_WITH_TIME",
+        "spCost": 30,
+        "initSp": 5,
+        "maxChargeTime": 1,
+        "increment": 1,
+        "bb": {
+          "atk": 0.4,
+          "attack_speed": 20
+        },
+        "bbStr": {},
+        "rangeId": null,
+        "rangeGrid": null,
+        "prefabId": "skchr_bdhkgt_1",
+        "trigger": {
+          "rule": "DEFAULT",
+          "rawRule": "DEFAULT",
+          "customRangeGrid": null
+        },
+        "index": 0,
+        "overrideTokenKey": null
+      },
+      "talents": [
+        {
+          "index": 0,
+          "name": "初出荒野",
+          "desc": "首次部署时，攻击力+10%（+2%），费用-1",
+          "descRaw": "首次部署时，攻击力+10%<@ba.talpu>（+2%）</>，费用-1",
+          "bb": {
+            "runtime_cost": -1,
+            "atk": 0.1
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        }
+      ],
+      "tokens": [],
+      "module": {
+        "id": "uniequip_002_bdhkgt",
+        "name": "小石头",
+        "type": "ART-Y",
+        "level": 0,
+        "active": false
+      },
+      "assets": {
+        "avatar": "char_4078_bdhkgt",
+        "portrait": "char_4078_bdhkgt_1",
+        "spine": "char_4078_bdhkgt",
+        "skillIcon": "skchr_bdhkgt_1",
+        "subProfIcon": "sub_aoesniper_icon"
+      },
+      "skills": [
+        {
+          "skillId": "skchr_bdhkgt_1",
+          "iconId": "skchr_bdhkgt_1",
+          "name": "探前路",
+          "level": 4,
+          "desc": "攻击力+40%，攻击速度+20",
+          "descRaw": "攻击力<@ba.vup>+40%</>，攻击速度<@ba.vup>+20</>",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 30,
+          "initSp": 5,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk": 0.4,
+            "attack_speed": 20
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_bdhkgt_1",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 0,
+          "overrideTokenKey": null,
+          "isDefault": true
+        },
+        {
+          "skillId": "skchr_bdhkgt_2",
+          "iconId": "skchr_bdhkgt_2",
+          "name": "掷旧尘",
+          "level": 4,
+          "desc": "停止攻击，向前掷出飞轮，飞轮到达位置后停止，溅射范围扩大，飞轮对周围所有敌人每秒造成相当于攻击力100%的物理伤害，并使敌人移动速度-50%",
+          "descRaw": "停止攻击，向前掷出飞轮，飞轮到达位置后停止，溅射范围扩大，飞轮对周围所有敌人每秒造成相当于攻击力<@ba.vup>100%</>的物理伤害，并使敌人移动速度<@ba.vup>-50%</>",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 15,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 15,
+          "initSp": 0,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk_scale": 1,
+            "move_speed": -0.5,
+            "projectile_delay_time": 15,
+            "projectile_range": 1.3,
+            "interval": 1,
+            "slow_down_duration": 1
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_bdhkgt_2",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 1,
+          "overrideTokenKey": null,
+          "isDefault": false
+        }
+      ]
+    },
+    "chess_char_2_24_b": {
+      "chessId": "chess_char_2_24_b",
+      "baseId": "chess_char_2_24_a",
+      "goldenId": "chess_char_2_24_b",
+      "isGolden": true,
+      "tier": 2,
+      "identifier": 283,
+      "isHidden": false,
+      "isDiy": false,
+      "visible": true,
+      "chessType": "PRESET",
+      "backup": {
+        "charId": "char_4078_bdhkgt",
+        "tmplId": null,
+        "skillIndex": 0,
+        "uniEquipId": "uniequip_002_bdhkgt",
+        "potRank": 0
+      },
+      "shopSortId": 24,
+      "charId": "char_4078_bdhkgt",
+      "name": "截云",
+      "appellation": "Jieyun",
+      "rarity": 5,
+      "profession": "SNIPER",
+      "subProfessionId": "aoesniper",
+      "subProfessionName": "炮手",
+      "position": "RANGED",
+      "nationId": "yan",
+      "bonds": [
+        "yanShip",
+        "preciShip"
+      ],
+      "garrisonIds": [
+        "garrison_35_b"
+      ],
+      "price": 3,
+      "sellPrice": 1,
+      "upgradeNum": 0,
+      "upgradeChessId": null,
+      "status": {
+        "phase": 2,
+        "level": 55,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "stats": {
+        "maxHp": 1646,
+        "atk": 814,
+        "def": 109,
+        "res": 0,
+        "cost": 27,
+        "blockCnt": 1,
+        "bat": 2.8,
+        "aspd": 100,
+        "respawnTime": 70,
+        "spRecovery": 1,
+        "hpRecoveryPerSec": 0,
+        "moveSpeed": 1,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "deployLimit": 1,
+        "deckStack": 0
+      },
+      "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+      },
+      "rangeId": "3-10",
+      "rangeGrid": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          4
+        ]
+      ],
+      "dmgType": "phys",
+      "attackKind": "ranged",
+      "projectile": "arrow",
+      "canHitFly": true,
+      "targetPriority": null,
+      "trait": {
+        "desc": "攻击造成群体物理伤害",
+        "descRaw": "攻击造成<@ba.kw>群体物理伤害</>",
+        "bb": {
+          "def_penetrate_fixed": 100
+        },
+        "bbStr": {},
+        "rangeGrid": null,
+        "moduleDesc": "攻击时无视敌人100点的防御力",
+        "moduleDescRaw": "攻击时无视敌人<@ba.vup>100</>点的防御力"
+      },
+      "skill": {
+        "skillId": "skchr_bdhkgt_1",
+        "iconId": "skchr_bdhkgt_1",
+        "name": "探前路",
+        "level": 7,
+        "desc": "攻击力+55%，攻击速度+20",
+        "descRaw": "攻击力<@ba.vup>+55%</>，攻击速度<@ba.vup>+20</>",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "duration": 30,
+        "spType": "INCREASE_WITH_TIME",
+        "spCost": 30,
+        "initSp": 10,
+        "maxChargeTime": 1,
+        "increment": 1,
+        "bb": {
+          "atk": 0.55,
+          "attack_speed": 20
+        },
+        "bbStr": {},
+        "rangeId": null,
+        "rangeGrid": null,
+        "prefabId": "skchr_bdhkgt_1",
+        "trigger": {
+          "rule": "DEFAULT",
+          "rawRule": "DEFAULT",
+          "customRangeGrid": null
+        },
+        "index": 0,
+        "overrideTokenKey": null
+      },
+      "talents": [
+        {
+          "index": 0,
+          "name": "初出荒野",
+          "desc": "首次部署时，攻击力+15%（+2%），费用-3",
+          "descRaw": "首次部署时，攻击力+15%<@ba.talpu>（+2%）</>，费用-3",
+          "bb": {
+            "runtime_cost": -3,
+            "atk": 0.15
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        }
+      ],
+      "tokens": [],
+      "module": {
+        "id": "uniequip_002_bdhkgt",
+        "name": "小石头",
+        "type": "ART-Y",
+        "level": 1,
+        "active": true
+      },
+      "assets": {
+        "avatar": "char_4078_bdhkgt_2",
+        "portrait": "char_4078_bdhkgt_2",
+        "spine": "char_4078_bdhkgt",
+        "skillIcon": "skchr_bdhkgt_1",
+        "subProfIcon": "sub_aoesniper_icon"
+      },
+      "skills": [
+        {
+          "skillId": "skchr_bdhkgt_1",
+          "iconId": "skchr_bdhkgt_1",
+          "name": "探前路",
+          "level": 7,
+          "desc": "攻击力+55%，攻击速度+20",
+          "descRaw": "攻击力<@ba.vup>+55%</>，攻击速度<@ba.vup>+20</>",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 30,
+          "initSp": 10,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk": 0.55,
+            "attack_speed": 20
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_bdhkgt_1",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 0,
+          "overrideTokenKey": null,
+          "isDefault": true
+        },
+        {
+          "skillId": "skchr_bdhkgt_2",
+          "iconId": "skchr_bdhkgt_2",
+          "name": "掷旧尘",
+          "level": 7,
+          "desc": "停止攻击，向前掷出飞轮，飞轮到达位置后停止，溅射范围扩大，飞轮对周围所有敌人每秒造成相当于攻击力120%的物理伤害，并使敌人移动速度-50%",
+          "descRaw": "停止攻击，向前掷出飞轮，飞轮到达位置后停止，溅射范围扩大，飞轮对周围所有敌人每秒造成相当于攻击力<@ba.vup>120%</>的物理伤害，并使敌人移动速度<@ba.vup>-50%</>",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 15,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 12,
+          "initSp": 0,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk_scale": 1.2,
+            "move_speed": -0.5,
+            "projectile_delay_time": 15,
+            "projectile_range": 1.3,
+            "interval": 1,
+            "slow_down_duration": 1
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_bdhkgt_2",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 1,
+          "overrideTokenKey": null,
+          "isDefault": false
+        }
+      ],
+      "statsBase": {
+        "maxHp": 1546,
+        "atk": 777,
+        "def": 109,
+        "res": 0,
+        "cost": 27,
+        "blockCnt": 1,
+        "bat": 2.8,
+        "aspd": 100,
+        "respawnTime": 70,
+        "spRecovery": 1,
+        "hpRecoveryPerSec": 0,
+        "moveSpeed": 1,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "deployLimit": 1,
+        "deckStack": 0
+      },
+      "traitBase": {
+        "desc": "攻击造成群体物理伤害",
+        "descRaw": "攻击造成<@ba.kw>群体物理伤害</>",
+        "bb": {},
+        "bbStr": {},
+        "rangeGrid": null
+      },
+      "talentsBase": [
+        {
+          "index": 0,
+          "name": "初出荒野",
+          "desc": "首次部署时，攻击力+15%（+2%），费用-3",
+          "descRaw": "首次部署时，攻击力+15%<@ba.talpu>（+2%）</>，费用-3",
+          "bb": {
+            "runtime_cost": -3,
+            "atk": 0.15
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        }
+      ],
+      "modules": [
+        {
+          "uniEquipId": "uniequip_002_bdhkgt",
+          "name": "小石头",
+          "typeName": "ART-Y",
+          "typeIcon": "art-y",
+          "icon": "uniequip_002_bdhkgt",
+          "isDefault": true,
+          "level": 1,
+          "attr": {
+            "maxHp": 100,
+            "atk": 37
+          },
+          "traitOverride": {
+            "desc": "攻击造成群体物理伤害",
+            "descRaw": "攻击造成<@ba.kw>群体物理伤害</>",
+            "bb": {
+              "def_penetrate_fixed": 100
+            },
+            "bbStr": {},
+            "rangeGrid": null,
+            "moduleDesc": "攻击时无视敌人100点的防御力",
+            "moduleDescRaw": "攻击时无视敌人<@ba.vup>100</>点的防御力"
+          },
+          "talentChanges": []
+        }
+      ]
+    },
+    "chess_char_5_18_a": {
+      "chessId": "chess_char_5_18_a",
+      "baseId": "chess_char_5_18_a",
+      "goldenId": "chess_char_5_18_b",
+      "isGolden": false,
+      "tier": 5,
+      "identifier": 184,
+      "isHidden": false,
+      "isDiy": false,
+      "visible": true,
+      "chessType": "PRESET",
+      "backup": {
+        "charId": "char_1047_halo2",
+        "tmplId": null,
+        "skillIndex": 2,
+        "uniEquipId": "uniequip_002_halo2",
+        "potRank": 0
+      },
+      "shopSortId": 18,
+      "charId": "char_1047_halo2",
+      "name": "溯光星源",
+      "appellation": "Astgenne the Lightchaser",
+      "rarity": 6,
+      "profession": "SUPPORT",
+      "subProfessionId": "slower",
+      "subProfessionName": "凝滞师",
+      "position": "RANGED",
+      "nationId": "columbia",
+      "bonds": [
+        "arcaneShip",
+        "swiftShip"
+      ],
+      "garrisonIds": [
+        "garrison_121_a"
+      ],
+      "price": 4,
+      "sellPrice": 1,
+      "upgradeNum": 3,
+      "upgradeChessId": "chess_char_5_18_b",
+      "status": {
+        "phase": 2,
+        "level": 1,
+        "skillLevel": 4,
+        "equipLevel": 0
+      },
+      "stats": {
+        "maxHp": 1136,
+        "atk": 442,
+        "def": 105,
+        "res": 25,
+        "cost": 15,
+        "blockCnt": 1,
+        "bat": 1.9,
+        "aspd": 100,
+        "respawnTime": 70,
+        "spRecovery": 1,
+        "hpRecoveryPerSec": 0,
+        "moveSpeed": 1,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "deployLimit": 1,
+        "deckStack": 0
+      },
+      "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+      },
+      "rangeId": "y-2",
+      "rangeGrid": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "dmgType": "arts",
+      "attackKind": "ranged",
+      "projectile": "bolt",
+      "canHitFly": true,
+      "targetPriority": null,
+      "trait": {
+        "desc": "攻击造成法术伤害，并对敌人造成短暂的停顿",
+        "descRaw": "攻击造成<@ba.kw>法术伤害</>，并对敌人造成短暂的<$ba.sluggish>停顿</>",
+        "bb": {
+          "sluggish": 0.8
+        },
+        "bbStr": {},
+        "rangeGrid": null
+      },
+      "skill": {
+        "skillId": "skchr_halo2_3",
+        "iconId": "skchr_halo2_3",
+        "name": "并流连锁",
+        "level": 4,
+        "desc": "攻击范围扩大，攻击力+35%，攻击间隔缩短，持续锁定2个敌人进行攻击，被锁定的敌人会互相链接；每个被链接的敌人会把即将受到法术伤害的15%额外传导给其他链接目标",
+        "descRaw": "攻击范围<@ba.vup>扩大</>，攻击力<@ba.vup>+35%</>，攻击间隔<@ba.vup>缩短</>，持续锁定<@ba.vup>2</>个敌人进行攻击，被锁定的敌人会互相链接；每个被链接的敌人会把即将受到法术伤害的<@ba.vup>15%</>额外传导给其他链接目标",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "duration": 25,
+        "spType": "INCREASE_WITH_TIME",
+        "spCost": 45,
+        "initSp": 18,
+        "maxChargeTime": 1,
+        "increment": 1,
+        "bb": {
+          "atk": 0.35,
+          "base_attack_time": -0.7,
+          "attack@max_target": 2,
+          "attack@atk_share": 0.15
+        },
+        "bbStr": {},
+        "rangeId": "y-4",
+        "rangeGrid": [
+          [
+            2,
+            -1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -2,
+            -1
+          ],
+          [
+            -2,
+            0
+          ],
+          [
+            -2,
+            1
+          ]
+        ],
+        "prefabId": "skchr_halo2_3",
+        "trigger": {
+          "rule": "ACTIVE_RANGE",
+          "rawRule": "DEFAULT",
+          "customRangeGrid": [
+            [
+              2,
+              -1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              -1,
+              -1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              2
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ]
+          ]
+        },
+        "index": 2,
+        "overrideTokenKey": null
+      },
+      "talents": [
+        {
+          "index": 0,
+          "name": "数据建模",
+          "desc": "对敌人造成停顿效果时，自身的攻击速度+1，最多叠加18次",
+          "descRaw": "对敌人造成<$ba.sluggish>停顿</>效果时，自身的攻击速度+1，最多叠加18次",
+          "bb": {
+            "attack_speed": 1,
+            "max_stack_cnt": 18
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        },
+        {
+          "index": 1,
+          "name": "能源解析",
+          "desc": "攻击范围内的敌人受到12%（+2%）的脆弱效果，敌人在溯光星源的攻击范围内停留超过7秒后，脆弱效果提升至16%（+2%）",
+          "descRaw": "攻击范围内的敌人受到12%<@ba.talpu>（+2%）</>的<$ba.fragile>脆弱</>效果，敌人在溯光星源的攻击范围内停留超过7秒后，<$ba.fragile>脆弱</>效果提升至16%<@ba.talpu>（+2%）</>",
+          "bb": {
+            "halo2_t_1[weak].damage_scale": 1.12,
+            "halo2_t_1[weak].interval": 7,
+            "halo2_t_1[weak].damage_scale_add": 0.04,
+            "halo2_t_1[weak].damage_scale_max": 1.16
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        }
+      ],
+      "tokens": [],
+      "module": {
+        "id": "uniequip_002_halo2",
+        "name": "探索者的收藏",
+        "type": "DEC-Y",
+        "level": 0,
+        "active": false
+      },
+      "assets": {
+        "avatar": "char_1047_halo2",
+        "portrait": "char_1047_halo2_1",
+        "spine": "char_1047_halo2",
+        "skillIcon": "skchr_halo2_3",
+        "subProfIcon": "sub_slower_icon"
+      },
+      "skills": [
+        {
+          "skillId": "skchr_halo2_1",
+          "iconId": "skchr_halo2_1",
+          "name": "星图闪烁",
+          "level": 4,
+          "desc": "攻击力+45%，攻击可在敌人间重复跳跃，最多跳跃3次",
+          "descRaw": "攻击力<@ba.vup>+45%</>，攻击可在敌人间重复跳跃，最多跳跃<@ba.vup>3</>次",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 15,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 40,
+          "initSp": 13,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk": 0.45,
+            "attack@chain.max_target": 3,
+            "attack@projectile_range": 1.7
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_halo2_1",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 0,
+          "overrideTokenKey": null,
+          "isDefault": false
+        },
+        {
+          "skillId": "skchr_halo2_2",
+          "iconId": "skchr_halo2_2",
+          "name": "星束引力",
+          "level": 4,
+          "desc": "下次攻击选择攻击范围内距离目标点最远的1个敌人为目标，造成相当于攻击力115%的法术伤害，攻击造成的停顿时间延长至3秒，并分别链接目标附近的最多2个敌人小力地拉向目标所在位置同时造成相同的法术伤害",
+          "descRaw": "下次攻击选择攻击范围内距离目标点最远的<@ba.vup>1</>个敌人为目标，造成相当于攻击力<@ba.vup>115%</>的法术伤害，攻击造成的<$ba.sluggish>停顿</>时间延长至<@ba.vup>3</>秒，并分别链接目标附近的最多<@ba.vup>2</>个敌人<@ba.vup>小力地</>拉向目标所在位置同时造成相同的法术伤害",
+          "skillType": "AUTO",
+          "durationType": "NONE",
+          "duration": -1,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 4,
+          "initSp": 0,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk_scale": 1.15,
+            "sluggish": 3,
+            "max_target": 2,
+            "force": 0,
+            "ability_range_radius": 2,
+            "atk_scale_link": 1.15,
+            "max_target_attack": 1
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_halo2_2",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 1,
+          "overrideTokenKey": null,
+          "isDefault": false
+        },
+        {
+          "skillId": "skchr_halo2_3",
+          "iconId": "skchr_halo2_3",
+          "name": "并流连锁",
+          "level": 4,
+          "desc": "攻击范围扩大，攻击力+35%，攻击间隔缩短，持续锁定2个敌人进行攻击，被锁定的敌人会互相链接；每个被链接的敌人会把即将受到法术伤害的15%额外传导给其他链接目标",
+          "descRaw": "攻击范围<@ba.vup>扩大</>，攻击力<@ba.vup>+35%</>，攻击间隔<@ba.vup>缩短</>，持续锁定<@ba.vup>2</>个敌人进行攻击，被锁定的敌人会互相链接；每个被链接的敌人会把即将受到法术伤害的<@ba.vup>15%</>额外传导给其他链接目标",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 45,
+          "initSp": 18,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk": 0.35,
+            "base_attack_time": -0.7,
+            "attack@max_target": 2,
+            "attack@atk_share": 0.15
+          },
+          "bbStr": {},
+          "rangeId": "y-4",
+          "rangeGrid": [
+            [
+              2,
+              -1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              -1,
+              -1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              2
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ]
+          ],
+          "prefabId": "skchr_halo2_3",
+          "trigger": {
+            "rule": "ACTIVE_RANGE",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": [
+              [
+                2,
+                -1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                -1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                -2,
+                -1
+              ],
+              [
+                -2,
+                0
+              ],
+              [
+                -2,
+                1
+              ]
+            ]
+          },
+          "index": 2,
+          "overrideTokenKey": null,
+          "isDefault": true
+        }
+      ]
+    },
+    "chess_char_5_18_b": {
+      "chessId": "chess_char_5_18_b",
+      "baseId": "chess_char_5_18_a",
+      "goldenId": "chess_char_5_18_b",
+      "isGolden": true,
+      "tier": 5,
+      "identifier": 185,
+      "isHidden": false,
+      "isDiy": false,
+      "visible": true,
+      "chessType": "PRESET",
+      "backup": {
+        "charId": "char_1047_halo2",
+        "tmplId": null,
+        "skillIndex": 2,
+        "uniEquipId": "uniequip_002_halo2",
+        "potRank": 0
+      },
+      "shopSortId": 18,
+      "charId": "char_1047_halo2",
+      "name": "溯光星源",
+      "appellation": "Astgenne the Lightchaser",
+      "rarity": 6,
+      "profession": "SUPPORT",
+      "subProfessionId": "slower",
+      "subProfessionName": "凝滞师",
+      "position": "RANGED",
+      "nationId": "columbia",
+      "bonds": [
+        "arcaneShip",
+        "swiftShip"
+      ],
+      "garrisonIds": [
+        "garrison_121_b"
+      ],
+      "price": 4,
+      "sellPrice": 1,
+      "upgradeNum": 0,
+      "upgradeChessId": null,
+      "status": {
+        "phase": 2,
+        "level": 60,
+        "skillLevel": 7,
+        "equipLevel": 1
+      },
+      "stats": {
+        "maxHp": 1409,
+        "atk": 537,
+        "def": 118,
+        "res": 25,
+        "cost": 15,
+        "blockCnt": 1,
+        "bat": 1.9,
+        "aspd": 100,
+        "respawnTime": 70,
+        "spRecovery": 1,
+        "hpRecoveryPerSec": 0,
+        "moveSpeed": 1,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "deployLimit": 1,
+        "deckStack": 0
+      },
+      "immunities": {
+        "stun": false,
+        "silence": false,
+        "sleep": false,
+        "frozen": false,
+        "levitate": false
+      },
+      "rangeId": "y-2",
+      "rangeGrid": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "dmgType": "arts",
+      "attackKind": "ranged",
+      "projectile": "bolt",
+      "canHitFly": true,
+      "targetPriority": null,
+      "trait": {
+        "desc": "攻击造成法术伤害，并对敌人造成较长的停顿",
+        "descRaw": "攻击造成<@ba.kw>法术伤害</>，并对敌人造成<@ba.kw>较长</>的<$ba.sluggish>停顿</>",
+        "bb": {
+          "sluggish": 1.2
+        },
+        "bbStr": {},
+        "rangeGrid": null
+      },
+      "skill": {
+        "skillId": "skchr_halo2_3",
+        "iconId": "skchr_halo2_3",
+        "name": "并流连锁",
+        "level": 7,
+        "desc": "攻击范围扩大，攻击力+50%，攻击间隔缩短，持续锁定2个敌人进行攻击，被锁定的敌人会互相链接；每个被链接的敌人会把即将受到法术伤害的20%额外传导给其他链接目标",
+        "descRaw": "攻击范围<@ba.vup>扩大</>，攻击力<@ba.vup>+50%</>，攻击间隔<@ba.vup>缩短</>，持续锁定<@ba.vup>2</>个敌人进行攻击，被锁定的敌人会互相链接；每个被链接的敌人会把即将受到法术伤害的<@ba.vup>20%</>额外传导给其他链接目标",
+        "skillType": "MANUAL",
+        "durationType": "NONE",
+        "duration": 25,
+        "spType": "INCREASE_WITH_TIME",
+        "spCost": 40,
+        "initSp": 21,
+        "maxChargeTime": 1,
+        "increment": 1,
+        "bb": {
+          "atk": 0.5,
+          "base_attack_time": -0.7,
+          "attack@max_target": 2,
+          "attack@atk_share": 0.2
+        },
+        "bbStr": {},
+        "rangeId": "y-4",
+        "rangeGrid": [
+          [
+            2,
+            -1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -2,
+            -1
+          ],
+          [
+            -2,
+            0
+          ],
+          [
+            -2,
+            1
+          ]
+        ],
+        "prefabId": "skchr_halo2_3",
+        "trigger": {
+          "rule": "ACTIVE_RANGE",
+          "rawRule": "DEFAULT",
+          "customRangeGrid": [
+            [
+              2,
+              -1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              -1,
+              -1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              2
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ]
+          ]
+        },
+        "index": 2,
+        "overrideTokenKey": null
+      },
+      "talents": [
+        {
+          "index": 0,
+          "name": "数据建模",
+          "desc": "对敌人造成停顿效果时，自身的攻击速度+1，最多叠加18次",
+          "descRaw": "对敌人造成<$ba.sluggish>停顿</>效果时，自身的攻击速度+1，最多叠加18次",
+          "bb": {
+            "attack_speed": 1,
+            "max_stack_cnt": 18
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        },
+        {
+          "index": 1,
+          "name": "能源解析",
+          "desc": "攻击范围内的敌人受到12%（+2%）的脆弱效果，敌人在溯光星源的攻击范围内停留超过7秒后，脆弱效果提升至16%（+2%）",
+          "descRaw": "攻击范围内的敌人受到12%<@ba.talpu>（+2%）</>的<$ba.fragile>脆弱</>效果，敌人在溯光星源的攻击范围内停留超过7秒后，<$ba.fragile>脆弱</>效果提升至16%<@ba.talpu>（+2%）</>",
+          "bb": {
+            "halo2_t_1[weak].damage_scale": 1.12,
+            "halo2_t_1[weak].interval": 7,
+            "halo2_t_1[weak].damage_scale_add": 0.04,
+            "halo2_t_1[weak].damage_scale_max": 1.16
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        }
+      ],
+      "tokens": [],
+      "module": {
+        "id": "uniequip_002_halo2",
+        "name": "探索者的收藏",
+        "type": "DEC-Y",
+        "level": 1,
+        "active": true
+      },
+      "assets": {
+        "avatar": "char_1047_halo2_2",
+        "portrait": "char_1047_halo2_2",
+        "spine": "char_1047_halo2",
+        "skillIcon": "skchr_halo2_3",
+        "subProfIcon": "sub_slower_icon"
+      },
+      "skills": [
+        {
+          "skillId": "skchr_halo2_1",
+          "iconId": "skchr_halo2_1",
+          "name": "星图闪烁",
+          "level": 7,
+          "desc": "攻击力+60%，攻击可在敌人间重复跳跃，最多跳跃3次",
+          "descRaw": "攻击力<@ba.vup>+60%</>，攻击可在敌人间重复跳跃，最多跳跃<@ba.vup>3</>次",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 36,
+          "initSp": 15,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk": 0.6,
+            "attack@chain.max_target": 3,
+            "attack@projectile_range": 1.7
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_halo2_1",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 0,
+          "overrideTokenKey": null,
+          "isDefault": false
+        },
+        {
+          "skillId": "skchr_halo2_2",
+          "iconId": "skchr_halo2_2",
+          "name": "星束引力",
+          "level": 7,
+          "desc": "下次攻击选择攻击范围内距离目标点最远的1个敌人为目标，造成相当于攻击力130%的法术伤害，攻击造成的停顿时间延长至3秒，并分别链接目标附近的最多2个敌人中等力度地拉向目标所在位置同时造成相同的法术伤害",
+          "descRaw": "下次攻击选择攻击范围内距离目标点最远的<@ba.vup>1</>个敌人为目标，造成相当于攻击力<@ba.vup>130%</>的法术伤害，攻击造成的<$ba.sluggish>停顿</>时间延长至<@ba.vup>3</>秒，并分别链接目标附近的最多<@ba.vup>2</>个敌人<@ba.vup>中等力度地</>拉向目标所在位置同时造成相同的法术伤害",
+          "skillType": "AUTO",
+          "durationType": "NONE",
+          "duration": -1,
+          "spType": "INCREASE_WHEN_ATTACK",
+          "spCost": 4,
+          "initSp": 0,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk_scale": 1.3,
+            "sluggish": 3,
+            "max_target": 2,
+            "force": 1,
+            "ability_range_radius": 2,
+            "atk_scale_link": 1.3,
+            "max_target_attack": 1
+          },
+          "bbStr": {},
+          "rangeId": null,
+          "rangeGrid": null,
+          "prefabId": "skchr_halo2_2",
+          "trigger": {
+            "rule": "DEFAULT",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": null
+          },
+          "index": 1,
+          "overrideTokenKey": null,
+          "isDefault": false
+        },
+        {
+          "skillId": "skchr_halo2_3",
+          "iconId": "skchr_halo2_3",
+          "name": "并流连锁",
+          "level": 7,
+          "desc": "攻击范围扩大，攻击力+50%，攻击间隔缩短，持续锁定2个敌人进行攻击，被锁定的敌人会互相链接；每个被链接的敌人会把即将受到法术伤害的20%额外传导给其他链接目标",
+          "descRaw": "攻击范围<@ba.vup>扩大</>，攻击力<@ba.vup>+50%</>，攻击间隔<@ba.vup>缩短</>，持续锁定<@ba.vup>2</>个敌人进行攻击，被锁定的敌人会互相链接；每个被链接的敌人会把即将受到法术伤害的<@ba.vup>20%</>额外传导给其他链接目标",
+          "skillType": "MANUAL",
+          "durationType": "NONE",
+          "duration": 25,
+          "spType": "INCREASE_WITH_TIME",
+          "spCost": 40,
+          "initSp": 21,
+          "maxChargeTime": 1,
+          "increment": 1,
+          "bb": {
+            "atk": 0.5,
+            "base_attack_time": -0.7,
+            "attack@max_target": 2,
+            "attack@atk_share": 0.2
+          },
+          "bbStr": {},
+          "rangeId": "y-4",
+          "rangeGrid": [
+            [
+              2,
+              -1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              -1,
+              -1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              2
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ]
+          ],
+          "prefabId": "skchr_halo2_3",
+          "trigger": {
+            "rule": "ACTIVE_RANGE",
+            "rawRule": "DEFAULT",
+            "customRangeGrid": [
+              [
+                2,
+                -1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                -1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                -2,
+                -1
+              ],
+              [
+                -2,
+                0
+              ],
+              [
+                -2,
+                1
+              ]
+            ]
+          },
+          "index": 2,
+          "overrideTokenKey": null,
+          "isDefault": true
+        }
+      ],
+      "statsBase": {
+        "maxHp": 1324,
+        "atk": 502,
+        "def": 118,
+        "res": 25,
+        "cost": 15,
+        "blockCnt": 1,
+        "bat": 1.9,
+        "aspd": 100,
+        "respawnTime": 70,
+        "spRecovery": 1,
+        "hpRecoveryPerSec": 0,
+        "moveSpeed": 1,
+        "tauntLevel": 0,
+        "massLevel": 0,
+        "deployLimit": 1,
+        "deckStack": 0
+      },
+      "traitBase": {
+        "desc": "攻击造成法术伤害，并对敌人造成短暂的停顿",
+        "descRaw": "攻击造成<@ba.kw>法术伤害</>，并对敌人造成短暂的<$ba.sluggish>停顿</>",
+        "bb": {
+          "sluggish": 0.8
+        },
+        "bbStr": {},
+        "rangeGrid": null
+      },
+      "talentsBase": [
+        {
+          "index": 0,
+          "name": "数据建模",
+          "desc": "对敌人造成停顿效果时，自身的攻击速度+1，最多叠加18次",
+          "descRaw": "对敌人造成<$ba.sluggish>停顿</>效果时，自身的攻击速度+1，最多叠加18次",
+          "bb": {
+            "attack_speed": 1,
+            "max_stack_cnt": 18
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        },
+        {
+          "index": 1,
+          "name": "能源解析",
+          "desc": "攻击范围内的敌人受到12%（+2%）的脆弱效果，敌人在溯光星源的攻击范围内停留超过7秒后，脆弱效果提升至16%（+2%）",
+          "descRaw": "攻击范围内的敌人受到12%<@ba.talpu>（+2%）</>的<$ba.fragile>脆弱</>效果，敌人在溯光星源的攻击范围内停留超过7秒后，<$ba.fragile>脆弱</>效果提升至16%<@ba.talpu>（+2%）</>",
+          "bb": {
+            "halo2_t_1[weak].damage_scale": 1.12,
+            "halo2_t_1[weak].interval": 7,
+            "halo2_t_1[weak].damage_scale_add": 0.04,
+            "halo2_t_1[weak].damage_scale_max": 1.16
+          },
+          "bbStr": {},
+          "rangeGrid": null,
+          "tokenKey": null,
+          "hidden": false,
+          "fromModule": false
+        }
+      ],
+      "modules": [
+        {
+          "uniEquipId": "uniequip_002_halo2",
+          "name": "探索者的收藏",
+          "typeName": "DEC-Y",
+          "typeIcon": "dec-y",
+          "icon": "uniequip_002_halo2",
+          "isDefault": true,
+          "level": 1,
+          "attr": {
+            "maxHp": 85,
+            "atk": 35
+          },
+          "traitOverride": {
+            "desc": "攻击造成法术伤害，并对敌人造成较长的停顿",
+            "descRaw": "攻击造成<@ba.kw>法术伤害</>，并对敌人造成<@ba.kw>较长</>的<$ba.sluggish>停顿</>",
+            "bb": {
+              "sluggish": 1.2
+            },
+            "bbStr": {},
+            "rangeGrid": null
+          },
+          "talentChanges": []
+        },
+        {
+          "uniEquipId": "uniequip_003_halo2",
+          "name": "远方问候",
+          "typeName": "DEC-X",
+          "typeIcon": "dec-x",
+          "icon": "uniequip_003_halo2",
+          "isDefault": false,
+          "level": 1,
+          "attr": {
+            "maxHp": 120,
+            "def": 15,
+            "aspd": 5
+          },
+          "traitOverride": {
+            "desc": "攻击造成法术伤害，并对敌人造成短暂的停顿",
+            "descRaw": "攻击造成<@ba.kw>法术伤害</>，并对敌人造成短暂的<$ba.sluggish>停顿</>",
+            "bb": {
+              "sluggish": 0.8
+            },
+            "bbStr": {},
+            "rangeGrid": null,
+            "moduleDesc": "攻击范围内存在敌人时技力自然恢复速度+0.2/秒",
+            "moduleDescRaw": "攻击范围内存在敌人时技力自然恢复速度+0.2/秒"
+          },
+          "talentChanges": [
+            {
+              "talentIndex": -1,
+              "name": null,
+              "desc": null,
+              "descRaw": null,
+              "bb": {
+                "sp_recovery_per_sec": 0.2
+              },
+              "bbStr": {},
+              "rangeGrid": null,
+              "tokenKey": null,
+              "hidden": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "garrisons": {
+    "garrison_35_a": {
+      "garrisonId": "garrison_35_a",
+      "desc": "<获得时>获得等同于当前调度中心等级的【炎】层数",
+      "descRaw": "<获得时>获得等同于当前调度中心等级的【炎】层数",
+      "eventType": "SERVER_GAIN",
+      "eventTypeDesc": "单次叠加",
+      "eventTypeIcon": "icon_bond",
+      "effectType": "SERVER_ADD_BOND_METHOD",
+      "effectKey": "SERVER_ADD_BOND_METHOD",
+      "battleRuneKey": null,
+      "charLevel": 0,
+      "bb": {
+        "multi": 1
+      },
+      "bbStr": {
+        "add_method": "shoplv",
+        "bond": "yanShip"
+      },
+      "owners": [
+        "chess_char_2_24_a"
+      ]
+    },
+    "garrison_35_b": {
+      "garrisonId": "garrison_35_b",
+      "desc": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数",
+      "descRaw": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数",
+      "eventType": "SERVER_GAIN",
+      "eventTypeDesc": "单次叠加",
+      "eventTypeIcon": "icon_bond",
+      "effectType": "SERVER_ADD_BOND_METHOD",
+      "effectKey": "SERVER_ADD_BOND_METHOD",
+      "battleRuneKey": null,
+      "charLevel": 0,
+      "bb": {
+        "multi": 2
+      },
+      "bbStr": {
+        "add_method": "shoplv",
+        "bond": "yanShip"
+      },
+      "owners": [
+        "chess_char_2_24_b"
+      ]
+    },
+    "garrison_121_a": {
+      "garrisonId": "garrison_121_a",
+      "desc": "<休整期结束时>本回合每消耗3资金(已消耗{showtag_value_1}资金)，使已激活的【奥术】层数+2（每回合至多叠加18层）",
+      "descRaw": "<休整期结束时>本回合每消耗3资金<@ba.vup>(已消耗{showtag_value_1}资金)</>，使已激活的【奥术】层数<@ba.vup>+2</>（每回合至多叠加18层）",
+      "eventType": "SERVER_PREP_FIN",
+      "eventTypeDesc": "持续叠加",
+      "eventTypeIcon": "icon_bond",
+      "effectType": "SERVER_ADD_BOND_ROUND_COIN_COST",
+      "effectKey": "SERVER_ADD_BOND_ROUND_COIN_COST",
+      "battleRuneKey": null,
+      "charLevel": 0,
+      "bb": {
+        "layer": 2,
+        "count": 3,
+        "max": 18
+      },
+      "bbStr": {
+        "bond": "arcaneShip",
+        "conditionkey": "character_target_inboard"
+      },
+      "owners": [
+        "chess_char_5_18_a"
+      ]
+    },
+    "garrison_121_b": {
+      "garrisonId": "garrison_121_b",
+      "desc": "<休整期结束时>本回合每消耗3资金(已消耗{showtag_value_1}资金)，使已激活的【奥术】层数+4（每回合至多叠加36层）",
+      "descRaw": "<休整期结束时>本回合每消耗3资金<@ba.vup>(已消耗{showtag_value_1}资金)</>，使已激活的【奥术】层数<@ba.vup>+4</>（每回合至多叠加36层）",
+      "eventType": "SERVER_PREP_FIN",
+      "eventTypeDesc": "持续叠加",
+      "eventTypeIcon": "icon_bond",
+      "effectType": "SERVER_ADD_BOND_ROUND_COIN_COST",
+      "effectKey": "SERVER_ADD_BOND_ROUND_COIN_COST",
+      "battleRuneKey": null,
+      "charLevel": 0,
+      "bb": {
+        "layer": 4,
+        "count": 3,
+        "max": 36
+      },
+      "bbStr": {
+        "bond": "arcaneShip",
+        "conditionkey": "character_target_inboard"
+      },
+      "owners": [
+        "chess_char_5_18_b"
+      ]
+    },
+    "garrison_252_a": {
+      "garrisonId": "garrison_252_a",
+      "desc": "<休整期结束时>使已激活的附加盟约层数+1",
+      "descRaw": "<休整期结束时>使已激活的附加盟约层数<@ba.vup>+1</>",
+      "eventType": "SERVER_PREP_FIN",
+      "eventTypeDesc": "持续叠加",
+      "eventTypeIcon": "icon_bond",
+      "effectType": "SERVER_ADD_BOND",
+      "effectKey": "SERVER_ADD_BOND",
+      "battleRuneKey": null,
+      "charLevel": 0,
+      "bb": {
+        "count": 1
+      },
+      "bbStr": {
+        "bond": "arcaneShip,skillfulShip,indomShip,steadShip,preciShip,docShip,miraShip,raidShip,swiftShip,visiShip,deputShip,investShip",
+        "conditionkey": "character_target_inboard"
+      },
+      "owners": [
+        "chess_char_1_20_a"
+      ]
+    },
+    "garrison_252_b": {
+      "garrisonId": "garrison_252_b",
+      "desc": "<休整期结束时>使已激活的附加盟约层数+1（此干员在整备区也生效）",
+      "descRaw": "<休整期结束时>使已激活的附加盟约层数<@ba.vup>+1</>（此干员在整备区也生效）",
+      "eventType": "SERVER_PREP_FIN",
+      "eventTypeDesc": "持续叠加",
+      "eventTypeIcon": "icon_bond",
+      "effectType": "SERVER_ADD_BOND",
+      "effectKey": "SERVER_ADD_BOND",
+      "battleRuneKey": null,
+      "charLevel": 0,
+      "bb": {
+        "count": 1
+      },
+      "bbStr": {
+        "bond": "arcaneShip,skillfulShip,indomShip,steadShip,preciShip,docShip,miraShip,raidShip,swiftShip,visiShip,deputShip,investShip"
+      },
+      "owners": [
+        "chess_char_1_20_b"
+      ]
+    }
+  }
+}

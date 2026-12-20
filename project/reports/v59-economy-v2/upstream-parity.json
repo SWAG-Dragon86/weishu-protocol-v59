@@ -1,0 +1,1791 @@
+{
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "source": "C:\\Users\\30912\\Desktop\\丹麦\\卫戍协议_V5.9_RC1\\project\\Stronghold-Protocol\\data\\versions\\act2autochess-v2_1\\config.json",
+  "sourceClassification": "PINNED REPLICA CONFIG; official exact values not inferred",
+  "incomeFormula": "min(3 + round, 12)",
+  "assumedAfterRound": 3,
+  "upgradePrices": [
+    5,
+    8,
+    11,
+    12,
+    13
+  ],
+  "priceByTier": {
+    "1": {
+      "normal": 2,
+      "golden": 2
+    },
+    "2": {
+      "normal": 3,
+      "golden": 3
+    },
+    "3": {
+      "normal": 3,
+      "golden": 3
+    },
+    "4": {
+      "normal": 3,
+      "golden": 3
+    },
+    "5": {
+      "normal": 4,
+      "golden": 4
+    },
+    "6": {
+      "normal": 4,
+      "golden": 4
+    }
+  },
+  "sellByTier": {
+    "1": {
+      "normal": 1,
+      "golden": 1
+    },
+    "2": {
+      "normal": 1,
+      "golden": 1
+    },
+    "3": {
+      "normal": 1,
+      "golden": 1
+    },
+    "4": {
+      "normal": 1,
+      "golden": 1
+    },
+    "5": {
+      "normal": 1,
+      "golden": 1
+    },
+    "6": {
+      "normal": 1,
+      "golden": 1
+    }
+  },
+  "slots": {
+    "1": {
+      "chess": 3,
+      "item": 1
+    },
+    "2": {
+      "chess": 4,
+      "item": 1
+    },
+    "3": {
+      "chess": 4,
+      "item": 1
+    },
+    "4": {
+      "chess": 5,
+      "item": 1
+    },
+    "5": {
+      "chess": 5,
+      "item": 1
+    },
+    "6": {
+      "chess": 5,
+      "item": 1
+    }
+  },
+  "reward": {
+    "count": 3,
+    "tierOffset": 1,
+    "maxTier": 6,
+    "price": 0
+  },
+  "lastRound": 14,
+  "refresh": 1,
+  "poolCopies": {
+    "1": 12,
+    "2": 14,
+    "3": 18,
+    "4": 16,
+    "5": 8,
+    "6": 5
+  },
+  "currentPoolPolicy": {
+    "endlessFromRound": 15,
+    "freeFromRound": 15,
+    "freePerRound": 5,
+    "soldWeight": 1.05,
+    "waveReferenceRound": 13
+  },
+  "currentShopWeights": {
+    "investor": 0.6,
+    "activeMajor": 1.25,
+    "sixMembers": 1.6
+  },
+  "tierProbability": [
+    {
+      "level": 1,
+      "tier": 1,
+      "probability": 1,
+      "chessSlots": 3,
+      "itemSlots": 1
+    },
+    {
+      "level": 1,
+      "tier": 2,
+      "probability": 0,
+      "chessSlots": 3,
+      "itemSlots": 1
+    },
+    {
+      "level": 1,
+      "tier": 3,
+      "probability": 0,
+      "chessSlots": 3,
+      "itemSlots": 1
+    },
+    {
+      "level": 1,
+      "tier": 4,
+      "probability": 0,
+      "chessSlots": 3,
+      "itemSlots": 1
+    },
+    {
+      "level": 1,
+      "tier": 5,
+      "probability": 0,
+      "chessSlots": 3,
+      "itemSlots": 1
+    },
+    {
+      "level": 1,
+      "tier": 6,
+      "probability": 0,
+      "chessSlots": 3,
+      "itemSlots": 1
+    },
+    {
+      "level": 2,
+      "tier": 1,
+      "probability": 0.4660633484162896,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 2,
+      "tier": 2,
+      "probability": 0.5339366515837104,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 2,
+      "tier": 3,
+      "probability": 0,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 2,
+      "tier": 4,
+      "probability": 0,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 2,
+      "tier": 5,
+      "probability": 0,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 2,
+      "tier": 6,
+      "probability": 0,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 3,
+      "tier": 1,
+      "probability": 0.2689295039164491,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 3,
+      "tier": 2,
+      "probability": 0.30809399477806787,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 3,
+      "tier": 3,
+      "probability": 0.42297650130548303,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 3,
+      "tier": 4,
+      "probability": 0,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 3,
+      "tier": 5,
+      "probability": 0,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 3,
+      "tier": 6,
+      "probability": 0,
+      "chessSlots": 4,
+      "itemSlots": 1
+    },
+    {
+      "level": 4,
+      "tier": 1,
+      "probability": 0.18968692449355432,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 4,
+      "tier": 2,
+      "probability": 0.21731123388581952,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 4,
+      "tier": 3,
+      "probability": 0.2983425414364641,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 4,
+      "tier": 4,
+      "probability": 0.2946593001841621,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 4,
+      "tier": 5,
+      "probability": 0,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 4,
+      "tier": 6,
+      "probability": 0,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 5,
+      "tier": 1,
+      "probability": 0.16427432216905902,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 5,
+      "tier": 2,
+      "probability": 0.18819776714513556,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 5,
+      "tier": 3,
+      "probability": 0.2583732057416268,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 5,
+      "tier": 4,
+      "probability": 0.2551834130781499,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 5,
+      "tier": 5,
+      "probability": 0.1339712918660287,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 5,
+      "tier": 6,
+      "probability": 0,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 6,
+      "tier": 1,
+      "probability": 0.15214180206794684,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 6,
+      "tier": 2,
+      "probability": 0.17429837518463812,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 6,
+      "tier": 3,
+      "probability": 0.23929098966026588,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 6,
+      "tier": 4,
+      "probability": 0.2363367799113737,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 6,
+      "tier": 5,
+      "probability": 0.1240768094534712,
+      "chessSlots": 5,
+      "itemSlots": 1
+    },
+    {
+      "level": 6,
+      "tier": 6,
+      "probability": 0.07385524372230429,
+      "chessSlots": 5,
+      "itemSlots": 1
+    }
+  ],
+  "finitePoolRoster": 115,
+  "itemPrices": [
+    {
+      "id": "chess_item_1_01_e_a",
+      "name": "维式重锤",
+      "tier": 1,
+      "price": 1
+    },
+    {
+      "id": "chess_item_1_02_e_a",
+      "name": "坚守盾牌",
+      "tier": 1,
+      "price": 1
+    },
+    {
+      "id": "chess_item_1_03_e_a",
+      "name": "盟约之币",
+      "tier": 1,
+      "price": 1
+    },
+    {
+      "id": "chess_item_1_04_e_a",
+      "name": "随身身份牌",
+      "tier": 1,
+      "price": 1
+    },
+    {
+      "id": "chess_item_1_05_e_a",
+      "name": "源石溶剂",
+      "tier": 1,
+      "price": 1
+    },
+    {
+      "id": "chess_item_2_01_e_a",
+      "name": "不屈弹射器",
+      "tier": 2,
+      "price": 1
+    },
+    {
+      "id": "chess_item_2_02_e_a",
+      "name": "紧急调度券",
+      "tier": 2,
+      "price": 2
+    },
+    {
+      "id": "chess_item_2_03_e_a",
+      "name": "战栗维式重锤",
+      "tier": 2,
+      "price": 2
+    },
+    {
+      "id": "chess_item_2_04_e_a",
+      "name": "萨尔贡浓茶",
+      "tier": 2,
+      "price": 2
+    },
+    {
+      "id": "chess_item_2_05_e_a",
+      "name": "精打细算玩偶",
+      "tier": 2,
+      "price": 3
+    },
+    {
+      "id": "chess_item_2_06_e_a",
+      "name": "简易通讯机",
+      "tier": 2,
+      "price": 2
+    },
+    {
+      "id": "chess_item_2_07_e_a",
+      "name": "见钱眼开玩偶",
+      "tier": 2,
+      "price": 1
+    },
+    {
+      "id": "chess_item_3_01_e_a",
+      "name": "叙拉古正装",
+      "tier": 3,
+      "price": 2
+    },
+    {
+      "id": "chess_item_3_02_e_a",
+      "name": "精准狙击镜",
+      "tier": 3,
+      "price": 2
+    },
+    {
+      "id": "chess_item_3_03_e_a",
+      "name": "激光发射器",
+      "tier": 3,
+      "price": 2
+    },
+    {
+      "id": "chess_item_3_04_e_a",
+      "name": "炎国短刀",
+      "tier": 3,
+      "price": 2
+    },
+    {
+      "id": "chess_item_3_05_e_a",
+      "name": "迅捷作战粮",
+      "tier": 3,
+      "price": 2
+    },
+    {
+      "id": "chess_item_3_06_e_a",
+      "name": "歌利亚头盔",
+      "tier": 3,
+      "price": 2
+    },
+    {
+      "id": "chess_item_3_07_e_a",
+      "name": "阿戈尔重刃",
+      "tier": 3,
+      "price": 2
+    },
+    {
+      "id": "chess_item_3_08_e_a",
+      "name": "奥术法阵",
+      "tier": 3,
+      "price": 1
+    },
+    {
+      "id": "chess_item_3_09_e_a",
+      "name": "坚固维式重锤",
+      "tier": 3,
+      "price": 2
+    },
+    {
+      "id": "chess_item_3_10_e_a",
+      "name": "加速维式重锤",
+      "tier": 3,
+      "price": 2
+    },
+    {
+      "id": "chess_item_3_11_e_a",
+      "name": "突袭手雷",
+      "tier": 3,
+      "price": 1
+    },
+    {
+      "id": "chess_item_3_12_e_a",
+      "name": "骑士储蓄罐",
+      "tier": 3,
+      "price": 3
+    },
+    {
+      "id": "chess_item_4_01_e_a",
+      "name": "寻呼模块",
+      "tier": 4,
+      "price": 4
+    },
+    {
+      "id": "chess_item_4_02_e_a",
+      "name": "蜂鸣器",
+      "tier": 4,
+      "price": 1
+    },
+    {
+      "id": "chess_item_4_03_e_a",
+      "name": "有限加速器",
+      "tier": 4,
+      "price": 2
+    },
+    {
+      "id": "chess_item_4_04_e_a",
+      "name": "伪装服",
+      "tier": 4,
+      "price": 1
+    },
+    {
+      "id": "chess_item_4_05_e_a",
+      "name": "防暴盾",
+      "tier": 4,
+      "price": 2
+    },
+    {
+      "id": "chess_item_4_06_e_a",
+      "name": "休眠子裔",
+      "tier": 4,
+      "price": 2
+    },
+    {
+      "id": "chess_item_4_07_e_a",
+      "name": "卡西米尔竞技旗",
+      "tier": 4,
+      "price": 2
+    },
+    {
+      "id": "chess_item_4_08_e_a",
+      "name": "拉特兰桥夹",
+      "tier": 4,
+      "price": 1
+    },
+    {
+      "id": "chess_item_4_09_e_a",
+      "name": "灼燃维式重锤",
+      "tier": 4,
+      "price": 2
+    },
+    {
+      "id": "chess_item_4_10_e_a",
+      "name": "浓缩嗅盐",
+      "tier": 4,
+      "price": 2
+    },
+    {
+      "id": "chess_item_4_11_e_a",
+      "name": "护盾无人机",
+      "tier": 4,
+      "price": 2
+    },
+    {
+      "id": "chess_item_4_12_e_a",
+      "name": "M3茧甲",
+      "tier": 4,
+      "price": 3
+    },
+    {
+      "id": "chess_item_5_01_e_a",
+      "name": "催泪瓦斯",
+      "tier": 5,
+      "price": 2
+    },
+    {
+      "id": "chess_item_5_02_e_a",
+      "name": "谢拉格不融冰",
+      "tier": 5,
+      "price": 2
+    },
+    {
+      "id": "chess_item_5_03_e_a",
+      "name": "双模机械臂",
+      "tier": 5,
+      "price": 3
+    },
+    {
+      "id": "chess_item_5_04_e_a",
+      "name": "信标",
+      "tier": 5,
+      "price": 3
+    },
+    {
+      "id": "chess_item_5_05_e_a",
+      "name": "拟态物质",
+      "tier": 5,
+      "price": 4
+    },
+    {
+      "id": "chess_item_5_06_e_a",
+      "name": "博士投影",
+      "tier": 5,
+      "price": 5
+    },
+    {
+      "id": "chess_item_5_07_e_a",
+      "name": "商业包装方案",
+      "tier": 5,
+      "price": 3
+    },
+    {
+      "id": "chess_item_5_08_e_a",
+      "name": "突变细胞",
+      "tier": 5,
+      "price": 2
+    },
+    {
+      "id": "chess_item_5_09_e_a",
+      "name": "天马之盔",
+      "tier": 5,
+      "price": 3
+    },
+    {
+      "id": "chess_item_6_01_e_a",
+      "name": "天马之枪",
+      "tier": 6,
+      "price": 3
+    },
+    {
+      "id": "chess_item_6_02_e_a",
+      "name": "铳骑之威",
+      "tier": 6,
+      "price": 4
+    },
+    {
+      "id": "chess_item_6_03_e_a",
+      "name": "天师古鼎",
+      "tier": 6,
+      "price": 4
+    },
+    {
+      "id": "chess_item_6_04_e_a",
+      "name": "海沟实验体",
+      "tier": 6,
+      "price": 4
+    },
+    {
+      "id": "chess_item_6_05_e_a",
+      "name": "蒸汽之心",
+      "tier": 6,
+      "price": 4
+    },
+    {
+      "id": "chess_item_6_06_e_a",
+      "name": "耶拉冈德之泪",
+      "tier": 6,
+      "price": 4
+    },
+    {
+      "id": "chess_item_6_07_e_a",
+      "name": "黄沙罗盘",
+      "tier": 6,
+      "price": 4
+    },
+    {
+      "id": "chess_item_6_08_e_a",
+      "name": "人事部文档",
+      "tier": 6,
+      "price": 4
+    },
+    {
+      "id": "chess_item_6_09_e_a",
+      "name": "变形同构体",
+      "tier": 6,
+      "price": 3
+    },
+    {
+      "id": "chess_item_6_10_e_a",
+      "name": "骑士戒律",
+      "tier": 6,
+      "price": 4
+    },
+    {
+      "id": "chess_item_6_11_e_a",
+      "name": "家族徽章",
+      "tier": 6,
+      "price": 4
+    }
+  ],
+  "ordinaryOperators": [
+    {
+      "id": "chess_char_1_01_a",
+      "name": "隐现",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_02_a",
+      "name": "角峰",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_03_a",
+      "name": "惊蛰",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_04_a",
+      "name": "深巡",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_05_a",
+      "name": "红豆",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_06_a",
+      "name": "刺玫",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_07_a",
+      "name": "普罗旺斯",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 20
+    },
+    {
+      "id": "chess_char_1_08_a",
+      "name": "德克萨斯",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 20
+    },
+    {
+      "id": "chess_char_1_09_a",
+      "name": "跃跃",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 20
+    },
+    {
+      "id": "chess_char_1_10_a",
+      "name": "古米",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 20
+    },
+    {
+      "id": "chess_char_1_11_a",
+      "name": "地灵",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_12_a",
+      "name": "艾丝黛尔",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_13_a",
+      "name": "波登可",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_14_a",
+      "name": "格雷伊",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 20
+    },
+    {
+      "id": "chess_char_1_16_a",
+      "name": "锡人",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_17_a",
+      "name": "深靛",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_18_a",
+      "name": "宴",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_1_19_a",
+      "name": "野鬃",
+      "tier": 1,
+      "price": 2,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_2_01_a",
+      "name": "送葬人",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_02_a",
+      "name": "赫默",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_2_03_a",
+      "name": "崖心",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_04_a",
+      "name": "小满",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_05_a",
+      "name": "哈洛德",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_06_a",
+      "name": "莎草",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_07_a",
+      "name": "幽灵鲨",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_08_a",
+      "name": "泡泡",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_09_a",
+      "name": "休谟斯",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_2_10_a",
+      "name": "洛洛",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_11_a",
+      "name": "风丸",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_2_12_a",
+      "name": "砾",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_2_13_a",
+      "name": "蒂比",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_2_14_a",
+      "name": "调香师",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 24
+    },
+    {
+      "id": "chess_char_2_15_a",
+      "name": "协律",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_16_a",
+      "name": "拉普兰德",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_17_a",
+      "name": "折桠",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_2_18_a",
+      "name": "灰毫",
+      "tier": 2,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 28
+    },
+    {
+      "id": "chess_char_3_01_a",
+      "name": "能天使",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_02_a",
+      "name": "断崖",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_03_a",
+      "name": "诗怀雅",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_04_a",
+      "name": "琳琅诗怀雅",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_05_a",
+      "name": "斯卡蒂",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_06_a",
+      "name": "菲莱",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_07_a",
+      "name": "见行者",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_08_a",
+      "name": "薄绿",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_09_a",
+      "name": "海霓",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_10_a",
+      "name": "松果",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_11_a",
+      "name": "雪猎",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_12_a",
+      "name": "瑕光",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_13_a",
+      "name": "至简",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_14_a",
+      "name": "初雪",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_15_a",
+      "name": "巫恋",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_16_a",
+      "name": "蛇屠箱",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_17_a",
+      "name": "流星",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_3_18_a",
+      "name": "忍冬",
+      "tier": 3,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 36
+    },
+    {
+      "id": "chess_char_4_01_a",
+      "name": "信仰搅拌机",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_02_a",
+      "name": "莫斯提马",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_03_a",
+      "name": "耶拉",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_04_a",
+      "name": "伊内丝",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_05_a",
+      "name": "蜜蜡",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_06_a",
+      "name": "寒芒克洛丝",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_07_a",
+      "name": "风笛",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_08_a",
+      "name": "瑰盐",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_09_a",
+      "name": "水月",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_10_a",
+      "name": "阿罗玛",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_11_a",
+      "name": "凯瑟琳",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_12_a",
+      "name": "歌蕾蒂娅",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_13_a",
+      "name": "灵知",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_14_a",
+      "name": "莱恩哈特",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_15_a",
+      "name": "录武官",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_16_a",
+      "name": "缄默德克萨斯",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_17_a",
+      "name": "星熊",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_18_a",
+      "name": "泥岩",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_19_a",
+      "name": "焰尾",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_4_20_a",
+      "name": "远牙",
+      "tier": 4,
+      "price": 3,
+      "sell": 1,
+      "poolCopies": 32
+    },
+    {
+      "id": "chess_char_5_01_a",
+      "name": "圣约送葬人",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_02_a",
+      "name": "缇缇",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_03_a",
+      "name": "烛煌",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_04_a",
+      "name": "华法琳",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_05_a",
+      "name": "乌尔比安",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_06_a",
+      "name": "隐德来希",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_07_a",
+      "name": "史尔特尔",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_08_a",
+      "name": "号角",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_09_a",
+      "name": "魔王",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_10_a",
+      "name": "铃兰",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_11_a",
+      "name": "塞雷娅",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_12_a",
+      "name": "夕",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_13_a",
+      "name": "归溟幽灵鲨",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_14_a",
+      "name": "凛御银灰",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_15_a",
+      "name": "引星棘刺",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_16_a",
+      "name": "白面鸮",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_17_a",
+      "name": "山",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_18_a",
+      "name": "百炼嘉维尔",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_19_a",
+      "name": "玛恩纳",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_20_a",
+      "name": "安洁莉娜",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_5_21_a",
+      "name": "寒檀",
+      "tier": 5,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 16
+    },
+    {
+      "id": "chess_char_6_01_a",
+      "name": "蕾缪安",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_02_a",
+      "name": "圣聆初雪",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_03_a",
+      "name": "余",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_04_a",
+      "name": "浊心斯卡蒂",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_05_a",
+      "name": "异客",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_06_a",
+      "name": "佩佩",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_07_a",
+      "name": "维娜·维多利亚",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_08_a",
+      "name": "焰影苇草",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_09_a",
+      "name": "塑心",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_10_a",
+      "name": "妮芙",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_11_a",
+      "name": "缪尔赛思",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_12_a",
+      "name": "迷迭香",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_13_a",
+      "name": "新约能天使",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_14_a",
+      "name": "流明",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_15_a",
+      "name": "仇白",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_16_a",
+      "name": "溯光星源",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_17_a",
+      "name": "耀骑士临光",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_18_a",
+      "name": "荒芜拉普兰德",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_19_a",
+      "name": "锏",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    },
+    {
+      "id": "chess_char_6_20_a",
+      "name": "纯烬艾雅法拉",
+      "tier": 6,
+      "price": 4,
+      "sell": 1,
+      "poolCopies": 10
+    }
+  ],
+  "poolRule": "Copy-weighted remaining stock, eligible tier <= shop level, shared stock; already shown slots may be purchased despite exhausted stock.",
+  "note": "Data/config and implementation from pinned replica. Inferred fields remain inferred; original-like natural comparison uses current combat and dynamic unlimited pool to isolate its economic budget.",
+  "sourceEvidence": {
+    "file": "Stronghold-Protocol/docs/research/01-core-data.json",
+    "metadata": {
+      "source": "Kengxxiao/ArknightsGameData zh_CN activity_table.json (act2autochess = 盟约 下半) + community research; see 01-core-rules.md",
+      "notes": "Fields marked assumed=true are NOT in client data."
+    },
+    "income": {
+      "formula": "income(r)=min(3+r, CAP)",
+      "R1": 4,
+      "R2": 5,
+      "R3": 6,
+      "CAP": 10,
+      "evidence": "band_lmlee give_coin_in_round: R1=0,R2=0,R3=15 (=4+5+6); NGA posts",
+      "assumed": "R1..R3 strongly inferred; +1/round and CAP=10 assumed",
+      "standardModeBonus": "FUNNY: +2 per round [assumed] (\"初始资源更加丰富\")"
+    },
+    "upgrade": {
+      "upgradePriceDecreasePerRound": 1,
+      "min": 0,
+      "resetOnUpgrade": "next level initialUpgradePrice",
+      "source": "official help text (bwiki/PRTS)"
+    },
+    "merge": {
+      "copiesToGolden": 3,
+      "exception": {
+        "chess_char_2_11_a": "风丸 upgradeNum=2"
+      },
+      "goldenCannotMergeFurther": true,
+      "equipReturnedToBench": true,
+      "promotionReward": "free choice 1 of 3 random operators of tier min(shopLevel+1,6); cannot be refreshed/frozen; expires at round end (community + gameTips)"
+    },
+    "charPriceByTier": {
+      "1": [
+        {
+          "isGolden": false,
+          "evolvePhase": "PHASE_1",
+          "charLevel": 55,
+          "skillLevel": 4,
+          "equipLevel": 0,
+          "purchasePrice": 2,
+          "chessSoldPrice": 1
+        },
+        {
+          "isGolden": true,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 50,
+          "skillLevel": 7,
+          "equipLevel": 1,
+          "purchasePrice": 2,
+          "chessSoldPrice": 1
+        }
+      ],
+      "2": [
+        {
+          "isGolden": false,
+          "evolvePhase": "PHASE_1",
+          "charLevel": 60,
+          "skillLevel": 4,
+          "equipLevel": 0,
+          "purchasePrice": 3,
+          "chessSoldPrice": 1
+        },
+        {
+          "isGolden": true,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 55,
+          "skillLevel": 7,
+          "equipLevel": 1,
+          "purchasePrice": 3,
+          "chessSoldPrice": 1
+        }
+      ],
+      "3": [
+        {
+          "isGolden": false,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 1,
+          "skillLevel": 4,
+          "equipLevel": 0,
+          "purchasePrice": 3,
+          "chessSoldPrice": 1
+        },
+        {
+          "isGolden": true,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 60,
+          "skillLevel": 7,
+          "equipLevel": 1,
+          "purchasePrice": 3,
+          "chessSoldPrice": 1
+        }
+      ],
+      "4": [
+        {
+          "isGolden": false,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 1,
+          "skillLevel": 4,
+          "equipLevel": 0,
+          "purchasePrice": 3,
+          "chessSoldPrice": 1
+        },
+        {
+          "isGolden": true,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 60,
+          "skillLevel": 7,
+          "equipLevel": 1,
+          "purchasePrice": 3,
+          "chessSoldPrice": 1
+        }
+      ],
+      "5": [
+        {
+          "isGolden": false,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 1,
+          "skillLevel": 4,
+          "equipLevel": 0,
+          "purchasePrice": 4,
+          "chessSoldPrice": 1
+        },
+        {
+          "isGolden": true,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 60,
+          "skillLevel": 7,
+          "equipLevel": 1,
+          "purchasePrice": 4,
+          "chessSoldPrice": 1
+        }
+      ],
+      "6": [
+        {
+          "isGolden": false,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 1,
+          "skillLevel": 4,
+          "equipLevel": 0,
+          "purchasePrice": 4,
+          "chessSoldPrice": 1
+        },
+        {
+          "isGolden": true,
+          "evolvePhase": "PHASE_2",
+          "charLevel": 60,
+          "skillLevel": 7,
+          "equipLevel": 3,
+          "purchasePrice": 4,
+          "chessSoldPrice": 1
+        }
+      ]
+    }
+  }
+}

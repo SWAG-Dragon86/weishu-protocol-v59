@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: baseline rules preserve 11-covenant project constraints as unapproved numeric fields
+ok 1 - baseline rules preserve 11-covenant project constraints as unapproved numeric fields
+  ---
+  duration_ms: 0.728291
+  type: 'test'
+  ...
+# Subtest: Kjerag major route numeric coefficient is not silently inferred
+ok 2 - Kjerag major route numeric coefficient is not silently inferred
+  ---
+  duration_ms: 0.36716
+  type: 'test'
+  ...
+# Subtest: second cold makes virtual freeze without native stop flags
+ok 3 - second cold makes virtual freeze without native stop flags
+  ---
+  duration_ms: 0.718527
+  type: 'test'
+  ...
+# Subtest: third cold refreshes only, no duplicate freeze entry
+ok 4 - third cold refreshes only, no duplicate freeze entry
+  ---
+  duration_ms: 0.211377
+  type: 'test'
+  ...
+# Subtest: native direct freeze is converted without bypassing allys statuses
+ok 5 - native direct freeze is converted without bypassing allys statuses
+  ---
+  duration_ms: 0.235903
+  type: 'test'
+  ...
+# Subtest: Cold alone never triggers or consumes Break, even on successful direct hit
+ok 6 - Cold alone never triggers or consumes Break, even on successful direct hit
+  ---
+  duration_ms: 0.256986
+  type: 'test'
+  ...
+# Subtest: a direct hit on virtual frozen boss is full-power, and extra cannot recurse
+ok 7 - a direct hit on virtual frozen boss is full-power, and extra cannot recurse
+  ---
+  duration_ms: 0.416014
+  type: 'test'
+  ...
+# Subtest: additional damage event with custom tag never triggers state consumption
+ok 8 - additional damage event with custom tag never triggers state consumption
+  ---
+  duration_ms: 0.156474
+  type: 'test'
+  ...
+# Subtest: non-direct hit and zero-damage hit never consume cold
+ok 9 - non-direct hit and zero-damage hit never consume cold
+  ---
+  duration_ms: 0.326179
+  type: 'test'
+  ...
+# Subtest: eternal seconds inherit neither personal damage nor frozen-preference bonus in raw amount
+ok 10 - eternal seconds inherit neither personal damage nor frozen-preference bonus in raw amount
+  ---
+  duration_ms: 1.625407
+  type: 'test'
+  ...
+# Subtest: no official passing claim can arise from numeric test parameters alone
+ok 11 - no official passing claim can arise from numeric test parameters alone
+  ---
+  duration_ms: 0.207922
+  type: 'test'
+  ...
+# Subtest: Aurora on virtually frozen Boss gets source blackboard damage rule without stopping Boss
+ok 12 - Aurora on virtually frozen Boss gets source blackboard damage rule without stopping Boss
+  ---
+  duration_ms: 0.325848
+  type: 'test'
+  ...
+# Subtest: Aurora virtual-frozen hit never invents missing blackboard
+ok 13 - Aurora virtual-frozen hit never invents missing blackboard
+  ---
+  duration_ms: 0.157126
+  type: 'test'
+  ...
+# Subtest: Eternal true pulse excludes Gnosis only during pulse and restores exact buff
+ok 14 - Eternal true pulse excludes Gnosis only during pulse and restores exact buff
+  ---
+  duration_ms: 0.399158
+  type: 'test'
+  ...
+# Subtest: virtual freeze exposes native frozen flag but keeps Boss action enabled
+ok 15 - virtual freeze exposes native frozen flag but keeps Boss action enabled
+  ---
+  duration_ms: 1.355962
+  type: 'test'
+  ...
+# Subtest: incompatible native engine is rejected rather than freezing a Boss
+ok 16 - incompatible native engine is rejected rather than freezing a Boss
+  ---
+  duration_ms: 0.42001
+  type: 'test'
+  ...
+# Subtest: upstream Gnosis receives native freeze flag without invented manual 1.5 buff
+ok 17 - upstream Gnosis receives native freeze flag without invented manual 1.5 buff
+  ---
+  duration_ms: 0.400691
+  type: 'test'
+  ...
+# Subtest: Aurora native frozen damage is handled once by the upstream kit
+ok 18 - Aurora native frozen damage is handled once by the upstream kit
+  ---
+  duration_ms: 0.328502
+  type: 'test'
+  ...
+# Subtest: 锏 finisher chills every ranged enemy before its hit when duration explicitly supplied
+ok 19 - 锏 finisher chills every ranged enemy before its hit when duration explicitly supplied
+  ---
+  duration_ms: 0.473119
+  type: 'test'
+  ...
+# Subtest: finisher with undetermined duration is logged and cannot silently assign cold seconds
+ok 20 - finisher with undetermined duration is logged and cannot silently assign cold seconds
+  ---
+  duration_ms: 0.207421
+  type: 'test'
+  ...
+# Subtest: patch tool detects both exact upstream anchor points without editing the repository
+ok 21 - patch tool detects both exact upstream anchor points without editing the repository
+  ---
+  duration_ms: 38.464123
+  type: 'test'
+  ...
+# Subtest: all 8 custom Kjerag slots have real elite entries with selected skill and module
+ok 22 - all 8 custom Kjerag slots have real elite entries with selected skill and module
+  ---
+  duration_ms: 2.028501
+  type: 'test'
+  ...
+# Subtest: reference high-tier priority does not downgrade historical SilverAsh or Pramanix
+ok 23 - reference high-tier priority does not downgrade historical SilverAsh or Pramanix
+  ---
+  duration_ms: 0.417606
+  type: 'test'
+  ...
+# Subtest: all records preserve upstream skill+module, but are uniquely identified
+ok 24 - all records preserve upstream skill+module, but are uniquely identified
+  ---
+  duration_ms: 0.800159
+  type: 'test'
+  ...
+# Subtest: no module in both current and chosen source must be treated as failure
+ok 25 - no module in both current and chosen source must be treated as failure
+  ---
+  duration_ms: 0.434692
+  type: 'test'
+  ...
+# Subtest: absence of elite operator must block a full eight-person run
+ok 26 - absence of elite operator must block a full eight-person run
+  ---
+  duration_ms: 0.506119
+  type: 'test'
+  ...
+# Subtest: legacy option remains available without silently using it for high-tier selection
+ok 27 - legacy option remains available without silently using it for high-tier selection
+  ---
+  duration_ms: 0.281042
+  type: 'test'
+  ...
+# Subtest: records cannot declare a non-elite E1 phase as an elite operator
+ok 28 - records cannot declare a non-elite E1 phase as an elite operator
+  ---
+  duration_ms: 0.671576
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 98.835903

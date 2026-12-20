@@ -1,0 +1,39 @@
+# Local dependencies, secrets, machine caches and generated packages.
+**/node_modules/
+**/.cache/
+**/__pycache__/
+**/.venv*/
+**/.railway/
+**/.env
+**/.env.*
+!**/.env.example
+**/.studio-key
+**/*.pyc
+**/test/e2e/out/
+*.zip
+*.tar.gz
+*.exe
+*.dll
+*.pyc
+
+# Runtime editions other than the current source snapshots are kept locally.
+/project/运行环境/*
+!/project/运行环境/v59-economy-v2-engine/
+!/project/运行环境/v59-rc3-human-playtest-engine/
+!/project/运行环境/v59-rc3-cloud-r22/
+!/project/运行环境/v59-rc3-cloud-r22-upload/
+/project/运行环境/v59-economy-v2-engine/public/assets/
+/project/运行环境/v59-rc3-human-playtest-engine/v59-trait-v12-engine/public/assets/
+/project/运行环境/v59-rc3-cloud-r22/public/assets/
+/project/运行环境/v59-rc3-cloud-r22-upload/public/assets/
+/project/Stronghold-Protocol/public/assets/
+
+# Large raw test evidence is published in release archives; tracked historical files remain in Git.
+/project/results/
+/project/reports/*
+!/project/reports/v59-economy-v2/
+/project/reports/v59-economy-v2/natural/
+/project/reports/v59-economy-v2/shop-samples.json
+/project/reports/v59-economy-v2/shop-seed-20261124/shop-samples.json
+/project/reports/v59-economy-v2/browser/*.png
+/project/reports/v59-economy-v2/cloud-v2/*.png

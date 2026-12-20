@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: baseline rules preserve 11-covenant project constraints as unapproved numeric fields
+ok 1 - baseline rules preserve 11-covenant project constraints as unapproved numeric fields
+  ---
+  duration_ms: 1.071858
+  type: 'test'
+  ...
+# Subtest: Kjerag major route numeric coefficient is not silently inferred
+ok 2 - Kjerag major route numeric coefficient is not silently inferred
+  ---
+  duration_ms: 0.565899
+  type: 'test'
+  ...
+# Subtest: second cold makes virtual freeze without native stop flags
+ok 3 - second cold makes virtual freeze without native stop flags
+  ---
+  duration_ms: 0.883666
+  type: 'test'
+  ...
+# Subtest: third cold refreshes only, no duplicate freeze entry
+ok 4 - third cold refreshes only, no duplicate freeze entry
+  ---
+  duration_ms: 0.332749
+  type: 'test'
+  ...
+# Subtest: native direct freeze is converted without bypassing allys statuses
+ok 5 - native direct freeze is converted without bypassing allys statuses
+  ---
+  duration_ms: 0.332268
+  type: 'test'
+  ...
+# Subtest: Cold alone never triggers or consumes Break, even on successful direct hit
+ok 6 - Cold alone never triggers or consumes Break, even on successful direct hit
+  ---
+  duration_ms: 0.316485
+  type: 'test'
+  ...
+# Subtest: a direct hit on virtual frozen boss is full-power, and extra cannot recurse
+ok 7 - a direct hit on virtual frozen boss is full-power, and extra cannot recurse
+  ---
+  duration_ms: 0.614532
+  type: 'test'
+  ...
+# Subtest: additional damage event with custom tag never triggers state consumption
+ok 8 - additional damage event with custom tag never triggers state consumption
+  ---
+  duration_ms: 0.307692
+  type: 'test'
+  ...
+# Subtest: non-direct hit and zero-damage hit never consume cold
+ok 9 - non-direct hit and zero-damage hit never consume cold
+  ---
+  duration_ms: 1.324988
+  type: 'test'
+  ...
+# Subtest: eternal seconds inherit neither personal damage nor frozen-preference bonus in raw amount
+ok 10 - eternal seconds inherit neither personal damage nor frozen-preference bonus in raw amount
+  ---
+  duration_ms: 1.276905
+  type: 'test'
+  ...
+# Subtest: no official passing claim can arise from numeric test parameters alone
+ok 11 - no official passing claim can arise from numeric test parameters alone
+  ---
+  duration_ms: 0.222464
+  type: 'test'
+  ...
+# Subtest: Aurora on virtually frozen Boss gets source blackboard damage rule without stopping Boss
+ok 12 - Aurora on virtually frozen Boss gets source blackboard damage rule without stopping Boss
+  ---
+  duration_ms: 0.400741
+  type: 'test'
+  ...
+# Subtest: Aurora virtual-frozen hit never invents missing blackboard
+ok 13 - Aurora virtual-frozen hit never invents missing blackboard
+  ---
+  duration_ms: 0.158427
+  type: 'test'
+  ...
+# Subtest: Eternal true pulse excludes Gnosis only during pulse and restores exact buff
+ok 14 - Eternal true pulse excludes Gnosis only during pulse and restores exact buff
+  ---
+  duration_ms: 0.434432
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 94.304971

@@ -1,0 +1,17 @@
+{
+  "name": "02_arts_mid",
+  "status": "仅研究候选，不能定稿",
+  "purpose": "法术破冰中值与永冻中值",
+  "break": {
+    "damageType": "arts",
+    "kAt200": 35,
+    "growthPerLayer": 0.25
+  },
+  "eternal": {
+    "dpsAt200": 35000,
+    "growthPerLayer": 200
+  },
+  "virtualFreeze": {
+    "degenFinisherColdSeconds": 1.5
+  }
+}

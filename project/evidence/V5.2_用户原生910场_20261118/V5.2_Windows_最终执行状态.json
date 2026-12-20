@@ -1,0 +1,17 @@
+﻿{
+    "version":  "V5.2",
+    "mode":  "All",
+    "plannedNativeBattles":  938,
+    "actuallyExecutedNativeBattles":  910,
+    "allNativeCompleted":  false,
+    "syntheticEconomicFixtures":  30,
+    "economicConstraintExitCode":  0,
+    "realEconomicRuns":  0,
+    "localCheckExitCode":  0,
+    "nativeAttempted":  true,
+    "nativeExitCode":  null,
+    "nativeSkipReason":  null,
+    "actualSource":  "C:\\Users\\30912\\Desktop\\Weishu_V4.3_Ready\\卫戍协议_V4.1_一键获取完整版_启动修复版\\Stronghold-Protocol",
+    "formalBalanceAccepted":  0,
+    "leakIgnoredForNumericScoringOnly":  true
+}

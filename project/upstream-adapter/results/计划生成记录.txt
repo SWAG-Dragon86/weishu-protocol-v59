@@ -1,0 +1,6 @@
+{
+  "mode": "plan",
+  "rows": 14,
+  "status": "未运行真实Boss战",
+  "path": "/mnt/data/weishu_v39_native/results"
+}

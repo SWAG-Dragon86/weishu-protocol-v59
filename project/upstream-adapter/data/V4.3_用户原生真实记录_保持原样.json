@@ -1,0 +1,5298 @@
+[
+  {
+    "bossId": "boss_1",
+    "name": "假想敌：胄",
+    "route": "破冰",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 14400000,
+    "damage": 653824,
+    "share": 4.540444263912621,
+    "targetDamage": 3600000,
+    "targetShare": 25,
+    "ppBossDamage": 653823.9740034174,
+    "freezeSeconds": 10.599999999999973,
+    "breakCold": 0,
+    "breakFrozen": 46,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 4,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 10.599999999999973,
+    "freezeCoveragePct": 17.66666666666687,
+    "totalDamageEventsOnBoss": 398,
+    "bossAttackHitsOnAllies": 11,
+    "bossSkillLikeHits": 0,
+    "allyHpRemoved": 4322.4,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 373035.0590749774,
+      "银灰": 50310.15325799771,
+      "雪猎": 58454.45357497595,
+      "灵知": 39349.2086999733,
+      "圣聆初雪": 128459.7553954944,
+      "凛御银灰": 4215.343999998644
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 58457,
+        "kills": 0,
+        "heal": 907,
+        "taken": 1235,
+        "attacks": 37
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 121,
+        "taken": 199,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 24117,
+        "kills": 1,
+        "heal": 1337,
+        "taken": 1338,
+        "attacks": 14
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 50532,
+        "kills": 3,
+        "heal": 146,
+        "taken": 146,
+        "attacks": 35
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 86937,
+        "kills": 6,
+        "heal": 276,
+        "taken": 276,
+        "attacks": 54
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 5603,
+        "kills": 0,
+        "heal": 205,
+        "taken": 205,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 152585,
+        "kills": 1,
+        "heal": 325,
+        "taken": 325,
+        "attacks": 22
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 385910,
+        "kills": 3,
+        "heal": 599,
+        "taken": 599,
+        "attacks": 50
+      }
+    ]
+  },
+  {
+    "bossId": "boss_1",
+    "name": "假想敌：胄",
+    "route": "永冻",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 14400000,
+    "damage": 800089,
+    "share": 5.556175099728784,
+    "targetDamage": 3600000,
+    "targetShare": 25,
+    "ppBossDamage": 800089.2143609449,
+    "freezeSeconds": 55.166666666666096,
+    "breakCold": 0,
+    "breakFrozen": 0,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 4,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 55.166666666666096,
+    "freezeCoveragePct": 91.94444444444478,
+    "totalDamageEventsOnBoss": 430,
+    "bossAttackHitsOnAllies": 13,
+    "bossSkillLikeHits": 0,
+    "allyHpRemoved": 5505.4,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 397233.73372502625,
+      "银灰": 58516.28766602278,
+      "雪猎": 58821.38029996678,
+      "灵知": 65325.293099954724,
+      "圣聆初雪": 214644.45556997322,
+      "凛御银灰": 5548.064000001177
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 58829,
+        "kills": 0,
+        "heal": 795,
+        "taken": 1170,
+        "attacks": 38
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 199,
+        "taken": 199,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 23824,
+        "kills": 1,
+        "heal": 460,
+        "taken": 460,
+        "attacks": 14
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 76915,
+        "kills": 1,
+        "heal": 292,
+        "taken": 293,
+        "attacks": 35
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 96075,
+        "kills": 5,
+        "heal": 803,
+        "taken": 803,
+        "attacks": 55
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 5548,
+        "kills": 0,
+        "heal": 227,
+        "taken": 228,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 238280,
+        "kills": 3,
+        "heal": 520,
+        "taken": 520,
+        "attacks": 22
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 410933,
+        "kills": 4,
+        "heal": 1834,
+        "taken": 1834,
+        "attacks": 50
+      }
+    ]
+  },
+  {
+    "bossId": "boss_2",
+    "name": "假想敌：铳",
+    "route": "破冰",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 12000000,
+    "damage": 215917,
+    "share": 1.799304424552309,
+    "targetDamage": 3000000,
+    "targetShare": 25,
+    "ppBossDamage": 215916.53094627708,
+    "freezeSeconds": 12.466666666666633,
+    "breakCold": 0,
+    "breakFrozen": 28,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 3,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 12.466666666666633,
+    "freezeCoveragePct": 20.777777777778017,
+    "totalDamageEventsOnBoss": 274,
+    "bossAttackHitsOnAllies": 3,
+    "bossSkillLikeHits": 0,
+    "allyHpRemoved": 1388.75,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "银灰": 39581.32984357327,
+      "灵知": 20453.206679983065,
+      "凛御银灰": 4522.887999998406,
+      "雪猎": 26924.719524990767,
+      "锏": 34840.55137500167,
+      "圣聆初雪": 82585.34844271466,
+      "初雪": 7008.487080015242
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 46469,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 21
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 7008,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 11
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 3068,
+        "kills": 0,
+        "heal": 324,
+        "taken": 324,
+        "attacks": 3
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 28793,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 32
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 76326,
+        "kills": 1,
+        "heal": 572,
+        "taken": 572,
+        "attacks": 49
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 5910,
+        "kills": 0,
+        "heal": 120,
+        "taken": 120,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 113764,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 22
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 38122,
+        "kills": 1,
+        "heal": 373,
+        "taken": 373,
+        "attacks": 10
+      }
+    ]
+  },
+  {
+    "bossId": "boss_2",
+    "name": "假想敌：铳",
+    "route": "永冻",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 12000000,
+    "damage": 315522,
+    "share": 2.62934736700609,
+    "targetDamage": 3000000,
+    "targetShare": 25,
+    "ppBossDamage": 315521.6840407308,
+    "freezeSeconds": 49.16666666666644,
+    "breakCold": 0,
+    "breakFrozen": 0,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 3,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 49.16666666666644,
+    "freezeCoveragePct": 81.94444444444521,
+    "totalDamageEventsOnBoss": 305,
+    "bossAttackHitsOnAllies": 3,
+    "bossSkillLikeHits": 0,
+    "allyHpRemoved": 1388.75,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "银灰": 47243.2538154237,
+      "灵知": 35795.63311196491,
+      "凛御银灰": 5269.275999998674,
+      "雪猎": 30573.178899988532,
+      "锏": 47383.78102501482,
+      "圣聆初雪": 138280.1157083176,
+      "初雪": 10976.44548002258
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 50117,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 21
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 10976,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 11
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 2867,
+        "kills": 0,
+        "heal": 324,
+        "taken": 324,
+        "attacks": 3
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 44741,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 32
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 84277,
+        "kills": 1,
+        "heal": 474,
+        "taken": 572,
+        "attacks": 49
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 6656,
+        "kills": 0,
+        "heal": 120,
+        "taken": 120,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 170419,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 22
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 50866,
+        "kills": 1,
+        "heal": 373,
+        "taken": 373,
+        "attacks": 10
+      }
+    ]
+  },
+  {
+    "bossId": "boss_3",
+    "name": "假想敌：管",
+    "route": "破冰",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 16000000,
+    "damage": 398959,
+    "share": 2.493494482987118,
+    "targetDamage": 4000000,
+    "targetShare": 25,
+    "ppBossDamage": 398959.1172779389,
+    "freezeSeconds": 8.366666666666648,
+    "breakCold": 0,
+    "breakFrozen": 46,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 5,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 1,
+    "bossPresentSeconds": 58.99999999999921,
+    "bossFrozenSeconds": 8.366666666666648,
+    "freezeCoveragePct": 14.180790960452136,
+    "totalDamageEventsOnBoss": 398,
+    "bossAttackHitsOnAllies": 0,
+    "bossSkillLikeHits": 11,
+    "allyHpRemoved": 2259,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 129204.92613747157,
+      "银灰": 65891.5459440127,
+      "雪猎": 82065.7340749763,
+      "灵知": 22885.07669997774,
+      "圣聆初雪": 92025.31442149729,
+      "凛御银灰": 6886.520000003278
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 82066,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 37
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 18246,
+        "kills": 1,
+        "heal": 1340,
+        "taken": 1340,
+        "attacks": 17
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 25956,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 36
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 94559,
+        "kills": 3,
+        "heal": 397,
+        "taken": 546,
+        "attacks": 56
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 6888,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 98338,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 23
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 135716,
+        "kills": 1,
+        "heal": 373,
+        "taken": 373,
+        "attacks": 52
+      }
+    ]
+  },
+  {
+    "bossId": "boss_3",
+    "name": "假想敌：管",
+    "route": "永冻",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 16000000,
+    "damage": 562228,
+    "share": 3.5139263401780743,
+    "targetDamage": 4000000,
+    "targetShare": 25,
+    "ppBossDamage": 562228.2144284919,
+    "freezeSeconds": 56.099999999999376,
+    "breakCold": 0,
+    "breakFrozen": 0,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 5,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 1,
+    "bossPresentSeconds": 58.99999999999921,
+    "bossFrozenSeconds": 56.099999999999376,
+    "freezeCoveragePct": 95.08474576271207,
+    "totalDamageEventsOnBoss": 452,
+    "bossAttackHitsOnAllies": 0,
+    "bossSkillLikeHits": 11,
+    "allyHpRemoved": 1983,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 155820.73365002126,
+      "银灰": 79953.59463001974,
+      "雪猎": 101937.62202496082,
+      "灵知": 46836.00989998877,
+      "圣聆初雪": 169751.10222349875,
+      "凛御银灰": 7929.152000002563
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 101938,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 37
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 18245,
+        "kills": 1,
+        "heal": 1340,
+        "taken": 1340,
+        "attacks": 17
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 49970,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 36
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 108643,
+        "kills": 3,
+        "heal": 270,
+        "taken": 270,
+        "attacks": 56
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 7930,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 176415,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 23
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 162332,
+        "kills": 1,
+        "heal": 373,
+        "taken": 373,
+        "attacks": 52
+      }
+    ]
+  },
+  {
+    "bossId": "boss_4",
+    "name": "盐风主教昆图斯",
+    "route": "破冰",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 16800000,
+    "damage": 489363,
+    "share": 2.9128762284697234,
+    "targetDamage": 4200000,
+    "targetShare": 25,
+    "ppBossDamage": 489363.2063829135,
+    "freezeSeconds": 10.799999999999972,
+    "breakCold": 0,
+    "breakFrozen": 53,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 1,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 10.799999999999972,
+    "freezeCoveragePct": 18.00000000000021,
+    "totalDamageEventsOnBoss": 425,
+    "bossAttackHitsOnAllies": 34,
+    "bossSkillLikeHits": 10,
+    "allyHpRemoved": 3541.759999999998,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 156268.06861247495,
+      "银灰": 81009.01279799081,
+      "雪猎": 97831.20789997652,
+      "灵知": 33964.49879996851,
+      "圣聆初雪": 113136.98627250083,
+      "凛御银灰": 7153.432000001892
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 97831,
+        "kills": 0,
+        "heal": 216,
+        "taken": 216,
+        "attacks": 37
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 37,
+        "taken": 37,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 11083,
+        "kills": 0,
+        "heal": 2022,
+        "taken": 2022,
+        "attacks": 10
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 43938,
+        "kills": 1,
+        "heal": 54,
+        "taken": 54,
+        "attacks": 35
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 125837,
+        "kills": 5,
+        "heal": 560,
+        "taken": 560,
+        "attacks": 54
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 8541,
+        "kills": 0,
+        "heal": 255,
+        "taken": 255,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 164540,
+        "kills": 3,
+        "heal": 205,
+        "taken": 205,
+        "attacks": 22
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 166024,
+        "kills": 1,
+        "heal": 1192,
+        "taken": 1192,
+        "attacks": 50
+      }
+    ]
+  },
+  {
+    "bossId": "boss_4",
+    "name": "盐风主教昆图斯",
+    "route": "永冻",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 16800000,
+    "damage": 669356,
+    "share": 3.984262129300684,
+    "targetDamage": 4200000,
+    "targetShare": 25,
+    "ppBossDamage": 669356.037722515,
+    "freezeSeconds": 56.66666666666601,
+    "breakCold": 0,
+    "breakFrozen": 0,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 1,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 56.66666666666601,
+    "freezeCoveragePct": 94.44444444444468,
+    "totalDamageEventsOnBoss": 465,
+    "bossAttackHitsOnAllies": 38,
+    "bossSkillLikeHits": 10,
+    "allyHpRemoved": 3994.1599999999976,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 192195.51740000397,
+      "银灰": 100983.66282404214,
+      "雪猎": 117940.2111999616,
+      "灵知": 57885.38100002706,
+      "圣聆初雪": 191190.1132984776,
+      "凛御银灰": 9161.152000002563
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 117940,
+        "kills": 0,
+        "heal": 216,
+        "taken": 216,
+        "attacks": 38
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 37,
+        "taken": 37,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 10468,
+        "kills": 0,
+        "heal": 2066,
+        "taken": 2066,
+        "attacks": 10
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 67668,
+        "kills": 1,
+        "heal": 54,
+        "taken": 54,
+        "attacks": 35
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 146941,
+        "kills": 5,
+        "heal": 862,
+        "taken": 926,
+        "attacks": 55
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 9161,
+        "kills": 0,
+        "heal": 255,
+        "taken": 255,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 241986,
+        "kills": 3,
+        "heal": 248,
+        "taken": 248,
+        "attacks": 22
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 201951,
+        "kills": 1,
+        "heal": 1192,
+        "taken": 1192,
+        "attacks": 50
+      }
+    ]
+  },
+  {
+    "bossId": "boss_5",
+    "name": "卢西恩，“猩红血钻”",
+    "route": "破冰",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 12000000,
+    "damage": 289489,
+    "share": 2.412410159241874,
+    "targetDamage": 3000000,
+    "targetShare": 25,
+    "ppBossDamage": 289489.21910902485,
+    "freezeSeconds": 8.533333333333314,
+    "breakCold": 0,
+    "breakFrozen": 30,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 3,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 8.533333333333314,
+    "freezeCoveragePct": 14.222222222222388,
+    "totalDamageEventsOnBoss": 245,
+    "bossAttackHitsOnAllies": 24,
+    "bossSkillLikeHits": 16,
+    "allyHpRemoved": 7279.300000000002,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "银灰": 57748.063593007624,
+      "锏": 50090.48791250028,
+      "雪猎": 36111.74264999479,
+      "灵知": 23286.887189978734,
+      "圣聆初雪": 106874.29252355173,
+      "凛御银灰": 3418.944000000134,
+      "初雪": 11958.80123999156
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 46490,
+        "kills": 1,
+        "heal": 271,
+        "taken": 271,
+        "attacks": 19
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 16309,
+        "kills": 0,
+        "heal": 1122,
+        "taken": 1575,
+        "attacks": 23
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 4721,
+        "kills": 0,
+        "heal": 563,
+        "taken": 603,
+        "attacks": 6
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 31325,
+        "kills": 0,
+        "heal": 787,
+        "taken": 787,
+        "attacks": 35
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 95340,
+        "kills": 3,
+        "heal": 2218,
+        "taken": 2218,
+        "attacks": 46
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 5006,
+        "kills": 0,
+        "heal": 180,
+        "taken": 180,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 130229,
+        "kills": 3,
+        "heal": 1115,
+        "taken": 1115,
+        "attacks": 23
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 56870,
+        "kills": 2,
+        "heal": 529,
+        "taken": 529,
+        "attacks": 10
+      }
+    ]
+  },
+  {
+    "bossId": "boss_5",
+    "name": "卢西恩，“猩红血钻”",
+    "route": "永冻",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 12000000,
+    "damage": 409527,
+    "share": 3.4127287220816904,
+    "targetDamage": 3000000,
+    "targetShare": 25,
+    "ppBossDamage": 409527.44664980285,
+    "freezeSeconds": 48.46666666666648,
+    "breakCold": 0,
+    "breakFrozen": 0,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 3,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 48.46666666666648,
+    "freezeCoveragePct": 80.77777777777861,
+    "totalDamageEventsOnBoss": 295,
+    "bossAttackHitsOnAllies": 25,
+    "bossSkillLikeHits": 16,
+    "allyHpRemoved": 7552.300000000002,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "银灰": 62682.51531661302,
+      "锏": 65473.28805000521,
+      "雪猎": 43110.35714998841,
+      "灵知": 44843.29470003024,
+      "圣聆初雪": 165624.63393315114,
+      "凛御银灰": 4688.376000000164,
+      "初雪": 23104.981500014663
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 53488,
+        "kills": 1,
+        "heal": 271,
+        "taken": 271,
+        "attacks": 19
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 27490,
+        "kills": 0,
+        "heal": 1158,
+        "taken": 1998,
+        "attacks": 23
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 4721,
+        "kills": 0,
+        "heal": 563,
+        "taken": 603,
+        "attacks": 6
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 53553,
+        "kills": 1,
+        "heal": 787,
+        "taken": 787,
+        "attacks": 35
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 100113,
+        "kills": 4,
+        "heal": 1942,
+        "taken": 1942,
+        "attacks": 46
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 6276,
+        "kills": 0,
+        "heal": 180,
+        "taken": 180,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 189471,
+        "kills": 1,
+        "heal": 1241,
+        "taken": 1241,
+        "attacks": 23
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 72253,
+        "kills": 2,
+        "heal": 529,
+        "taken": 529,
+        "attacks": 10
+      }
+    ]
+  },
+  {
+    "bossId": "boss_6",
+    "name": "阿利斯泰尔，帝国余晖",
+    "route": "破冰",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 15920000,
+    "damage": 341619,
+    "share": 2.1458498490304714,
+    "targetDamage": 3980000,
+    "targetShare": 25,
+    "ppBossDamage": 341619.29596565105,
+    "freezeSeconds": 13.499999999999963,
+    "breakCold": 0,
+    "breakFrozen": 45,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 2,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 13.499999999999963,
+    "freezeCoveragePct": 22.500000000000256,
+    "totalDamageEventsOnBoss": 362,
+    "bossAttackHitsOnAllies": 12,
+    "bossSkillLikeHits": 9,
+    "allyHpRemoved": 10663.699999999999,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 80531.36745000817,
+      "银灰": 50633.87599298544,
+      "雪猎": 52719.79309998453,
+      "灵知": 36432.78299997561,
+      "圣聆初雪": 116697.34442269988,
+      "凛御银灰": 4604.131999997422
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 52720,
+        "kills": 0,
+        "heal": 1269,
+        "taken": 1269,
+        "attacks": 37
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 4184,
+        "kills": 0,
+        "heal": 1162,
+        "taken": 1162,
+        "attacks": 5
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 40818,
+        "kills": 0,
+        "heal": 2512,
+        "taken": 2512,
+        "attacks": 32
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 112562,
+        "kills": 2,
+        "heal": 1038,
+        "taken": 1308,
+        "attacks": 52
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 7012,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 138218,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 20
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 136615,
+        "kills": 2,
+        "heal": 4413,
+        "taken": 4413,
+        "attacks": 47
+      }
+    ]
+  },
+  {
+    "bossId": "boss_6",
+    "name": "阿利斯泰尔，帝国余晖",
+    "route": "永冻",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 15920000,
+    "damage": 530399,
+    "share": 3.331652945304575,
+    "targetDamage": 3980000,
+    "targetShare": 25,
+    "ppBossDamage": 530399.1488924883,
+    "freezeSeconds": 52.99999999999955,
+    "breakCold": 0,
+    "breakFrozen": 0,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 2,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 52.99999999999955,
+    "freezeCoveragePct": 88.33333333333384,
+    "totalDamageEventsOnBoss": 432,
+    "bossAttackHitsOnAllies": 14,
+    "bossSkillLikeHits": 9,
+    "allyHpRemoved": 10258.8,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 112379.11475005932,
+      "银灰": 60869.066949974746,
+      "雪猎": 78375.711199997,
+      "灵知": 65300.536799978465,
+      "圣聆初雪": 208095.25519248098,
+      "凛御银灰": 5379.463999997824
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 78376,
+        "kills": 0,
+        "heal": 1105,
+        "taken": 1105,
+        "attacks": 37
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 4184,
+        "kills": 0,
+        "heal": 2308,
+        "taken": 2546,
+        "attacks": 5
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 69480,
+        "kills": 0,
+        "heal": 1174,
+        "taken": 1174,
+        "attacks": 32
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 123426,
+        "kills": 2,
+        "heal": 1218,
+        "taken": 1218,
+        "attacks": 52
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 7787,
+        "kills": 1,
+        "heal": 921,
+        "taken": 921,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 228975,
+        "kills": 1,
+        "heal": 1024,
+        "taken": 1024,
+        "attacks": 20
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 167216,
+        "kills": 2,
+        "heal": 2271,
+        "taken": 2271,
+        "attacks": 47
+      }
+    ]
+  },
+  {
+    "bossId": "boss_7",
+    "name": "“萨米的意志”",
+    "route": "破冰",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 16000000,
+    "damage": 465829,
+    "share": 2.911431101693376,
+    "targetDamage": 4000000,
+    "targetShare": 25,
+    "ppBossDamage": 465828.97627094015,
+    "freezeSeconds": 13.766666666666628,
+    "breakCold": 0,
+    "breakFrozen": 46,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 4,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 13.766666666666628,
+    "freezeCoveragePct": 22.944444444444706,
+    "totalDamageEventsOnBoss": 377,
+    "bossAttackHitsOnAllies": 35,
+    "bossSkillLikeHits": 5,
+    "allyHpRemoved": 5963.950000000001,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 148968.73727497086,
+      "银灰": 75835.11248100363,
+      "雪猎": 83009.85262497701,
+      "灵知": 30113.725499998778,
+      "圣聆初雪": 120346.57238998823,
+      "凛御银灰": 7554.976000001654
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 88615,
+        "kills": 1,
+        "heal": 229,
+        "taken": 229,
+        "attacks": 37
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 18337,
+        "kills": 0,
+        "heal": 1427,
+        "taken": 1427,
+        "attacks": 13
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 41491,
+        "kills": 3,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 36
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 119325,
+        "kills": 4,
+        "heal": 2788,
+        "taken": 2788,
+        "attacks": 55
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 7555,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 137825,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 23
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 148969,
+        "kills": 0,
+        "heal": 1520,
+        "taken": 1520,
+        "attacks": 48
+      }
+    ]
+  },
+  {
+    "bossId": "boss_7",
+    "name": "“萨米的意志”",
+    "route": "永冻",
+    "seed": 20261117,
+    "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+    "timeGameSeconds": 60,
+    "timeWallAt2x": 30,
+    "totalBossHp": 16000000,
+    "damage": 625688,
+    "share": 3.9105468845784546,
+    "targetDamage": 4000000,
+    "targetShare": 25,
+    "ppBossDamage": 625687.5015325528,
+    "freezeSeconds": 50.56666666666636,
+    "breakCold": 0,
+    "breakFrozen": 0,
+    "routeExtraDamage": 0,
+    "deaths": 0,
+    "leaks": 4,
+    "survivors": 8,
+    "allGolden": true,
+    "allModules": true,
+    "hasEquipmentForAll": true,
+    "hasMatureGear": false,
+    "upstreamErrorCount": 0,
+    "execStatus": "UPSTREAM_REFERENCE_ONLY",
+    "formalAccepted": false,
+    "hasBoss": true,
+    "actuallyDeployed": 8,
+    "firstBossTime": 0,
+    "bossPresentSeconds": 59.999999999999154,
+    "bossFrozenSeconds": 50.56666666666636,
+    "freezeCoveragePct": 84.27777777777845,
+    "totalDamageEventsOnBoss": 418,
+    "bossAttackHitsOnAllies": 35,
+    "bossSkillLikeHits": 4,
+    "allyHpRemoved": 5298.700000000001,
+    "sourceVersion": "上游固定提交参考",
+    "equipmentProfile": "冰冻联动优先_纯探索配装",
+    "gearRuntimeMatched": true,
+    "runtimeGearAudit": [
+      {
+        "name": "雪猎",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "极光",
+        "wanted": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "observed": [
+          "chess_item_3_09_e_b",
+          "chess_item_6_06_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "灵知",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "银灰",
+        "wanted": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "observed": [
+          "chess_item_3_10_e_b",
+          "chess_item_3_05_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "凛御银灰",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "圣聆初雪",
+        "wanted": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "observed": [
+          "chess_item_6_06_e_b",
+          "chess_item_5_02_e_b"
+        ],
+        "matched": true
+      },
+      {
+        "name": "锏",
+        "wanted": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "observed": [
+          "chess_item_5_02_e_b",
+          "chess_item_3_10_e_b"
+        ],
+        "matched": true
+      }
+    ],
+    "gearShopAudit": [
+      {
+        "unit": "雪猎",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "雪猎",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_3_09_e_b",
+        "name": "坚固维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "极光",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "灵知",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "银灰",
+        "id": "chess_item_3_05_e_b",
+        "name": "迅捷作战粮",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 3
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "凛御银灰",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_6_06_e_b",
+        "name": "耶拉冈德之泪",
+        "shopExcluded": false,
+        "requiresBondId": "kjeragShip",
+        "tier": 6
+      },
+      {
+        "unit": "圣聆初雪",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_5_02_e_b",
+        "name": "谢拉格不融冰",
+        "shopExcluded": false,
+        "requiresBondId": null,
+        "tier": 5
+      },
+      {
+        "unit": "锏",
+        "id": "chess_item_3_10_e_b",
+        "name": "加速维式重锤",
+        "shopExcluded": true,
+        "requiresBondId": null,
+        "tier": 3
+      }
+    ],
+    "positionPolicy": "V3.8参考站位中银灰单点合法化 [3,6]→[4,8]",
+    "perOperatorBossDamage": {
+      "锏": 184184.83864999563,
+      "银灰": 88445.75629402697,
+      "雪猎": 104141.59559996799,
+      "灵知": 50830.8372000549,
+      "圣聆初雪": 188923.32178850472,
+      "凛御银灰": 9161.152000002563
+    },
+    "reasons": "[\"V4.3候选装备为探索上限，不等于可获得的成熟装备；经济合法性未核\",\"成熟装备配置及合法经济来源未验证\",\"自定义定稿系数、精锐差分、盟约与Boss成长未完成\"]",
+    "operatorStats": [
+      {
+        "id": 1,
+        "uid": 1,
+        "defId": "custom_kjerag_01_b",
+        "name": "雪猎",
+        "kind": "op",
+        "dmg": 108798,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 38
+      },
+      {
+        "id": 2,
+        "uid": 2,
+        "defId": "custom_kjerag_02_b",
+        "name": "初雪",
+        "kind": "op",
+        "dmg": 0,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 3,
+        "uid": 3,
+        "defId": "custom_kjerag_03_b",
+        "name": "极光",
+        "kind": "op",
+        "dmg": 18501,
+        "kills": 2,
+        "heal": 1421,
+        "taken": 1422,
+        "attacks": 13
+      },
+      {
+        "id": 4,
+        "uid": 4,
+        "defId": "custom_kjerag_04_b",
+        "name": "灵知",
+        "kind": "op",
+        "dmg": 61879,
+        "kills": 1,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 36
+      },
+      {
+        "id": 5,
+        "uid": 5,
+        "defId": "custom_kjerag_05_b",
+        "name": "银灰",
+        "kind": "op",
+        "dmg": 131021,
+        "kills": 4,
+        "heal": 2357,
+        "taken": 2357,
+        "attacks": 55
+      },
+      {
+        "id": 6,
+        "uid": 6,
+        "defId": "custom_kjerag_06_b",
+        "name": "凛御银灰",
+        "kind": "op",
+        "dmg": 9161,
+        "kills": 0,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 0
+      },
+      {
+        "id": 7,
+        "uid": 7,
+        "defId": "custom_kjerag_07_b",
+        "name": "圣聆初雪",
+        "kind": "op",
+        "dmg": 206443,
+        "kills": 2,
+        "heal": 0,
+        "taken": 0,
+        "attacks": 23
+      },
+      {
+        "id": 8,
+        "uid": 8,
+        "defId": "custom_kjerag_08_b",
+        "name": "锏",
+        "kind": "op",
+        "dmg": 184185,
+        "kills": 0,
+        "heal": 1520,
+        "taken": 1520,
+        "attacks": 49
+      }
+    ]
+  }
+]

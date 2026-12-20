@@ -1,0 +1,1113 @@
+{
+  "scope": "isolated native price and weight evaluation",
+  "priceChecks": [
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_5_03_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_5_07_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_5_12_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_5_15_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_6_01_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_6_04_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_6_08_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_6_09_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_6_11_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_6_13_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_6_17_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_6_18_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_char_6_19_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_x_weishu_playtest_haruka_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_x_weishu_playtest_logos_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_x_weishu_playtest_phatm2_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_x_weishu_rc1_op_107_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_x_weishu_rc1_op_110_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_x_weishu_rc1_op_114_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_training_1",
+      "id": "chess_x_weishu_rc1_op_118_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_5_03_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_5_07_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_5_12_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_5_15_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_6_01_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_6_04_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_6_08_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_6_09_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_6_11_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_6_13_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_6_17_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_6_18_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_char_6_19_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_x_weishu_playtest_haruka_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_x_weishu_playtest_logos_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_x_weishu_playtest_phatm2_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_x_weishu_rc1_op_107_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_x_weishu_rc1_op_110_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_x_weishu_rc1_op_114_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_funny",
+      "id": "chess_x_weishu_rc1_op_118_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_5_03_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_5_07_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_5_12_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_5_15_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_6_01_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_6_04_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_6_08_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_6_09_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_6_11_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_6_13_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_6_17_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_6_18_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_char_6_19_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_x_weishu_playtest_haruka_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_x_weishu_playtest_logos_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_x_weishu_playtest_phatm2_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_x_weishu_rc1_op_107_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_x_weishu_rc1_op_110_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_x_weishu_rc1_op_114_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_normal",
+      "id": "chess_x_weishu_rc1_op_118_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_5_03_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_5_07_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_5_12_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_5_15_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_6_01_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_6_04_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_6_08_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_6_09_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_6_11_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_6_13_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_6_17_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_6_18_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_char_6_19_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_x_weishu_playtest_haruka_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_x_weishu_playtest_logos_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_x_weishu_playtest_phatm2_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_x_weishu_rc1_op_107_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_x_weishu_rc1_op_110_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_x_weishu_rc1_op_114_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_hard",
+      "id": "chess_x_weishu_rc1_op_118_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_5_03_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_5_07_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_5_12_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_5_15_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_6_01_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_6_04_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_6_08_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_6_09_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_6_11_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_6_13_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_6_17_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_6_18_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_char_6_19_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_x_weishu_playtest_haruka_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_x_weishu_playtest_logos_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_x_weishu_playtest_phatm2_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_x_weishu_rc1_op_107_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_x_weishu_rc1_op_110_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_x_weishu_rc1_op_114_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_single_abyss",
+      "id": "chess_x_weishu_rc1_op_118_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_5_03_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_5_07_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_5_12_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_5_15_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_6_01_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_6_04_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_6_08_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_6_09_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_6_11_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_6_13_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_6_17_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_6_18_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_char_6_19_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_x_weishu_playtest_haruka_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_x_weishu_playtest_logos_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_x_weishu_playtest_phatm2_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_x_weishu_rc1_op_107_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_x_weishu_rc1_op_110_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_x_weishu_rc1_op_114_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_funny",
+      "id": "chess_x_weishu_rc1_op_118_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_5_03_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_5_07_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_5_12_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_5_15_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_6_01_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_6_04_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_6_08_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_6_09_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_6_11_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_6_13_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_6_17_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_6_18_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_char_6_19_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_x_weishu_playtest_haruka_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_x_weishu_playtest_logos_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_x_weishu_playtest_phatm2_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_x_weishu_rc1_op_107_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_x_weishu_rc1_op_110_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_x_weishu_rc1_op_114_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_normal",
+      "id": "chess_x_weishu_rc1_op_118_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_5_03_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_5_07_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_5_12_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_5_15_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_6_01_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_6_04_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_6_08_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_6_09_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_6_11_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_6_13_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_6_17_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_6_18_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_char_6_19_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_x_weishu_playtest_haruka_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_x_weishu_playtest_logos_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_x_weishu_playtest_phatm2_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_x_weishu_rc1_op_107_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_x_weishu_rc1_op_110_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_x_weishu_rc1_op_114_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_hard",
+      "id": "chess_x_weishu_rc1_op_118_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_5_03_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_5_07_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_5_12_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_5_15_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_6_01_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_6_04_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_6_08_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_6_09_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_6_11_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_6_13_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_6_17_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_6_18_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_char_6_19_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_x_weishu_playtest_haruka_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_x_weishu_playtest_logos_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_x_weishu_playtest_phatm2_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_x_weishu_rc1_op_107_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_x_weishu_rc1_op_110_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_x_weishu_rc1_op_114_a",
+      "price": 3
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "id": "chess_x_weishu_rc1_op_118_a",
+      "price": 3
+    }
+  ],
+  "weightChecks": [
+    {
+      "major": "lateranoShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "lateranoShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "lateranoShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "yanShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "yanShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "yanShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "kjeragShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "kjeragShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "kjeragShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "victoriaShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "victoriaShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "victoriaShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "sargonShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "sargonShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "sargonShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "egirShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "egirShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "egirShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "siracusaShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "siracusaShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "siracusaShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "kazimierzShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "kazimierzShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "kazimierzShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "lethaniaShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "lethaniaShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "lethaniaShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "iberiaShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "iberiaShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "iberiaShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    },
+    {
+      "major": "ursusShip",
+      "count": 0,
+      "majorRate": 1,
+      "investorRate": 0.6
+    },
+    {
+      "major": "ursusShip",
+      "count": 3,
+      "majorRate": 1.25,
+      "investorRate": 0.6
+    },
+    {
+      "major": "ursusShip",
+      "count": 6,
+      "majorRate": 1.6,
+      "investorRate": 0.6
+    }
+  ],
+  "stockFeedback": {
+    "target": "chess_char_1_01_a",
+    "baseline": 24,
+    "afterPurchase": 24,
+    "own": 25.200000000000003,
+    "other": 24,
+    "remaining": 0
+  }
+}

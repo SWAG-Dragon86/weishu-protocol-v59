@@ -1,0 +1,18 @@
+﻿{
+    "p1CombatUsedFakeBattle":  true,
+    "formalNatural300BossAccepted":  0,
+    "p1EconomicBattleLinkProbes":  8,
+    "p0Transactions":  12,
+    "custom22RouteEffectsImplemented":  0,
+    "schema":  "weishu.v56.p1p2.combined/1",
+    "endRound":  30,
+    "nativeBossResearchBattles":  28,
+    "success":  true,
+    "pilotEconomicBattleUsedNative":  true,
+    "p0HiddenBranchScenarios":  3,
+    "bossResearchInput":  "predefined, unlinked experimental 300-layer builds",
+    "p1PairedMatchPaths":  48,
+    "note":  "ALL modules executed, but bespoke routes, real PvE survival and 300 natural layers remain unverified. Do not claim formal balance acceptance.",
+    "bridgeType":  "R30 ordinary native Battle, natural Match inventory",
+    "p1PairedPlayers":  96
+}

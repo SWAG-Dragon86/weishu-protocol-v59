@@ -2,11 +2,13 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 
-const require=createRequire(new URL('../运行环境/v59-rc1-engine/package.json',import.meta.url));
+const playtest=process.argv.includes('--human-playtest');
+const engine=new URL(playtest?'../运行环境/v59-rc3-human-playtest-engine/v59-trait-v12-engine/':'../运行环境/v59-rc1-engine/',import.meta.url);
+const require=createRequire(new URL('package.json',engine));
 const puppeteer=require('puppeteer-core');
 process.env.CHROME_PATH ||= 'C:/Program Files/Google/Chrome/Application/chrome.exe';
-const { Client,startRealServer }=await import('../运行环境/v59-rc1-engine/test/e2e/client.mjs');
-const file=new URL('../reports/v59-rc2/rosa-browser.json',import.meta.url);
+const { Client,startRealServer }=await import(new URL('test/e2e/client.mjs',engine));
+const file=new URL(playtest?'../reports/v59-rc3-human-playtest/rosa-live-browser.json':'../reports/v59-rc2/rosa-browser.json',import.meta.url);
 const report={scope:'CONTROLLED_ROSA_BATTLE_RECONNECT',passed:false,events:[]};
 const clients=[];
 let server;
@@ -87,6 +89,17 @@ try{
   const start=await Promise.all([host,elite].map(state));
   assert.ok(start.every(s=>s.round===2&&s.phase==='PREP'));
   await ready();
+  if(playtest){
+    const live=await Promise.all([host,elite].map(async (client,i)=>{
+      await client.page.waitForFunction(base=>{
+        const pub=globalThis.__SP__?.store.get().match.public;
+        const chip=document.querySelector('.bslot[data-bond="ursusShip"]');
+        return pub?.phase==='COMBAT' && Number(chip?.innerText.trim().split('\n')[0])>=base+2;
+      },{timeout:20000},start[i].layers);
+      return await state(client);
+    }));
+    report.events.push({type:'server-battle-layers-visible',live});
+  }
   await thirdRound();
   const after=await Promise.all([host,elite].map(state));
   for(let i=0;i<2;i++){

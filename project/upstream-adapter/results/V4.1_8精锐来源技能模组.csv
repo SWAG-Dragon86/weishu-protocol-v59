@@ -1,0 +1,9 @@
+﻿干员,原版来源,原版阶位,原卡ID,映射ID,技能ID,模组ID,模组等级,校验范围
+雪猎,current,3,chess_char_3_11_b,custom_kjerag_01_b,skchr_snhunt_2,uniequip_002_snhunt,1,来源记录存在，原生效果未运行
+初雪,act1,4,chess_char_4_03_b,custom_kjerag_02_b,skchr_slbell_2,uniequip_002_slbell,1,来源记录存在，原生效果未运行
+极光,act1,3,chess_char_3_02_b,custom_kjerag_03_b,skchr_aurora_2,uniequip_002_aurora,1,来源记录存在，原生效果未运行
+灵知,current,4,chess_char_4_13_b,custom_kjerag_04_b,skchr_gnosis_2,uniequip_002_gnosis,1,来源记录存在，原生效果未运行
+银灰,act1,5,chess_char_5_14_b,custom_kjerag_05_b,skchr_svrash_3,uniequip_002_svrash,1,来源记录存在，原生效果未运行
+凛御银灰,current,5,chess_char_5_14_b,custom_kjerag_06_b,skchr_svash2_2,uniequip_002_svash2,1,来源记录存在，原生效果未运行
+圣聆初雪,current,6,chess_char_6_02_b,custom_kjerag_07_b,skchr_sbell2_3,uniequip_002_sbell2,3,来源记录存在，原生效果未运行
+锏,current,6,chess_char_6_19_b,custom_kjerag_08_b,skchr_blkkgt_3,uniequip_002_blkkgt,3,来源记录存在，原生效果未运行

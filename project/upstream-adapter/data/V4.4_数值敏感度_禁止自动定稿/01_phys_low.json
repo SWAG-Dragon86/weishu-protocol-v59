@@ -1,0 +1,17 @@
+{
+  "name": "01_phys_low",
+  "status": "仅研究候选，不能定稿",
+  "purpose": "物理破冰低值与永冻低值",
+  "break": {
+    "damageType": "phys",
+    "kAt200": 20,
+    "growthPerLayer": 0.2
+  },
+  "eternal": {
+    "dpsAt200": 20000,
+    "growthPerLayer": 100
+  },
+  "virtualFreeze": {
+    "degenFinisherColdSeconds": 1.5
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "source": "sganggs/Stronghold-Protocol @ 55f528e9fc4872388360ee85e13eca8594856204",
+  "sourceBlobs": {
+    "current": "20ab6aeecd4e210daf4200e1d0944c96fcbf942b",
+    "act1": "4d1af6ebd88634a245a2a4a3381ba658365b2ef2"
+  },
+  "note": "真实原版模块记录摘录；包含模块数值属性和文本。证明有真实静态数值，不证明整套模块脚本已在本项目引擎中生效；用户自定义机制仍覆盖冲突规则。",
+  "entries": [
+    {
+      "name": "雪猎",
+      "selectedSkillName": "风雪连弩",
+      "initialSP": 7,
+      "costSP": 14,
+      "skillDurationRaw": 0,
+      "durationNote": "0/-1需按脚本实际执行，不推断为立即结束",
+      "moduleName": "过去的狩猎",
+      "moduleLevel": 1,
+      "moduleAttributeIncrease": {
+        "maxHp": 140,
+        "atk": 50
+      },
+      "moduleTraitOrEffect": "子弹数量为空时下次装填额外加装1发子弹",
+      "moduleTalentNote": ""
+    },
+    {
+      "name": "初雪",
+      "selectedSkillName": "自然震慑",
+      "initialSP": 16,
+      "costSP": 40,
+      "skillDurationRaw": 18,
+      "durationNote": "",
+      "moduleName": "“续针”",
+      "moduleLevel": 1,
+      "moduleAttributeIncrease": {
+        "maxHp": 100,
+        "aspd": 4
+      },
+      "moduleTraitOrEffect": "并对目标造成10％虚弱效果，持续2秒",
+      "moduleTalentNote": ""
+    },
+    {
+      "name": "极光",
+      "selectedSkillName": "人工降雪",
+      "initialSP": 10,
+      "costSP": 20,
+      "skillDurationRaw": 0,
+      "durationNote": "0/-1需按脚本实际执行，不推断为立即结束",
+      "moduleName": "盾用摄制模块",
+      "moduleLevel": 1,
+      "moduleAttributeIncrease": {
+        "maxHp": 250,
+        "atk": 60
+      },
+      "moduleTraitOrEffect": "缓慢回复技力，只有阻挡敌人时恢复技力回复速度",
+      "moduleTalentNote": ""
+    },
+    {
+      "name": "灵知",
+      "selectedSkillName": "零度爆发",
+      "initialSP": 0,
+      "costSP": 7,
+      "skillDurationRaw": -1,
+      "durationNote": "0/-1需按脚本实际执行，不推断为立即结束",
+      "moduleName": "“誓言”",
+      "moduleLevel": 1,
+      "moduleAttributeIncrease": {
+        "maxHp": 105,
+        "atk": 15,
+        "def": 15
+      },
+      "moduleTraitOrEffect": "并对目标造成10％虚弱效果，持续2秒",
+      "moduleTalentNote": ""
+    },
+    {
+      "name": "银灰",
+      "selectedSkillName": "真银斩",
+      "initialSP": 60,
+      "costSP": 90,
+      "skillDurationRaw": 26,
+      "durationNote": "",
+      "moduleName": "雪境羽兽护理套组",
+      "moduleLevel": 1,
+      "moduleAttributeIncrease": {
+        "maxHp": 190,
+        "atk": 45
+      },
+      "moduleTraitOrEffect": "攻击附带10%攻击力的法术伤害",
+      "moduleTalentNote": ""
+    },
+    {
+      "name": "凛御银灰",
+      "selectedSkillName": "御敌的锋锐",
+      "initialSP": 8,
+      "costSP": 17,
+      "skillDurationRaw": 0,
+      "durationNote": "0/-1需按脚本实际执行，不推断为立即结束",
+      "moduleName": "邀约",
+      "moduleLevel": 1,
+      "moduleAttributeIncrease": {
+        "maxHp": 190,
+        "atk": 40
+      },
+      "moduleTraitOrEffect": "首次部署时，待部署区最左侧的干员部署费用-4",
+      "moduleTalentNote": "模组还修改天赋，详细数值需在完整Record中读取"
+    },
+    {
+      "name": "圣聆初雪",
+      "selectedSkillName": "群山俯首",
+      "initialSP": 35,
+      "costSP": 53,
+      "skillDurationRaw": 35,
+      "durationNote": "",
+      "moduleName": "千分之一的心",
+      "moduleLevel": 3,
+      "moduleAttributeIncrease": {
+        "atk": 75,
+        "def": 38
+      },
+      "moduleTraitOrEffect": "范围内敌人越多造成的伤害越高（最高提升15%）",
+      "moduleTalentNote": "模组天赋：攻击范围地面积雪，每5秒叠层；第3级积雪伤害攻击力105%，减速12%，最高5层。"
+    },
+    {
+      "name": "锏",
+      "selectedSkillName": "归于宁静",
+      "initialSP": 15,
+      "costSP": 33,
+      "skillDurationRaw": 0,
+      "durationNote": "0/-1需按脚本实际执行，不推断为立即结束",
+      "moduleName": "“过往的注脚”",
+      "moduleLevel": 3,
+      "moduleAttributeIncrease": {
+        "maxHp": 120,
+        "atk": 50,
+        "def": 50
+      },
+      "moduleTraitOrEffect": "技能造成的伤害提升10%",
+      "moduleTalentNote": "天赋：10%几率使攻击力提升至175%，目标战栗5秒"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+﻿V5.4.2 P0 Windows launcher repair notes
+
+Fixed: the three top-level .cmd launchers now use CRLF (Windows CMD line endings)
+       and contain ASCII-only commands, no UTF-8 BOM.
+Fixed: PowerShell verifies the generated ZIP before writing an ASCII success flag.
+Fixed: the launcher refuses false SUCCESS if the flag is absent.
+Fixed: both game server launchers use a PowerShell helper to find Node.js 22+.
+Unchanged: V5.4.1 P0 gameplay logic, SSOT, original 143 tests and native test scripts.
+
+1. Extract the entire ZIP into a NEW directory. Do not mix versions.
+2. Double-click '开始测试.cmd' in the OUTER folder.
+3. Only SUCCESS after the tests means upload 'V5.4.2_P0_TEST_RESULTS.zip'.
+4. If FAILED upload 'V5.4.2_P0_DIAGNOSTICS.zip'. If no diagnostic ZIP appears,
+   copy the text in the command window.
+5. If Windows blocks .cmd, right-click ZIP -> Properties -> Unblock before extracting.
+
+Important: The 100 planned continuous matches use the upstream FakeBattle placeholder.
+They do NOT validate real Boss damage, the full endless content, or 300-layer acceptance.
+This version was statically checked and Node 143 tests run on Linux. Windows CMD
+and Windows PowerShell cannot be executed in this environment.

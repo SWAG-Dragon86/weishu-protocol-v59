@@ -1,39 +1,42 @@
-V5.9 开发副本请从 [V5.9 使用与验收说明](V5.9_README.md) 开始。
+# 卫戍协议 V5.9 · 经济 V2 真人试玩
 
-# 卫戍协议自定义工程 V5.8
+这是自定义卫戍协议的私有开发仓库。当前电脑端和手机版使用相同的经济 V2 候选配置。
 
-本工程在固定的 Stronghold-Protocol 上游上运行自定义对局。Node.js 提供 HTTP、WebSocket、房间与对局调度，浏览器客户端运行原版界面与 V5.8 进化组件。研究与验收使用 JavaScript，部分历史数据整理使用 Python。
+## 下载与游玩
 
-## Windows 启动
+- [在线手机及电脑试玩](https://game-production-b6a3b1f3.up.railway.app/?board=2d)
+- [Windows 完整试玩包及测试证据](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases)
 
-- 双击 `启动游戏.cmd` 进入 V5.8 自定义模式。
-- 双击 `启动原版对照.cmd` 使用同一上游副本运行对照模式。服务地址以命令窗口提示为准，通常是 [本机 3000 端口](http://localhost:3000/)。
-- 双击 `开始测试.cmd` 执行当前完整 P0–P2 流程，约束检查通过后在包根生成 `V5.8_P0P2_RESULTS.zip`。正式 300 层 Boss 验收状态单独写入 JSON。
-- `历史测试_V5.3.3.cmd` 和 `project/双击这里_V5.*.cmd` 对应旧版本。历史启动器的输出按各版本命名。
+将 Windows 完整试玩包解压到本地，双击 `启动经济V2试玩.cmd`。服务器就绪后自动打开浏览器。默认端口27592，支持同一房间的四人联机。
 
-需要 Windows PowerShell 5.1、Node.js 22 或兼容更新版。完整包内含便携 Node.js 22.16.0、上游副本与 Node 依赖。游戏入口在浏览器依赖缺少时运行随附的 `tools/vendor.mjs`。补装上游依赖时进入 `project/Stronghold-Protocol/`，使用该目录的锁文件执行 `npm ci --no-audit --no-fund`。固定上游标识是 `55f528e9fc4872388360ee85e13eca8594856204`。游戏素材的就绪程度取决于现有包，完整美术与音频未纳入本轮验证。
+## 当前经济参数
 
-## 开发与验证
+| 项目 | 固定试玩候选 |
+|---|---|
+| 基础收入 | R1至R5为6至10，随后每两回合增加1，R15起15 |
+| 升本费用 | 5 / 7 / 10 / 10 / 10，每回合降1 |
+| 普通干员 | 购买3，出售1 |
+| 基础免费刷新 | R15起每回合5次 |
+| 投资人权重 | 0.60 |
+| 激活大盟约权重 | 1.25 |
+| 大盟约六名成员权重 | 1.60 |
+| 个人出售反馈 | 1.05 |
 
-各命令从 `project/` 执行，可先将便携 Node 的目录加入当前 PowerShell 会话的 PATH。
+经济 V2 摘要 `45a2f61fe09b53dfafba71eaadde0cfb0d1fe4da509f03bdb8256202942a4d1d`。本轮经济研究完成32局原生对局、5829次原生 Battle 构造、301项工程回归。候选状态见 [经济 V2 验证报告](project/reports/v59-economy-v2/README.md)。
 
-```powershell
-$env:Path = (Resolve-Path '.\运行环境\node-v22.16.0-win-x64').Path + ';' + $env:Path
-node scripts/validate-ssot.mjs
-$tests = @(Get-ChildItem test,upstream-adapter\test -File -Filter '*.test.mjs' | ForEach-Object FullName)
-node --test @tests
-```
+## 开发入口
 
-完整测试的每轮输出位于 `project/results/v58-runs/<运行ID>/`。运行失败时以窗口打印的本轮诊断路径为准。包根结果 ZIP 供既有上传流程使用，记录最近一次发布的成功执行。随包历史输出见 `project/history/V5.8_原始交付输出/`。
+- `project/rc3/` 和 `project/trait-v12/` 维护自定义规则、特性及候选数值。
+- `project/scripts/` 保存构建、启动、原生验证、云端部署及研究脚本。
+- `project/Stronghold-Protocol/` 保存固定上游及适配源码，固定提交为 `55f528e9fc4872388360ee85e13eca8594856204`。
+- `project/运行环境/v59-economy-v2-engine/` 为当前电脑试玩运行时的源码、配置和客户端。
+- `project/运行环境/v59-rc3-cloud-r22-upload/` 为当前手机版的部署源码。
+- `project/data/` 保存 V5.0 锁定数据及批准来源。
 
-| 位置 | 内容 |
-| --- | --- |
-| `project/data/` | V5.0 锁定正式数据与 V4.4 审计输入 |
-| `project/src/`、`project/client-v58/` | 自定义挂接源代码、研究模块、进化界面源 |
-| `project/Stronghold-Protocol/` | 固定版本的可运行上游副本、浏览器资源及依赖 |
-| `project/scripts/`、`project/test/` | 补丁、启动器、现行及历版试验、回归 |
-| `project/upstream-adapter/` | 历代原生战斗与数据采集适配 |
-| `project/docs/`、`project/reports/` | 版本说明、审计结论、整理报告 |
-| `project/evidence/`、`project/history/`、`project/legacy/`、`project/sources/`、`project/results/` | 原始证据、历史交付、早期源码包、来源台账与执行产物 |
+开发环境使用 Node.js 22。源码 checkout 中通过当前运行时的 `package-lock.json` 安装依赖。大型模型、音频、贴图和免安装 Node.js 由私有发布附件提供，完整 Windows 包可直接运行。历史原生战斗及经济账本保存在证据附件及 Git 历史记录中。
 
-当前 V5.8 可运行经济和无尽流程，并接入了 200 层路线选择界面与原生 Match 校验。自定义卡牌审批、22 条路线战斗效果及 300 层 Boss 正式验收的状态见 [开发状态](DEVELOPMENT_STATUS.md)。模块详情见 [架构](ARCHITECTURE.md)，接手工程先读 [Codex 交接](CODEX_HANDOFF.md)。
+## 版本与来源
+
+保留原190项已批准配置与历史验收证据。经济 V2 是实际试玩候选。上游许可及来源声明随源码和试玩包保存。
+
+历史工程入口见 [V5.8 说明](README_V5.8.md) 与 [V5.9 交接](V5.9_README.md)。

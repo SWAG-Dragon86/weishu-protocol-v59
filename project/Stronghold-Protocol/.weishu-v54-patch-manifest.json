@@ -1,0 +1,16 @@
+{
+  "schema": "weishu.v54.pinned-engine-patch/1",
+  "pin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "match": "server/match/Match.js",
+  "extension": "server/match/weishuV54.mjs",
+  "patchedMatchSha256": "3e4bb10904b4cfc1d537db7ed408a6487324a43cbdf4c24863fe5e2c0e3321c6",
+  "extensionSha256": "8842d1b3bfbf11338134566cf26fb243d59b39c618a1ef71eba8a157b269e8e9",
+  "integration": "per-Match constructor env SP_WEISHU_V54=1; original disabled unless env or opts.rules.weishuV54=true",
+  "preservedUpstream": true,
+  "originalSourceChanges": [
+    "server/match/Match.js: 1 import + 1 guarded constructor hook"
+  ],
+  "dataFilesModified": 0,
+  "v54OriginalPatchedSha256": "ec77df63febde77488a416a6119c21cc18530cfedfa354d7bbe2e886ae106fbc",
+  "additivePatch": "V57+V58 live choice protocol and UI, no unapproved effects"
+}

@@ -5,6 +5,7 @@ import { assets } from './assets.js';
 import { bondEffectRecord } from './ui/bondEffect.js';
 import { formatBondEffect } from './ui/richText.js';
 import { RichText } from './ui/gameComponents.js';
+import { enemyIconUrl, skillRecordIconUrl, subProfIconUrl } from './ui/assetUrls.js';
 import { anchorAdjustment } from '/sim/weishuRc3Curve.js';
 
 const display = value => Number.isFinite(value) ? new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 6 }).format(value) : '—';
@@ -49,6 +50,17 @@ export function RouteDescription({ id, layers }) {
   const curve = config?.weishuRC1?.routes[id];
   const catalog = routeDescriptions(id);
   if (!curve || !catalog) return null;
+  const fury = id === 'legacy_rule_020' && config.weishuHumanPlaytest?.sargonFury;
+  if (fury) {
+    const speed = Math.max(200,layers) * fury.aspdPerLayer;
+    const attack = fury.atkBase + Math.max(200,layers) * fury.atkPerLayer;
+    return html`<div class="weishu-info-route" data-route-detail=${id}>
+      <p>每名萨尔贡干员独立积攒战意。普攻命中 +${fury.attack}，发动主动技能 +${fury.skill}，被敌人攻击扣血 +${fury.hit}。
+        战意达到 ${fury.threshold} 进入 ${fury.duration} 秒狂暴，期间停止积攒。</p>
+      <p>${layers < 200 ? '200 层预览' : '当前层数'} · 常驻攻速 +${display(speed)} 点 · 狂暴总加成 +${display(speed+fury.furyAspd)} 点。</p>
+      <p>狂暴攻击力 +${display(100*attack)}% · 直接物理和法术伤害吸血 ${fury.lifesteal*100}% · 获得抵抗。实际总攻速受引擎上限限制。</p>
+    </div>`;
+  }
   const [name, unit] = routeKeys[id] ?? ['效果系数', ''];
   const at = Math.max(200, layers);
   const value = routeNumberAt(curve, at);
@@ -70,7 +82,36 @@ const entryName = (id, fallback) => {
 };
 const countOf = entry => entry?.count ?? 0;
 
-export function WeishuCovenantInfo({ strip, pub, live }) {
+const iberiaAlchemyCards = ['chess_char_5_15_a', 'chess_x_weishu_rc1_op_042_a'];
+
+function iberiaAlchemyIcons(art) {
+  return iberiaAlchemyCards.flatMap(id => {
+    const card = data.lookup('chess', id);
+    return (card?.skills ?? []).map(skill => [
+      `${card.name} · ${data.localeName(skill.name)}`,
+      skillRecordIconUrl(art, skill, { empty:false }),
+      skill.skillId,
+    ]).filter(([, url]) => url);
+  });
+}
+
+export function CovenantUnitIcons({ bondId }) {
+  if (!data.get('config')?.weishuHumanPlaytest) return null;
+  const art = data.get('assets');
+  let entries = bondId === 'lethaniaShip' ? [
+    [data.localeName('“一个小节”'), enemyIconUrl(art, 'enemy_9025_aclts'), 'enemy_9025_aclts'],
+    [data.localeName('“一个乐部”'), enemyIconUrl(art, 'enemy_9026_acltm'), 'enemy_9026_acltm'],
+  ] : bondId === 'iberiaShip' ? iberiaAlchemyIcons(art) : [];
+  if (bondId === 'iberiaShip' && !entries.length) {
+    entries = [[data.localeName('炼金单元'), subProfIconUrl(art, { subProfessionId:'alchemist' }), 'alchemist']];
+  }
+  return entries.some(([, url]) => url) ? html`<div class="weishu-bond-units">
+    ${entries.filter(([, url]) => url).map(([name, url, id]) => html`
+      <span key=${id} data-unit-icon=${id}><img src=${url} alt="" width="24" height="24" />${name}</span>`)}
+  </div>` : null;
+}
+
+export function WeishuCovenantInfo({ strip, pub, live, temporary }) {
   const [open, setOpen] = useState(false);
   const [selected, setSelected] = useState('');
   const config = data.get('config');
@@ -84,8 +125,9 @@ export function WeishuCovenantInfo({ strip, pub, live }) {
   const entry = strip.bonds?.find(row => row.bondId === id);
   const original = player?.bonds?.find(row => row.bondId === id);
   const permanent = pub?.weishuEvolution?.permanentLayers?.[ownerId]?.[id] ?? original?.layers ?? states[id]?.layers ?? 0;
-  const effective = live?.[ownerId]?.[id] ?? entry?.layers ?? permanent;
-  const temporary = Math.max(0, effective - permanent);
+  const effective = Math.max(permanent, live?.[ownerId]?.[id] ?? entry?.layers ?? 0);
+  const earned = effective - permanent;
+  const pending = temporary?.[ownerId]?.[id] ?? 0;
   const state = states[id];
   const major = info.majors[id];
   const minor = info.minors[id];
@@ -94,6 +136,8 @@ export function WeishuCovenantInfo({ strip, pub, live }) {
   const nextThreshold = thresholds.find(count => count > countOf(entry));
   const effect = record && bondEffectRecord(record, data.lookup('effects', entry?.effectId || record.effectId), effective);
   const growth = config.weishuRC1?.bonds[id];
+  const finalShot = id === 'lateranoShip' && state?.chosen?.id === 'legacy_rule_013';
+  const furyChosen = id === 'sargonShip' && state?.chosen?.id === 'legacy_rule_020' && config.weishuHumanPlaytest.sargonFury;
   const rate = growth ? (effective < 200 ? growth.oldSlope : effective >= 300 ? (growth.rc3?.longSlope ?? growth.slope) :
     growth.slope + (growth.rc3?.anchorDelta ?? 0) / 100) : null;
   const value = growth ? growth.oldBase + Math.min(effective, 200) * growth.oldSlope +
@@ -117,12 +161,16 @@ export function WeishuCovenantInfo({ strip, pub, live }) {
         <header>${badge && typeof badge === 'string' && badge.startsWith('/') ? html`<img src=${badge} alt="" width="22" height="22" />` : null}
           <b>${entryName(id, major?.name ?? minor?.name)}</b><small>${status}</small></header>
         <p>${countOf(entry)} 名参与 · 激活档位 ${thresholds.join(' / ') || '—'}${nextThreshold ? ' · 下一档 ' + nextThreshold + ' 名' : ''}</p>
-        <p data-permanent=${permanent} data-temporary=${temporary} data-effective=${effective}>
-          永久 ${permanent} 层 · 本场额外 ${temporary} 层 · 有效 ${effective} 层</p>
-        ${record?.desc ? html`<${RichText} as="p" text=${record.descRaw || record.desc} />` : null}
+        ${record?.noStack ? null : html`<p data-permanent=${permanent} data-earned=${earned} data-temporary=${pending} data-effective=${effective}>
+          永久 ${permanent} 层${earned ? ` · 本场已获 +${earned} 层` : ''} · 有效 ${effective} 层
+          ${pending ? ` · 临时 +${pending} 层（待结算）` : null}</p>`}
+        ${furyChosen ? html`<p>密林血性已选定。基础攻速叠加、攻击力加成和流沙已关闭。少于六名不同成员时暂停狂暴效果。</p>` :
+          finalShot ? html`<p>终末狙击已选定。拉特兰层数不再增加技能弹药，六人档的耗弹攻击加成仍然生效。</p>` :
+          record?.desc ? html`<${RichText} as="p" text=${record.descRaw || record.desc} />` : null}
+        <${CovenantUnitIcons} bondId=${id} />
         ${minor && entry?.active && effect ? html`<${RichText} as="p" text=${formatBondEffect(effect, effective)} />` : null}
-        ${minor?.mechanism ? html`<p>${minor.mechanism}</p>` : null}
-        ${growth ? html`<p>${majorUnits[id]}：${entry?.active ? display(value) : '未启用'} · 当前区间每层 +${display(rate)}</p>` : null}
+        ${minor?.mechanism && id !== 'miraShip' ? html`<p>${minor.mechanism}</p>` : null}
+        ${growth && !finalShot && !furyChosen ? html`<p>${majorUnits[id]}：${entry?.active ? display(value) : '未启用'} · 当前区间每层 +${display(rate)}</p>` : null}
       </section>
       ${major ? html`<section>
         <header><b>进化</b><small>${evolutionStatus}</small></header>

@@ -1,0 +1,137 @@
+{
+  "schema": "weishu.v51.user-native-gear-raw/1",
+  "status": "HISTORICAL_NATIVE_EVIDENCE",
+  "sourceFileName": "V5.0_本次测试结果_发给ChatGPT(1).zip / results/native-v50/V4.3_原生14场候选装备探索结果.json",
+  "sourceSHA256": "369cf9ee39d44fcc851c1177e4d50fd8f401dbf468323c387280bb786bd47959",
+  "items": [
+    {
+      "unit": "雪猎",
+      "id": "chess_item_5_02_e_b",
+      "name": "谢拉格不融冰",
+      "shopExcluded": false,
+      "requiresBondId": null,
+      "tier": 5
+    },
+    {
+      "unit": "雪猎",
+      "id": "chess_item_3_10_e_b",
+      "name": "加速维式重锤",
+      "shopExcluded": true,
+      "requiresBondId": null,
+      "tier": 3
+    },
+    {
+      "unit": "初雪",
+      "id": "chess_item_6_06_e_b",
+      "name": "耶拉冈德之泪",
+      "shopExcluded": false,
+      "requiresBondId": "kjeragShip",
+      "tier": 6
+    },
+    {
+      "unit": "初雪",
+      "id": "chess_item_5_02_e_b",
+      "name": "谢拉格不融冰",
+      "shopExcluded": false,
+      "requiresBondId": null,
+      "tier": 5
+    },
+    {
+      "unit": "极光",
+      "id": "chess_item_3_09_e_b",
+      "name": "坚固维式重锤",
+      "shopExcluded": true,
+      "requiresBondId": null,
+      "tier": 3
+    },
+    {
+      "unit": "极光",
+      "id": "chess_item_6_06_e_b",
+      "name": "耶拉冈德之泪",
+      "shopExcluded": false,
+      "requiresBondId": "kjeragShip",
+      "tier": 6
+    },
+    {
+      "unit": "灵知",
+      "id": "chess_item_6_06_e_b",
+      "name": "耶拉冈德之泪",
+      "shopExcluded": false,
+      "requiresBondId": "kjeragShip",
+      "tier": 6
+    },
+    {
+      "unit": "灵知",
+      "id": "chess_item_5_02_e_b",
+      "name": "谢拉格不融冰",
+      "shopExcluded": false,
+      "requiresBondId": null,
+      "tier": 5
+    },
+    {
+      "unit": "银灰",
+      "id": "chess_item_3_10_e_b",
+      "name": "加速维式重锤",
+      "shopExcluded": true,
+      "requiresBondId": null,
+      "tier": 3
+    },
+    {
+      "unit": "银灰",
+      "id": "chess_item_3_05_e_b",
+      "name": "迅捷作战粮",
+      "shopExcluded": false,
+      "requiresBondId": null,
+      "tier": 3
+    },
+    {
+      "unit": "凛御银灰",
+      "id": "chess_item_6_06_e_b",
+      "name": "耶拉冈德之泪",
+      "shopExcluded": false,
+      "requiresBondId": "kjeragShip",
+      "tier": 6
+    },
+    {
+      "unit": "凛御银灰",
+      "id": "chess_item_5_02_e_b",
+      "name": "谢拉格不融冰",
+      "shopExcluded": false,
+      "requiresBondId": null,
+      "tier": 5
+    },
+    {
+      "unit": "圣聆初雪",
+      "id": "chess_item_6_06_e_b",
+      "name": "耶拉冈德之泪",
+      "shopExcluded": false,
+      "requiresBondId": "kjeragShip",
+      "tier": 6
+    },
+    {
+      "unit": "圣聆初雪",
+      "id": "chess_item_5_02_e_b",
+      "name": "谢拉格不融冰",
+      "shopExcluded": false,
+      "requiresBondId": null,
+      "tier": 5
+    },
+    {
+      "unit": "锏",
+      "id": "chess_item_5_02_e_b",
+      "name": "谢拉格不融冰",
+      "shopExcluded": false,
+      "requiresBondId": null,
+      "tier": 5
+    },
+    {
+      "unit": "锏",
+      "id": "chess_item_3_10_e_b",
+      "name": "加速维式重锤",
+      "shopExcluded": true,
+      "requiresBondId": null,
+      "tier": 3
+    }
+  ],
+  "measuredSourceRevision": "55f528e9fc4872388360ee85e13eca8594856204"
+}

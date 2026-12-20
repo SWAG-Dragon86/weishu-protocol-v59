@@ -1,0 +1,167 @@
+{
+  "sourceRevision": "55f528e9fc4872388360ee85e13eca8594856204",
+  "verifiedNativeRuns": 0,
+  "adapterTestsPassed": 28,
+  "files": [
+    {
+      "path": "README_开始这里.md",
+      "bytes": 4649,
+      "sha256": "30273810cfd9733cf3ebbebc6c29695ebee8351eb2c526c771e5f797ac581bee"
+    },
+    {
+      "path": "bin/audit-sources.mjs",
+      "bytes": 2548,
+      "sha256": "b04b767afd1453453b16de8ac9d8d9822750fa936546d89fa3e186be737dfcad"
+    },
+    {
+      "path": "bin/patch-upstream.mjs",
+      "bytes": 4533,
+      "sha256": "2671351ee4bb9173c036428f5ca958385b55a71a66ffbb9ed84911d5e730f3dc"
+    },
+    {
+      "path": "bin/run-native.mjs",
+      "bytes": 16036,
+      "sha256": "67b49649fe0885666a6f8894276b5cb2a5d676a93e7a9fa0c75c003edb4317a6"
+    },
+    {
+      "path": "data/V3.6_八精锐基线.json",
+      "bytes": 6723,
+      "sha256": "b8ba1e7e64a0659f853e30f746856fe1862e7e35e58c41eea99c5518156dd660"
+    },
+    {
+      "path": "data/V3.8_七Boss参考地图参数.json",
+      "bytes": 6475,
+      "sha256": "eb87178b02f5af58a7056d0a714a7f4fe4a2a4994cfd75e9c9f6288776f12cfd"
+    },
+    {
+      "path": "data/V3.8_两路线历史状态.json",
+      "bytes": 1282,
+      "sha256": "9f19574024f000712c1e9e94b5d7210198e723af575b59138cd8176b0fa2af03"
+    },
+    {
+      "path": "data/V4.1_8卡实际技能与模组数值摘录.json",
+      "bytes": 4539,
+      "sha256": "e00220c6d1370d0c61613171d62a66ba2f11ade7eee629f0e168b9bfe6bab442"
+    },
+    {
+      "path": "data/project-rules.json",
+      "bytes": 3237,
+      "sha256": "dce0d9d2efc213e9dd98577a4312d58c16caf113220caab2a7feac26c22f79d1"
+    },
+    {
+      "path": "data/upstream-audit-20261117.json",
+      "bytes": 9836,
+      "sha256": "b419f79743caf6341b70cd71480556413f12bc394adb024f85687dd98e33341f"
+    },
+    {
+      "path": "docs/V3.9_机制核验与原生引擎迁移报告.md",
+      "bytes": 7261,
+      "sha256": "9744a235f43781f8234d6015db398eb5626dc30e803b738ca1412f1b96725404"
+    },
+    {
+      "path": "docs/V4.0_阶段验证报告.md",
+      "bytes": 4237,
+      "sha256": "522078a0be06ae30a479a1e11f455612beadc89d42cb648e41d7ea26b6a2dff4"
+    },
+    {
+      "path": "docs/V4.1_审计与下一步.md",
+      "bytes": 6505,
+      "sha256": "8e851d2f2ae98e31094c3d85cb6921bd6551454ce0239ce038926ee4f6ddcd1f"
+    },
+    {
+      "path": "history/V3.9_原始完整阶段包.zip",
+      "bytes": 645839,
+      "sha256": "12d50d3fa0fe02c9ae4f0fb7ceb743f5fb4587537b29c3b386dd7b18db907dc3"
+    },
+    {
+      "path": "history/V4.0_原始阶段包.zip",
+      "bytes": 700202,
+      "sha256": "64890730215cdef667796885729d8eba5493e9a41760a6a49b957367c6fc054b"
+    },
+    {
+      "path": "legacy/v3.9/kjerag-native.mjs",
+      "bytes": 11689,
+      "sha256": "6b6eaca65909417c5c0450b7b8ee55093c6be2b67faf0667d1fe8573a5c6bc3b"
+    },
+    {
+      "path": "legacy/v3.9/run-native.mjs",
+      "bytes": 13490,
+      "sha256": "dc9c69d2657328c3449c81add3e955ca28d0635edd09226d9c98a9650e9c7e43"
+    },
+    {
+      "path": "results/14场原生模拟任务与阻塞.csv",
+      "bytes": 5397,
+      "sha256": "4a14e29757e9fd3e96efaf45935c41c89a7413cd5c3cc22279985da4886c5be5"
+    },
+    {
+      "path": "results/14场原生模拟任务与阻塞.json",
+      "bytes": 9269,
+      "sha256": "17bd3aada5ba5a7ea75d10a9024cc3a32c9c10ff8b3e2c29f2b6f6024080d716"
+    },
+    {
+      "path": "results/V4.0_离线21项回归测试.log",
+      "bytes": 4641,
+      "sha256": "f958ddb8893e629fc607bd080d602764a1f49b0ba5e3fa3ace4086e30936d9c8"
+    },
+    {
+      "path": "results/V4.1_28项离线检查.log",
+      "bytes": 6157,
+      "sha256": "e267b5c05f9df668d5cad47df70d1a4db8c767a5cd1f404a7f8a1b985fa090e5"
+    },
+    {
+      "path": "results/V4.1_8精锐来源技能模组.csv",
+      "bytes": 1179,
+      "sha256": "d0197c2cacc36fdf3f21d914bfe1da65b3b04d8b9eb17ab3f98e601ee179bf1c"
+    },
+    {
+      "path": "results/V4.1_已核查8人精锐来源与阻塞.json",
+      "bytes": 6037,
+      "sha256": "44a8c8e1d98180ab0e0d8e6b83d474978df46400e0bef761323f6eebc757d302"
+    },
+    {
+      "path": "results/离线单元测试日志.txt",
+      "bytes": 3076,
+      "sha256": "a8b9bc9b0ea2dac7708568481505943ac2f6a3547158e3953fb47fee531a9106"
+    },
+    {
+      "path": "results/计划生成记录.txt",
+      "bytes": 122,
+      "sha256": "65c2c628cc54be8ee0bfece6482fc72e3785dfbf41c294a32fc42270d09f3f60"
+    },
+    {
+      "path": "scripts/Run-Native-Windows.ps1",
+      "bytes": 2702,
+      "sha256": "2d73e117ab061df9b5f6b8d898a58aeebb464f52b102c84fa4a4136314df7a13"
+    },
+    {
+      "path": "scripts_modify_v40.py",
+      "bytes": 6424,
+      "sha256": "93f83a28d94e9be9356c1c74ccfeee7d975d45a5389b317c99f7252b47da7162"
+    },
+    {
+      "path": "src/kjerag-native.mjs",
+      "bytes": 13981,
+      "sha256": "138f45927b3d50c56035359174ea2ae1127dc025b6efc5cc7587c665ccb57e6b"
+    },
+    {
+      "path": "src/source-ledger.mjs",
+      "bytes": 5863,
+      "sha256": "91e129a2d3b631213a611189d5e21e3211d0275fc9bf3799b5071cde989e553f"
+    },
+    {
+      "path": "test/kjerag-native.test.mjs",
+      "bytes": 9164,
+      "sha256": "72b9efe494b3e38cefd9fc2c78790c34444dda068c1846ec5d55443d0d5610fe"
+    },
+    {
+      "path": "test/kjerag-v40.test.mjs",
+      "bytes": 6571,
+      "sha256": "95d36d849e8bb30e40a64f019ada35802907a731ee13326062ab5488315bc001"
+    },
+    {
+      "path": "test/source-ledger.test.mjs",
+      "bytes": 3935,
+      "sha256": "4e4885b0ce5ec13538c9a43b5b1a0f06046d38cb7d6771bc5b0817ab229f33eb"
+    }
+  ]
+}

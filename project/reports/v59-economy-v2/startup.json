@@ -1,0 +1,124 @@
+{
+  "health": {
+    "ok": true,
+    "version": 1,
+    "app": "0.4.0",
+    "uptimeSec": 0,
+    "build": "9cf98010ee73",
+    "content": {
+      "vanilla": "2882b501fb8a3d5f053e8216ce4b817328714ed396000dec4799ac526f346289",
+      "sets": 0
+    },
+    "sockets": 0,
+    "sessions": 0,
+    "rooms": 0,
+    "matches": 0,
+    "humans": 0,
+    "bots": 0,
+    "spectators": 0,
+    "versions": {
+      "enabled": [
+        "act2autochess",
+        "act2autochess@V2_1",
+        "act1autochess",
+        "act1autochess@V1_1",
+        "act3autochess@V3_1"
+      ],
+      "default": "act3autochess@V3_1",
+      "hosts": {
+        "workers": 0,
+        "matches": 0,
+        "transport": "process"
+      }
+    }
+  },
+  "profile": {
+    "status": "RESEARCH_CANDIDATE",
+    "baseRevision": 22,
+    "cap": 15,
+    "income": [
+      0,
+      6,
+      7,
+      8,
+      9,
+      10,
+      10,
+      11,
+      11,
+      12,
+      12,
+      13,
+      13,
+      14,
+      14,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "upgradePrices": [
+      5,
+      7,
+      10,
+      10,
+      10
+    ],
+    "normalBuy": 3,
+    "normalSell": 1,
+    "refreshPrice": 1,
+    "freeRefreshes": 5,
+    "freeRefreshFromRound": 15,
+    "removedFixedPrices": [
+      {
+        "key": "fixedChessPrices",
+        "id": "chess_char_3_13_a",
+        "name": "至简",
+        "old": 1,
+        "buy": 3,
+        "sell": 1
+      },
+      {
+        "key": "fixedChessBuyPrices",
+        "id": "chess_x_weishu_playtest_caledo_a",
+        "name": "镜匠",
+        "old": 2,
+        "buy": 3,
+        "sell": 1
+      }
+    ],
+    "digest": "45a2f61fe09b53dfafba71eaadde0cfb0d1fe4da509f03bdb8256202942a4d1d"
+  }
+}

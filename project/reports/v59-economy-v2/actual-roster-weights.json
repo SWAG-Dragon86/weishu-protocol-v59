@@ -1,0 +1,2370 @@
+[
+  {
+    "id": "chess_char_1_01_a",
+    "name": "隐现",
+    "identity": "op_014",
+    "tier": 1,
+    "golden": "chess_char_1_01_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_char_1_02_a",
+    "name": "角峰",
+    "identity": "op_012",
+    "tier": 1,
+    "golden": "chess_char_1_02_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "kjeragShip"
+    ],
+    "bonds": [
+      "kjeragShip",
+      "steadShip"
+    ]
+  },
+  {
+    "id": "chess_char_1_03_a",
+    "name": "惊蛰",
+    "identity": "op_004",
+    "tier": 1,
+    "golden": "chess_char_1_03_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip"
+    ]
+  },
+  {
+    "id": "chess_char_1_04_a",
+    "name": "深巡",
+    "identity": "op_046",
+    "tier": 3,
+    "golden": "chess_char_1_04_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip",
+      "steadShip"
+    ]
+  },
+  {
+    "id": "chess_char_1_07_a",
+    "name": "普罗旺斯",
+    "identity": "op_008",
+    "tier": 1,
+    "golden": "chess_char_1_07_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 10,
+    "coopWeight": 20,
+    "availableInSeed": false,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip"
+    ]
+  },
+  {
+    "id": "chess_char_1_08_a",
+    "name": "德克萨斯",
+    "identity": "op_003",
+    "tier": 1,
+    "golden": "chess_char_1_08_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 10,
+    "coopWeight": 20,
+    "availableInSeed": true,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip",
+      "soloShip"
+    ]
+  },
+  {
+    "id": "chess_char_1_12_a",
+    "name": "艾丝黛尔",
+    "identity": "op_011",
+    "tier": 1,
+    "golden": "chess_char_1_12_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip",
+      "soloShip"
+    ]
+  },
+  {
+    "id": "chess_char_1_17_a",
+    "name": "深靛",
+    "identity": "op_009",
+    "tier": 1,
+    "golden": "chess_char_1_17_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip"
+    ]
+  },
+  {
+    "id": "chess_char_1_19_a",
+    "name": "野鬃",
+    "identity": "op_013",
+    "tier": 1,
+    "golden": "chess_char_1_19_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": false,
+    "major": [
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kazimierzShip",
+      "deputShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_01_a",
+    "name": "送葬人",
+    "identity": "op_031",
+    "tier": 2,
+    "golden": "chess_char_2_01_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_04_a",
+    "name": "小满",
+    "identity": "op_020",
+    "tier": 2,
+    "golden": "chess_char_2_04_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip",
+      "skillfulShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_05_a",
+    "name": "哈洛德",
+    "identity": "op_016",
+    "tier": 2,
+    "golden": "chess_char_2_05_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "kjeragShip",
+      "victoriaShip"
+    ],
+    "bonds": [
+      "kjeragShip",
+      "victoriaShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_06_a",
+    "name": "莎草",
+    "identity": "op_029",
+    "tier": 2,
+    "golden": "chess_char_2_06_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip",
+      "docShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_07_a",
+    "name": "幽灵鲨",
+    "identity": "op_002",
+    "tier": 1,
+    "golden": "chess_char_2_07_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_08_a",
+    "name": "泡泡",
+    "identity": "op_022",
+    "tier": 2,
+    "golden": "chess_char_2_08_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip",
+      "steadShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_10_a",
+    "name": "洛洛",
+    "identity": "op_023",
+    "tier": 2,
+    "golden": "chess_char_2_10_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_12_a",
+    "name": "砾",
+    "identity": "op_028",
+    "tier": 2,
+    "golden": "chess_char_2_12_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": false,
+    "major": [
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kazimierzShip",
+      "indomShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_16_a",
+    "name": "拉普兰德",
+    "identity": "op_007",
+    "tier": 1,
+    "golden": "chess_char_2_16_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": false,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_17_a",
+    "name": "折桠",
+    "identity": "op_006",
+    "tier": 1,
+    "golden": "chess_char_2_17_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip",
+      "steadShip",
+      "indomShip"
+    ]
+  },
+  {
+    "id": "chess_char_2_18_a",
+    "name": "灰毫",
+    "identity": "op_024",
+    "tier": 2,
+    "golden": "chess_char_2_18_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kazimierzShip",
+      "steadShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_01_a",
+    "name": "能天使",
+    "identity": "op_050",
+    "tier": 3,
+    "golden": "chess_char_3_01_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_05_a",
+    "name": "斯卡蒂",
+    "identity": "op_041",
+    "tier": 3,
+    "golden": "chess_char_3_05_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip",
+      "steadShip",
+      "raidShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_06_a",
+    "name": "菲莱",
+    "identity": "op_052",
+    "tier": 3,
+    "golden": "chess_char_3_06_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_09_a",
+    "name": "海霓",
+    "identity": "op_045",
+    "tier": 3,
+    "golden": "chess_char_3_09_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_11_a",
+    "name": "雪猎",
+    "identity": "op_032",
+    "tier": 2,
+    "golden": "chess_char_3_11_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "kjeragShip"
+    ],
+    "bonds": [
+      "kjeragShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_12_a",
+    "name": "瑕光",
+    "identity": "op_047",
+    "tier": 3,
+    "golden": "chess_char_3_12_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kazimierzShip",
+      "raidShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_13_a",
+    "name": "至简",
+    "identity": "op_051",
+    "tier": 3,
+    "golden": "chess_char_3_13_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_14_a",
+    "name": "初雪",
+    "identity": "op_036",
+    "tier": 3,
+    "golden": "chess_char_3_14_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": false,
+    "major": [
+      "kjeragShip"
+    ],
+    "bonds": [
+      "kjeragShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_18_a",
+    "name": "忍冬",
+    "identity": "op_040",
+    "tier": 3,
+    "golden": "chess_char_3_18_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": false,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_19_a",
+    "name": "伺夜",
+    "identity": "op_034",
+    "tier": 3,
+    "golden": "chess_char_3_19_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_20_a",
+    "name": "耶拉",
+    "identity": "op_049",
+    "tier": 3,
+    "golden": "chess_char_3_20_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "kjeragShip"
+    ],
+    "bonds": [
+      "kjeragShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_char_3_21_a",
+    "name": "空弦",
+    "identity": "op_048",
+    "tier": 3,
+    "golden": "chess_char_3_21_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_01_a",
+    "name": "信仰搅拌机",
+    "identity": "op_058",
+    "tier": 4,
+    "golden": "chess_char_4_01_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip",
+      "steadShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_02_a",
+    "name": "莫斯提马",
+    "identity": "op_076",
+    "tier": 4,
+    "golden": "chess_char_4_02_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_09_a",
+    "name": "水月",
+    "identity": "op_066",
+    "tier": 4,
+    "golden": "chess_char_4_09_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip",
+      "skillfulShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_11_a",
+    "name": "凯瑟琳",
+    "identity": "op_035",
+    "tier": 3,
+    "golden": "chess_char_4_11_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip",
+      "skillfulShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_12_a",
+    "name": "歌蕾蒂娅",
+    "identity": "op_094",
+    "tier": 5,
+    "golden": "chess_char_4_12_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_13_a",
+    "name": "灵知",
+    "identity": "op_070",
+    "tier": 4,
+    "golden": "chess_char_4_13_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": false,
+    "major": [
+      "kjeragShip"
+    ],
+    "bonds": [
+      "kjeragShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_17_a",
+    "name": "星熊",
+    "identity": "op_064",
+    "tier": 4,
+    "golden": "chess_char_4_17_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_19_a",
+    "name": "焰尾",
+    "identity": "op_096",
+    "tier": 5,
+    "golden": "chess_char_4_19_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": false,
+    "major": [
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kazimierzShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_20_a",
+    "name": "远牙",
+    "identity": "op_078",
+    "tier": 4,
+    "golden": "chess_char_4_20_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kazimierzShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_22_a",
+    "name": "银灰",
+    "identity": "op_079",
+    "tier": 4,
+    "golden": "chess_char_4_22_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": false,
+    "major": [
+      "kjeragShip"
+    ],
+    "bonds": [
+      "kjeragShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_23_a",
+    "name": "百炼嘉维尔",
+    "identity": "op_073",
+    "tier": 4,
+    "golden": "chess_char_4_23_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip",
+      "emptyShip"
+    ]
+  },
+  {
+    "id": "chess_char_4_24_a",
+    "name": "卡涅利安",
+    "identity": "op_037",
+    "tier": 3,
+    "golden": "chess_char_4_24_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_01_a",
+    "name": "圣约送葬人",
+    "identity": "op_088",
+    "tier": 5,
+    "golden": "chess_char_5_01_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_02_a",
+    "name": "缇缇",
+    "identity": "op_099",
+    "tier": 5,
+    "golden": "chess_char_5_02_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_03_a",
+    "name": "烛煌",
+    "identity": "op_116",
+    "tier": 6,
+    "golden": "chess_char_5_03_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_05_a",
+    "name": "乌尔比安",
+    "identity": "op_083",
+    "tier": 5,
+    "golden": "chess_char_5_05_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_07_a",
+    "name": "史尔特尔",
+    "identity": "op_108",
+    "tier": 6,
+    "golden": "chess_char_5_07_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [],
+    "bonds": [
+      "raidShip",
+      "indomShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_10_a",
+    "name": "铃兰",
+    "identity": "op_104",
+    "tier": 5,
+    "golden": "chess_char_5_10_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip",
+      "emptyShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_12_a",
+    "name": "夕",
+    "identity": "op_111",
+    "tier": 6,
+    "golden": "chess_char_5_12_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_13_a",
+    "name": "归溟幽灵鲨",
+    "identity": "op_061",
+    "tier": 4,
+    "golden": "chess_char_5_13_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip",
+      "indomShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_14_a",
+    "name": "凛御银灰",
+    "identity": "op_086",
+    "tier": 5,
+    "golden": "chess_char_5_14_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "kjeragShip"
+    ],
+    "bonds": [
+      "kjeragShip",
+      "skillfulShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_15_a",
+    "name": "引星棘刺",
+    "identity": "op_112",
+    "tier": 6,
+    "golden": "chess_char_5_15_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip",
+      "swiftShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_17_a",
+    "name": "山",
+    "identity": "op_090",
+    "tier": 5,
+    "golden": "chess_char_5_17_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [],
+    "bonds": [
+      "investShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_19_a",
+    "name": "玛恩纳",
+    "identity": "op_071",
+    "tier": 4,
+    "golden": "chess_char_5_19_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": false,
+    "major": [
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kazimierzShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_20_a",
+    "name": "安洁莉娜",
+    "identity": "op_059",
+    "tier": 4,
+    "golden": "chess_char_5_20_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_char_5_23_a",
+    "name": "录武官",
+    "identity": "op_091",
+    "tier": 5,
+    "golden": "chess_char_5_23_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_01_a",
+    "name": "蕾缪安",
+    "identity": "op_121",
+    "tier": 6,
+    "golden": "chess_char_6_01_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_02_a",
+    "name": "圣聆初雪",
+    "identity": "op_089",
+    "tier": 5,
+    "golden": "chess_char_6_02_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": false,
+    "major": [
+      "kjeragShip"
+    ],
+    "bonds": [
+      "kjeragShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_03_a",
+    "name": "余",
+    "identity": "op_057",
+    "tier": 4,
+    "golden": "chess_char_6_03_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip",
+      "steadShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_04_a",
+    "name": "浊心斯卡蒂",
+    "identity": "op_115",
+    "tier": 6,
+    "golden": "chess_char_6_04_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip",
+      "docShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_05_a",
+    "name": "异客",
+    "identity": "op_060",
+    "tier": 4,
+    "golden": "chess_char_6_05_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_06_a",
+    "name": "佩佩",
+    "identity": "op_084",
+    "tier": 5,
+    "golden": "chess_char_6_06_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip",
+      "skillfulShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_07_a",
+    "name": "维娜·维多利亚",
+    "identity": "op_098",
+    "tier": 5,
+    "golden": "chess_char_6_07_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_08_a",
+    "name": "焰影苇草",
+    "identity": "op_117",
+    "tier": 6,
+    "golden": "chess_char_6_08_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_09_a",
+    "name": "塑心",
+    "identity": "op_109",
+    "tier": 6,
+    "golden": "chess_char_6_09_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_11_a",
+    "name": "缪尔赛思",
+    "identity": "op_123",
+    "tier": 6,
+    "golden": "chess_char_6_11_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [],
+    "bonds": [
+      "emptyShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_13_a",
+    "name": "新约能天使",
+    "identity": "op_113",
+    "tier": 6,
+    "golden": "chess_char_6_13_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_14_a",
+    "name": "流明",
+    "identity": "op_067",
+    "tier": 4,
+    "golden": "chess_char_6_14_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip",
+      "docShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_15_a",
+    "name": "仇白",
+    "identity": "op_056",
+    "tier": 4,
+    "golden": "chess_char_6_15_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip",
+      "skillfulShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_16_a",
+    "name": "溯光星源",
+    "identity": "op_131",
+    "tier": 5,
+    "golden": "chess_char_6_16_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": false,
+    "major": [],
+    "bonds": [
+      "arcaneShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_17_a",
+    "name": "耀骑士临光",
+    "identity": "op_119",
+    "tier": 6,
+    "golden": "chess_char_6_17_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kazimierzShip",
+      "raidShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_18_a",
+    "name": "荒芜拉普兰德",
+    "identity": "op_120",
+    "tier": 6,
+    "golden": "chess_char_6_18_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": false,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_19_a",
+    "name": "锏",
+    "identity": "op_122",
+    "tier": 6,
+    "golden": "chess_char_6_19_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": false,
+    "major": [
+      "kjeragShip",
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kjeragShip",
+      "kazimierzShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_char_6_20_a",
+    "name": "纯烬艾雅法拉",
+    "identity": "op_097",
+    "tier": 5,
+    "golden": "chess_char_6_20_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip",
+      "docShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_aurora_a",
+    "name": "极光",
+    "identity": "op_043",
+    "tier": 3,
+    "golden": "chess_x_weishu_aurora_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": false,
+    "major": [
+      "kjeragShip"
+    ],
+    "bonds": [
+      "kjeragShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_playtest_bdhkgt_a",
+    "name": "截云",
+    "identity": "op_129",
+    "tier": 2,
+    "golden": "chess_x_weishu_playtest_bdhkgt_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_playtest_brigid_a",
+    "name": "水灯心",
+    "identity": "op_127",
+    "tier": 3,
+    "golden": "chess_x_weishu_playtest_brigid_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip",
+      "soloShip",
+      "skillfulShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_playtest_caledo_a",
+    "name": "镜匠",
+    "identity": "op_130",
+    "tier": 1,
+    "golden": "chess_x_weishu_playtest_caledo_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [],
+    "bonds": [
+      "emptyShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_playtest_haruka_a",
+    "name": "遥",
+    "identity": "op_125",
+    "tier": 6,
+    "golden": "chess_x_weishu_playtest_haruka_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [],
+    "bonds": [
+      "docShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_playtest_logos_a",
+    "name": "逻各斯",
+    "identity": "op_124",
+    "tier": 6,
+    "golden": "chess_x_weishu_playtest_logos_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": false,
+    "major": [],
+    "bonds": [
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_playtest_phatm2_a",
+    "name": "酒神",
+    "identity": "op_126",
+    "tier": 6,
+    "golden": "chess_x_weishu_playtest_phatm2_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_001_a",
+    "name": "地灵",
+    "identity": "op_001",
+    "tier": 1,
+    "golden": "chess_x_weishu_rc1_op_001_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip",
+      "soloShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_005_a",
+    "name": "慕斯",
+    "identity": "op_005",
+    "tier": 1,
+    "golden": "chess_x_weishu_rc1_op_005_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_010_a",
+    "name": "烈夏",
+    "identity": "op_010",
+    "tier": 1,
+    "golden": "chess_x_weishu_rc1_op_010_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 12,
+    "coopWeight": 24,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_015_a",
+    "name": "Miss.Christine",
+    "identity": "op_015",
+    "tier": 2,
+    "golden": "chess_x_weishu_rc1_op_015_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_017_a",
+    "name": "复奏",
+    "identity": "op_017",
+    "tier": 2,
+    "golden": "chess_x_weishu_rc1_op_017_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_018_a",
+    "name": "奥斯塔",
+    "identity": "op_018",
+    "tier": 2,
+    "golden": "chess_x_weishu_rc1_op_018_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": false,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_019_a",
+    "name": "安哲拉",
+    "identity": "op_019",
+    "tier": 2,
+    "golden": "chess_x_weishu_rc1_op_019_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "egirShip",
+      "iberiaShip"
+    ],
+    "bonds": [
+      "egirShip",
+      "iberiaShip",
+      "deputShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_021_a",
+    "name": "折光",
+    "identity": "op_021",
+    "tier": 2,
+    "golden": "chess_x_weishu_rc1_op_021_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_025_a",
+    "name": "瑰盐",
+    "identity": "op_025",
+    "tier": 2,
+    "golden": "chess_x_weishu_rc1_op_025_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip",
+      "docShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_026_a",
+    "name": "真理",
+    "identity": "op_026",
+    "tier": 2,
+    "golden": "chess_x_weishu_rc1_op_026_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_030_a",
+    "name": "蓝毒",
+    "identity": "op_030",
+    "tier": 2,
+    "golden": "chess_x_weishu_rc1_op_030_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 14,
+    "coopWeight": 28,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_033_a",
+    "name": "乌啾",
+    "identity": "op_033",
+    "tier": 3,
+    "golden": "chess_x_weishu_rc1_op_033_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip",
+      "docShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_038_a",
+    "name": "历阵锐枪芬",
+    "identity": "op_038",
+    "tier": 3,
+    "golden": "chess_x_weishu_rc1_op_038_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": false,
+    "major": [
+      "kazimierzShip"
+    ],
+    "bonds": [
+      "kazimierzShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_039_a",
+    "name": "奥尔佳",
+    "identity": "op_039",
+    "tier": 3,
+    "golden": "chess_x_weishu_rc1_op_039_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip",
+      "skillfulShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_042_a",
+    "name": "旅骨",
+    "identity": "op_042",
+    "tier": 3,
+    "golden": "chess_x_weishu_rc1_op_042_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_044_a",
+    "name": "海沫",
+    "identity": "op_044",
+    "tier": 3,
+    "golden": "chess_x_weishu_rc1_op_044_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip",
+      "skillfulShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_053_a",
+    "name": "见行者",
+    "identity": "op_053",
+    "tier": 3,
+    "golden": "chess_x_weishu_rc1_op_053_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "lateranoShip"
+    ],
+    "bonds": [
+      "lateranoShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_054_a",
+    "name": "车尔尼",
+    "identity": "op_054",
+    "tier": 3,
+    "golden": "chess_x_weishu_rc1_op_054_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip",
+      "steadShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_055_a",
+    "name": "风絮",
+    "identity": "op_055",
+    "tier": 3,
+    "golden": "chess_x_weishu_rc1_op_055_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 18,
+    "coopWeight": 36,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip",
+      "docShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_062_a",
+    "name": "斥罪",
+    "identity": "op_062",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_062_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": false,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip",
+      "indomShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_063_a",
+    "name": "早露",
+    "identity": "op_063",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_063_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_065_a",
+    "name": "森蚺",
+    "identity": "op_065",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_065_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip",
+      "indomShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_068_a",
+    "name": "涤火杰西卡",
+    "identity": "op_068",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_068_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip",
+      "steadShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_069_a",
+    "name": "温蒂",
+    "identity": "op_069",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_069_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip",
+      "steadShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_072_a",
+    "name": "白铁",
+    "identity": "op_072",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_072_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "victoriaShip"
+    ],
+    "bonds": [
+      "victoriaShip",
+      "deputShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_074_a",
+    "name": "维伊",
+    "identity": "op_074",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_074_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_075_a",
+    "name": "艾雅法拉",
+    "identity": "op_075",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_075_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_077_a",
+    "name": "赫拉格",
+    "identity": "op_077",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_077_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip",
+      "raidShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_081_a",
+    "name": "黑键",
+    "identity": "op_081",
+    "tier": 4,
+    "golden": "chess_x_weishu_rc1_op_081_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 16,
+    "coopWeight": 32,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip",
+      "preciShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_082_a",
+    "name": "Mon3tr",
+    "identity": "op_082",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_082_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [],
+    "bonds": [
+      "emptyShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_085_a",
+    "name": "冻河",
+    "identity": "op_085",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_085_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip",
+      "swiftShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_092_a",
+    "name": "怒潮凛冬",
+    "identity": "op_092",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_092_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip",
+      "miraShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_093_a",
+    "name": "棘刺",
+    "identity": "op_093",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_093_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_095_a",
+    "name": "深律",
+    "identity": "op_095",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_095_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_100_a",
+    "name": "老鲤",
+    "identity": "op_100",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_100_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_101_a",
+    "name": "艾丽妮",
+    "identity": "op_101",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_101_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "iberiaShip"
+    ],
+    "bonds": [
+      "iberiaShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_102_a",
+    "name": "薇薇安娜",
+    "identity": "op_102",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_102_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "kazimierzShip",
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "kazimierzShip",
+      "lethaniaShip",
+      "arcaneShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_103_a",
+    "name": "贝洛内",
+    "identity": "op_103",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_103_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "siracusaShip"
+    ],
+    "bonds": [
+      "siracusaShip",
+      "raidShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_105_a",
+    "name": "阿斯卡纶",
+    "identity": "op_105",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_105_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [],
+    "bonds": [
+      "emptyShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_106_a",
+    "name": "黍",
+    "identity": "op_106",
+    "tier": 5,
+    "golden": "chess_x_weishu_rc1_op_106_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 8,
+    "coopWeight": 16,
+    "availableInSeed": true,
+    "major": [
+      "yanShip"
+    ],
+    "bonds": [
+      "yanShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_107_a",
+    "name": "克莱门莎",
+    "identity": "op_107",
+    "tier": 6,
+    "golden": "chess_x_weishu_rc1_op_107_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "egirShip"
+    ],
+    "bonds": [
+      "egirShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_110_a",
+    "name": "塔露拉",
+    "identity": "op_110",
+    "tier": 6,
+    "golden": "chess_x_weishu_rc1_op_110_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "ursusShip"
+    ],
+    "bonds": [
+      "ursusShip",
+      "arcaneShip",
+      "emptyShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_114_a",
+    "name": "止颂",
+    "identity": "op_114",
+    "tier": 6,
+    "golden": "chess_x_weishu_rc1_op_114_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "lethaniaShip"
+    ],
+    "bonds": [
+      "lethaniaShip",
+      "emptyShip"
+    ]
+  },
+  {
+    "id": "chess_x_weishu_rc1_op_118_a",
+    "name": "真言",
+    "identity": "op_118",
+    "tier": 6,
+    "golden": "chess_x_weishu_rc1_op_118_b",
+    "normalBuy": 3,
+    "normalSell": 1,
+    "soloWeight": 5,
+    "coopWeight": 10,
+    "availableInSeed": true,
+    "major": [
+      "sargonShip"
+    ],
+    "bonds": [
+      "sargonShip"
+    ]
+  }
+]

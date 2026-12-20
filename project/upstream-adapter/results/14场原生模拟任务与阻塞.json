@@ -1,0 +1,301 @@
+{
+  "schema": "v4.0",
+  "created": "2026-11-17",
+  "nativeEngineRequired": true,
+  "items": [
+    {
+      "bossId": "boss_1",
+      "name": "假想敌：胄",
+      "route": "破冰",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_01",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_1",
+      "name": "假想敌：胄",
+      "route": "永冻",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_01",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_2",
+      "name": "假想敌：铳",
+      "route": "破冰",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_02",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_2",
+      "name": "假想敌：铳",
+      "route": "永冻",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_02",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_3",
+      "name": "假想敌：管",
+      "route": "破冰",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_03",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_3",
+      "name": "假想敌：管",
+      "route": "永冻",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_03",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_4",
+      "name": "盐风主教昆图斯",
+      "route": "破冰",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_04",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_4",
+      "name": "盐风主教昆图斯",
+      "route": "永冻",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_04",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_5",
+      "name": "卢西恩，“猩红血钻”",
+      "route": "破冰",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act2autochess_h07_05",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_5",
+      "name": "卢西恩，“猩红血钻”",
+      "route": "永冻",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act2autochess_h07_05",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_6",
+      "name": "阿利斯泰尔，帝国余晖",
+      "route": "破冰",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_06",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_6",
+      "name": "阿利斯泰尔，帝国余晖",
+      "route": "永冻",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_06",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_7",
+      "name": "“萨米的意志”",
+      "route": "破冰",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_07",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    },
+    {
+      "bossId": "boss_7",
+      "name": "“萨米的意志”",
+      "route": "永冻",
+      "layer": 300,
+      "population": 8,
+      "eliteCount": 8,
+      "secs": 60,
+      "wave": "act1autochess_h07_07",
+      "stage": "act1autochess_m01",
+      "sharedBossRule": "4 x historical ABYSS",
+      "formalAllowed": false,
+      "issues": [
+        "破冰/永冻正式参数未定",
+        "自定义精锐面板、技能和模组差分未逐一核准",
+        "原版盟约与本项目盟约不一致",
+        "Boss300层升级属性规则未核",
+        "外部源码必须本机提供"
+      ],
+      "result": "WAIT_NATIVE_INPUT"
+    }
+  ]
+}

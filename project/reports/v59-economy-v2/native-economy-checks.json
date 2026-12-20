@@ -1,0 +1,208 @@
+{
+  "digest": "45a2f61fe09b53dfafba71eaadde0cfb0d1fe4da509f03bdb8256202942a4d1d",
+  "tests": [
+    {
+      "mode": "mode_training_1",
+      "operators": 127,
+      "roundsChecked": 10000,
+      "prices": [
+        5,
+        7,
+        10,
+        10,
+        10
+      ],
+      "refresh": 1
+    },
+    {
+      "mode": "mode_single_funny",
+      "operators": 127,
+      "roundsChecked": 10000,
+      "prices": [
+        5,
+        7,
+        10,
+        10,
+        10
+      ],
+      "refresh": 1
+    },
+    {
+      "mode": "mode_single_normal",
+      "operators": 127,
+      "roundsChecked": 10000,
+      "prices": [
+        5,
+        7,
+        10,
+        10,
+        10
+      ],
+      "refresh": 1
+    },
+    {
+      "mode": "mode_single_hard",
+      "operators": 127,
+      "roundsChecked": 10000,
+      "prices": [
+        5,
+        7,
+        10,
+        10,
+        10
+      ],
+      "refresh": 1
+    },
+    {
+      "mode": "mode_single_abyss",
+      "operators": 127,
+      "roundsChecked": 10000,
+      "prices": [
+        5,
+        7,
+        10,
+        10,
+        10
+      ],
+      "refresh": 1
+    },
+    {
+      "mode": "mode_multi_funny",
+      "operators": 127,
+      "roundsChecked": 10000,
+      "prices": [
+        5,
+        7,
+        10,
+        10,
+        10
+      ],
+      "refresh": 1
+    },
+    {
+      "mode": "mode_multi_normal",
+      "operators": 127,
+      "roundsChecked": 10000,
+      "prices": [
+        5,
+        7,
+        10,
+        10,
+        10
+      ],
+      "refresh": 1
+    },
+    {
+      "mode": "mode_multi_hard",
+      "operators": 127,
+      "roundsChecked": 10000,
+      "prices": [
+        5,
+        7,
+        10,
+        10,
+        10
+      ],
+      "refresh": 1
+    },
+    {
+      "mode": "mode_multi_abyss",
+      "operators": 127,
+      "roundsChecked": 10000,
+      "prices": [
+        5,
+        7,
+        10,
+        10,
+        10
+      ],
+      "refresh": 1
+    },
+    {
+      "R1": "4 players each bought twice",
+      "R2": {
+        "income": 7,
+        "upgrade": 4,
+        "buy": 3,
+        "remainder": 0
+      },
+      "freeFreeze": true,
+      "unaffordableRefreshRejected": true,
+      "retainedFrozen": [
+        "chess_char_1_03_a",
+        "chess_char_2_17_a",
+        "chess_item_1_05_e_a"
+      ]
+    },
+    {
+      "isolatedNativeDiscountChecks": [
+        {
+          "round": 4,
+          "level": 1,
+          "before": 9,
+          "price": 2
+        },
+        {
+          "round": 7,
+          "level": 1,
+          "before": 11,
+          "price": 0
+        },
+        {
+          "round": 9,
+          "level": 1,
+          "before": 12,
+          "price": 0
+        },
+        {
+          "round": 11,
+          "level": 1,
+          "before": 13,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "referenceUpgradeSchedule": [
+        {
+          "round": 2,
+          "level": 2,
+          "income": 7,
+          "cost": 4,
+          "left": 3
+        },
+        {
+          "round": 4,
+          "level": 3,
+          "income": 9,
+          "cost": 5,
+          "left": 4
+        },
+        {
+          "round": 7,
+          "level": 4,
+          "income": 11,
+          "cost": 7,
+          "left": 4
+        },
+        {
+          "round": 9,
+          "level": 5,
+          "income": 12,
+          "cost": 8,
+          "left": 4
+        },
+        {
+          "round": 11,
+          "level": 6,
+          "income": 13,
+          "cost": 8,
+          "left": 5
+        }
+      ],
+      "freeRefreshR15": 5,
+      "isolatedAdditionalFreeFixture": 2
+    }
+  ],
+  "formalAccepted": 0
+}

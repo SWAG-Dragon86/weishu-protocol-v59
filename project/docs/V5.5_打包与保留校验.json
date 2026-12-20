@@ -1,0 +1,37 @@
+{
+  "schema": "weishu.v55.package-preservation/1",
+  "base": "V5.4.2",
+  "originalFiles": 260,
+  "originalRemoved": [],
+  "modifiedPaths": [
+    "project/src/weishu-v54-native.mjs",
+    "使用说明.txt",
+    "开始测试.cmd"
+  ],
+  "newPaths": [
+    "project/docs/V5.5_P1P2_整合测试说明.md",
+    "project/scripts/Start-V5.5-Windows.ps1",
+    "project/scripts/run-v55-boss-research.mjs",
+    "project/scripts/run-v55-natural-economy.mjs",
+    "project/scripts/run-v55-p0-edges.mjs",
+    "project/test/v55-p1p2.test.mjs"
+  ],
+  "sourcePin": "55f528e9fc4872388360ee85e13eca8594856204",
+  "v50HashesVerified": {
+    "cards.json": "c6b0a1612e4c76edd92c43cc24afb10c4756bb06a72c8fb0ac2432b0d732590e",
+    "covenants.json": "d886f39a6b203f02d34f33ffb30d7ce1bbe4330593eb258788d98f384a923f8c",
+    "minor-covenants.json": "4add253c62ef4869e1bb8c77159330a442ec38ed58649e860d6ddbdc01bf3e1f",
+    "routes.json": "fec6b8155bfc66d102be98a068873f9ad4500748e510e67f6a48bb8bd187bf1f",
+    "mechanisms.json": "c7f21f2f6693155919662e8cc45833e84c4b2a411c888d5fcab36b822a902168",
+    "rules.json": "8396f5316263cec0c241618f7a9f427c4cd660c4e93892745993e5214e2837d6",
+    "rejections.json": "9feff05e95c6006861bb14f54d00aab3e6a0f36f79c75d6579540847312e552c",
+    "conflicts.json": "00236851a06b7187f7acbbb9380ec5f250de42060c8d9bb4e02b4236ecdc24c3",
+    "source-provenance.json": "20d578dc7298b5fc4a6dfa0d60f1a81fa4247ce042014df9452156f65192c628"
+  },
+  "unitsRun": 158,
+  "unitFailures": 0,
+  "nativeMatchCompletedHere": 0,
+  "nativeBossCompletedHere": 0,
+  "windowsLauncherTestedHere": false,
+  "formalBossAccepted": 0
+}

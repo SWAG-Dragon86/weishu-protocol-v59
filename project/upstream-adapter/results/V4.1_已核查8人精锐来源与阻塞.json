@@ -1,0 +1,206 @@
+{
+  "schema": "weishu-v4.1-provenance-only",
+  "repo": "sganggs/Stronghold-Protocol",
+  "commit": "55f528e9fc4872388360ee85e13eca8594856204",
+  "sourceShas": {
+    "current": "20ab6aeecd4e210daf4200e1d0944c96fcbf942b",
+    "act2": "81223240482e08188cfd8f1e14b9769fac0cfb01",
+    "act1": "4d1af6ebd88634a245a2a4a3381ba658365b2ef2"
+  },
+  "policy": "high-tier",
+  "selectionHasEightSourceRecords": true,
+  "selectionErrors": [],
+  "sourceCandidates": [
+    {
+      "name": "雪猎",
+      "id": "custom_kjerag_01_b",
+      "originalId": "chess_char_3_11_b",
+      "version": "current",
+      "tier": 3,
+      "charId": "char_4211_snhunt",
+      "skillId": "skchr_snhunt_2",
+      "skillIndex": 0,
+      "moduleId": "uniequip_002_snhunt",
+      "moduleLevel": 1,
+      "nativeKitRef": "chess_char_3_11-snhunt",
+      "phase": 2,
+      "operatorModuleStatus": "record_present_not_runtime_verified",
+      "equipmentStatus": "not_supplied",
+      "sourceCandidateCount": 3
+    },
+    {
+      "name": "初雪",
+      "id": "custom_kjerag_02_b",
+      "originalId": "chess_char_4_03_b",
+      "version": "act1",
+      "tier": 4,
+      "charId": "char_174_slbell",
+      "skillId": "skchr_slbell_2",
+      "skillIndex": 0,
+      "moduleId": "uniequip_002_slbell",
+      "moduleLevel": 1,
+      "nativeKitRef": "chess_char_3_14-slbell",
+      "phase": 2,
+      "operatorModuleStatus": "record_present_not_runtime_verified",
+      "equipmentStatus": "not_supplied",
+      "sourceCandidateCount": 3
+    },
+    {
+      "name": "极光",
+      "id": "custom_kjerag_03_b",
+      "originalId": "chess_char_3_02_b",
+      "version": "act1",
+      "tier": 3,
+      "charId": "char_422_aurora",
+      "skillId": "skchr_aurora_2",
+      "skillIndex": 0,
+      "moduleId": "uniequip_002_aurora",
+      "moduleLevel": 1,
+      "nativeKitRef": "ver-aurora",
+      "phase": 2,
+      "operatorModuleStatus": "record_present_not_runtime_verified",
+      "equipmentStatus": "not_supplied",
+      "sourceCandidateCount": 1
+    },
+    {
+      "name": "灵知",
+      "id": "custom_kjerag_04_b",
+      "originalId": "chess_char_4_13_b",
+      "version": "current",
+      "tier": 4,
+      "charId": "char_206_gnosis",
+      "skillId": "skchr_gnosis_2",
+      "skillIndex": 0,
+      "moduleId": "uniequip_002_gnosis",
+      "moduleLevel": 1,
+      "nativeKitRef": "chess_char_4_13-gnosis",
+      "phase": 2,
+      "operatorModuleStatus": "record_present_not_runtime_verified",
+      "equipmentStatus": "not_supplied",
+      "sourceCandidateCount": 3
+    },
+    {
+      "name": "银灰",
+      "id": "custom_kjerag_05_b",
+      "originalId": "chess_char_5_14_b",
+      "version": "act1",
+      "tier": 5,
+      "charId": "char_172_svrash",
+      "skillId": "skchr_svrash_3",
+      "skillIndex": 0,
+      "moduleId": "uniequip_002_svrash",
+      "moduleLevel": 1,
+      "nativeKitRef": "chess_char_4_22-svrash",
+      "phase": 2,
+      "operatorModuleStatus": "record_present_not_runtime_verified",
+      "equipmentStatus": "not_supplied",
+      "sourceCandidateCount": 2
+    },
+    {
+      "name": "凛御银灰",
+      "id": "custom_kjerag_06_b",
+      "originalId": "chess_char_5_14_b",
+      "version": "current",
+      "tier": 5,
+      "charId": "char_1045_svash2",
+      "skillId": "skchr_svash2_2",
+      "skillIndex": 0,
+      "moduleId": "uniequip_002_svash2",
+      "moduleLevel": 1,
+      "nativeKitRef": "chess_char_5_14-svash2",
+      "phase": 2,
+      "operatorModuleStatus": "record_present_not_runtime_verified",
+      "equipmentStatus": "not_supplied",
+      "sourceCandidateCount": 2
+    },
+    {
+      "name": "圣聆初雪",
+      "id": "custom_kjerag_07_b",
+      "originalId": "chess_char_6_02_b",
+      "version": "current",
+      "tier": 6,
+      "charId": "char_1046_sbell2",
+      "skillId": "skchr_sbell2_3",
+      "skillIndex": 0,
+      "moduleId": "uniequip_002_sbell2",
+      "moduleLevel": 3,
+      "nativeKitRef": "chess_char_6_02-sbell2",
+      "phase": 2,
+      "operatorModuleStatus": "record_present_not_runtime_verified",
+      "equipmentStatus": "not_supplied",
+      "sourceCandidateCount": 2
+    },
+    {
+      "name": "锏",
+      "id": "custom_kjerag_08_b",
+      "originalId": "chess_char_6_19_b",
+      "version": "current",
+      "tier": 6,
+      "charId": "char_4116_blkkgt",
+      "skillId": "skchr_blkkgt_3",
+      "skillIndex": 0,
+      "moduleId": "uniequip_002_blkkgt",
+      "moduleLevel": 3,
+      "nativeKitRef": "chess_char_6_19-blkkgt",
+      "phase": 2,
+      "operatorModuleStatus": "record_present_not_runtime_verified",
+      "equipmentStatus": "not_supplied",
+      "sourceCandidateCount": 3
+    }
+  ],
+  "versionConflicts": [
+    {
+      "name": "初雪",
+      "kind": "tier-divergence",
+      "tiers": {
+        "act1": 4,
+        "current": 3,
+        "act2": 3
+      },
+      "selected": 4,
+      "policy": "high-tier"
+    },
+    {
+      "name": "初雪",
+      "kind": "historical-record-with-current-kit",
+      "selectedVersion": "act1",
+      "kitRef": "chess_char_3_14-slbell",
+      "needsNativeParityTest": true
+    },
+    {
+      "name": "极光",
+      "kind": "historical-record-with-current-kit",
+      "selectedVersion": "act1",
+      "kitRef": "ver-aurora",
+      "needsNativeParityTest": true
+    },
+    {
+      "name": "银灰",
+      "kind": "tier-divergence",
+      "tiers": {
+        "act1": 5,
+        "current": 4
+      },
+      "selected": 5,
+      "policy": "high-tier"
+    },
+    {
+      "name": "银灰",
+      "kind": "historical-record-with-current-kit",
+      "selectedVersion": "act1",
+      "kitRef": "chess_char_4_22-svrash",
+      "needsNativeParityTest": true
+    }
+  ],
+  "currentModuleProof": "来源记录中对应模组存在；需原生Battle getChess+kit实测才能证明生效",
+  "actualNativeBattleRuns": 0,
+  "realBossDamage": null,
+  "formalAccepted": false,
+  "omitted": [
+    "完整operator技能黑板",
+    "模组运行时效果",
+    "完整装备数据与获取资格",
+    "自定义进化路线伤害系数",
+    "真实Boss完整战斗运行"
+  ]
+}
