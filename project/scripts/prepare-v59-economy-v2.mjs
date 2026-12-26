@@ -20,7 +20,7 @@ fs.mkdirSync(destination, {recursive:true});
 for (const folder of ['server','shared','data','public','packs','schemas','tools','docs','plugins','test','node_modules']) {
   fs.cpSync(path.join(source,folder),path.join(destination,folder),{recursive:true,filter:file=>!['.git','.cache','.studio-key','out'].includes(path.basename(file))});
 }
-for (const file of ['package.json','package-lock.json','.yoshu-source-revision']) fs.copyFileSync(path.join(source,file),path.join(destination,file));
+for (const file of ['package.json','package-lock.json','.yoshu-source-revision','CHANGELOG.md']) fs.copyFileSync(path.join(source,file),path.join(destination,file));
 fs.writeFileSync(path.join(destination,'data/config.json'), JSON.stringify(config));
 const matchFile = path.join(destination,'server/match/Match.js');
 const matchSource = fs.readFileSync(matchFile,'utf8');

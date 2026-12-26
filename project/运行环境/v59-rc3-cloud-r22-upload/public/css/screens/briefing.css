@@ -89,7 +89,7 @@
 .brief__modmark { position: relative; z-index: 2; align-self: flex-start; margin: .06rem .5rem 0; }
 .brief__main {
   position: relative; z-index: 1; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain;
-  display: flex; flex-direction: column; gap: .2rem; padding: .06rem .5rem 1.5rem .56rem;
+  display: flex; flex-direction: column; gap: .2rem; padding: .06rem .5rem .28rem .56rem;
   scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .28) transparent;
 }
 .brief-sec { flex: none; display: flex; flex-direction: column; background: linear-gradient(180deg, rgba(30, 33, 34, .55), rgba(14, 16, 16, .35)); }
@@ -169,9 +169,9 @@
 
 /* 已就绪 x/N over the bracketed pips, 准备就绪 */
 .brief__foot {
-  position: absolute; z-index: 2; right: 0; bottom: 0; left: 0; display: flex; align-items: center; justify-content: flex-end; gap: .36rem;
-  padding: .3rem .4rem .26rem; pointer-events: none;
-  background: linear-gradient(180deg, transparent, rgba(6, 8, 8, .78) 45%, rgba(6, 8, 8, .92));
+  position: relative; z-index: 2; flex: none; right: auto; bottom: auto; left: auto; display: flex; align-items: center; justify-content: flex-end; gap: .36rem;
+  padding: .18rem .4rem .16rem; pointer-events: none;
+  background: linear-gradient(180deg, rgba(6, 8, 8, .2), rgba(6, 8, 8, .92));
 }
 .brief__foot > * { pointer-events: auto; }
 .brief-ready { display: flex; flex-direction: column; align-items: center; gap: .06rem; }
@@ -200,7 +200,7 @@
   /* the foot's height grows with 文字大小 (about .73rem + .56 × --t above its content): the bottom margin keeps 已就绪 x/N
      clear at 中 – 特大 on phones and short windows too (§35.56: the note ran over 2/2 at 大 / 特大 in English, Japanese
      and Korean) */
-  margin: .1rem .5rem max(1.6rem, calc(.76rem + .58 * var(--t))); padding: .14rem .2rem;
+  margin: .08rem .5rem .06rem; padding: .14rem .2rem;
   background: rgba(12, 15, 14, .9); border: 1px solid var(--mint-700);
 }
 .brief-reroll__text { display: flex; flex-direction: column; gap: .05rem; min-width: 0; font-size: calc(.16 * var(--t)); }
@@ -219,6 +219,12 @@
    BRIEFING // INFO CHECK gives way (cut at its end and over COUNTDOWN at 大 / 特大), 玩法说明 keeps its book (its label was
    cut 4–7 px at 特大; the name stays its title and accessible name) */
 @media (max-height: 520px) {
+  .brief__main { padding-bottom: .28rem; }
+  .brief .brief-sec--core { scroll-margin-bottom: .2rem; }
+  .brief .brief-bonds__row { padding-bottom: .22rem; }
+  .brief .brief-bond .bond { --disc: .72rem; }
+  .brief .brief-bond .bond__name { font-size: calc(.16 * var(--t)); line-height: 1.15; }
+  .brief-reroll { flex: none; position: relative; z-index: 3; }
   .stephead__micro { display: none; }
   .stephead__guide .btn__label { display: none; }
   /* 确认本局信息's step name takes two lines before it runs under 玩法说明 and COUNTDOWN (§35.56: English 「Confirm Match

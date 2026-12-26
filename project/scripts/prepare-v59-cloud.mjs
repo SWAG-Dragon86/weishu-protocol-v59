@@ -31,7 +31,7 @@ for (const file of fs.readdirSync(path.join(source, 'plugins'))) {
   fs.cpSync(path.join(source, 'plugins', file), path.join(output, 'plugins', file), { recursive: true });
 }
 for (const file of ['package.json', 'package-lock.json', 'rc1-build.json', '.yoshu-source-revision',
-  'LICENSE', 'NOTICE.md', 'THIRD-PARTY-NOTICES.md']) {
+  'LICENSE', 'NOTICE.md', 'THIRD-PARTY-NOTICES.md', 'CHANGELOG.md']) {
   fs.copyFileSync(path.join(source, file), path.join(output, file));
 }
 }

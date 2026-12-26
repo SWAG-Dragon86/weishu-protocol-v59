@@ -1,0 +1,32 @@
+name: Build Windows portable playtest
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install runtime dependencies
+        working-directory: project/运行环境/v59-economy-v2-engine
+        run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+      - name: Build portable zip
+        run: node project/scripts/pack-windows-portable.mjs
+      - name: Upload portable zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: weishu-protocol-v59-windows-portable
+          path: project/results/windows-portable/weishu-protocol-v59-windows-portable.zip
+          if-no-files-found: error

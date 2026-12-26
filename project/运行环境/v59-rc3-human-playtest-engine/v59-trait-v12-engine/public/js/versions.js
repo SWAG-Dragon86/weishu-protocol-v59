@@ -255,8 +255,11 @@ export const REGULATION_SEASON = 'act3autochess';
  */
 export function startupVersion(s) {
   const pref = s?.lobbyVersion;
-  if (typeof pref === 'string' && versionById(pref)) return pref;
-  return VERSIONS.find((v) => v.season === REGULATION_SEASON)?.id || DEFAULT_VERSION;
+  const list = Array.isArray(s?.versions) ? s.versions : null;
+  if (typeof pref === 'string' && versionById(pref) && (!list || list.some((e) => e.id === pref))) return pref;
+  if (list?.length) return serverDefaultVersion(s);
+  // This playtest enables 盟约 only. First paint must match the lobby title 卫戍协议：盟约.
+  return DEFAULT_VERSION;
 }
 
 /**
