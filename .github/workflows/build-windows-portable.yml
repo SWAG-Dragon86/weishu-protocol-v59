@@ -105,11 +105,11 @@ jobs:
           esac
           CHANGELOG_BEFORE="$(sha256sum "${ENGINE}/CHANGELOG.md" | awk '{print $1}')"
           INDEX_BEFORE="$(sha256sum "${ENGINE}/public/index.html" | awk '{print $1}')"
-          python3 - <<PY
-          import pathlib, shutil, zipfile
+          ASSET_PREFIX="$PREFIX" python3 - <<'PY'
+          import os, pathlib, shutil, zipfile
           zip_path = pathlib.Path("project/results/windows-portable/base-release/Weishu-V5.9-Economy-V2-Windows.zip")
           dest = pathlib.Path("project/运行环境/v59-economy-v2-engine/public/assets")
-          prefix = """${PREFIX}"""
+          prefix = os.environ["ASSET_PREFIX"]
           if dest.exists():
               shutil.rmtree(dest)
           dest.mkdir(parents=True, exist_ok=True)
