@@ -32,8 +32,9 @@ export function applyDecemberPlaytestRoster(data, regulation, original) {
         desc:`下次攻击改为治疗周围生命值不超过一半的一名友方单位，恢复相当于攻击力${healScale*100}%的生命。`,
         skillType:'AUTO',spType:'INCREASE_WITH_TIME',initSp:0,spCost:5,durationType:'INSTANT',duration:0,
         maxChargeTime:card.isGolden ? 2 : 1,bb:{heal_scale:healScale}};
+      skill.descRaw = skill.desc;
       card.kitRef = 'char_4109_baslin';
-      card.skill = {...card.skill,iconId:card.skill.skillId};
+      card.skill = {...card.skill,iconId:card.skill.skillId,descRaw:card.skill.descRaw??card.skill.desc};
       card.skills = [skill,card.skill];
     }
   }

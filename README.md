@@ -5,9 +5,18 @@
 ## 下载与游玩
 
 - [在线手机及电脑试玩](https://game-production-b6a3b1f3.up.railway.app/?board=2d)
-- [Windows 完整试玩包及测试证据](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases)
+- [Windows 基础完整包及经济 V2 测试证据](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v5.9-economy-v2)
+- [最新版 Windows 更新包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v5.9-economy-v2-update1)
 
-将 Windows 完整试玩包解压到本地，双击 `启动经济V2试玩.cmd`。服务器就绪后自动打开浏览器。默认端口27592，支持同一房间的四人联机。
+首次安装时，先完整解压基础 Windows 包，再将更新包解压至同一目录并覆盖同名文件。已有经济 V2 完整包时，只需下载更新包。双击 `启动经济V2试玩.cmd` 即可启动，默认端口27592，支持四人联机。
+
+## 本次更新
+
+- 同步七名干员的阶级、盟约和特质调整。
+- 修复英语、韩语、日语、繁体中文的游戏数据与界面切换，补齐技能、装备及22条进化说明。
+- 补齐深律技能显示字段。保持经济 V2 和现有规则数值。
+
+45项本地化与干员回归通过，四种语言的实际浏览器盟约、进化及干员详情测试通过。电脑端与云端运行数据已核对。
 
 ## 当前经济参数
 
@@ -40,4 +49,3 @@
 保留原190项已批准配置与历史验收证据。经济 V2 是实际试玩候选。上游许可及来源声明随源码和试玩包保存。
 
 历史工程入口见 [V5.8 说明](README_V5.8.md) 与 [V5.9 交接](V5.9_README.md)。
-

@@ -1,6 +1,7 @@
 import { html } from './ui/components.js';
+import { t, getLang } from '../../shared/i18n.js';
 import { useState } from '../vendor/hooks.module.js';
-import { data } from './data.js';
+import { data, useData } from './data.js';
 import { assets } from './assets.js';
 import { bondEffectRecord } from './ui/bondEffect.js';
 import { formatBondEffect } from './ui/richText.js';
@@ -8,7 +9,7 @@ import { RichText } from './ui/gameComponents.js';
 import { enemyIconUrl, skillRecordIconUrl, subProfIconUrl } from './ui/assetUrls.js';
 import { anchorAdjustment } from '/sim/weishuRc3Curve.js';
 
-const display = value => Number.isFinite(value) ? new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 6 }).format(value) : '—';
+const display = value => Number.isFinite(value) ? new Intl.NumberFormat(getLang(), { maximumFractionDigits: 6 }).format(value) : '—';
 const routeKeys = {
   legacy_rule_012: ['弹药强化系数', ''], legacy_rule_013: ['狙击强化系数', ''],
   legacy_rule_014: ['冷却期转伤基本系数', ''], legacy_rule_015: ['武道强化系数', ''],
@@ -46,6 +47,7 @@ function routeDescriptions(id) {
 }
 
 export function RouteDescription({ id, layers }) {
+  useData('config');
   const config = data.get('config');
   const curve = config?.weishuRC1?.routes[id];
   const catalog = routeDescriptions(id);
@@ -55,10 +57,9 @@ export function RouteDescription({ id, layers }) {
     const speed = Math.max(200,layers) * fury.aspdPerLayer;
     const attack = fury.atkBase + Math.max(200,layers) * fury.atkPerLayer;
     return html`<div class="weishu-info-route" data-route-detail=${id}>
-      <p>每名萨尔贡干员独立积攒战意。普攻命中 +${fury.attack}，发动主动技能 +${fury.skill}，被敌人攻击扣血 +${fury.hit}。
-        战意达到 ${fury.threshold} 进入 ${fury.duration} 秒狂暴，期间停止积攒。</p>
-      <p>${layers < 200 ? '200 层预览' : '当前层数'} · 常驻攻速 +${display(speed)} 点 · 狂暴总加成 +${display(speed+fury.furyAspd)} 点。</p>
-      <p>狂暴攻击力 +${display(100*attack)}% · 直接物理和法术伤害吸血 ${fury.lifesteal*100}% · 获得抵抗。实际总攻速受引擎上限限制。</p>
+      <p>${t('每名萨尔贡干员独立积攒战意。普攻命中 +{attack}，发动主动技能 +{skill}，被敌人攻击扣血 +{hit}。战意达到 {threshold} 进入 {duration} 秒狂暴，期间停止积攒。', fury)}</p>
+      <p>${t(layers < 200 ? '200 层预览' : '当前层数')} · ${t('常驻攻速 +{speed} 点 · 狂暴总加成 +{total} 点。',{speed:display(speed),total:display(speed+fury.furyAspd)})}</p>
+      <p>${t('狂暴攻击力 +{attack}% · 直接物理和法术伤害吸血 {lifesteal}% · 获得抵抗。实际总攻速受引擎上限限制。',{attack:display(100*attack),lifesteal:fury.lifesteal*100})}</p>
     </div>`;
   }
   const [name, unit] = routeKeys[id] ?? ['效果系数', ''];
@@ -67,18 +68,18 @@ export function RouteDescription({ id, layers }) {
   const next = routeNumberAt(curve, at + 1) - value;
   return html`<div class="weishu-info-route" data-route-detail=${id}>
     <p>${catalog.mechanism}</p>
-    <p>${layers < 200 ? '200 层预览' : '当前'}${name}：<b data-route-value=${value}>${display(value)}${unit}</b></p>
+    <p>${t(layers < 200 ? '200 层预览' : '当前')} · ${t(name)}: <b data-route-value=${value}>${display(value)}${unit ? t(unit) : ''}</b></p>
     <p>${id === 'legacy_rule_017'
-      ? `200–300 层每层 +${display(curve.rc2Slope200To300)} 倍 · 300 层后每层 +${display(curve.perLayer)} 倍`
-      : `按当前区间再增 1 层：+${display(next)}${unit}`}</p>
-    ${id === 'legacy_rule_014' ? html`<p>余烬基础量 ${display(curve.emberBase)} · 冷却转伤附加系数 ${display(curve.rc3?.cooldownConversionRatio)}</p>` : null}
-    ${id === 'legacy_rule_019' && curve.extras ? html`<p>充能阈值 ${curve.extras.chargeThreshold} · 范围 ${curve.extras.radius} 格</p>` : null}
+      ? t('200–300 层每层 +{first} 倍 · 300 层后每层 +{second} 倍',{first:display(curve.rc2Slope200To300),second:display(curve.perLayer)})
+      : t('按当前区间再增 1 层：+{amount}',{amount:display(next)+(unit?t(unit):'')})}</p>
+    ${id === 'legacy_rule_014' ? html`<p>${t('余烬基础量 {base} · 冷却转伤附加系数 {ratio}',{base:display(curve.emberBase),ratio:display(curve.rc3?.cooldownConversionRatio)})}</p>` : null}
+    ${id === 'legacy_rule_019' && curve.extras ? html`<p>${t('充能阈值 {threshold} · 范围 {radius} 格',{threshold:curve.extras.chargeThreshold,radius:curve.extras.radius})}</p>` : null}
   </div>`;
 }
 
 const entryName = (id, fallback) => {
   const name = data.lookup('bonds', id)?.name;
-  return typeof name === 'string' ? name : name?.zh_CN ?? fallback;
+  return typeof name === 'string' ? name : name?.zh_CN ?? data.localeName(fallback);
 };
 const countOf = entry => entry?.count ?? 0;
 
@@ -112,6 +113,7 @@ export function CovenantUnitIcons({ bondId }) {
 }
 
 export function WeishuCovenantInfo({ strip, pub, live, temporary }) {
+  useData('config','bonds','effects','chess','assets');
   const [open, setOpen] = useState(false);
   const [selected, setSelected] = useState('');
   const config = data.get('config');
@@ -150,33 +152,33 @@ export function WeishuCovenantInfo({ strip, pub, live, temporary }) {
     state.effectsPaused ? '已选择 · 当前暂停' : '已选择 · 已激活';
   return html`<div class="weishu-covenant-info" data-info-owner=${ownerId}>
     <button type="button" class="ws58-open weishu-info-button" aria-expanded=${open}
-      onClick=${() => setOpen(!open)}>盟约详情</button>
-    ${open ? html`<div class="ws58-panel weishu-info-panel" role="dialog" aria-label="盟约详情">
-      <div class="ws58-heading"><strong>${strip.self ? '我的盟约' : strip.name ?? '观战玩家'}${player?.shopLevel ? ` · 调度 ${player.shopLevel} 级` : ''}</strong>
-        <button type="button" aria-label="关闭盟约详情" onClick=${() => setOpen(false)}>×</button></div>
-      <label>盟约 <select value=${id} onChange=${event => setSelected(event.currentTarget.value)}>
+      onClick=${() => setOpen(!open)}>${t('盟约详情')}</button>
+    ${open ? html`<div class="ws58-panel weishu-info-panel" role="dialog" aria-label=${t('盟约详情')}>
+      <div class="ws58-heading"><strong>${strip.self ? t('我的盟约') : strip.name ?? t('观战玩家')}${player?.shopLevel ? ' · ' + t('调度 {level} 级',{level:player.shopLevel}) : ''}</strong>
+        <button type="button" aria-label=${t('关闭盟约详情')} onClick=${() => setOpen(false)}>×</button></div>
+      <label>${t('盟约')} <select value=${id} onChange=${event => setSelected(event.currentTarget.value)}>
         ${entries.map(([key, row]) => html`<option value=${key} key=${key}>${entryName(key, row.name)}</option>`)}
       </select></label>
       <section>
         <header>${badge && typeof badge === 'string' && badge.startsWith('/') ? html`<img src=${badge} alt="" width="22" height="22" />` : null}
-          <b>${entryName(id, major?.name ?? minor?.name)}</b><small>${status}</small></header>
-        <p>${countOf(entry)} 名参与 · 激活档位 ${thresholds.join(' / ') || '—'}${nextThreshold ? ' · 下一档 ' + nextThreshold + ' 名' : ''}</p>
+          <b>${entryName(id, major?.name ?? minor?.name)}</b><small>${t(status)}</small></header>
+        <p>${t('{count} 名参与 · 激活档位 {thresholds}',{count:countOf(entry),thresholds:thresholds.join(' / ') || '—'})}${nextThreshold ? ' · ' + t('下一档 {count} 名',{count:nextThreshold}) : ''}</p>
         ${record?.noStack ? null : html`<p data-permanent=${permanent} data-earned=${earned} data-temporary=${pending} data-effective=${effective}>
-          永久 ${permanent} 层${earned ? ` · 本场已获 +${earned} 层` : ''} · 有效 ${effective} 层
-          ${pending ? ` · 临时 +${pending} 层（待结算）` : null}</p>`}
-        ${furyChosen ? html`<p>密林血性已选定。基础攻速叠加、攻击力加成和流沙已关闭。少于六名不同成员时暂停狂暴效果。</p>` :
-          finalShot ? html`<p>终末狙击已选定。拉特兰层数不再增加技能弹药，六人档的耗弹攻击加成仍然生效。</p>` :
+          ${t('永久 {permanent} 层',{permanent})}${earned ? ' · '+t('本场已获 +{earned} 层',{earned}) : ''} · ${t('有效 {effective} 层',{effective})}
+          ${pending ? ' · '+t('临时 +{pending} 层（待结算）',{pending}) : null}</p>`}
+        ${furyChosen ? html`<p>${t('密林血性已选定。基础攻速叠加、攻击力加成和流沙已关闭。少于六名不同成员时暂停狂暴效果。')}</p>` :
+          finalShot ? html`<p>${t('终末狙击已选定。拉特兰层数不再增加技能弹药，六人档的耗弹攻击加成仍然生效。')}</p>` :
           record?.desc ? html`<${RichText} as="p" text=${record.descRaw || record.desc} />` : null}
         <${CovenantUnitIcons} bondId=${id} />
         ${minor && entry?.active && effect ? html`<${RichText} as="p" text=${formatBondEffect(effect, effective)} />` : null}
         ${minor?.mechanism && id !== 'miraShip' ? html`<p>${minor.mechanism}</p>` : null}
-        ${growth && !finalShot && !furyChosen ? html`<p>${majorUnits[id]}：${entry?.active ? display(value) : '未启用'} · 当前区间每层 +${display(rate)}</p>` : null}
+        ${growth && !finalShot && !furyChosen ? html`<p>${t(majorUnits[id])}: ${entry?.active ? display(value) : t('未启用')} · ${t('当前区间每层 +{rate}',{rate:display(rate)})}</p>` : null}
       </section>
       ${major ? html`<section>
-        <header><b>进化</b><small>${evolutionStatus}</small></header>
-        <p>每名玩家只能永久选择一条路线。${state ? ` 当前不同成员 ${state.memberCount} 名。` : ''}</p>
+        <header><b>${t('进化')}</b><small>${t(evolutionStatus)}</small></header>
+        <p>${t('每名玩家只能永久选择一条路线。')}${state ? ' '+t('当前不同成员 {count} 名。',{count:state.memberCount}) : ''}</p>
         ${major.routes.map(route => html`<details key=${route} open=${state?.chosen?.id === route || undefined} data-evolution-card=${route}>
-          <summary>${info.routes[route].name}${state?.chosen?.id === route ? ' · 当前选择' : ''}</summary>
+          <summary>${info.routes[route].name}${state?.chosen?.id === route ? ' · '+t('当前选择') : ''}</summary>
           <${RouteDescription} id=${route} layers=${effective} />
         </details>`)}
       </section>` : null}

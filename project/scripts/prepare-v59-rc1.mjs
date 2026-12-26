@@ -14,6 +14,8 @@ import { applyConvergence, installConvergenceNumbers } from '../rc3/convergence.
 import { applyHumanPlaytestEconomy, applyHumanAbyssDifficulty, addHumanCovenantCatalog, applyHumanPlaytestFeedback } from '../rc3/human-playtest.mjs';
 import { installHumanPlaytestAssets } from '../rc3/human-playtest-assets.mjs';
 import { addHumanKoreanText } from '../rc3/human-playtest-ko.mjs';
+import { installHumanLocalization } from '../rc3/human-localization.mjs';
+import { applyRequestedRosterChanges, addRosterAdjustmentTranslations } from '../rc3/human-roster-adjustments.mjs';
 
 import { addThorn2PlaytestModule, THORN2_Y } from '../rc3/thorn2-y.mjs';
 
@@ -1387,6 +1389,7 @@ export function prepareRc1({reportName=reportFolder} = {}) {
     };
     addThorn2PlaytestModule(data);
     addHumanCovenantCatalog(data,root);
+    applyRequestedRosterChanges(data);
   }
   fs.mkdirSync(reports,{recursive:true});
   fs.cpSync(source,engine,{recursive:true,filter:file=>!(path.basename(file)==='node_modules')});
@@ -1400,6 +1403,12 @@ export function prepareRc1({reportName=reportFolder} = {}) {
     const korean=path.join(engine,'data/i18n/ko.json');
     const localized=addHumanKoreanText(data,JSON.parse(fs.readFileSync(korean,'utf8')));
     fs.writeFileSync(korean,JSON.stringify(localized)+'\n');
+    for (const lang of ['en','ko','ja','zh-TW']) {
+      const file=path.join(engine,'data/i18n',lang+'.json');
+      if (!fs.existsSync(file)) continue;
+      const overlay=addRosterAdjustmentTranslations(data,JSON.parse(fs.readFileSync(file,'utf8')),lang);
+      fs.writeFileSync(file,JSON.stringify(overlay)+'\n');
+    }
   }
   coreBonds();
   if(rc3Convergence)installConvergenceBossCredit();
@@ -1466,10 +1475,15 @@ export function prepareRc1({reportName=reportFolder} = {}) {
   if(rc3HumanPlaytest)playtestFiles.push(...installHumanPlaytestAssets(root,engine),...installHumanCovenantInfo(),...installHumanFeedback(),...installThorn2PlaytestModule(),...installHumanCombatVisuals(),...installHumanSummonFxSkills(),...installHumanEndless(),...installHumanEvolutionChoice(),...installHumanEquipmentView(),...installHumanBattleFeedback(),...installHumanBossRoutes(),...installRemainingSummonEnemyVisuals(),...installHumanRenderRepairs(),...installRegulationEquipmentRules(patched),
     ...installRegulationEquipmentArt(root,engine,data.items),...installDecemberOperatorKits(),'data/items.json');
   if(rc3SargonFury)playtestFiles.push(...installSargonFuryCandidate());
+  if(rc3HumanPlaytest)playtestFiles.push(...installHumanLocalization(engine));
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
     'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js','server/sim/content/enemies.js',
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',
     'server/match/weishuV57.mjs','test/e2e/fastServer.mjs',...(traitRedesign?['data/choices.json']:[]),...traitFiles,...rc3Files,...playtestFiles];
+  if(rc3HumanPlaytest) for(const lang of ['en','ko','ja','zh-TW']) {
+    const file=`data/i18n/${lang}.json`;
+    if(fs.existsSync(path.join(engine,file))) files.push(file);
+  }
   const sha256=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex')]));
   const result={scope:rc3Balance?'RC3_RESEARCH_ONLY':traitRedesign?'TRAIT_V12_RESEARCH_ONLY':finalProfile?finalProfile.status:'RC1_CANDIDATE',
     ...(rc3Playtest?{internalPlaytest:true,formalAccepted:0,baselineDigest:convergenceDigest}:{}),

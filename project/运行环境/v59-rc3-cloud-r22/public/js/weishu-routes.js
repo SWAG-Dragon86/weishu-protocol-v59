@@ -1,5 +1,6 @@
 /* Additive client overlay. Original game/shop/layout remain untouched. */
 import { html } from './ui/components.js';
+import { t } from '../../shared/i18n.js';
 import { useEffect, useState } from '../vendor/hooks.module.js';
 import { net } from './net.js';
 import { useStore } from './store.js';
@@ -29,14 +30,14 @@ function WeishuBattleRoutes({ fieldId }) {
   }, [fieldId]);
   const value = snapshot?.fieldId === fieldId ? snapshot.weishuResearch : null;
   if (!value) return null;
-  return html`<div class="ws58-routes" aria-label="研究进化战斗状态" data-gt=${snapshot.gt}>
+  return html`<div class="ws58-routes" aria-label=${t('研究进化战斗状态')} data-gt=${snapshot.gt}>
     ${value.cannons?.map(row => html`<span class="ws58-open ws59-cannon" key=${row.playerId}
       data-owner=${row.playerId} data-charge=${row.charge} data-shots=${row.shots}>
-      伦蒂尼姆重炮 ${Math.floor(row.charge)}/${row.threshold} · 炮击 ${row.shots}
+      ${t('伦蒂尼姆重炮 {charge}/{threshold} · 炮击 {shots}',{charge:Math.floor(row.charge),threshold:row.threshold,shots:row.shots})}
     </span>`)}
     ${value.country ? html`<span class="ws58-open ws59-country" data-owner=${value.country.playerId}
       data-x=${value.country.x} data-y=${value.country.y} data-remaining=${value.country.remaining}>
-      皇帝国度 (${value.country.x.toFixed(1)}, ${value.country.y.toFixed(1)}) · ${value.country.remaining.toFixed(1)} 秒
+      ${t('皇帝国度 ({x}, {y}) · {seconds} 秒',{x:value.country.x.toFixed(1),y:value.country.y.toFixed(1),seconds:value.country.remaining.toFixed(1)})}
     </span>` : null}
   </div>`;
 }

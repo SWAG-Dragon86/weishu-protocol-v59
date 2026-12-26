@@ -193,7 +193,7 @@ export function BondStrip({ bonds, layersDisabled = false, onOpen, openId = null
           tier=${tier} maxTier=${Math.max(1, th.length)} active=${!!b.active} size="sm" showName=${true}
           layersDisabled=${layersDisabled} onClick=${() => onOpen(b.bondId)}
           title=${`${rec?.name || b.bondId} ${b.count ?? 0}/${next ?? th[th.length - 1] ?? '-'}${b.harmony > 0 ? t('（含调和 +{harmony}）', { harmony: b.harmony }) : ''}`} />
-        ${pendingLayers?.[b.bondId] > 0 ? html`<small class="ws-bond-pending">+${pendingLayers[b.bondId]} 待结算</small>` : null}
+        ${pendingLayers?.[b.bondId] > 0 ? html`<small class="ws-bond-pending">${t('+{count} 待结算',{count:pendingLayers[b.bondId]})}</small>` : null}
         <span class=${cx('bslot__count', 'num', next == null && 'is-max')}>${b.count ?? 0}<small>/${next ?? th[th.length - 1] ?? '-'}</small></span>
       </div>`;
     })}

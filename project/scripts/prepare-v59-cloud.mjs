@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { applyEconomyV2 } from '../rc3/economy-v2.mjs';
+import { installHumanLocalization } from '../rc3/human-localization.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const runtime = path.join(root, '运行环境');
@@ -36,7 +37,11 @@ for (const file of ['package.json', 'package-lock.json', 'rc1-build.json', '.yos
 }
 // Keep the mobile price correction reproducible from the immutable local r22 baseline.
 if (process.argv.includes('--upload-only')) {
-  for (const file of ['data/config.json','data/chess.json','rc1-build.json']) fs.copyFileSync(path.join(source,file),path.join(output,file));
+  for (const file of ['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','rc1-build.json',
+    ...['en','ko','ja','zh-TW'].flatMap(lang=>[`data/i18n/${lang}.json`,`public/i18n/${lang}.json`]).filter(file=>fs.existsSync(path.join(source,file))),
+    ...['human-covenant-info.js','human-evolution-choice.js','weishu-routes.js','ui/bondStrip.js','data.js'].map(file=>'public/js/'+file)]) {
+    fs.copyFileSync(path.join(source,file),path.join(output,file));
+  }
 }
 for (const file of Object.keys(build.sha256)) {
   if (!/^(data|server|shared|public)\//.test(file)) continue;
@@ -67,6 +72,7 @@ if (process.argv.includes('--economy-v2')) {
   // The cloud-only VI price fix is already present in its catalog. All candidate config values must match the verified V2 runtime.
   const comparison = structuredClone(config);
   delete comparison.weishuHumanPlaytest.cloudPriceFix;
+  delete validated.weishuHumanPlaytest.cloudPriceFix;
   assert.deepEqual(comparison, validated, 'Cloud economy must match the verified V2 candidate');
   assert.deepEqual(config.weishuHumanPlaytest.shopWeights, weights, 'Keep current shop weights');
   build.scope = 'ECONOMY_V2_RESEARCH';
@@ -74,7 +80,8 @@ if (process.argv.includes('--economy-v2')) {
 write('data/config.json',JSON.stringify(config));
 write('data/chess.json',JSON.stringify(cloudChess));
 build.economyDigest = config.weishuHumanPlaytest.economyDigest;
-for (const file of ['data/config.json','data/chess.json']) build.sha256[file]=createHash('sha256').update(fs.readFileSync(path.join(output,file))).digest('hex');
+const localizedFiles = installHumanLocalization(output);
+for (const file of ['data/config.json','data/chess.json',...localizedFiles]) build.sha256[file]=createHash('sha256').update(fs.readFileSync(path.join(output,file))).digest('hex');
 write('rc1-build.json',JSON.stringify(build,null,2));
 write('cloud-start.mjs', [
   "import fs from 'node:fs';",

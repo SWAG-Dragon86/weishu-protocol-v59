@@ -282,7 +282,11 @@ export function createDataStore(opts = {}) {
    * server's (server/ai/knowledge.js). The config arrives with the content set's other files, so the gate is known
    * when they are localized.
    */
-  const versionFiles = () => !!entries.get('config')?.value?.version;
+  const versionFiles = () => {
+    const config = entries.get('config')?.value;
+    // The RC3 playtest ships its own overlays for its actual generated data.
+    return Boolean(config?.version && !config.weishuHumanPlaytest);
+  };
 
   /**
    * The localized copy of a ready file (null in Chinese or without an overlay for the file): the overlays of the chain
