@@ -77,7 +77,7 @@ if not exist "%NODE%" (
 )
 echo 卫戍协议 ${displayVersion}
 echo Starting Weishu Protocol ${displayVersion}...
-echo Open http://127.0.0.1:%PORT%/
+echo Waiting for the game server to start...
 "%NODE%" "%ROOT%app\\scripts\\start-portable.mjs"
 set "EXIT_CODE=%ERRORLEVEL%"
 if not "%EXIT_CODE%"=="0" pause
@@ -96,17 +96,28 @@ Object.assign(process.env, {
 process.env.PORT ||= '27592';
 process.env.HOST ||= '127.0.0.1';
 const port = Number(process.env.PORT);
-const url = 'http://127.0.0.1:' + port + '/';
 function openBrowser(address) {
   return new Promise((resolve) => {
-    execFile('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', 'Start-Process -FilePath $env:V2_PLAY_URL'],
-      { windowsHide: true, env: { ...process.env, V2_PLAY_URL: address } }, () => resolve());
+    execFile('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', 'Start-Process -FilePath $env:V2_PLAY_URL -ErrorAction Stop'],
+      { windowsHide: true, env: { ...process.env, V2_PLAY_URL: address } }, (error) => {
+        if (error) console.error('[Launch] Could not open the browser. Open ' + address + ' manually.');
+        resolve();
+      });
   });
 }
 const { runMain } = await import(pathToFileURL(path.join(engine, 'server/http/boot.js')));
 const { startServer } = await import(pathToFileURL(path.join(engine, 'server/index.js')));
 await runMain(async () => {
-  const server = await startServer({});
+  let server;
+  try {
+    server = await startServer({ port });
+  } catch (error) {
+    if (error.code !== 'EADDRINUSE') throw error;
+    console.log('[Launch] Port ' + port + ' is occupied. Selecting an available port.');
+    server = await startServer({ port: 0 });
+  }
+  const url = 'http://127.0.0.1:' + server.port + '/';
+  console.log('[Launch] Open ' + url);
   await openBrowser(url);
   const stop = () => { try { server.close?.(); } catch {} process.exit(0); };
   process.on('SIGINT', stop);
@@ -139,7 +150,7 @@ if (existsSync(path.join(engine, 'node_modules'))) {
   await fs.cp(path.join(engine, 'node_modules'), path.join(stage, 'app/runtime-engine/node_modules'), { recursive: true });
 }
 
-await fs.writeFile(path.join(stage, '一键启动游戏.cmd'), launcher);
+await fs.writeFile(path.join(stage, '一键启动游戏.cmd'), launcher.replace(/\r?\n/g, '\r\n'));
 await fs.writeFile(path.join(stage, 'app/scripts/start-portable.mjs'), starter);
 await fs.writeFile(path.join(stage, 'README.txt'), [
   `卫戍协议 ${displayVersion} Windows 免安装包`,
