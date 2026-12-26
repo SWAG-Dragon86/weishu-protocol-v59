@@ -58,8 +58,8 @@ jobs:
           fi
           ZIP_ASSET="weishu-protocol-${VERSION}-windows-portable.zip"
           SHA_ASSET="SHA256-${VERSION}.json"
-          if gh release view "$VERSION" --json assets --jq '.assets[].name' | grep -Fxq "$ZIP_ASSET" \
-            && gh release view "$VERSION" --json assets --jq '.assets[].name' | grep -Fxq "$SHA_ASSET"; then
+          ASSET_NAMES="$(gh release view "$VERSION" --json assets --jq '.assets[].name' || true)"
+          if grep -Fxq "$ZIP_ASSET" <<< "$ASSET_NAMES" && grep -Fxq "$SHA_ASSET" <<< "$ASSET_NAMES"; then
             echo "Release ${VERSION} already has ${ZIP_ASSET} and ${SHA_ASSET}; skip rebuild."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
@@ -80,7 +80,12 @@ jobs:
           mkdir -p "$BASE_DIR"
           gh release download v5.9-economy-v2 -p Weishu-V5.9-Economy-V2-Windows.zip -D "$BASE_DIR" --clobber
           echo "=== unzip -l public/assets sample ==="
-          unzip -O UTF-8 -l "$BASE_ZIP" | grep 'public/assets' | head -20
+          unzip -O UTF-8 -l "$BASE_ZIP" > "$BASE_DIR/zip-list.txt"
+          grep 'public/assets' "$BASE_DIR/zip-list.txt" > "$BASE_DIR/assets-list.txt"
+          sed -n '1,20p' "$BASE_DIR/assets-list.txt"
+          ASSET_LIST_COUNT="$(wc -l < "$BASE_DIR/assets-list.txt" | tr -d ' ')"
+          echo "unzip -l public/assets entries: ${ASSET_LIST_COUNT}"
+          test "$ASSET_LIST_COUNT" -gt 0
           PREFIX="$(python3 - <<'PY'
           import zipfile
           zip_path = "project/results/windows-portable/base-release/Weishu-V5.9-Economy-V2-Windows.zip"
