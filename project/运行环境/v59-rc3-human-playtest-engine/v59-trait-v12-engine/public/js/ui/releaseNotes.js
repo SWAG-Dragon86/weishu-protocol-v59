@@ -2,7 +2,7 @@ import { h } from '../../vendor/preact.module.js';
 import { useEffect, useRef, useState } from '../../vendor/hooks.module.js';
 import { html, Modal, Button } from './components.js';
 import { createStore, useStore, selectRoute } from '../store.js';
-import { APP_VERSION } from '../../../shared/constants.js';
+import { APP_VERSION, RELEASE_LABEL } from '../../../shared/constants.js';
 import { t } from '../../../shared/i18n.js';
 import { RELEASE_SEEN_PREFIX, releaseSections, releaseLink } from './releaseNotesModel.js';
 
@@ -85,7 +85,7 @@ export function ReleaseNotesHost() {
     }
     setOpen(false);
   };
-  return html`<${Modal} open=${safe && open} title=${t('更新说明')} micro=${failed ? '' : sections[index]?.title}
+  return html`<${Modal} open=${safe && open} title=${t('更新说明')} micro=${failed ? '' : (index === 0 && RELEASE_LABEL ? RELEASE_LABEL : sections[index]?.title)}
     class="release-notes" width="min(10rem, 94vw)" onClose=${close}
     actions=${html`<${Button} disabled=${failed || index === 0} onClick=${() => setIndex(index - 1)}>${t('更新版本')}<//>
       <${Button} disabled=${failed || index >= sections.length - 1} onClick=${() => setIndex(index + 1)}>${t('更早版本')}<//>

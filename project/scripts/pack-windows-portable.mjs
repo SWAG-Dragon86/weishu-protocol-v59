@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
- * Build weishu-protocol-v59-windows-portable.zip
+ * Build weishu-protocol-v1.0-windows-portable.zip
  * Download-and-play: portable Node.js + current economy V2 runtime + 一键启动游戏.cmd
  * Does not commit the zip. Large binaries stay out of git history.
+ * Version: --version=v1.0, RELEASE_VERSION, or a v* tag. Default v1.0.
  */
 import { createHash } from 'node:crypto';
 import { createWriteStream, existsSync } from 'node:fs';
@@ -16,7 +17,17 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const engine = path.join(root, 'project/运行环境/v59-economy-v2-engine');
 const outDir = path.join(root, 'project/results/windows-portable');
 const stage = path.join(outDir, 'stage');
-const zipPath = path.join(outDir, 'weishu-protocol-v59-windows-portable.zip');
+function releaseId() {
+  const flag = process.argv.find((arg) => arg.startsWith('--version='));
+  const raw = (flag ? flag.slice('--version='.length) : '') || process.env.RELEASE_VERSION || (process.env.GITHUB_REF_TYPE === 'tag' ? process.env.GITHUB_REF_NAME : '') || 'v1.0';
+  const id = String(raw).trim().replace(/^V/i, 'v');
+  if (!/^v[0-9]+(?:\.[0-9]+)*$/.test(id)) throw new Error('Release id must look like v1.0, got ' + raw);
+  return id;
+}
+const version = releaseId();
+const displayVersion = 'V' + version.slice(1);
+const zipName = `weishu-protocol-${version}-windows-portable.zip`;
+const zipPath = path.join(outDir, zipName);
 const nodeVersion = '22.16.0';
 const nodeZipName = `node-v${nodeVersion}-win-x64.zip`;
 const nodeUrl = `https://nodejs.org/dist/v${nodeVersion}/${nodeZipName}`;
@@ -45,7 +56,8 @@ if not exist "%NODE%" (
   pause
   exit /b 3
 )
-echo Starting Weishu Protocol...
+echo 卫戍协议 ${displayVersion}
+echo Starting Weishu Protocol ${displayVersion}...
 echo Open http://127.0.0.1:%PORT%/
 "%NODE%" "%ROOT%app\\scripts\\start-portable.mjs"
 set "EXIT_CODE=%ERRORLEVEL%"
@@ -111,7 +123,7 @@ if (existsSync(path.join(engine, 'node_modules'))) {
 await fs.writeFile(path.join(stage, '一键启动游戏.cmd'), launcher);
 await fs.writeFile(path.join(stage, 'app/scripts/start-portable.mjs'), starter);
 await fs.writeFile(path.join(stage, 'README.txt'), [
-  '卫戍协议 V5.9 Windows 免安装试玩包',
+  `卫戍协议 ${displayVersion} Windows 免安装包`,
   '1. 解压本压缩包。',
   '2. 双击 一键启动游戏.cmd。',
   '3. 浏览器会打开本地游戏。关闭启动窗口即停止服务。',

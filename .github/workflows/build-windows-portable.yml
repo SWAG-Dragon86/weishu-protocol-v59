@@ -2,6 +2,11 @@ name: Build Windows portable playtest
 
 on:
   workflow_dispatch:
+    inputs:
+      version:
+        description: Release id used in the zip name
+        required: false
+        default: v1.0
   release:
     types: [published]
   push:
@@ -19,14 +24,24 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Resolve release id
+        id: ver
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.version }}" ]; then
+            echo "id=${{ inputs.version }}" >> "$GITHUB_OUTPUT"
+          elif [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            echo "id=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+          else
+            echo "id=v1.0" >> "$GITHUB_OUTPUT"
+          fi
       - name: Install runtime dependencies
         working-directory: project/运行环境/v59-economy-v2-engine
         run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
       - name: Build portable zip
-        run: node project/scripts/pack-windows-portable.mjs
+        run: node project/scripts/pack-windows-portable.mjs --version=${{ steps.ver.outputs.id }}
       - name: Upload portable zip
         uses: actions/upload-artifact@v4
         with:
-          name: weishu-protocol-v59-windows-portable
-          path: project/results/windows-portable/weishu-protocol-v59-windows-portable.zip
+          name: weishu-protocol-${{ steps.ver.outputs.id }}-windows-portable
+          path: project/results/windows-portable/weishu-protocol-${{ steps.ver.outputs.id }}-windows-portable.zip
           if-no-files-found: error
