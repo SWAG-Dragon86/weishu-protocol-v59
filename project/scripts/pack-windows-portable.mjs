@@ -147,5 +147,11 @@ const report = {
   hasNode: listing.stdout.includes('runtime/node/node.exe'),
 };
 await fs.writeFile(path.join(outDir, 'pack-report.json'), JSON.stringify(report, null, 2) + '\n');
+const shaManifest = {
+  file: zipName,
+  bytes: report.bytes,
+  sha256: hash.toUpperCase(),
+};
+await fs.writeFile(path.join(outDir, `SHA256-${version}.json`), JSON.stringify(shaManifest, null, 2) + '\n');
 console.log(JSON.stringify(report, null, 2));
 if (missing.length) process.exit(1);

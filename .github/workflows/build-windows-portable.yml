@@ -7,14 +7,12 @@ on:
         description: Release id used in the zip name
         required: false
         default: v1.0
-  release:
-    types: [published]
   push:
     tags:
       - 'v*'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   pack:
@@ -39,9 +37,51 @@ jobs:
         run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
       - name: Build portable zip
         run: node project/scripts/pack-windows-portable.mjs --version=${{ steps.ver.outputs.id }}
+      - name: Confirm release assets
+        run: |
+          VERSION="${{ steps.ver.outputs.id }}"
+          ZIP="project/results/windows-portable/weishu-protocol-${VERSION}-windows-portable.zip"
+          SHA="project/results/windows-portable/SHA256-${VERSION}.json"
+          test -f "$ZIP"
+          test -f "$SHA"
+          python3 - <<PY
+          import json, pathlib
+          sha = json.loads(pathlib.Path("$SHA").read_text(encoding="utf-8"))
+          assert sha["file"] == "weishu-protocol-${VERSION}-windows-portable.zip"
+          assert isinstance(sha["bytes"], int) and sha["bytes"] > 0
+          assert isinstance(sha["sha256"], str) and len(sha["sha256"]) == 64
+          print(json.dumps(sha, indent=2))
+          PY
       - name: Upload portable zip
         uses: actions/upload-artifact@v4
         with:
           name: weishu-protocol-${{ steps.ver.outputs.id }}-windows-portable
-          path: project/results/windows-portable/weishu-protocol-${{ steps.ver.outputs.id }}-windows-portable.zip
+          path: |
+            project/results/windows-portable/weishu-protocol-${{ steps.ver.outputs.id }}-windows-portable.zip
+            project/results/windows-portable/SHA256-${{ steps.ver.outputs.id }}.json
           if-no-files-found: error
+      - name: Publish GitHub Release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.ver.outputs.id }}
+        run: |
+          ZIP="project/results/windows-portable/weishu-protocol-${VERSION}-windows-portable.zip"
+          SHA="project/results/windows-portable/SHA256-${VERSION}.json"
+          DISPLAY="V${VERSION#v}"
+          NOTES_FILE="$(mktemp)"
+          {
+            echo "卫戍协议 ${DISPLAY} Windows 免安装便携包。"
+            echo
+            echo "- 解压后双击 \`一键启动游戏.cmd\` 即可游玩，无需另行安装。"
+            echo "- 包含盟约进化界面改版。"
+            echo "- 英语、韩语、日语、繁体中文已补齐 2688/2688。"
+            echo "- 手机在线试玩：https://game-production-b6a3b1f3.up.railway.app/?board=2d"
+          } > "$NOTES_FILE"
+          if gh release view "$VERSION" >/dev/null 2>&1; then
+            gh release upload "$VERSION" "$ZIP" "$SHA" --clobber
+          else
+            gh release create "$VERSION" "$ZIP" "$SHA" \
+              --title "卫戍协议 ${DISPLAY}" \
+              --notes-file "$NOTES_FILE" \
+              --target "${GITHUB_SHA}"
+          fi
