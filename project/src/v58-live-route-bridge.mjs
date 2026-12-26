@@ -20,7 +20,7 @@ export function routesForPlayer(m, playerId) {
     const majorActive = status.majorActive;
     const stillSupported = !chosen?.candidateEffect || status.routes.some(r => r.id === chosen.id && r.candidateEffect);
     const routeLive = Boolean(chosen?.effectsActive) && memberCount>=6 && status.majorLayers>=200 && majorActive && stillSupported;
-    result.push({major,memberCount,layers:Number.isFinite(status.majorLayers)?status.majorLayers:0,
+    result.push({major,memberCount,majorActive:Boolean(majorActive),layers:Number.isFinite(status.majorLayers)?status.majorLayers:0,
       unlocked:elig.eligible,eligibility:elig,chosen:chosen || null,
       effectsPaused:Boolean(chosen?.effectsActive) && !routeLive,
       researchOnlyNoEffect:Boolean(chosen?.researchOnly && !chosen.effectsActive),

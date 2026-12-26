@@ -222,4 +222,8 @@ export const replacements={
     ]
   ]
 };
-export function localizeClientFile(file,text){for(const [from,to] of replacements[file]??[]){if(text.includes(to))continue;if(!text.includes(from))throw Error(file+' missing: '+from);text=text.replace(from,to);}return text;}
+export function localizeClientFile(file,text){
+  if(file==='human-evolution-choice.js' && text.includes("from '../../shared/i18n.js'")) return text;
+  for(const [from,to] of replacements[file]??[]){if(text.includes(to))continue;if(!text.includes(from))throw Error(file+' missing: '+from);text=text.replace(from,to);}
+  return text;
+}
