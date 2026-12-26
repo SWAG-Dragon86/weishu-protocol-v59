@@ -52,7 +52,14 @@ const ask=(t,b={})=>c.page.evaluate((t,b)=>globalThis.__SP__.net.request(t,b),t,
 const dialog='.ws-evolution-choice';
 const check=(l,t,label)=>{assert.ok(t.trim(),label);if(['en','ko'].includes(l))assert.ok(!han.test(t),l+' '+label+': '+t);};
 try{
- await c.open('?render=fallback&board=2d&lang=zh');await c.enter('Localization');
+ await c.open('?render=fallback&board=2d&lang=zh');
+ await c.page.waitForFunction(()=>document.querySelector('.title-foot__meta')?.textContent.includes('V1.0'));
+ await c.page.click('.release-notes-entry');
+ await c.page.waitForFunction(()=>document.querySelector('.release-notes')?.textContent.includes('卫戍协议 V1.0'));
+ assert.ok(!(await c.page.$eval('.release-notes',n=>n.textContent)).includes('更新说明加载失败'));
+ await c.click('.release-notes button','关闭');
+ console.log('V1.0 title and changelog modal verified');
+ await c.enter('Localization');
  await ask('room.create',{mode:'solo',difficulty:'NORMAL',test:true});await ask('room.start');
  await c.waitFor(s=>s.phase==='INFO_CHECK','briefing');await ask('g.infoReady');
  const draft=await c.waitFor(s=>['BAND_DRAFT','CUSTOM_CHECK','BATTLE_CHECK','PREP'].includes(s.phase),'draft');
@@ -71,7 +78,14 @@ try{
   check(lang,t,'evolution');
   console.log(lang,'real browser evolution panel',t.slice(0,100).replace(/\s+/g,' '));
  }
- await c.page.click(dialog+' header > button');
+ const confirm='[data-testid="evolution-confirm"]';
+ assert.equal(await c.page.$eval(confirm,n=>n.disabled),true);
+ await c.page.click(dialog+' .ws-evo-card-action button:not(:disabled)');
+ await c.page.waitForFunction(sel=>!document.querySelector(sel)?.disabled,{},confirm);
+ await c.page.click(confirm);
+ await c.page.waitForFunction(()=>globalThis.__SP__.store.get().match.private.weishuEvolution.majors.some(major=>major.major==='卡西米尔'&&major.chosen));
+ await c.page.waitForSelector(dialog,{hidden:true});
+ console.log('V1.0 evolution pick and permanent server choice verified');
  await c.page.click('.weishu-info-button');
  for(const lang of Object.keys(names)){
   await c.page.evaluate(async l=>{await(await import('/js/ui/lang.js')).switchLang(l);},lang);
