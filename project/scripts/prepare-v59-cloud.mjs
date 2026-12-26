@@ -37,7 +37,7 @@ for (const file of ['package.json', 'package-lock.json', 'rc1-build.json', '.yos
 }
 // Keep the mobile price correction reproducible from the immutable local r22 baseline.
 if (process.argv.includes('--upload-only')) {
-  for (const file of ['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','rc1-build.json',
+  for (const file of ['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','rc1-build.json','CHANGELOG.md','public/index.html','public/css/screens/briefing.css','public/css/weishu-routes.css','public/js/screens/title.js','public/js/ui/releaseNotes.js','public/js/versions.js','shared/constants.js','server/match/weishuV58.mjs',
     ...['en','ko','ja','zh-TW'].flatMap(lang=>[`data/i18n/${lang}.json`,`public/i18n/${lang}.json`]).filter(file=>fs.existsSync(path.join(source,file))),
     ...['human-covenant-info.js','human-evolution-choice.js','weishu-routes.js','ui/bondStrip.js','data.js'].map(file=>'public/js/'+file)]) {
     fs.copyFileSync(path.join(source,file),path.join(output,file));

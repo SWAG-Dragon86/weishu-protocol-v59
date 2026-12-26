@@ -365,7 +365,7 @@ function installPlaytestAssets() {
   ]);
   patched('public/index.html',[
     ['  <title>卫戍协议：盟约 · STRONGHOLD PROTOCOL</title>',
-      rc3HumanPlaytest?'  <title>卫戍协议 · RC3 真人试玩</title>':
+      rc3HumanPlaytest?'  <title>卫戍协议：盟约</title>':
         '  <title>卫戍协议 · RC3 内部试玩（临时占位资源）</title>'],
   ]);
   patched('server/http/static.js',[

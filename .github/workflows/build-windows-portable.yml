@@ -80,7 +80,7 @@ jobs:
           mkdir -p "$BASE_DIR"
           gh release download v5.9-economy-v2 -p Weishu-V5.9-Economy-V2-Windows.zip -D "$BASE_DIR" --clobber
           echo "=== unzip -l public/assets sample ==="
-          unzip -O UTF-8 -l "$BASE_ZIP" | grep 'public/assets' | head -20
+          unzip -O UTF-8 -l "$BASE_ZIP" | grep 'public/assets' | sed -n '1,20p'
           PREFIX="$(python3 - <<'PY'
           import zipfile
           zip_path = "project/results/windows-portable/base-release/Weishu-V5.9-Economy-V2-Windows.zip"
