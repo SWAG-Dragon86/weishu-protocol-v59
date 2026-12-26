@@ -87,7 +87,12 @@
   background:linear-gradient(90deg, rgba(60,230,177,.10), rgba(60,230,177,.02)); border-right:1px solid #26373A;
 }
 .ws-evo-idcard::before { content:""; position:absolute; left:0; top:0; bottom:0; width:3px; background:#3CE6B1; }
-.ws-evo-emblem { width:44px; height:44px; flex:0 0 44px; border:1px solid rgba(60,230,177,.55); background:#0D1A18; }
+.ws-evo-emblem { width:44px; height:44px; flex:0 0 44px; border:1px solid rgba(60,230,177,.55); background:#0D1A18; display:flex; align-items:center; justify-content:center; }
+.ws-evo-emblem img, .ws-evo-emblem svg { width:28px; height:28px; object-fit:contain; display:block; }
+.ws-evo-idname { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.ws-evo-testmark { flex:none; }
+body:has(.ws-evolution-choice.is-open) .gtop__test,
+body:has(.ws-evolution-choice.is-open) .testconsole { visibility:hidden; }
 .ws-evo-idk, .ws-evo-locknote, .ws-evo-meter-row, .ws-evo-desc, .ws-evo-risk, .ws-evo-status p, .ws-evo-detail-toggle {
   font-family:"Noto Sans CJK SC","Noto Sans SC",sans-serif; font-weight:400;
 }
@@ -174,8 +179,8 @@
   border:1px solid #5A4A2C; background:#1A1610; color:#8A7A5A; cursor:default; font-size:14px; letter-spacing:.08em;
 }
 .ws-evo-confirm small { font-size:11px; border-left:1px solid #5A4A2C; padding-left:8px; color:#8A7A5A; }
-.ws-evo-confirm.is-ready { border-color:#E8A849; background:#241E14; color:#F7EBD2; cursor:pointer; }
-.ws-evo-confirm.is-ready small { color:#E8A849; }
+.ws-evo-confirm.is-ready { border-color:#3CE6B1; background:#3CE6B1; color:#06241C; cursor:pointer; }
+.ws-evo-confirm.is-ready small { color:#06241C; border-left-color:rgba(6,36,28,.35); }
 .ws-evo-confirm:disabled { opacity:1; }
 
 @media (min-width: 901px) and (min-height: 521px) {

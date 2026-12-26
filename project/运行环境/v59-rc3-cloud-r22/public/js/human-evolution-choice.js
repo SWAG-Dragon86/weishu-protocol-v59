@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from '../vendor/hooks.module.js';
 import { RouteDescription } from './human-covenant-info.js';
 import { useStore } from './store.js';
 import { data, useData } from './data.js';
+import { bondIconUrl } from './ui/assetUrls.js';
 
 const blessingNames = { martial:N_('武道'), forge:N_('铸造'), harvest:N_('丰收') };
 const LAYER_NEED = 200;
@@ -178,15 +179,35 @@ function gapText(major, routeName) {
   return `${picked} · ${t('还差 {members} 名不同成员即可进化', { members })}`;
 }
 
-function IdentityBar({ major }) {
+const MAJOR_BOND = {
+  拉特兰:'lateranoShip', 炎:'yanShip', 谢拉格:'kjeragShip', 维多利亚:'victoriaShip', 萨尔贡:'sargonShip',
+  阿戈尔:'egirShip', 叙拉古:'siracusaShip', 卡西米尔:'kazimierzShip', 莱塔尼亚:'lethaniaShip',
+  伊比利亚:'iberiaShip', 乌萨斯:'ursusShip',
+};
+
+function MajorEmblem({ major }) {
+  const [failed, setFailed] = useState(false);
+  const src = !failed ? bondIconUrl(data.get('assets'), MAJOR_BOND[major]) : null;
+  return html`<div class="ws-evo-emblem" aria-hidden="true">
+    ${src
+      ? html`<img src=${src} alt="" onError=${() => setFailed(true)} />`
+      : html`<svg viewBox="0 0 26 26" fill="none">
+          <path d="M13 2.5 L22.5 8 V18 L13 23.5 L3.5 18 V8 Z" stroke="#3CE6B1" stroke-width="1.3"/>
+          <path d="M13 7 L18.5 10.2 V15.8 L13 19 L7.5 15.8 V10.2 Z" stroke="#3CE6B1" stroke-width="1" opacity="0.6"/>
+          <circle cx="13" cy="13" r="1.8" fill="#3CE6B1"/>
+        </svg>`}
+  </div>`;
+}
+
+function IdentityBar({ major, testMatch }) {
   const layers = Math.min(LAYER_NEED, major.layers || 0);
   const members = Math.min(MEMBER_NEED, major.memberCount || 0);
   return html`<div class="ws-evo-identity">
     <div class="ws-evo-idcard">
-      <div class="ws-evo-emblem" aria-hidden="true"></div>
+      <${MajorEmblem} major=${major.major} />
       <div>
         <div class="ws-evo-idk">${t('当前大盟约')}</div>
-        <div class="ws-evo-idname">${data.localeName(major.major)}</div>
+        <div class="ws-evo-idname">${data.localeName(major.major)}${testMatch ? html`<span class="testmark ws-evo-testmark">${t('测试')}</span>` : null}</div>
         <div class="ws-evo-locknote">${major.chosen ? t('已锁定 {name}', { name: data.localeName(major.chosen.name) }) : t('达到 200 层且有 6 名不同成员后可进化')}</div>
       </div>
     </div>
@@ -277,6 +298,7 @@ export function HumanEvolutionChoice({ majors, busy, error, choose }) {
   const [selected, setSelected] = useState(null);
   const shown = useRef(new Set());
   const privateState = useStore(state => state.match?.private);
+  const testMatch = useStore(state => !!state.match?.public?.test);
   const active = (majors || []).filter(isActiveMajor);
   const evolved = active.filter(major => major.chosen);
   const pending = active.filter(major => !major.chosen && major.routes?.some(route => route.selectable));
@@ -314,7 +336,9 @@ export function HumanEvolutionChoice({ majors, busy, error, choose }) {
     if (route && await choose(route, armed.blessing ? { blessing: armed.blessing } : {})) close();
   }
 
-  const canConfirm = !!(armed && major && !major.chosen && major.routes.some(route => route.id === armed.id && route.selectable) && !busy);
+  const unlocked = !!(major && !major.chosen && (major.layers || 0) >= LAYER_NEED && (major.memberCount || 0) >= MEMBER_NEED);
+  const canConfirm = !!(unlocked && armed && major.routes.some(route => route.id === armed.id && route.selectable) && !busy);
+  const confirmHint = canConfirm ? t('可确认') : unlocked ? t('请先选路线') : t('未解锁');
   const subtitle = `COVENANT EVOLUTION // ${MAJOR_EN[major?.major] || 'ALLIANCE'}`;
 
   return html`<div class="ws58-routes">
@@ -339,7 +363,7 @@ export function HumanEvolutionChoice({ majors, busy, error, choose }) {
         <div class="ws-evo-body">
           ${!major ? html`<p class="ws-evo-empty">${t('当前没有已激活的大盟约。')}</p>` : html`
             ${dual ? html`<${DualSwitcher} majors=${pool} current=${major} onSelect=${name => { setSelected(name); setArmed(null); }} />`
-              : html`<${IdentityBar} major=${major} />`}
+              : html`<${IdentityBar} major=${major} testMatch=${testMatch} />`}
             ${major.chosen ? html`<p class="ws-evo-locked">${t('已锁定 {name}', { name: data.localeName(major.chosen.name) })}${major.chosen.blessing ? ' · ' + t(blessingNames[major.chosen.blessing]) : ''}${major.effectsPaused ? ' · ' + t('当前暂停') : ''}</p>` : null}
             ${major.upgradeOptions?.map(item => html`<button class="ws58-open" key=${item.uid} disabled=${busy} type="button"
               onClick=${() => choose({ id: major.chosen.id, selectable: true }, { itemUid: item.uid })}>${t('升级')} ${data.localeName(typeof item.name === 'string' ? item.name : item.name?.zh_CN || item.id)}</button>`)}
@@ -353,7 +377,7 @@ export function HumanEvolutionChoice({ majors, busy, error, choose }) {
             ${error ? html`<p role="alert">${t(error)}</p>` : html`<p>${gapText(major, armed?.name || major?.chosen?.name)}</p>`}
           </div>
           <button class=${'ws-evo-confirm' + (canConfirm ? ' is-ready' : '')} data-testid="evolution-confirm" type="button"
-            disabled=${!canConfirm} onClick=${confirm}>${t('确认进化')}<small>${canConfirm ? t('可确认') : t('未解锁')}</small></button>
+            disabled=${!canConfirm} onClick=${confirm}>${t('确认进化')}<small>${confirmHint}</small></button>
         </footer>
       </div>
     </div>` : null}

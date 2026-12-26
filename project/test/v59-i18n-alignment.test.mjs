@@ -15,7 +15,7 @@ const han = /\p{Script=Han}/u;
 const required = [
   '盟约进化', '确认进化', '查看详细数值系数 ▾', '推荐应对目标', '已激活大盟约',
   '点击或左右切换查看已激活大盟约', '还差 {layers} 层与 {members} 名不同成员即可进化',
-  '集群杂兵', '高防重甲', '未解锁', '可确认',
+  '集群杂兵', '高防重甲', '未解锁', '可确认', '请先选路线',
 ];
 
 test('playtest UI packs share the same keys and include the evolution redesign strings', () => {
