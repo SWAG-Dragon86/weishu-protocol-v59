@@ -7,6 +7,13 @@ on:
         description: Release id used in the zip name
         required: false
         default: v1.0
+      include_base_assets:
+        description: Merge public/assets from the v5.9-economy-v2 Windows base package
+        type: boolean
+        required: false
+        default: true
+  release:
+    types: [published]
   push:
     tags:
       - 'v*'
@@ -27,17 +34,139 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.version }}" ]; then
             echo "id=${{ inputs.version }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "release" ]; then
+            echo "id=${{ github.event.release.tag_name }}" >> "$GITHUB_OUTPUT"
           elif [ "${GITHUB_REF_TYPE}" = "tag" ]; then
             echo "id=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
           else
             echo "id=v1.0" >> "$GITHUB_OUTPUT"
           fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "include_base_assets=${{ inputs.include_base_assets }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "include_base_assets=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Skip when release already has portable assets
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.ver.outputs.id }}
+        run: |
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" != "release" ]; then
+            exit 0
+          fi
+          ZIP_ASSET="weishu-protocol-${VERSION}-windows-portable.zip"
+          SHA_ASSET="SHA256-${VERSION}.json"
+          if gh release view "$VERSION" --json assets --jq '.assets[].name' | grep -Fxq "$ZIP_ASSET" \
+            && gh release view "$VERSION" --json assets --jq '.assets[].name' | grep -Fxq "$SHA_ASSET"; then
+            echo "Release ${VERSION} already has ${ZIP_ASSET} and ${SHA_ASSET}; skip rebuild."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Install runtime dependencies
+        if: steps.gate.outputs.skip != 'true'
         working-directory: project/运行环境/v59-economy-v2-engine
         run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+      - name: Merge base public/assets
+        if: steps.gate.outputs.skip != 'true' && steps.ver.outputs.include_base_assets == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ENGINE="project/运行环境/v59-economy-v2-engine"
+          DEST="${ENGINE}/public/assets"
+          BASE_DIR="project/results/windows-portable/base-release"
+          BASE_ZIP="${BASE_DIR}/Weishu-V5.9-Economy-V2-Windows.zip"
+          mkdir -p "$BASE_DIR"
+          gh release download v5.9-economy-v2 -p Weishu-V5.9-Economy-V2-Windows.zip -D "$BASE_DIR" --clobber
+          echo "=== unzip -l public/assets sample ==="
+          unzip -O UTF-8 -l "$BASE_ZIP" | grep 'public/assets' | head -20
+          PREFIX="$(python3 - <<'PY'
+          import zipfile
+          zip_path = "project/results/windows-portable/base-release/Weishu-V5.9-Economy-V2-Windows.zip"
+          prefixes = set()
+          with zipfile.ZipFile(zip_path) as archive:
+              for name in archive.namelist():
+                  normalized = name.replace("\\", "/")
+                  marker = "/public/assets/"
+                  if marker in normalized:
+                      prefixes.add(normalized.split(marker)[0] + "/public/assets/")
+                  elif normalized.endswith("/public/assets") or normalized.endswith("/public/assets/"):
+                      prefixes.add(normalized.rstrip("/") + "/")
+          if len(prefixes) != 1:
+              raise SystemExit("expected exactly one public/assets prefix, got: " + ", ".join(sorted(prefixes)))
+          print(next(iter(prefixes)))
+          PY
+          )"
+          echo "Detected public/assets prefix: ${PREFIX}"
+          case "$PREFIX" in
+            *"/public/assets/") ;;
+            *) echo "unexpected assets prefix: $PREFIX"; exit 1 ;;
+          esac
+          CHANGELOG_BEFORE="$(sha256sum "${ENGINE}/CHANGELOG.md" | awk '{print $1}')"
+          INDEX_BEFORE="$(sha256sum "${ENGINE}/public/index.html" | awk '{print $1}')"
+          python3 - <<PY
+          import pathlib, shutil, zipfile
+          zip_path = pathlib.Path("project/results/windows-portable/base-release/Weishu-V5.9-Economy-V2-Windows.zip")
+          dest = pathlib.Path("project/运行环境/v59-economy-v2-engine/public/assets")
+          prefix = """${PREFIX}"""
+          if dest.exists():
+              shutil.rmtree(dest)
+          dest.mkdir(parents=True, exist_ok=True)
+          extracted = 0
+          with zipfile.ZipFile(zip_path) as archive:
+              for info in archive.infolist():
+                  name = info.filename.replace("\\", "/")
+                  if not name.startswith(prefix) or name.endswith("/"):
+                      continue
+                  relative = name[len(prefix):]
+                  if not relative or relative.startswith("/") or ".." in pathlib.PurePosixPath(relative).parts:
+                      raise SystemExit("refusing unsafe asset path: " + name)
+                  target = dest / relative
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  with archive.open(info) as source, open(target, "wb") as output:
+                      shutil.copyfileobj(source, output)
+                  extracted += 1
+          print("extracted_files", extracted)
+          if extracted < 1:
+              raise SystemExit("no public/assets files extracted")
+          PY
+          CHANGELOG_AFTER="$(sha256sum "${ENGINE}/CHANGELOG.md" | awk '{print $1}')"
+          INDEX_AFTER="$(sha256sum "${ENGINE}/public/index.html" | awk '{print $1}')"
+          test "$CHANGELOG_BEFORE" = "$CHANGELOG_AFTER"
+          test "$INDEX_BEFORE" = "$INDEX_AFTER"
+          ASSET_COUNT="$(python3 - <<'PY'
+          from pathlib import Path
+          root = Path("project/运行环境/v59-economy-v2-engine/public/assets")
+          print(sum(1 for path in root.rglob("*") if path.is_file()))
+          PY
+          )"
+          echo "public/assets file count: ${ASSET_COUNT}"
+          test "$ASSET_COUNT" -gt 0
+          rm -f "$BASE_ZIP"
+      - name: Assert public/assets before pack
+        if: steps.gate.outputs.skip != 'true' && steps.ver.outputs.include_base_assets == 'true'
+        run: |
+          ASSET_DIR="project/运行环境/v59-economy-v2-engine/public/assets"
+          test -d "$ASSET_DIR"
+          ASSET_COUNT="$(python3 - <<'PY'
+          from pathlib import Path
+          root = Path("project/运行环境/v59-economy-v2-engine/public/assets")
+          print(sum(1 for path in root.rglob("*") if path.is_file()))
+          PY
+          )"
+          echo "public/assets exists with ${ASSET_COUNT} files"
+          test "$ASSET_COUNT" -gt 0
       - name: Build portable zip
-        run: node project/scripts/pack-windows-portable.mjs --version=${{ steps.ver.outputs.id }}
+        if: steps.gate.outputs.skip != 'true'
+        run: |
+          if [ "${{ steps.ver.outputs.include_base_assets }}" = "true" ]; then
+            node project/scripts/pack-windows-portable.mjs --version=${{ steps.ver.outputs.id }} --require-assets
+          else
+            node project/scripts/pack-windows-portable.mjs --version=${{ steps.ver.outputs.id }}
+          fi
       - name: Confirm release assets
+        if: steps.gate.outputs.skip != 'true'
         run: |
           VERSION="${{ steps.ver.outputs.id }}"
           ZIP="project/results/windows-portable/weishu-protocol-${VERSION}-windows-portable.zip"
@@ -45,14 +174,23 @@ jobs:
           test -f "$ZIP"
           test -f "$SHA"
           python3 - <<PY
-          import json, pathlib
+          import json, pathlib, zipfile
           sha = json.loads(pathlib.Path("$SHA").read_text(encoding="utf-8"))
           assert sha["file"] == "weishu-protocol-${VERSION}-windows-portable.zip"
           assert isinstance(sha["bytes"], int) and sha["bytes"] > 0
           assert isinstance(sha["sha256"], str) and len(sha["sha256"]) == 64
+          if "${{ steps.ver.outputs.include_base_assets }}" == "true":
+              with zipfile.ZipFile("$ZIP") as archive:
+                  assets = [name for name in archive.namelist() if name.startswith("app/runtime-engine/public/assets/") and not name.endswith("/")]
+              assert assets, "portable zip is missing app/runtime-engine/public/assets/"
+              required = ["一键启动游戏.cmd", "runtime/node/node.exe"]
+              names = set(zipfile.ZipFile("$ZIP").namelist())
+              missing = [name for name in required if name not in names]
+              assert not missing, missing
           print(json.dumps(sha, indent=2))
           PY
       - name: Upload portable zip
+        if: steps.gate.outputs.skip != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: weishu-protocol-${{ steps.ver.outputs.id }}-windows-portable
@@ -61,6 +199,7 @@ jobs:
             project/results/windows-portable/SHA256-${{ steps.ver.outputs.id }}.json
           if-no-files-found: error
       - name: Publish GitHub Release assets
+        if: steps.gate.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ steps.ver.outputs.id }}
@@ -78,6 +217,7 @@ jobs:
             echo "- 手机在线试玩：https://game-production-b6a3b1f3.up.railway.app/?board=2d"
           } > "$NOTES_FILE"
           if gh release view "$VERSION" >/dev/null 2>&1; then
+            gh release edit "$VERSION" --title "卫戍协议 ${DISPLAY}" --notes-file "$NOTES_FILE" --draft=false --prerelease=false
             gh release upload "$VERSION" "$ZIP" "$SHA" --clobber
           else
             gh release create "$VERSION" "$ZIP" "$SHA" \

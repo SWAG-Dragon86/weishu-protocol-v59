@@ -28,6 +28,25 @@ const version = releaseId();
 const displayVersion = 'V' + version.slice(1);
 const zipName = `weishu-protocol-${version}-windows-portable.zip`;
 const zipPath = path.join(outDir, zipName);
+const requireAssets = process.argv.includes('--require-assets') || process.env.REQUIRE_ASSETS === '1';
+const assetsDir = path.join(engine, 'public/assets');
+
+async function countFiles(dir) {
+  let count = 0;
+  const entries = await fs.readdir(dir, { withFileTypes: true });
+  for (const entry of entries) {
+    const next = path.join(dir, entry.name);
+    if (entry.isDirectory()) count += await countFiles(next);
+    else if (entry.isFile()) count += 1;
+  }
+  return count;
+}
+
+let assetFileCount = 0;
+if (existsSync(assetsDir)) assetFileCount = await countFiles(assetsDir);
+if (requireAssets && assetFileCount < 1) {
+  throw new Error('public/assets/ is missing or empty; refusing to pack an incomplete portable zip');
+}
 const nodeVersion = '22.16.0';
 const nodeZipName = `node-v${nodeVersion}-win-x64.zip`;
 const nodeUrl = `https://nodejs.org/dist/v${nodeVersion}/${nodeZipName}`;
@@ -135,16 +154,21 @@ await fs.rm(zipPath, { force: true });
 run('zip', ['-qr', zipPath, '.'], stage);
 
 const hash = createHash('sha256').update(await fs.readFile(zipPath)).digest('hex');
-const listing = spawnSync('python3', ['-c', 'import zipfile,sys; print("\\n".join(zipfile.ZipFile(sys.argv[1]).namelist()))', zipPath], { encoding: 'utf8', maxBuffer: 20 * 1024 * 1024 });
+const listing = spawnSync('python3', ['-c', 'import zipfile,sys; print("\\n".join(zipfile.ZipFile(sys.argv[1]).namelist()))', zipPath], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 const required = ['一键启动游戏.cmd', 'runtime/node/node.exe', 'app/runtime-engine/server/index.js', 'app/runtime-engine/public/index.html', 'app/runtime-engine/CHANGELOG.md', 'app/scripts/start-portable.mjs'];
-const names = new Set(listing.stdout.split(/\r?\n/).filter(Boolean));
-const missing = required.filter((name) => !names.has(name));
+const names = listing.stdout.split(/\r?\n/).filter(Boolean);
+const nameSet = new Set(names);
+const missing = required.filter((name) => !nameSet.has(name));
+const packedAssetFiles = names.filter((name) => name.startsWith('app/runtime-engine/public/assets/') && !name.endsWith('/')).length;
+if (requireAssets && packedAssetFiles < 1) missing.push('app/runtime-engine/public/assets/');
 const report = {
   zip: zipPath,
   sha256: hash,
   bytes: (await fs.stat(zipPath)).size,
   missing,
   hasNode: listing.stdout.includes('runtime/node/node.exe'),
+  assetFiles: packedAssetFiles,
+  requireAssets,
 };
 await fs.writeFile(path.join(outDir, 'pack-report.json'), JSON.stringify(report, null, 2) + '\n');
 const shaManifest = {
