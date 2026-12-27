@@ -21,23 +21,38 @@ function openBrowser(address) {
       });
   });
 }
-if(autoOpen && Number.isInteger(port) && port>0 && port<=65535){
+if (autoOpen && Number.isInteger(port) && port > 0 && port <= 65535) {
   let running;
   try {
-    const response=await fetch(new URL('data/config.json',url),{signal:AbortSignal.timeout(1200)});
-    if(response.ok) running=await response.text();
-  } catch { /* no reachable existing server */ }
-  if(running!==undefined){
-    if(running===configText) process.exit(await openBrowser(url)?0:1);
-    console.error(`[Playtest] Port ${port} is serving a different game configuration. Close that server before launching V2.`);
-    process.exit(1);
+    const response = await fetch(new URL('healthz', url), { signal: AbortSignal.timeout(1200) });
+    if (response.ok) running = await response.json();
+  } catch { /* no reachable game server on the preferred port */ }
+  if (running?.ok && running.content?.vanilla) {
+    const { computeVanillaContent } = await import(pathToFileURL(path.join(engine, 'server/plugins/identity.js')));
+    const { DATA_SHIM_JS } = await import(pathToFileURL(path.join(engine, 'server/http/static.js')));
+    const local = computeVanillaContent({
+      simDir: path.join(engine, 'server/sim'),
+      sharedDir: path.join(engine, 'shared'),
+      dataDir: path.join(engine, 'data'),
+      shim: DATA_SHIM_JS,
+    });
+    // The server content hash is captured at boot, unlike a static JSON file read from disk.
+    if (running.content.vanilla === local.cs) process.exit(await openBrowser(url) ? 0 : 1);
+    console.log('[Playtest] Existing server uses a different content snapshot; starting a new instance.');
   }
 }
 const {runMain}=await import(pathToFileURL(path.join(engine,'server/http/boot.js')));
 const {startServer}=await import(pathToFileURL(path.join(engine,'server/index.js')));
 console.log('[V5.9 ECONOMY V2 RESEARCH] '+config.weishuEconomyV2.digest);
 await runMain(async()=>{
-  const server=await startServer({});
+  let server;
+  try {
+    server = await startServer({});
+  } catch (error) {
+    if (!autoOpen || error.code !== 'EADDRINUSE') throw error;
+    console.log('[Playtest] Preferred port ' + port + ' is occupied. Selecting an available port.');
+    server = await startServer({ port: 0 });
+  }
   if(autoOpen) await openBrowser(server.host==='0.0.0.0'?`http://127.0.0.1:${server.port}/`:server.url);
   return server;
 });

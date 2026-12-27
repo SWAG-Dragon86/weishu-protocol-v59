@@ -11,8 +11,8 @@ if not exist "%NODE%" (
 if not defined HOST set "HOST=0.0.0.0"
 if not defined PORT set "PORT=27592"
 echo V5.9 Economy V2 playtest
-echo Host browser: http://127.0.0.1:%PORT%/
-echo 2D fallback: http://127.0.0.1:%PORT%/?board=2d
+echo Preferred host port: %PORT% - actual game URL will be printed after launch.
+echo 2D fallback: add ?board=2d to the actual game URL.
 echo Share the printed LAN address and the room code with the other players.
 "%NODE%" "%PROJECT%\scripts\start-v59-economy-v2.mjs" --open-browser
 set "EXIT_CODE=%ERRORLEVEL%"

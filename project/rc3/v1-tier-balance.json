@@ -1,0 +1,734 @@
+{
+  "schema": "weishu.v1.tier-balance/1",
+  "baseline": "5ee6b8dd40dce1d7741760aba1ab7952e1ed8504",
+  "status": "LOCAL_BALANCE_PLAYTEST",
+  "cards": [
+    {
+      "name": "Miss.Christine",
+      "tier": 2,
+      "previous": 79.8,
+      "score": 87.9,
+      "gain": 8.1,
+      "proposal": {
+        "field": "atk_scale",
+        "inc": 0.3
+      },
+      "forms": [
+        {
+          "id": "chess_x_weishu_rc1_op_015_a",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_christ_2",
+              "index": 1,
+              "key": "atk_scale",
+              "from": 0.75,
+              "to": 1.05
+            }
+          ],
+          "score": 96.6,
+          "zeroGain": 15,
+          "L300": 15,
+          "L1001": 15,
+          "L10000": 15,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_015_b",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_christ_2",
+              "index": 1,
+              "key": "atk_scale",
+              "from": 0.85,
+              "to": 1.15
+            }
+          ],
+          "score": 79.2,
+          "zeroGain": 14.3,
+          "L300": 14.3,
+          "L1001": 14.3,
+          "L10000": 14.3,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "涤火杰西卡",
+      "tier": 4,
+      "previous": 71.4,
+      "score": 82,
+      "gain": 10.6,
+      "proposal": {
+        "white": {
+          "maxHp": 0.15,
+          "def": 0.08
+        }
+      },
+      "forms": [
+        {
+          "id": "chess_x_weishu_rc1_op_068_a",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "maxHp",
+              "from": 2589,
+              "to": 2977,
+              "baseFrom": 2589,
+              "baseTo": 2977,
+              "delta": 388
+            },
+            {
+              "kind": "stat",
+              "key": "def",
+              "from": 522,
+              "to": 564,
+              "baseFrom": 522,
+              "baseTo": 564,
+              "delta": 42
+            }
+          ],
+          "score": 85.7,
+          "zeroGain": 0,
+          "L300": 0,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_068_b",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "maxHp",
+              "from": 3445,
+              "to": 3935,
+              "baseFrom": 3265,
+              "baseTo": 3755,
+              "delta": 490
+            },
+            {
+              "kind": "stat",
+              "key": "def",
+              "from": 676,
+              "to": 728,
+              "baseFrom": 651,
+              "baseTo": 703,
+              "delta": 52
+            }
+          ],
+          "score": 78.2,
+          "zeroGain": 0,
+          "L300": 0,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "黑键",
+      "tier": 4,
+      "previous": 70.8,
+      "score": 72.1,
+      "gain": 1.3,
+      "proposal": {
+        "field": "atk_scale",
+        "inc": 0.25
+      },
+      "forms": [
+        {
+          "id": "chess_x_weishu_rc1_op_081_a",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_ebnhlz_2",
+              "index": 1,
+              "key": "atk_scale",
+              "from": 1.7,
+              "to": 1.95
+            },
+            {
+              "kind": "token",
+              "tokenId": "token_10024_ebnhlz_rcube",
+              "key": "atk_scale",
+              "from": 1.7,
+              "to": 1.95
+            }
+          ],
+          "score": 71.1,
+          "zeroGain": 2.6,
+          "L300": 2.6,
+          "L1001": 2.6,
+          "L10000": 2.6,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_081_b",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_ebnhlz_2",
+              "index": 1,
+              "key": "atk_scale",
+              "from": 2,
+              "to": 2.25
+            },
+            {
+              "kind": "token",
+              "tokenId": "token_10024_ebnhlz_rcube",
+              "key": "atk_scale",
+              "from": 2,
+              "to": 2.25
+            }
+          ],
+          "score": 73.1,
+          "zeroGain": 2.3,
+          "L300": 2.5,
+          "L1001": 2.6,
+          "L10000": 3,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "流明",
+      "tier": 4,
+      "previous": 77.5,
+      "score": 87.1,
+      "gain": 9.6,
+      "proposal": {
+        "white": {
+          "atk": 0.15
+        }
+      },
+      "forms": [
+        {
+          "id": "chess_char_6_14_a",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "atk",
+              "from": 432,
+              "to": 497,
+              "baseFrom": 432,
+              "baseTo": 497,
+              "delta": 65
+            }
+          ],
+          "score": 81.7,
+          "zeroGain": 15,
+          "L300": 15,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_char_6_14_b",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "atk",
+              "from": 534,
+              "to": 607,
+              "baseFrom": 489,
+              "baseTo": 562,
+              "delta": 73
+            }
+          ],
+          "score": 92.4,
+          "zeroGain": 13.7,
+          "L300": 13.7,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "莫斯提马",
+      "tier": 4,
+      "previous": 57.2,
+      "score": 67.7,
+      "gain": 10.5,
+      "proposal": {
+        "field": "atk",
+        "inc": 0.7,
+        "white": {
+          "atk": 0.08
+        }
+      },
+      "forms": [
+        {
+          "id": "chess_char_4_02_a",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "atk",
+              "from": 734,
+              "to": 793,
+              "baseFrom": 734,
+              "baseTo": 793,
+              "delta": 59
+            },
+            {
+              "kind": "skill",
+              "skillId": "skchr_mostma_3",
+              "index": 2,
+              "key": "atk",
+              "from": 0.9,
+              "to": 1.6
+            }
+          ],
+          "score": 71.8,
+          "zeroGain": 27.4,
+          "L300": 27.4,
+          "L1001": 27.4,
+          "L10000": 27.4,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_char_4_02_b",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "atk",
+              "from": 874,
+              "to": 940,
+              "baseFrom": 823,
+              "baseTo": 889,
+              "delta": 66
+            },
+            {
+              "kind": "skill",
+              "skillId": "skchr_mostma_3",
+              "index": 2,
+              "key": "atk",
+              "from": 1.2,
+              "to": 1.9
+            }
+          ],
+          "score": 63.6,
+          "zeroGain": 28.2,
+          "L300": 28.2,
+          "L1001": 28.2,
+          "L10000": 28.2,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "信仰搅拌机",
+      "tier": 4,
+      "previous": 75.9,
+      "score": 87.2,
+      "gain": 11.3,
+      "proposal": {
+        "white": {
+          "maxHp": 0.18
+        }
+      },
+      "forms": [
+        {
+          "id": "chess_char_4_01_a",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "maxHp",
+              "from": 2638,
+              "to": 3113,
+              "baseFrom": 2638,
+              "baseTo": 3113,
+              "delta": 475
+            }
+          ],
+          "score": 92.4,
+          "zeroGain": 0,
+          "L300": 0,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_char_4_01_b",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "maxHp",
+              "from": 3537,
+              "to": 4136,
+              "baseFrom": 3327,
+              "baseTo": 3926,
+              "delta": 599
+            }
+          ],
+          "score": 82,
+          "zeroGain": 0,
+          "L300": 0,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "异客",
+      "tier": 4,
+      "previous": 63.3,
+      "score": 69.3,
+      "gain": 6,
+      "proposal": {
+        "field": "pasngr_s_1.atk_scale",
+        "inc": 0.6
+      },
+      "forms": [
+        {
+          "id": "chess_char_6_05_a",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_pasngr_1",
+              "index": 0,
+              "key": "pasngr_s_1.atk_scale",
+              "from": 1.8,
+              "to": 2.4
+            }
+          ],
+          "score": 76.6,
+          "zeroGain": 14.4,
+          "L300": 10.8,
+          "L1001": 10.8,
+          "L10000": 10.8,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_char_6_05_b",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_pasngr_1",
+              "index": 0,
+              "key": "pasngr_s_1.atk_scale",
+              "from": 2.1,
+              "to": 2.7
+            }
+          ],
+          "score": 61.9,
+          "zeroGain": 14.2,
+          "L300": 9.9,
+          "L1001": 9.9,
+          "L10000": 9.9,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "远牙",
+      "tier": 4,
+      "previous": 62.4,
+      "score": 64.2,
+      "gain": 1.8,
+      "proposal": {
+        "white": {
+          "atk": 0.03
+        }
+      },
+      "forms": [
+        {
+          "id": "chess_char_4_20_a",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "atk",
+              "from": 1020,
+              "to": 1051,
+              "baseFrom": 1020,
+              "baseTo": 1051,
+              "delta": 31
+            }
+          ],
+          "score": 70.3,
+          "zeroGain": 3.5,
+          "L300": 3.4,
+          "L1001": 3.4,
+          "L10000": 3.4,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_char_4_20_b",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "atk",
+              "from": 1233,
+              "to": 1268,
+              "baseFrom": 1163,
+              "baseTo": 1198,
+              "delta": 35
+            }
+          ],
+          "score": 58,
+          "zeroGain": 3.2,
+          "L300": 3.1,
+          "L1001": 3.1,
+          "L10000": 3.1,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "早露",
+      "tier": 4,
+      "previous": 69.3,
+      "score": 75.8,
+      "gain": 6.5,
+      "proposal": {
+        "field": "atk",
+        "inc": 0.45
+      },
+      "forms": [
+        {
+          "id": "chess_x_weishu_rc1_op_063_a",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_poca_3",
+              "index": 2,
+              "key": "atk",
+              "from": 0.1,
+              "to": 0.55
+            }
+          ],
+          "score": 82.5,
+          "zeroGain": 9,
+          "L300": 2.5,
+          "L1001": 1.4,
+          "L10000": 0.2,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_063_b",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_poca_3",
+              "index": 2,
+              "key": "atk",
+              "from": 0.1,
+              "to": 0.55
+            }
+          ],
+          "score": 69,
+          "zeroGain": 9.9,
+          "L300": 2.8,
+          "L1001": 1.6,
+          "L10000": 0.2,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "薇薇安娜",
+      "tier": 5,
+      "previous": 72.3,
+      "score": 75.1,
+      "gain": 2.8,
+      "proposal": {
+        "white": {
+          "maxHp": 0.15
+        }
+      },
+      "forms": [
+        {
+          "id": "chess_x_weishu_rc1_op_102_a",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "maxHp",
+              "from": 2219,
+              "to": 2552,
+              "baseFrom": 2219,
+              "baseTo": 2552,
+              "delta": 333
+            }
+          ],
+          "score": 80.2,
+          "zeroGain": 0,
+          "L300": 0,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_102_b",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "maxHp",
+              "from": 2924,
+              "to": 3327,
+              "baseFrom": 2684,
+              "baseTo": 3087,
+              "delta": 403
+            }
+          ],
+          "score": 70,
+          "zeroGain": 0,
+          "L300": 0,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "焰尾",
+      "tier": 5,
+      "previous": 47.8,
+      "score": 50.6,
+      "gain": 2.8,
+      "proposal": {
+        "white": {
+          "maxHp": 0.2,
+          "def": 0.08
+        }
+      },
+      "forms": [
+        {
+          "id": "chess_char_4_19_a",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "maxHp",
+              "from": 1560,
+              "to": 1872,
+              "baseFrom": 1560,
+              "baseTo": 1872,
+              "delta": 312
+            },
+            {
+              "kind": "stat",
+              "key": "def",
+              "from": 313,
+              "to": 338,
+              "baseFrom": 313,
+              "baseTo": 338,
+              "delta": 25
+            }
+          ],
+          "score": 51.1,
+          "zeroGain": 0,
+          "L300": 0,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_char_4_19_b",
+          "diff": [
+            {
+              "kind": "stat",
+              "key": "maxHp",
+              "from": 2118,
+              "to": 2507,
+              "baseFrom": 1943,
+              "baseTo": 2332,
+              "delta": 389
+            },
+            {
+              "kind": "stat",
+              "key": "def",
+              "from": 365,
+              "to": 394,
+              "baseFrom": 365,
+              "baseTo": 394,
+              "delta": 29
+            }
+          ],
+          "score": 50.1,
+          "zeroGain": 0,
+          "L300": 0,
+          "L1001": 0,
+          "L10000": 0,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    },
+    {
+      "name": "真言",
+      "tier": 6,
+      "previous": 68.9,
+      "score": 76.6,
+      "gain": 7.7,
+      "proposal": {
+        "field": "atk",
+        "inc": 0.6
+      },
+      "forms": [
+        {
+          "id": "chess_x_weishu_rc1_op_118_a",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_mantra_3",
+              "index": 2,
+              "key": "atk",
+              "from": 1.7,
+              "to": 2.3
+            }
+          ],
+          "score": 79.4,
+          "zeroGain": 16.7,
+          "L300": 12.7,
+          "L1001": 8.2,
+          "L10000": 1.5,
+          "killLayerDiff": 0,
+          "casts": 0
+        },
+        {
+          "id": "chess_x_weishu_rc1_op_118_b",
+          "diff": [
+            {
+              "kind": "skill",
+              "skillId": "skchr_mantra_3",
+              "index": 2,
+              "key": "atk",
+              "from": 2.1,
+              "to": 2.7
+            }
+          ],
+          "score": 73.7,
+          "zeroGain": 16.6,
+          "L300": 11,
+          "L1001": 6.3,
+          "L10000": 1,
+          "killLayerDiff": 0,
+          "casts": 0
+        }
+      ]
+    }
+  ]
+}

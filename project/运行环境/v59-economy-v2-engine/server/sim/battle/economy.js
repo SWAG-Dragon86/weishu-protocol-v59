@@ -47,6 +47,9 @@ export class BattleEconomy {
     pp.layerGains[bondId] = (pp.layerGains[bondId] ?? 0) + add;
     if (ps && ps.bonds[bondId]) ps.bonds[bondId].layers = (ps.bonds[bondId].layers ?? 0) + add;
     this._ev(['layer', playerId, bondId, add]);
+    if(this._hooks.weishuLayerSettled)this.emit('weishuLayerSettled',{
+      playerId,bondId,amount:add,reason,source,tile:ctx.tile,group:opts.weishuGroup??{},
+    });
     return add;
   }
 
