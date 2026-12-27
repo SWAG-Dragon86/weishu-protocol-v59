@@ -3,6 +3,7 @@ import { buildRecordOverlay } from '../Stronghold-Protocol/shared/i18nData.js';
 
 export const rosterAdjustments = {
   op_003: { tier:2, trait:'weakness' },
+  op_016: { bond:'docShip' },
   op_020: { tier:3 },
   op_057: { tier:5 },
   op_064: { tier:3, bond:'steadShip' },
@@ -56,7 +57,7 @@ export function applyRequestedRosterChanges(data) {
     }
   }
   // Keep both the in-game catalogue and bond-member references aligned with the actual cards.
-  for (const bondId of ['soloShip','steadShip']) {
+  for (const bondId of ['soloShip','steadShip','docShip']) {
     const bond = data.bonds[bondId];
     const members = cards.filter(card=>card.weishuRC1Id && card.visible && !card.isGolden && !card.isDiy && !card.isHidden && card.bonds.includes(bondId));
     bond.visibleMembers = members.map(card=>card.chessId);

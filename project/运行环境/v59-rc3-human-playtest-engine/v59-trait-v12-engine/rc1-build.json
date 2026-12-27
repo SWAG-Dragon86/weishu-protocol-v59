@@ -10,9 +10,9 @@
   "candidateDigest": "38b71c4edaa0a7eb3a0ab783c9f96d83285df25d2a5201d618342646751d4053",
   "traitDigest": "ac9ba16b0f4c507ea97adf034fdbc60d2039cc5dbde579b984153ccf9f0468cb",
   "sha256": {
-    "data/config.json": "9e29fa09c7c8ababed74bf653c67ee6d49611138cedaf23e38d3eff6331169f0",
-    "data/chess.json": "8e36cbc844aa2b1dcb544ae6a0d5c24a39a63c550fbb8aeb4d7613d7e14a7188",
-    "data/bonds.json": "548549d94bedefb522db606144ee9c33bbe3fae865cf4a12c45554cb5b46d03f",
+    "data/config.json": "22448187b1c1f7a0d210c991fdb2caed5f0a33a6ded1c1fba92283eb8db8f19b",
+    "data/chess.json": "7d3829d8dcf041003602c43782c6dd173f586df8fde4f761a570d5ff19c5feca",
+    "data/bonds.json": "229b23029966e8d6ebea692a125ac43ef1aa9c73972438d380c6288179ee6e68",
     "data/garrisons.json": "77e96440ab3a954850196b659b0902e3dd9e16d54dadfda60aedc00cea01833e",
     "data/effects.json": "00706e7a07c7afb52b06c2f50f446042b20ca531fae14e0829b3d063d39582e8",
     "data/tokens.json": "ebdde9818bdbd06ba039ef5c689d8ee0330ca08c2d610e3c496722f1e71ab9e7",
