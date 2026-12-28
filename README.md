@@ -1,16 +1,22 @@
-# 卫戍协议 V1.0 · 盟约
+# 卫戍协议 V1.0.1 · 盟约
 
-这是自定义卫戍协议的私有开发仓库。当前电脑端和手机版使用相同的经济 V2 候选配置。
+这是自定义卫戍协议的公开开发仓库。当前电脑端和手机版使用相同的经济 V2 候选配置。
 
 ## 下载与游玩
 
 - [在线手机及电脑试玩](https://game-production-b6a3b1f3.up.railway.app/?board=2d)
-- [V1.0 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v1.0)
+- [最新版 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/latest)
 - [历史经济 V2 试玩包与研究证据](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v5.9-economy-v2)
 
-下载 V1.0 Windows 完整包并解压至独立目录，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
+下载最新版完整 ZIP 并解压至独立目录，无需安装 Node.js，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
 
-## 本次更新
+## V1.0.1 更新
+
+- 同步最新同阶平衡、聚合、W、塞雷娅等阵容调整。
+- 通关第14回合进入无尽模式后，主动退出计为成功并保留实际完成回合数。
+- 保留高速叠层干员的现有战斗力与成长效率。
+
+## V1.0 历史更新
 
 - 盟约进化弹窗改版，手机横屏信息页及更新说明修复，对外版本统一为 V1.0。
 
@@ -44,7 +50,7 @@
 - `project/运行环境/v59-rc3-cloud-r22-upload/` 为当前手机版的部署源码。
 - `project/data/` 保存 V5.0 锁定数据及批准来源。
 
-开发环境使用 Node.js 22。源码 checkout 中通过当前运行时的 `package-lock.json` 安装依赖。大型模型、音频、贴图和免安装 Node.js 由私有发布附件提供，完整 Windows 包可直接运行。本轮经济研究账本随发布附件提供，已提交的历史报告保存在 Git 记录中，完整历史原始档案保存在本地。
+开发环境使用 Node.js 22。源码 checkout 中通过当前运行时的 `package-lock.json` 安装依赖。大型模型、音频、贴图和免安装 Node.js 由 GitHub 公开发布附件提供，完整 Windows 包可直接运行。本轮经济研究账本随发布附件提供，已提交的历史报告保存在 Git 记录中，完整历史原始档案保存在本地。
 
 ## 版本与来源
 
