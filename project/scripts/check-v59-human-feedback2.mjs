@@ -78,7 +78,7 @@ test('Pegasus Glory restores health and adds one ATK-based true damage instance'
 test('Doc activation and its regeneration, element recovery and shelter use the native battle', () => {
   const catalog = DATA.bonds.docShip.visibleMembers;
   assert.deepEqual(new Set(catalog.map(id=>DATA.chess[id].name)),
-    new Set(['哈洛德','瑰盐','乌啾','风絮','莎草','流明','纯烬艾雅法拉','浊心斯卡蒂','遥']));
+    new Set(['哈洛德','瑰盐','乌啾','风絮','莎草','流明','纯烬艾雅法拉','浊心斯卡蒂','遥','褐果','赫默','调香师']));
   const members = ['哈洛德','瑰盐','乌啾'].map(name=>catalog.find(id=>DATA.chess[id].name===name));
   function fight(count) {
     const h = makeBattle({

@@ -97,7 +97,7 @@ export class PlayerEconomy {
    * Reroll the shop. keepFrozen → frozen unsold slots survive (round start); otherwise everything is rerolled
    * (manual refresh). Slot counts follow the current level.
    */
-  rollShop({ keepFrozen = false } = {}) {
+  rollShop({ keepFrozen = false, specialRefresh = false } = {}) {
     if (this._consumeTestShop()) return;
     const { chess: nChess, item: nItem } = this.gd.shopSlots(this.shop.level);
     const old = this.shop.slots;
@@ -113,6 +113,18 @@ export class PlayerEconomy {
       const kept = keep(oldChess[i], 'chess');
       if (kept) slots.push(kept);
       else { slots.push(this._rollChessSlot(weightScale)); fresh.add(i); }
+    }
+    // An ordinary full row must contain at least one non-Doc operator when available.
+    // Keep frozen offers and intentional covenant refreshes (including reward charges).
+    const doc = id => this.gd.chess(id)?.bonds?.includes('docShip');
+    const queued = this.shop.bondRefresh?.length > 0;
+    if (this.gd.raw.config.weishuHumanPlaytest?.preventAllDocRefresh && !specialRefresh && !queued &&
+        nChess > 0 && fresh.size > 0 && slots.every(slot => slot?.kind === 'chess' && doc(slot.id))) {
+      const i = [...fresh].at(-1);
+      const id = this.m.pool.roll(this.m.rngShop, {
+        maxTier: this.shop.level, extra: this.diyRollEntries(), weightScale, filter: id => !doc(id),
+      });
+      slots[i] = id ? { kind: 'chess', id, basePrice: this.gd.chessPrice(id), frozen: false, sold: false } : null;
     }
     for (let i = 0; i < nItem; i++) slots.push(keep(oldItems[i], 'item') ?? this._rollItemSlot());
     this.shop.slots = slots;

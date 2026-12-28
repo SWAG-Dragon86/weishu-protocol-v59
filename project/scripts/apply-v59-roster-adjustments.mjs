@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
-import { applyRequestedRosterChanges, addRosterAdjustmentTranslations } from '../rc3/human-roster-adjustments.mjs';
+import { applyRequestedRosterChanges, addRosterAdjustmentTranslations, docShopPatches } from '../rc3/human-roster-adjustments.mjs';
 
 const root = path.resolve(import.meta.dirname,'..');
 const runtime = path.join(root,'运行环境');
@@ -28,6 +28,18 @@ for (const engine of engines) {
     fs.writeFileSync(dest,content);
     build.sha256[file] = createHash('sha256').update(content).digest('hex');
   }
+  for (const [file, patches] of Object.entries(docShopPatches)) {
+    const dest = path.join(engine,file);
+    let content=fs.readFileSync(dest,'utf8');
+    for (const [before,after] of patches) {
+      if (content.includes(after)) continue;
+      assert.ok(content.includes(before),file+': '+before);
+      content=content.replace(before,after);
+    }
+    fs.writeFileSync(dest,content);
+    build.sha256[file]=createHash('sha256').update(content).digest('hex');
+  }
+  build.counts.operators=new Set(Object.values(data.chess).filter(card=>card.weishuRC1Id&&!card.isGolden&&!card.isHidden).map(card=>card.weishuRC1Id)).size;
   fs.writeFileSync(path.join(engine,'rc1-build.json'),JSON.stringify(build,null,2)+'\n');
   console.log(JSON.stringify({engine,changedForms:changes.length,tiers:changes.map(({id,tier})=>({id,tier})),economyDigest:build.economyDigest}));
 }

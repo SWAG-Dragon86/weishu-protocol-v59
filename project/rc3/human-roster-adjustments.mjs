@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { buildRecordOverlay } from '../Stronghold-Protocol/shared/i18nData.js';
 
 export const rosterAdjustments = {
@@ -10,13 +11,18 @@ export const rosterAdjustments = {
   op_091: { tier:4 },
   op_100: { trait:'next-round-funds' },
   op_101: { bond:'soloShip', trait:'iberia-attack' },
+  op_132: { tier:1, bonds:['docShip'], trait:'sale-funds' },
+  op_133: { bonds:['docShip'] },
+  op_134: { bonds:['deputShip','docShip'] },
 };
 
 function newTrait(card, type) {
   const elite = card.isGolden;
   const id = `weishu_roster_${card.weishuRC1Id}_${elite?'b':'a'}`;
-  const preparation = type === 'next-round-funds';
+  const sale = type === 'sale-funds';
+  const preparation = type === 'next-round-funds' || sale;
   const desc = type === 'iberia-attack' ? `<战斗中>伊比利亚每累计${elite?1:2}层，自身攻击力提高1%`
+    : sale ? `<售出时>下回合额外获得${elite?2:1}资金`
     : preparation ? `<休整期结束时>下个休整期额外获得${elite?2:1}资金（整备区也可触发）`
     : '<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力和法术抗性变换物理和法术伤害）';
   const effectKey = type === 'iberia-attack' ? 'act1autochess_gar_eff_attrByBond'
@@ -26,12 +32,37 @@ function newTrait(card, type) {
   const bbStr = preparation ? {} : {key:effectKey,garrison_key:id,
     ...(type==='iberia-attack'?{bond_id:'iberiaShip'}:{})};
   return {garrisonId:id,owners:[card.chessId],desc,descRaw:desc,
-    eventType:preparation?'SERVER_PREP_FIN':'IN_BATTLE',eventTypeDesc:preparation?'整备能力':'作战能力',
+    eventType:sale?'SERVER_CHESS_SOLD':preparation?'SERVER_PREP_FIN':'IN_BATTLE',eventTypeDesc:preparation?'整备能力':'作战能力',
     eventTypeIcon:preparation?'icon_gold':'icon_battle',effectType:preparation?effectKey:'GAIN_BUFF',
     effectKey,battleRuneKey:preparation?null:'env_gbuff_new_with_verify',charLevel:0,bb,bbStr};
 }
 
+function addDocOperators(data) {
+  // The version-specific card IDs overlap with the hidden allied support in the playtest.
+  const regulation = JSON.parse(readFileSync(new URL('../Stronghold-Protocol/data/versions/act3autochess-v3_1/chess.json',import.meta.url),'utf8'));
+  const baseId = 'chess_x_weishu_playtest_chnut_a';
+  const goldenId = 'chess_x_weishu_playtest_chnut_b';
+  let identifier = Math.max(0,...Object.values(data.chess).map(card=>card.identifier??0));
+  for (const [form,id] of [['a',baseId],['b',goldenId]]) {
+    if (data.chess[id]) { assert.equal(data.chess[id].charId,'char_4041_chnut'); continue; }
+    const source=regulation['chess_char_1_15_'+form];
+    assert.equal(source.charId,'char_4041_chnut');
+    data.chess[id]={...structuredClone(source),identifier:++identifier,chessId:id,baseId,goldenId,
+      upgradeChessId:form==='a'?goldenId:null,weishuRC1Id:'op_132',kitRef:source.charId,price:3,garrisonIds:[]};
+  }
+  // These existing same-identity forms were filtered out of the ordinary V1 pool.
+  for (const [prefix,charId,rcId] of [['chess_char_2_02','char_108_silent','op_133'],['chess_char_2_14','char_181_flower','op_134']]) {
+    for (const form of ['a','b']) {
+      const card = data.chess[prefix+'_'+form];
+      assert.equal(card.charId,charId);
+      assert.ok(!card.weishuRC1Id || card.weishuRC1Id===rcId);
+      card.weishuRC1Id=rcId;
+    }
+  }
+}
+
 export function applyRequestedRosterChanges(data) {
+  addDocOperators(data);
   const cards = Object.values(data.chess);
   const changed = [];
   for (const [id,change] of Object.entries(rosterAdjustments)) {
@@ -40,6 +71,10 @@ export function applyRequestedRosterChanges(data) {
     assert.equal(forms.filter(card=>card.isGolden).length,1,id);
     for (const card of forms) {
       if (change.tier) card.tier = change.tier;
+      if (change.bonds) {
+        for (const bond of change.bonds) assert.ok(data.bonds[bond],bond);
+        card.bonds = [...change.bonds];
+      }
       if (change.bond) {
         assert.ok(data.bonds[change.bond],change.bond);
         card.bonds = [...new Set([...card.bonds,change.bond])];
@@ -57,18 +92,55 @@ export function applyRequestedRosterChanges(data) {
     }
   }
   // Keep both the in-game catalogue and bond-member references aligned with the actual cards.
-  for (const bondId of ['soloShip','steadShip','docShip']) {
+  for (const bondId of ['soloShip','steadShip','docShip','deputShip','emptyShip']) {
     const bond = data.bonds[bondId];
     const members = cards.filter(card=>card.weishuRC1Id && card.visible && !card.isGolden && !card.isDiy && !card.isHidden && card.bonds.includes(bondId));
     bond.visibleMembers = members.map(card=>card.chessId);
     bond.members = [...new Set([...(bond.members??[]).filter(id=>data.chess[id]?.bonds.includes(bondId)),...bond.visibleMembers])];
   }
+  data.config.weishuHumanPlaytest.preventAllDocRefresh = true;
   data.config.weishuHumanPlaytest.rosterAdjustments = structuredClone(rosterAdjustments);
   return changed;
 }
 
+function addChestnutTranslations(data,overlay,lang) {
+  const labels = {
+    en:['Chestnut','Wandering Medic','Accumulated Work','Bursting Earth','Feet on the Ground','Journey Memorial Lantern'],
+    ko:['체스트넛','방랑 메딕','티끌 모아 태산','대지의 분출','땅에 발을 딛고','지상 여행 기념 등불'],
+    ja:['チェストナット','放浪医','積み重ね','大地の噴出','地に足をつけて','地上巡旅の記念灯'],
+    'zh-TW':['褐果','行醫','積微成著','厚土迸發','腳踏實地','地上巡旅紀念燈'],
+  }[lang];
+  const trait = n => ({en:`Restores HP and elemental damage equal to ${n}% of ATK (can restore elemental damage of allies at full HP).`,ko:`아군의 HP를 회복하고 공격력의 ${n}%만큼 원소 피해를 회복합니다 (HP가 가득 찬 아군도 회복 가능).`,ja:`味方のHPと攻撃力の${n}%に相当する元素損傷を回復する（HPが満タンの味方にも有効）。`,'zh-TW':`恢復友方單位生命，並回復相當於攻擊力${n}%的元素損傷（可以回復未受傷友方單位的元素損傷）`})[lang];
+  const talent = (n, bonus='') => ({en:`When healing ground allies, elemental recovery increases by ${n}%${bonus}.`,ko:`지상 아군 치료 시 원소 피해 회복량 +${n}%${bonus}`,ja:`地上の味方を治療すると元素損傷回復量が${n}%${bonus}上昇`,'zh-TW':`治療地面單位，元素損傷回復量提高${n}%${bonus}`})[lang];
+  const s1=(scale,count)=>({en:`Immediately heals once with elemental recovery increased to ${scale}%. Can store ${count} charge(s).`,ko:`즉시 1회 치료하며 원소 피해 회복량이 ${scale}%가 됩니다. ${count}회 충전 가능.`,ja:`直ちに1回治療し、元素損傷回復量が${scale}%になる。${count}回チャージ可能。`,'zh-TW':`立即進行一次治療，該次元素損傷回復量提升至${scale}%，可以充能${count}次`})[lang];
+  const s2=(spd,scale)=>({en:`Range shrinks, ASPD +${spd}; consecutive heals on the same target restore HP and elemental damage at ${scale}%.`,ko:`공격 범위 감소, 공격 속도 +${spd}. 같은 대상 연속 치료 시 HP 및 원소 피해 회복량 ${scale}%.`,ja:`攻撃範囲縮小、攻撃速度+${spd}。同じ対象を連続治療するとHPと元素損傷回復量が${scale}%になる。`,'zh-TW':`攻擊範圍縮小，攻擊速度+${spd}，連續治療同一目標時生命及元素損傷回復量提高至${scale}%`})[lang];
+  const records=overlay.files.chess??={};
+  for (const [form,elite] of [['a',false],['b',true]]) {
+    const id='chess_x_weishu_playtest_chnut_'+form;
+    const card=data.chess[id];
+    const leaves=[];
+    function set(path,text) {
+      const zh=path.reduce((object,key)=>object?.[key],card);
+      if(typeof zh==='string') leaves.push({path,zh,en:text});
+    }
+    function desc(path,text) { set([...path,'desc'],text); set([...path,'descRaw'],text); }
+    set(['name'],labels[0]); set(['subProfessionName'],labels[1]);
+    desc(['trait'],trait(elite?60:50)); desc(['traitBase'],trait(50));
+    for (const prefix of [['skill'],['skills',0]]) { set([...prefix,'name'],labels[2]); desc(prefix,s1(elite?250:200,elite?2:1)); }
+    set(['skills',1,'name'],labels[3]); desc(['skills',1],s2(elite?100:90,elite?135:120));
+    for (const key of ['talents','talentsBase']) {
+      set([key,0,'name'],labels[4]); desc([key,0],talent(elite?23:13,' (+3%)'));
+      desc([key,0,'potBelow'],talent(elite?20:10));
+    }
+    set(['module','name'],labels[5]); set(['modules',0,'name'],labels[5]); desc(['modules',0,'traitOverride'],trait(60));
+    records[id]=buildRecordOverlay(leaves);
+  }
+  overlay.names??={}; overlay.names['褐果']=labels[0];
+}
+
 export function addRosterAdjustmentTranslations(data, overlay, lang) {
   if (!['en','ko','ja','zh-TW'].includes(lang)) return overlay;
+  addChestnutTranslations(data,overlay,lang);
   const records = overlay.files.garrisons ??= {};
   for (const [id,change] of Object.entries(rosterAdjustments)) {
     if (!change.trait) continue;
@@ -82,11 +154,35 @@ export function addRosterAdjustmentTranslations(data, overlay, lang) {
         ja: [`<戦闘中> イベリアの層数${div}ごとに自身の攻撃力+1%`, `<準備段階終了時> 次の準備段階で資金${count}を追加獲得（待機エリアでも発動）`, '<戦闘中> 敵の防御力と術耐性に応じて物理・術ダメージを切り替える弱点ダメージを与える。', '戦闘能力','準備能力'],
         'zh-TW': [`<戰鬥中>伊比利亞每累計${div}層，自身攻擊力提高1%`, `<休整期結束時>下個休整期額外獲得${count}資金（整備區也可觸發）`, '<戰鬥中>造成的傷害變為弱點傷害（根據敵人的防禦力和法術抗性變換物理和法術傷害）', '作戰能力','整備能力'],
       }[lang];
-      const index = change.trait==='iberia-attack'?0:change.trait==='next-round-funds'?1:2;
+      const sale = change.trait==='sale-funds';
+      const saleTexts={en:`<When sold> Gain ${count} extra funds next round.`,ko:`<판매 시> 다음 라운드에 자금 ${count} 추가 획득`,ja:`<売却時> 次のラウンドで資金${count}を追加獲得`,'zh-TW':`<售出時>下回合額外獲得${count}資金`};
+      const index = change.trait==='iberia-attack'?0:(change.trait==='next-round-funds'||sale)?1:2;
       records[garrisonId] = buildRecordOverlay(['desc','descRaw','eventTypeDesc'].map(key=>({
-        path:[key],zh:record[key],en:key==='eventTypeDesc'?texts[index===1?4:3]:texts[index],
+        path:[key],zh:record[key],en:key==='eventTypeDesc'?texts[index===1?4:3]:sale?saleTexts[lang]:texts[index],
       })));
     }
   }
   return overlay;
 }
+
+// Apply the same ordinary-shop rule to rebuilt and already staged playtest engines.
+export const docShopPatches = {
+  'server/match/player/economy.js': [
+    ['rollShop({ keepFrozen = false } = {}) {','rollShop({ keepFrozen = false, specialRefresh = false } = {}) {'],
+    ["    for (let i = 0; i < nItem; i++) slots.push(keep(oldItems[i], 'item') ?? this._rollItemSlot());",
+      `    // An ordinary full row must contain at least one non-Doc operator when available.
+    // Keep frozen offers and intentional covenant refreshes (including reward charges).
+    const doc = id => this.gd.chess(id)?.bonds?.includes('docShip');
+    const queued = this.shop.bondRefresh?.length > 0;
+    if (this.gd.raw.config.weishuHumanPlaytest?.preventAllDocRefresh && !specialRefresh && !queued &&
+        nChess > 0 && fresh.size > 0 && slots.every(slot => slot?.kind === 'chess' && doc(slot.id))) {
+      const i = [...fresh].at(-1);
+      const id = this.m.pool.roll(this.m.rngShop, {
+        maxTier: this.shop.level, extra: this.diyRollEntries(), weightScale, filter: id => !doc(id),
+      });
+      slots[i] = id ? { kind: 'chess', id, basePrice: this.gd.chessPrice(id), frozen: false, sold: false } : null;
+    }
+    for (let i = 0; i < nItem; i++) slots.push(keep(oldItems[i], 'item') ?? this._rollItemSlot());`],
+  ],
+  'server/match/bandCommandEffects.js': [['          ps.rollShop();','          ps.rollShop({ specialRefresh: true });']],
+};
