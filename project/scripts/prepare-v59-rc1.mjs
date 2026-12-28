@@ -12,6 +12,7 @@ import { anchorAdjustment, validateAnchor } from '../rc3/curve.mjs';
 import { applyCalibration, installCalibrationRuntime } from '../rc3/calibration.mjs';
 import { applyConvergence, installConvergenceNumbers } from '../rc3/convergence.mjs';
 import { applyHumanPlaytestEconomy, applyHumanAbyssDifficulty, addHumanCovenantCatalog, applyHumanPlaytestFeedback } from '../rc3/human-playtest.mjs';
+import { endlessRetirementPatches } from '../rc3/human-endless-retirement.mjs';
 import { installHumanPlaytestAssets } from '../rc3/human-playtest-assets.mjs';
 import { addHumanKoreanText } from '../rc3/human-playtest-ko.mjs';
 import { installHumanLocalization } from '../rc3/human-localization.mjs';
@@ -1475,6 +1476,7 @@ export function prepareRc1({reportName=reportFolder} = {}) {
   const playtestFiles=rc3Playtest?installPlaytestAssets():[];
   if(rc3HumanPlaytest)playtestFiles.push(...installHumanPlaytestAssets(root,engine),...installHumanCovenantInfo(),...installHumanFeedback(),...installThorn2PlaytestModule(),...installHumanCombatVisuals(),...installHumanSummonFxSkills(),...installHumanEndless(),...installHumanEvolutionChoice(),...installHumanEquipmentView(),...installHumanBattleFeedback(),...installHumanBossRoutes(),...installRemainingSummonEnemyVisuals(),...installHumanRenderRepairs(),...installRegulationEquipmentRules(patched),
     ...installRegulationEquipmentArt(root,engine,data.items),...installDecemberOperatorKits(),'data/items.json');
+  if(rc3HumanPlaytest) for(const [file,changes] of Object.entries(endlessRetirementPatches)) { patched(file,changes,{existing:true}); playtestFiles.push(file); }
   if(rc3SargonFury)playtestFiles.push(...installSargonFuryCandidate());
   if(rc3HumanPlaytest)playtestFiles.push(...installHumanLocalization(engine));
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',

@@ -7,6 +7,7 @@
 import { C2S } from '../../../shared/protocol.js';
 import { PHASE, ERR } from '../../../shared/constants.js';
 import { syntheticResult } from '../fields.js';
+import { buildResult } from '../results.js';
 import { FLOW_TICKER_PRIORITY, OK, fail } from './common.js';
 import { msg } from '../../../shared/i18n.js';
 import { ruleOption } from '../../../shared/plugins/rules.js';
@@ -247,6 +248,21 @@ export class MatchPlatform {
     }
   }
 
+  // Called only for an explicit leave request, while the seat can still receive its result.
+  settleEndlessRetirement(playerId) {
+    const ps = this.players.get(playerId);
+    if (!this._v54?.endlessStarted || this.round < 15 || this.ended || this.disposed ||
+        !ps?.alive || ps.left || ps.isBot || ps._weishuEndlessRetired) return;
+    const roundsPassed = this.phase === PHASE.SETTLE ? this.round : this.round - 1;
+    const result = buildResult(this, {
+      victory: true, hiddenReached: this.hiddenReached, hiddenCleared: false,
+      reason: 'endless-retired', retiringPlayerId: playerId, roundsPassed,
+    });
+    ps._weishuEndlessRetired = result.players.find(row => row.playerId === playerId);
+    this.sendTo(playerId, { ...result, playerId });
+    this.toast(ps, 'success', '模拟完成');
+  }
+
   onLeave(playerId) {
     const ps = this.players.get(playerId);
     if (!ps || ps.isBot || ps.left || this.disposed) return;
@@ -265,7 +281,7 @@ export class MatchPlatform {
       this._rehearsalHostChanged();
       this.markPublic();
       if (!this.order.some((p) => !p.isBot && !p.left)) {
-        this.finish({ victory: false, reason: 'abandoned' });
+        this.finish(ps._weishuEndlessRetired ? { victory: true, reason: 'endless-retired' } : { victory: false, reason: 'abandoned' });
         return;
       }
       this._quit(ps);

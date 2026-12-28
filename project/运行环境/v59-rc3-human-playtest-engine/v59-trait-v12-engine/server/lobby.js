@@ -1068,6 +1068,7 @@ export class Lobby {
   leave(session) {
     const room = this.roomOf(session);
     if (!room) return fail(ERR.NOT_IN_ROOM);
+    this.callMatch(room, 'settleEndlessRetirement', session.playerId);
     this.removeMember(room, session.playerId);
     return OK;
   }
@@ -2346,6 +2347,7 @@ export class Lobby {
     }
     if (!room.match) return fail(ERR.WRONG_PHASE, 'no running match');
     if (msg.t === 'g.leave') {
+      this.callMatch(room, 'settleEndlessRetirement', session.playerId);
       this.removeMember(room, session.playerId);
       return OK;
     }

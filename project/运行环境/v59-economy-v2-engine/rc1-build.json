@@ -77,7 +77,7 @@
     "public/js/render/vfx/skills.js": "e598d553af1a95c7add3614819e0486a975df7d3cc44fab6501a36391e8a8ae8",
     "server/sim/content/kits/ops/op-ironmn.js": "a09345562c3bfd3425f8baa59a3262fbd861ced14a064ebe49b9525415c52b7d",
     "public/js/render/app.js": "2664a90d93d7896abacb6d0004a473d8f7cf228bf3ae4e84f1330d208a3453c4",
-    "server/match/weishuV54.mjs": "05071c79a5898d2c70469bdbaa6a4508c64df1c55412503837669f18abf543de",
+    "server/match/weishuV54.mjs": "d8fc7e66aa985811db3147dca5062cd1a67d74991c97656a2df16bb9f27bfd11",
     "server/match/match/bossRounds.js": "ad523cbdff3697af059f25b857267c5eaf611db7b9c40dabc24092a6bbcbc128",
     "public/js/ui/hud.js": "2554a94e0265a55e6043af81f34d383947f1c916ccf1faf74e89e12b2aea67bf",
     "public/js/ui/enemyDrawer.js": "ec370fca51ee6ffa5e32ddf53093b6d5dc0915bd0c473d0f540d561472943a2f",
@@ -192,7 +192,11 @@
     "public/js/ui/releaseNotes.js": "2de73fac9f5a723f9642e571ca859ff4240e0d7d7141809cd147aa0b2a30b1b1",
     "public/js/versions.js": "f7bc0de61a8c9a25087e1801beddb09e6e9871d3abfc23c03c1134e18ce6f5c8",
     "shared/constants.js": "a1a0535b729368b95ee44b7f726225f0837bbbdc1c655df494f5c13ca57f00bf",
-    "server/match/bandCommandEffects.js": "601833777d2b94b802524051ddd15494f80fb92f09e1314539531836c87143c4"
+    "server/match/bandCommandEffects.js": "601833777d2b94b802524051ddd15494f80fb92f09e1314539531836c87143c4",
+    "server/lobby.js": "4a5611824ddf8b9202822c9baee6ad67ba3af22d782f66bdf1699432d85c70c4",
+    "server/match/match/platform.js": "575af73b2b1f46de1d17d6eb6402eabeb521241015cba135477f2b198a5e4906",
+    "server/match/match/intents.js": "2b7c3304531133fbdfca62321a6f169a62f5b140c18d63cdfffae27cabaf9ccd",
+    "server/match/results.js": "70b5e1d8f9c0fb734be7c5b20012cb8a03ac7dcc741c600d52245e038a18c6b2"
   },
   "counts": {
     "operators": 132,

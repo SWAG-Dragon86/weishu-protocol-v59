@@ -208,7 +208,7 @@ export function installWeishuV54(m,policy=V54_POLICY) {
   }
   const finish=patch(m,'finish',function(args){
     const won=args?.victory===true;
-    if(won && interval && endlessStarted && this.round===nextBoss && this.phase==='FINAL_ASSAULT'){
+    if(won && args?.reason!=='endless-retired' && interval && endlessStarted && this.round===nextBoss && this.phase==='FINAL_ASSAULT'){
       const round=this.round;
       nextBoss=round+interval;
       this.bossPool=null;

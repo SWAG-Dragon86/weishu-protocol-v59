@@ -92,8 +92,9 @@ export function buildResult(m, outcome) {
   const { victory, hiddenReached, hiddenCleared } = outcome;
   const players = [...m.players.values()].sort((a, b) => a.seat - b.seat);
   const titles = assignTitles(gd, players.filter(ps => !Number.isInteger(ps.aiTakeoverRound)), victory);
-  const teamRounds = victory ? gd.bossRound + (hiddenCleared ? 1 : 0) : Math.max(0, Math.min(m.round, gd.bossRound) - 1);
+  const teamRounds = outcome.roundsPassed ?? (outcome.reason === 'endless-retired' ? Math.max(14, m.round - 1, ...players.map(ps => ps._weishuEndlessRetired?.roundsPassed ?? 0)) : victory ? gd.bossRound + (hiddenCleared ? 1 : 0) : Math.max(0, Math.min(m.round, gd.bossRound) - 1));
   const rows = players.map((ps) => {
+    if (ps._weishuEndlessRetired) return { ...ps._weishuEndlessRetired, left: ps.left };
     const roundsPassed = !ps.alive && ps.eliminatedRound != null ? Math.max(0, ps.eliminatedRound - 1) : teamRounds;
     const lineup = boardOrder(ps.board).filter((x) => x.piece.kind === 'chess').map(({ r, c, piece }) => {
       const e = { id: piece.id, golden: gd.isGolden(piece.id), tier: gd.tierOf(piece.id), row: r, col: c, items: (piece.items || []).map((i) => i.id) };
@@ -107,7 +108,9 @@ export function buildResult(m, outcome) {
       return e;
     });
     // the team's clear counts for the players still in; an eliminated / departed teammate did not pass the boss round
-    const cleared = victory && ps.alive;
+    const cleared = victory && ps.alive && (outcome.retiringPlayerId == null || outcome.retiringPlayerId === ps.playerId);
+    // Endless rounds do not change the original R14 reward table.
+    const rewardRounds = outcome.reason === 'endless-retired' ? Math.min(14, roundsPassed) : roundsPassed;
     return {
       playerId: ps.playerId,
       seat: ps.seat,
@@ -131,14 +134,15 @@ export function buildResult(m, outcome) {
         perfectRounds: ps.stats.perfectRounds,
       },
       title: m.test === true || Number.isInteger(ps.aiTakeoverRound) ? null : titles.get(ps.playerId) ?? null,
-      trophies: m.test === true || Number.isInteger(ps.aiTakeoverRound) ? 0 : trophiesFor(gd, roundsPassed, cleared && hiddenCleared),
-      reward: m.test === true || Number.isInteger(ps.aiTakeoverRound) ? 0 : rewardFor(gd, roundsPassed),
+      trophies: m.test === true || Number.isInteger(ps.aiTakeoverRound) ? 0 : trophiesFor(gd, rewardRounds, cleared && hiddenCleared),
+      reward: m.test === true || Number.isInteger(ps.aiTakeoverRound) ? 0 : rewardFor(gd, rewardRounds),
     };
   });
   const out = {
     t: 'm.result',
     victory,
     roundsPassed: teamRounds,
+    ...(outcome.reason === 'endless-retired' ? { lastRound: m.round } : {}),
     hiddenReached,
     hiddenCleared,
     reason: outcome.reason,
