@@ -10,7 +10,7 @@ if not exist "%NODE%" (
 )
 if not defined HOST set "HOST=0.0.0.0"
 if not defined PORT set "PORT=27592"
-echo V5.9 Economy V2 playtest
+echo Weishu Protocol V1.1 Windows playtest
 echo Preferred host port: %PORT% - actual game URL will be printed after launch.
 echo 2D fallback: add ?board=2d to the actual game URL.
 echo Share the printed LAN address and the room code with the other players.

@@ -1,16 +1,16 @@
-# 卫戍协议 V1.0.1 · 盟约
+# 卫戍协议 V1.1 · 盟约
 
-这是自定义卫戍协议的公开开发仓库。当前电脑端和手机版使用相同的经济 V2 候选配置。
+这是自定义卫戍协议的公开开发仓库。当前提供 Windows 完整免安装试玩包。
 
 ## 下载与游玩
 
-- [在线手机及电脑试玩](https://game-production-b6a3b1f3.up.railway.app/?board=2d)
-- [最新版 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/latest)
+- 手机端暂不提供在线试玩。
+- [下载 V1.1 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.1/weishu-protocol-v1.1-windows-portable.zip)
 - [历史经济 V2 试玩包与研究证据](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v5.9-economy-v2)
 
-下载最新版完整 ZIP 并解压至独立目录，无需安装 Node.js，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
+下载 V1.1 Windows 完整 ZIP 并解压至独立目录，无需安装 Node.js，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
 
-## V1.0.1 更新
+## V1.1 更新
 
 - 同步最新同阶平衡、聚合、W、塞雷娅等阵容调整。
 - 通关第14回合进入无尽模式后，主动退出计为成功并保留实际完成回合数。

@@ -6,7 +6,7 @@ on:
       version:
         description: Release id used in the zip name
         required: false
-        default: v1.0
+        default: v1.1
       include_base_assets:
         description: Merge public/assets from the v5.9-economy-v2 Windows base package
         type: boolean
@@ -39,7 +39,7 @@ jobs:
           elif [ "${GITHUB_REF_TYPE}" = "tag" ]; then
             echo "id=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
           else
-            echo "id=v1.0" >> "$GITHUB_OUTPUT"
+            echo "id=v1.1" >> "$GITHUB_OUTPUT"
           fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "include_base_assets=${{ inputs.include_base_assets }}" >> "$GITHUB_OUTPUT"
@@ -214,7 +214,7 @@ jobs:
             echo "- 解压后双击 \`一键启动游戏.cmd\` 即可游玩，无需另行安装。"
             echo "- 包含盟约进化界面改版。"
             echo "- 英语、韩语、日语、繁体中文已补齐 2688/2688。"
-            echo "- 手机在线试玩：https://game-production-b6a3b1f3.up.railway.app/?board=2d"
+            echo "- 手机端暂不提供在线试玩。"
           } > "$NOTES_FILE"
           if gh release view "$VERSION" >/dev/null 2>&1; then
             gh release edit "$VERSION" --title "卫戍协议 ${DISPLAY}" --notes-file "$NOTES_FILE" --draft=false --prerelease=false
