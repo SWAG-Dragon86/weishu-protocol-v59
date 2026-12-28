@@ -15,7 +15,7 @@ export const rosterAdjustments = {
   op_133: { bonds:['docShip'] },
   op_134: { bonds:['deputShip','docShip'] },
   op_135: { tier:4, bonds:['swiftShip'], trait:'swift-prep-layers' },
-  op_136: { tier:5, bonds:['steadShip','soloShip'] },
+  op_136: { tier:5, bonds:['steadShip','emptyShip'] },
 };
 
 function newTrait(card, type) {

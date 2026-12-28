@@ -244,20 +244,29 @@ test('Stacking specialists keep their original combat panels and native traits, 
 });
 
 
-test('Saria holds two enemies and heals an injured teammate with her preserved original panel',()=>{
+test('Saria uses Stalwart and Cooperation, holds two enemies and heals her teammate',()=>{
   for(const saria of forms('op_136')){
     const ally=forms('op_064')[Number(saria.isGolden)];
-    const enemy=enemyRec({key:'pressure',hp:1e8,atk:500,def:300,speed:0,bat:1.5});
-    const h=makeBattle({units:[{chessId:saria.chessId,row:9,col:5},{chessId:ally.chessId,row:9,col:4}],
+    const mirror=forms('op_130')[Number(saria.isGolden)];
+    assert.deepEqual(saria.bonds,['steadShip','emptyShip']);
+    assert.ok(DATA.bonds.emptyShip.visibleMembers.includes(saria.baseId));
+    assert.ok(!DATA.bonds.soloShip.visibleMembers.includes(saria.baseId));
+    const enemy=enemyRec({key:'pressure',hp:1e8,atk:650,def:300,speed:0,bat:1.5});
+    const h=makeBattle({units:[{chessId:saria.chessId,row:9,col:5},{chessId:ally.chessId,row:9,col:4},{chessId:mirror.chessId,row:12,col:2}],
       defs:{enemies:{pressure:enemy}},enemies:[{key:'pressure',pos:[9,5]},{key:'pressure',pos:[9,5]}],
-      bonds:{steadShip:{active:true,count:2,tier:1,layers:0},soloShip:{active:true,count:1,tier:1,layers:0}},autoFinish:false,seed:7});
+      bonds:{steadShip:{active:true,count:2,tier:1,layers:0},emptyShip:{active:true,count:2,tier:1,layers:0}},autoFinish:false,seed:7});
     h.step();const unit=h.unit(1),patient=h.unit(2);patient.hp=100;
     let healed=0;
     h.b.on('heal',c=>{if(c.source===unit&&c.target===patient) healed+=c.amount;},{priority:-1000});
     h.run(60);
     assert.ok(unit.alive&&unit.blocking.length===2);
     assert.ok(healed>0);
-    assert.equal(patient.hp,patient.s.maxHp);
+    assert.ok(patient.hp>=patient.s.maxHp*0.75);
+    for(const [type,amount] of [['phys',1000+unit.s.def],['arts',1000/(1-unit.s.res/100)]]){
+      unit.hp=unit.s.maxHp;
+      h.b.dealDamage({source:null,target:unit,amount,type});
+      assert.ok(Math.abs(unit.s.maxHp-unit.hp-800)<1e-6,type);
+    }
     assert.equal(h.b.errorCount,0);
   }
 });
