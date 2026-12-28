@@ -52,9 +52,11 @@ function buyCopies(match, player, id, count) {
   assert.equal(bought, count, id);
 }
 
-test('V1 tier balance: 127 shop operators and 24 changed records are playable', () => {
+test('V1 tier balance: 132 shop operators and 24 original balance records are playable', () => {
   const gd = new GameData(DATA, 'mode_multi_normal');
-  assert.equal(gd.visibleChess.length, 127);
+  assert.equal(gd.visibleChess.length, 127+5);
+  for (const id of ['chess_x_weishu_playtest_chnut_a','chess_char_2_02_a','chess_char_2_14_a','chess_x_weishu_playtest_cqbw_a','chess_char_5_11_a']) assert.ok(gd.visibleChess.includes(id),id);
+  assert.ok(!gd.visibleChess.includes('chess_char_5_21_a'));
   assert.equal(plan.cards.length, 12);
   assert.equal(new Set(plan.cards.flatMap(card => card.forms.map(form => form.id))).size, 24);
   for (const id of gd.visibleChess) assert.ok(DATA.chess[DATA.chess[id].goldenId]?.isGolden, id);

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildRecordOverlay } from '../Stronghold-Protocol/shared/i18nData.js';
+import { buildRecordOverlay, applyFileOverlay } from '../Stronghold-Protocol/shared/i18nData.js';
 
 export const rosterAdjustments = {
   op_003: { tier:2, trait:'weakness' },
@@ -14,11 +14,20 @@ export const rosterAdjustments = {
   op_132: { tier:1, bonds:['docShip'], trait:'sale-funds' },
   op_133: { bonds:['docShip'] },
   op_134: { bonds:['deputShip','docShip'] },
+  op_135: { tier:4, bonds:['swiftShip'], trait:'swift-prep-layers' },
+  op_136: { tier:5, bonds:['steadShip','soloShip'] },
 };
 
 function newTrait(card, type) {
   const elite = card.isGolden;
   const id = `weishu_roster_${card.weishuRC1Id}_${elite?'b':'a'}`;
+  if (type==='swift-prep-layers') {
+    const count=elite?24:12;
+    const desc=`<休整期结束时>使已激活的【迅捷】层数+${count}`;
+    return {garrisonId:id,owners:[card.chessId],desc,descRaw:desc,eventType:'SERVER_PREP_FIN',eventTypeDesc:'持续叠加',
+      eventTypeIcon:'icon_bond',effectType:'SERVER_ADD_BOND',effectKey:'SERVER_ADD_BOND',battleRuneKey:null,charLevel:0,
+      bb:{count},bbStr:{bond:'swiftShip',conditionkey:'character_target_inboard'}};
+  }
   const sale = type === 'sale-funds';
   const preparation = type === 'next-round-funds' || sale;
   const desc = type === 'iberia-attack' ? `<战斗中>伊比利亚每累计${elite?1:2}层，自身攻击力提高1%`
@@ -37,32 +46,51 @@ function newTrait(card, type) {
     effectKey,battleRuneKey:preparation?null:'env_gbuff_new_with_verify',charLevel:0,bb,bbStr};
 }
 
-function addDocOperators(data) {
-  // The version-specific card IDs overlap with the hidden allied support in the playtest.
-  const regulation = JSON.parse(readFileSync(new URL('../Stronghold-Protocol/data/versions/act3autochess-v3_1/chess.json',import.meta.url),'utf8'));
-  const baseId = 'chess_x_weishu_playtest_chnut_a';
-  const goldenId = 'chess_x_weishu_playtest_chnut_b';
-  let identifier = Math.max(0,...Object.values(data.chess).map(card=>card.identifier??0));
-  for (const [form,id] of [['a',baseId],['b',goldenId]]) {
-    if (data.chess[id]) { assert.equal(data.chess[id].charId,'char_4041_chnut'); continue; }
-    const source=regulation['chess_char_1_15_'+form];
-    assert.equal(source.charId,'char_4041_chnut');
-    data.chess[id]={...structuredClone(source),identifier:++identifier,chessId:id,baseId,goldenId,
-      upgradeChessId:form==='a'?goldenId:null,weishuRC1Id:'op_132',kitRef:source.charId,price:3,garrisonIds:[]};
+function restorePlaytestOperators(data) {
+  // Retire the unused historical 远见 card from playtest selection; retain the same-identity research record.
+  for (const form of ['a','b']) {
+    const card=data.chess['chess_char_5_21_'+form];
+    assert.equal(card.charId,'char_341_sntlla');
+    card.visible=false;
+    card.isHidden=true;
   }
-  // These existing same-identity forms were filtered out of the ordinary V1 pool.
-  for (const [prefix,charId,rcId] of [['chess_char_2_02','char_108_silent','op_133'],['chess_char_2_14','char_181_flower','op_134']]) {
+  // Version-specific IDs overlap existing cards (the hidden allied support and 星熊).
+  const dir=new URL('../Stronghold-Protocol/data/versions/act3autochess-v3_1/',import.meta.url);
+  const regulation=JSON.parse(readFileSync(new URL('chess.json',dir),'utf8'));
+  const regulationTokens=JSON.parse(readFileSync(new URL('tokens.json',dir),'utf8'));
+  let identifier=Math.max(0,...Object.values(data.chess).map(card=>card.identifier??0));
+  const additions=[['chnut','chess_char_1_15','char_4041_chnut','op_132'],['cqbw','chess_char_4_17','char_113_cqbw','op_135']];
+  for (const [key,prefix,charId,rcId] of additions) {
+    const baseId=`chess_x_weishu_playtest_${key}_a`,goldenId=`chess_x_weishu_playtest_${key}_b`;
+    for (const [form,id] of [['a',baseId],['b',goldenId]]) {
+      const source=regulation[prefix+'_'+form];
+      assert.equal(source.charId,charId);
+      if (data.chess[id]) assert.equal(data.chess[id].charId,charId);
+      else data.chess[id]={...structuredClone(source),identifier:++identifier,chessId:id,baseId,goldenId,
+        upgradeChessId:form==='a'?goldenId:null,weishuRC1Id:rcId,kitRef:charId,price:3,garrisonIds:[]};
+      for (const tokenId of source.tokens??[]) {
+        const token=regulationTokens[tokenId];
+        if (!token?.variants?.[source.chessId]) continue;
+        const backup=data.backups?.tokens?.[tokenId];
+        const local=data.tokens[tokenId]??={...structuredClone(backup??token),owners:[],variants:structuredClone(backup?.variants??{})};
+        if (!local.owners.includes(id)) local.owners.push(id);
+        local.variants[id]=structuredClone(token.variants[source.chessId]);
+      }
+    }
+  }
+  // Existing same-identity forms were filtered out of the ordinary V1 pool.
+  for (const [prefix,charId,rcId] of [['chess_char_2_02','char_108_silent','op_133'],['chess_char_2_14','char_181_flower','op_134'],['chess_char_5_11','char_202_demkni','op_136']]) {
     for (const form of ['a','b']) {
-      const card = data.chess[prefix+'_'+form];
+      const card=data.chess[prefix+'_'+form];
       assert.equal(card.charId,charId);
-      assert.ok(!card.weishuRC1Id || card.weishuRC1Id===rcId);
+      assert.ok(!card.weishuRC1Id||card.weishuRC1Id===rcId);
       card.weishuRC1Id=rcId;
     }
   }
 }
 
 export function applyRequestedRosterChanges(data) {
-  addDocOperators(data);
+  restorePlaytestOperators(data);
   const cards = Object.values(data.chess);
   const changed = [];
   for (const [id,change] of Object.entries(rosterAdjustments)) {
@@ -92,7 +120,7 @@ export function applyRequestedRosterChanges(data) {
     }
   }
   // Keep both the in-game catalogue and bond-member references aligned with the actual cards.
-  for (const bondId of ['soloShip','steadShip','docShip','deputShip','emptyShip']) {
+  for (const bondId of ['soloShip','steadShip','docShip','deputShip','emptyShip','swiftShip']) {
     const bond = data.bonds[bondId];
     const members = cards.filter(card=>card.weishuRC1Id && card.visible && !card.isGolden && !card.isDiy && !card.isHidden && card.bonds.includes(bondId));
     bond.visibleMembers = members.map(card=>card.chessId);
@@ -138,9 +166,40 @@ function addChestnutTranslations(data,overlay,lang) {
   overlay.names??={}; overlay.names['褐果']=labels[0];
 }
 
+function addWTranslations(data,overlay,lang) {
+  const backup=data.backups;
+  const localized=applyFileOverlay(backup,overlay.files.backups).value;
+  const keys= new Map();
+  const collect=(zh,en)=>{
+    if (typeof zh==='string' && typeof en==='string') keys.set(zh,en);
+    else if (zh && typeof zh==='object') for (const [key,value] of Object.entries(zh)) collect(value,en?.[key]);
+  };
+  collect(backup.units.char_113_cqbw,localized.units.char_113_cqbw);
+  collect(backup.tokens.token_10008_cqbw_box,localized.tokens.token_10008_cqbw_box);
+  const apply=(record,prior)=>{
+    const leaves=new Map();
+    const existing=prior?applyFileOverlay({v:record},{v:prior}).value.v:null;
+    const visit=(value,path=[],translated=existing)=>{
+      if (typeof value==='string') {
+        const en=keys.get(value)??translated;
+        if (typeof en==='string'&&en!==value) leaves.set(path.join('\0'),{path,zh:value,en});
+      } else if (value && typeof value==='object') for (const [key,v] of Object.entries(value)) visit(v,[...path,key],translated?.[key]);
+    };
+    visit(record);
+    return buildRecordOverlay([...leaves.values()]);
+  };
+  for (const form of ['a','b']) {
+    const id='chess_x_weishu_playtest_cqbw_'+form;
+    overlay.files.chess[id]=apply(data.chess[id],overlay.files.chess[id]);
+  }
+  const tokenId='token_10008_cqbw_box';
+  overlay.files.tokens[tokenId]=apply(data.tokens[tokenId],overlay.files.tokens[tokenId]);
+}
+
 export function addRosterAdjustmentTranslations(data, overlay, lang) {
   if (!['en','ko','ja','zh-TW'].includes(lang)) return overlay;
   addChestnutTranslations(data,overlay,lang);
+  addWTranslations(data,overlay,lang);
   const records = overlay.files.garrisons ??= {};
   for (const [id,change] of Object.entries(rosterAdjustments)) {
     if (!change.trait) continue;
@@ -154,6 +213,12 @@ export function addRosterAdjustmentTranslations(data, overlay, lang) {
         ja: [`<戦闘中> イベリアの層数${div}ごとに自身の攻撃力+1%`, `<準備段階終了時> 次の準備段階で資金${count}を追加獲得（待機エリアでも発動）`, '<戦闘中> 敵の防御力と術耐性に応じて物理・術ダメージを切り替える弱点ダメージを与える。', '戦闘能力','準備能力'],
         'zh-TW': [`<戰鬥中>伊比利亞每累計${div}層，自身攻擊力提高1%`, `<休整期結束時>下個休整期額外獲得${count}資金（整備區也可觸發）`, '<戰鬥中>造成的傷害變為弱點傷害（根據敵人的防禦力和法術抗性變換物理和法術傷害）', '作戰能力','整備能力'],
       }[lang];
+      if (change.trait==='swift-prep-layers') {
+        const n=elite?24:12;
+        const texts={en:[`<At the end of preparation> Gain ${n} layers of active Swift.`,'Stacking ability'],ko:[`<정비 단계 종료 시> 활성화된 [신속] 중첩 +${n}`,'중첩 능력'],ja:[`<準備段階終了時> 発動中の【俊敏】の層数+${n}`,'累積能力'],'zh-TW':[`<休整期結束時>使已激活的【迅捷】層數+${n}`,'持續疊加']}[lang];
+        records[garrisonId]=buildRecordOverlay(['desc','descRaw','eventTypeDesc'].map(key=>({path:[key],zh:record[key],en:texts[key==='eventTypeDesc'?1:0]})));
+        continue;
+      }
       const sale = change.trait==='sale-funds';
       const saleTexts={en:`<When sold> Gain ${count} extra funds next round.`,ko:`<판매 시> 다음 라운드에 자금 ${count} 추가 획득`,ja:`<売却時> 次のラウンドで資金${count}を追加獲得`,'zh-TW':`<售出時>下回合額外獲得${count}資金`};
       const index = change.trait==='iberia-attack'?0:(change.trait==='next-round-funds'||sale)?1:2;

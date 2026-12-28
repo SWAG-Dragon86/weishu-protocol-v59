@@ -11,11 +11,12 @@ const engines = process.argv.slice(2).length ? process.argv.slice(2).map(dir=>pa
 for (const engine of engines) {
   const read = file=>JSON.parse(fs.readFileSync(path.join(engine,file),'utf8'));
   const build = read('rc1-build.json');
-  const data = Object.fromEntries(['chess','garrisons','bonds','config'].map(name=>[name,read(`data/${name}.json`)]));
+  const data = Object.fromEntries(['chess','garrisons','bonds','config','tokens'].map(name=>[name,read(`data/${name}.json`)]));
   assert.equal(build.pin,'55f528e9fc4872388360ee85e13eca8594856204');
   assert.ok(build.humanPlaytest && data.config.weishuHumanPlaytest);
+  data.backups=read('data/backups.json');
   const changes = applyRequestedRosterChanges(data);
-  const files = new Map(Object.entries(data).map(([name,value])=>[`data/${name}.json`,value]));
+  const files = new Map(Object.entries(data).filter(([name])=>name!=='backups').map(([name,value])=>[`data/${name}.json`,value]));
   for (const lang of ['en','ko','ja','zh-TW']) {
     const file = `data/i18n/${lang}.json`;
     if (fs.existsSync(path.join(engine,file))) files.set(file,addRosterAdjustmentTranslations(data,read(file),lang));

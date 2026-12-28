@@ -9,8 +9,8 @@ const { v54Weights }=await import(new URL('server/match/weishuV54.mjs',engine));
 const { shopWeightScale }=await import(new URL('server/match/bondsMeta.js',engine));
 const forms = id=>Object.values(DATA.chess).filter(card=>card.weishuRC1Id===id && !card.isHidden).sort((a,b)=>Number(a.isGolden)-Number(b.isGolden));
 
-function prep(t) {
-  const h=makeMatch({mode:'solo',seed:20261127}).start();
+function prep(t,seed=20261127) {
+  const h=makeMatch({mode:'solo',seed}).start();
   t.after(()=>h.m.dispose());
   h.toPrep(1);
   const player=h.m.order[0];
@@ -18,12 +18,13 @@ function prep(t) {
   return {match:h.m,player};
 }
 
-for (const [id,tier] of [['op_003',2],['op_020',3],['op_057',5],['op_064',3],['op_091',4],['op_100',5],['op_101',5],['op_132',1],['op_133',2],['op_134',2]]) {
+for (const [id,tier] of [['op_003',2],['op_020',3],['op_057',5],['op_064',3],['op_091',4],['op_100',5],['op_101',5],['op_132',1],['op_133',2],['op_134',2],['op_135',4],['op_136',5]]) {
   test(`${forms(id)[0].name}: tier ${tier}, native shop and elite merge`,t=>{
     const [normal,elite]=forms(id);
     assert.equal(normal.tier,tier);
     assert.equal(elite.tier,tier);
-    const {match,player}=prep(t);
+    // W's only covenant is intentionally banned in the original 20261127 sample.
+    const {match,player}=prep(t,id==='op_135'?20261124:20261127);
     assert.ok(match.pool.has(normal.chessId));
     // Isolated purchase fixture: exercise the actual shop RNG, payments and merge.
     player.funds+=5000;
@@ -187,4 +188,76 @@ test('Ordinary refresh prevents a full Doc row, preserves special refresh and fr
   }
   assert.equal(match.errorCount,0);
   checkInvariants(match);
+});
+
+
+test('W: tier IV swift layers and Saria copies the original preparation trait',t=>{
+  for(const elite of [false,true]){
+    const {match,player}=prep(t,20261124);
+    const w=forms('op_135')[Number(elite)],saria=forms('op_136')[Number(elite)];
+    assert.deepEqual(w.bonds,['swiftShip']);
+    give(match,player,w.chessId,'board',[10,5]);
+    assert.ok(!player.bonds.swiftShip?.active);
+    const initial=player.layers.swiftShip??0;
+    match.dispatch(player,'onPrepEnd',{round:match.round});
+    assert.equal(player.layers.swiftShip??0,initial);
+    give(match,player,forms('op_036')[0].chessId,'board',[9,4]);
+    give(match,player,saria.chessId,'board',[10,4]);
+    assert.ok(player.bonds.swiftShip.active);
+    const before=player.layers.swiftShip??0;
+    match.dispatch(player,'onPrepEnd',{round:match.round});
+    assert.equal((player.layers.swiftShip??0)-before,elite?48:24);
+    assert.equal(match.errorCount,0);
+  }
+});
+
+test('W native mines resolve with correct remapped owner and actual damage',()=>{
+  for(const card of forms('op_135')){
+    const h=makeBattle({units:[{chessId:card.chessId,row:10,col:4}],autoFinish:false,seed:7});
+    h.step();
+    const w=h.unit(1);
+    assert.equal(w.skill.id,'skchr_cqbw_2');
+    const target=h.spawn('mine-target',{def:enemyRec({key:'mine-target',hp:100000,atk:0,def:0,speed:0}),pos:[10,5]});
+    w.skill.gainSp(9999,'test');
+    const hp=target.hp;
+    h.run(5);
+    assert.ok(target.hp<hp);
+    assert.ok(h.b.units.some(u=>u.kind==='token'&&u.defId==='token_10008_cqbw_box'&&u.ownerUnit===w));
+    assert.equal(h.b.errorCount,0);
+  }
+});
+
+test('Stacking specialists keep their original combat panels and native traits, and Santalla is retired',t=>{
+  const {match,player}=prep(t);
+  for(const [id,normal,elite] of [['op_090',{atk:499},{atk:608}],['op_136',{maxHp:2268,atk:388,def:514},{maxHp:3003,atk:502,def:586}]]){
+    for(const [index,card] of forms(id).entries()) for(const [key,value] of Object.entries(index?elite:normal)) assert.equal(card.stats[key],value);
+    assert.ok(match.pool.has(forms(id)[0].chessId));
+  }
+  for(const form of ['a','b']){const id='chess_char_5_21_'+form;assert.equal(DATA.chess[id].visible,false);assert.equal(DATA.chess[id].isHidden,true);assert.ok(!match.pool.has(id));}
+  const operator=forms('op_090')[0];
+  give(match,player,operator.chessId,'board',[9,3]);
+  assert.ok(player.bonds.investShip.active);
+  const before=player.layers.victoriaShip??0;
+  assert.ok(player.acquireChess(forms('op_005')[0].chessId,{source:'test-investor'}));
+  assert.equal((player.layers.victoriaShip??0)-before,4);
+  assert.equal(match.errorCount,0);
+});
+
+
+test('Saria holds two enemies and heals an injured teammate with her preserved original panel',()=>{
+  for(const saria of forms('op_136')){
+    const ally=forms('op_064')[Number(saria.isGolden)];
+    const enemy=enemyRec({key:'pressure',hp:1e8,atk:500,def:300,speed:0,bat:1.5});
+    const h=makeBattle({units:[{chessId:saria.chessId,row:9,col:5},{chessId:ally.chessId,row:9,col:4}],
+      defs:{enemies:{pressure:enemy}},enemies:[{key:'pressure',pos:[9,5]},{key:'pressure',pos:[9,5]}],
+      bonds:{steadShip:{active:true,count:2,tier:1,layers:0},soloShip:{active:true,count:1,tier:1,layers:0}},autoFinish:false,seed:7});
+    h.step();const unit=h.unit(1),patient=h.unit(2);patient.hp=100;
+    let healed=0;
+    h.b.on('heal',c=>{if(c.source===unit&&c.target===patient) healed+=c.amount;},{priority:-1000});
+    h.run(60);
+    assert.ok(unit.alive&&unit.blocking.length===2);
+    assert.ok(healed>0);
+    assert.equal(patient.hp,patient.s.maxHp);
+    assert.equal(h.b.errorCount,0);
+  }
 });
