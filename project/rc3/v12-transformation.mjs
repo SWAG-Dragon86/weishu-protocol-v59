@@ -1,0 +1,232 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { buildRecordOverlay, getPath, walkOverlay } from '../Stronghold-Protocol/shared/i18nData.js';
+
+const removed = 'visiShip';
+const languages = {
+  en: { title:'Metamorphosis', strategy:'Change Strategy', dice:'Destroyed when equipped. Choose one of 3 available strategies to replace your current strategy.', ammo:(n)=>'<In battle> Whenever this Operator spends 7 bullets, +' + n + ' active Laterano stacks (up to 7 times per battle)', kills:n=>'<In battle> The first 3 kills grant +' + n + ' active Victoria and Resilient stacks', yan:n=>'<On acquisition> Yan stacks +' + n, pledge:'+8 Victoria and Resilient stacks for you and your teammates.' },
+  ko: { title:'탈피', strategy:'전략 변경', dice:'장착 시 파괴됩니다. 선택 가능한 전략 3개 중 하나로 현재 전략을 교체합니다.', ammo:n=>'<전투 중> 탄약 7발을 소모할 때마다 활성화된 라테라노 중첩 +' + n + ' (전투당 최대 7회)', kills:n=>'<전투 중> 처음 적을 3회 처치할 때 활성화된 빅토리아 및 불굴 중첩 +' + n, yan:n=>'<획득 시> 염국 중첩 +' + n, pledge:'자신과 팀원의 빅토리아 및 불굴 중첩 +8.' },
+  ja: { title:'変容', strategy:'戦略を変更', dice:'装備時に消滅する。選択可能な3つの戦略から1つ選び、現在の戦略と交換する。', ammo:n=>'<戦闘中> 弾薬を7発消費するごとに有効なラテラーノの層数+' + n + '（1戦闘につき最大7回）', kills:n=>'<戦闘中> 最初の3回の敵撃破で有効なヴィクトリアと不屈の層数+' + n, yan:n=>'<獲得時> 炎国の層数+' + n, pledge:'自分と味方のヴィクトリアと不屈の層数+8。' },
+  'zh-TW': { title:'蛻變', strategy:'更換策略', dice:'裝備時銷毀，從3個可選策略中選擇1個替換目前策略', ammo:n=>'<戰鬥中>自身每消耗7發子彈，使已啟用的【拉特蘭】層數+' + n + '（每場戰鬥至多觸發7次）', kills:n=>'<戰鬥中>前3次擊倒敵人時，使已啟用的【維多利亞】【不屈】層數+' + n, yan:n=>'<獲得時>【炎】層數+' + n, pledge:'你的維多利亞和不屈盟約層數+8，若存在其他隊友則他們也獲得' },
+};
+
+export function applyV12Transformation(engine) {
+  const touched = new Set();
+  const read = file => fs.readFileSync(path.join(engine,file),'utf8');
+  const write = (file,text) => {
+    if(read(file)!==text) fs.writeFileSync(path.join(engine,file),text);
+    touched.add(file);
+  };
+  const edit = (file,before,after) => {
+    const source = read(file);
+    if(source.includes(after)) { touched.add(file); return; }
+    assert.ok(source.includes(before),file+' missing patch: '+before.slice(0,90));
+    write(file,source.replace(before,after));
+  };
+  const data = {};
+  const json = file => {
+    if(!data[file]) {
+      const original=read(file);
+      data[file]={original,value:JSON.parse(original)};
+    }
+    return data[file].value;
+  };
+  const d = name => json('data/'+name+'.json');
+  const filter = value => value.split(',').filter(id=>id!==removed).join(',');
+  const chess=d('chess'), bonds=d('bonds'), garrisons=d('garrisons'), effects=d('effects');
+  const config=d('config'), choices=d('choices'), items=d('items');
+  const changedGarrisons=new Map(), deletedGarrisons=new Set();
+  const stripText = text=>text.replace(/[、，]【远见】层数(?:<@ba\.vup>)?\+\d+(?:<\/>)?/g,'').replace(/【远见】/g,'').replace('分别至多','至多').replace('、远见和','和');
+  for(const [id,row] of Object.entries(garrisons)) {
+    if(row.bbStr?.bond===removed||row.bbStr?.bond_id===removed) { delete garrisons[id]; deletedGarrisons.add(id); continue; }
+    for(const key of ['bond','bond_id']) if(typeof row.bbStr?.[key]==='string') row.bbStr[key]=filter(row.bbStr[key]);
+    if(![row.desc,row.descRaw].some(s=>s?.includes('远见'))) continue;
+    row.desc=stripText(row.desc); row.descRaw=stripText(row.descRaw);
+    changedGarrisons.set(id,id.startsWith('garrison_23')?'ammo':id.startsWith('garrison_50')?'kills':'yan');
+  }
+  for(const card of Object.values(chess)) {
+    if(card.bonds) card.bonds=card.bonds.filter(id=>id!==removed);
+    if(card.garrisonIds) card.garrisonIds=card.garrisonIds.filter(id=>!deletedGarrisons.has(id));
+  }
+  for(const id of ['chess_char_6_18_a','chess_char_6_18_b']) {
+    const card=chess[id]; assert.equal(card.name,'荒芜拉普兰德');
+    if(!card.bonds.includes('arcaneShip')) card.bonds.push('arcaneShip');
+  }
+  for(const key of ['members','visibleMembers']) if(!bonds.arcaneShip[key].includes('chess_char_6_18_a')) bonds.arcaneShip[key].push('chess_char_6_18_a');
+  delete bonds[removed]; delete effects.bondeffect_visi;
+  for(const mode of Object.values(config.modes)) if(mode.inactiveBondIds) mode.inactiveBondIds=mode.inactiveBondIds.filter(id=>id!==removed);
+  config.weishuHumanPlaytest.v12Transformation = true;
+  const pledge=effects.allybuff_select_2_3;
+  pledge.desc=stripText(pledge.desc); pledge.descRaw=stripText(pledge.descRaw);
+  pledge.params.bond_list=filter(pledge.params.bond_list);
+  pledge.buffs[0].bbStr.bond_list=filter(pledge.buffs[0].bbStr.bond_list);
+  const tactic=choices.cards.tactic.find(row=>row.effectId==='allybuff_select_2_3');
+  tactic.desc=pledge.desc;
+  delete d('assets').bonds[removed];
+  delete d('local-assets').groups['ui/common'].icon_visiShip;
+  const dice=items.chess_item_reg_5_06_e_a;
+  dice.desc='装备时销毁，从3个可选策略中选择1个替换当前策略';
+  dice.descRaw='<@ba.vdown>装备时销毁</>，从3个可选策略中选择1个替换当前策略';
+
+  function updateOverlay(overlay, source, convert) {
+    if(!overlay) return overlay;
+    const leaves=[];
+    walkOverlay(overlay,(parts,old)=>{
+      const zh=getPath(source,parts);
+      if(typeof zh==='string') leaves.push({path:parts,zh,en:convert(parts,old)});
+    });
+    return buildRecordOverlay(leaves);
+  }
+  for(const [lang,tr] of Object.entries(languages)) {
+    const overlay=d('i18n/'+lang);
+    delete overlay.names?.['远见'];
+    delete overlay.files.bonds?.[removed];
+    delete overlay.files.effects?.bondeffect_visi;
+    for(const id of deletedGarrisons) delete overlay.files.garrisons?.[id];
+    for(const [id,kind] of changedGarrisons) {
+      const row=garrisons[id], n=row.bb.bond_add_count??row.bb.count;
+      overlay.files.garrisons[id]=updateOverlay(overlay.files.garrisons[id],row,(parts,old)=>['desc','descRaw'].includes(parts[0])?tr[kind](n):old);
+    }
+    overlay.files.effects.allybuff_select_2_3=updateOverlay(overlay.files.effects.allybuff_select_2_3,pledge,(parts,old)=>['desc','descRaw'].includes(parts[0])?tr.pledge:old);
+    overlay.files.choices.cards=updateOverlay(overlay.files.choices.cards,choices.cards,(parts,old)=>parts[0]==='tactic'&&choices.cards.tactic[Number(parts[1])]?.effectId==='allybuff_select_2_3'&&parts[2]==='desc'?tr.pledge:old);
+    overlay.files.items[dice.id]=updateOverlay(overlay.files.items[dice.id],dice,(parts,old)=>['desc','descRaw'].includes(parts[0])?tr.dice:old);
+    const ui=json('public/i18n/'+lang+'.json'); ui['蜕变']=tr.title; ui['更换策略']=tr.strategy;
+    for(const key of ['卫戍协议：盟约 · STRONGHOLD PROTOCOL','{name}邀请你加入卫戍协议：盟约·{version}【{difficulty}】','{name}邀请你加入卫戍协议：盟约【{difficulty}】']) {
+      const translated=ui[key];
+      if(typeof translated==='string')ui[key.replace('盟约','蜕变')]=translated.replace(/Alliance|ALLIANCE|동맹|盟約|盟約|盟約/g,tr.title);
+    }
+
+  }
+
+  const bandsFile='server/match/bandCommands.js';
+  edit(bandsFile,"  syncCommand(player);\n  if (!player.command", "  if (choiceId === 'skill_change_1' && player.gd.raw.config.weishuHumanPlaytest?.v12Transformation) {\n    const pool = availableStrategies(player);\n    const cards = (ctx?.rng || player.m.rngMeta).shuffle(pool).slice(0, 3);\n    if (!cards.length) return false;\n    (player.commandDrafts ||= []).push({ id: 'command.' + player.m.nextUid(), choiceId, kind: 'band', cards });\n    player.dirty();\n    return true;\n  }\n  syncCommand(player);\n  if (!player.command");
+  edit(bandsFile,'export function pickCommandDraft(ps, id, idx) {',`function availableStrategies(ps) {
+  return ps.gd.bandIds().filter(id => id !== ps.bandId &&
+    !ps.m.order.some(other => other !== ps && other.bandId === id));
+}
+
+export function pickCommandDraft(ps, id, idx) {`);
+  edit(bandsFile,'  const skill = skillRows(ps).find(s => s.effectId === draft.cards[idx]);',`  if (draft.kind === 'band') {
+    const next = draft.cards[idx];
+    if (!availableStrategies(ps).includes(next)) {
+      const pool = availableStrategies(ps);
+      draft.cards = ps.m.rngMeta.shuffle(pool).slice(0, 3);
+      ps.dirty();
+      return fail(ERR.BAD_TARGET);
+    }
+    ps.bandId = next;
+    if (ps.m.draft?.picks) ps.m.draft.picks[ps.playerId] = next;
+    // Existing acquired rewards and health remain; future strategy hooks use the new strategy.
+    syncCommand(ps);
+    ps.commandDrafts.shift();
+    ps.recompute();
+    ps.dirty();
+    ps.m.markPrivate(ps);
+    ps.m.markPublic();
+    return OK;
+  }
+  const skill = skillRows(ps).find(s => s.effectId === draft.cards[idx]);`);
+  edit(bandsFile,'  if (!draft) return null;\n  return { ...draft, cards: draft.cards.map(id => {',`  if (!draft) return null;
+  if (draft.kind === 'band') return { ...draft, cards: draft.cards.map(id => {
+    const band = ps.gd.band(id);
+    return { effectId: id, name: band.name, desc: band.desc, descRaw: band.descRaw, iconId: band.iconId };
+  }) };
+  return { ...draft, cards: draft.cards.map(id => {`);
+  const commandUi='public/js/ui/bandCommand.js';
+  edit(commandUi,"title=${t('更换指令')}","title=${t(draft.kind === 'band' ? '更换策略' : '更换指令')}");
+  edit(commandUi,"      <${RichText} as=\"p\" text=${commandText(c)} /><p>${t('消耗 {n}', { n: c.cost })}</p>", "      ${draft.kind === 'band' ? html`<${BandIcon} bandId=${c.effectId} /><b>${data.lookup('bands', c.effectId)?.name || c.name}</b><${RichText} as=\"p\" text=${data.lookup('bands', c.effectId)?.descRaw || c.descRaw || c.desc} />` : html`<${RichText} as=\"p\" text=${commandText(c)} /><p>${t('消耗 {n}', { n: c.cost })}</p>`}");
+
+  const settle='server/match/match/settle.js';
+  if(!read(settle).includes('  _applyBattleLayers(ps, r) {')) {
+    const source=read(settle);
+    const start=source.indexOf('      // IN_BATTLE layer gains');
+    const middle=source.indexOf('      this._charDamageTickers(ps, r);',start);
+    const tempStart=source.indexOf('      // 规程: temporary layers',middle);
+    const end=source.indexOf('      try {',tempStart);
+    assert.ok(start>0&&middle>start&&tempStart>middle&&end>tempStart,settle);
+    const layers=source.slice(start,middle).replace(/^  /gm,'').replace('normal battles only','normal and enabled boss battles');
+    const temp=source.slice(tempStart,end).replace(/^  /gm,'');
+    const methods='  _applyBattleLayers(ps, r) {\n'+layers+'  }\n\n  _applyBattleTempLayers(ps, r) {\n'+temp+'  }\n\n';
+    write(settle,source.slice(0,start)+'      this._applyBattleLayers(ps, r);\n      this._charDamageTickers(ps, r);\n      this._applyBattleTempLayers(ps, r);\n'+source.slice(end).replace('  /**\n   * CHAR_DAMAGE',methods+'  /**\n   * CHAR_DAMAGE'));
+  } else touched.add(settle);
+  const boss='server/match/match/bossRounds.js';
+  edit(boss,'    this.lastResults = new Map();','    this.lastResults = new Map();\n    this._finalSettled = false;');
+  edit(boss,'    if (this.phase !== (hidden ? PHASE.HIDDEN_CORE : PHASE.FINAL_ASSAULT)) return;\n    this._stopClientCombat();','    if (this._finalSettled || this.phase !== (hidden ? PHASE.HIDDEN_CORE : PHASE.FINAL_ASSAULT)) return;\n    this._finalSettled = true;\n    this._stopClientCombat();');
+  edit(boss,'flags: { layerGainsEnabled: false, ...this.gd.dp, enemyScale: this.gd.enemyScale(this.round) },','flags: { layerGainsEnabled: !!this.gd.raw.config.weishuHumanPlaytest?.v12Transformation, ...this.gd.dp, ...(this._v54 ? { bondLayerCap: this._v54.bondLayerCap } : {}), enemyScale: this.gd.enemyScale(this.round) },');
+  edit(boss,"        if (pp && ps) this.dispatch(ps, 'onBattleResult', { result: pp, lpLoss: 0, perfect: !!pp.perfect, boss: true });",`        if (pp && ps) {
+          const settleLayers = this.gd.raw.config.weishuHumanPlaytest?.v12Transformation && !res.synthetic;
+          if (settleLayers) {
+            this._applyBattleLayers(ps, pp);
+            this._applyBattleTempLayers(ps, pp);
+          }
+          try {
+            this.dispatch(ps, 'onBattleResult', { result: pp, lpLoss: 0, perfect: !!pp.perfect, boss: true });
+          } finally {
+            if (settleLayers) delete ps.tempLayers;
+          }
+          if (settleLayers) ps.recompute();
+        }`);
+  edit('server/match/match/intents.js','layerGainsEnabled: !bossRound,','layerGainsEnabled: !bossRound || !!this.gd.raw.config.weishuHumanPlaytest?.v12Transformation,');
+  const skills='server/sim/skills.js';
+  edit(skills,'      if (prof && (prof.noAttack || (prof.noAttackUnlessSkill && !this.active))) {','      if (this.healSkill && (this.isTimed || !this.spec.attack)) {\n        if (this.triggerAllies ? this._allyTriggerSatisfied() : this._defaultCondition()) this.activate(\'DEFAULT\');\n      } else if (prof && (prof.noAttack || (prof.noAttackUnlessSkill && !this.active))) {');
+  edit(skills,'      return b.enemiesInKeys(keys, u, { canHitFly: true }).length > 0 || this._allyTargetIn(this._trigSet);','      if (this.healSkill) return this._defaultCondition(keys);\n      return b.enemiesInKeys(keys, u, { canHitFly: true }).length > 0 || this._allyTargetIn(this._trigSet);');
+  edit(skills,'      return b.anyEnemyInKeys(this._triggerKeys(), u) || this._allyTargetIn(this._trigSet);','      if (this.healSkill) return this._defaultCondition(this._triggerKeys());\n      return b.anyEnemyInKeys(this._triggerKeys(), u) || this._allyTargetIn(this._trigSet);');
+  const haruka='server/sim/content/kits/ops/op-haruka.js';
+  edit(haruka,"[S1]: { kind: 'duration', mods:","[S1]: { kind: 'duration', heal: true, trigger: { rule: 'DEFAULT', enemies: true }, mods:");
+  edit(haruka,"kind: 'duration', attack: healAttack(healTargets +","kind: 'duration', heal: true, trigger: { rule: 'DEFAULT', enemies: true }, attack: healAttack(healTargets +");
+  edit(haruka,"          kind: 'duration',\n          mods: { atkPct: num(b3.atk)","          kind: 'duration', heal: true, trigger: { rule: 'ACTIVE_RANGE', grid: s3?.rangeGrid, enemies: true },\n          mods: { atkPct: num(b3.atk)");
+  const eyja='server/sim/content/kits/ops/chess_char_6_20-agoat2.js';
+  edit(eyja,"          if (ctx.attacker !== unit || !unit.skill?.active || !ctx.targets.length || ctx.targets.length >= shots) return;","          if (ctx.attacker !== unit || unit.skill?.id !== 'skchr_agoat2_3' || !unit.skill.active || !ctx.targets.length || ctx.targets.length >= shots) return;");
+  edit(eyja,"          if (a.hp < a.s.maxHp) battle.heal(unit, a, unit.s.atk, { skillHeal: true });","          if (a.hp < a.s.maxHp) {\n            const healed = battle.heal(unit, a, unit.s.atk, { skillHeal: true });\n            if (healed > 0) battle.fx('heal', { x: a.x, y: a.y, id: a.id });\n          }");
+  edit(eyja,"    S.agoatVeils = (S.agoatVeils ?? []).filter(v => v.src !== unit);","        S.agoatVeils = (S.agoatVeils ?? []).filter(v => v.src !== unit);");
+  edit(eyja, "          const b = battle.addBuff(t, {\n            key: \x60agoat2:mist:${unit.id}\x60,", "          const key = \x60agoat2:mist:${unit.id}\x60;\n          const already = t.buffs.some(b => b.key.startsWith('agoat2:mist:'));\n          const clear = ({ unit: target }) => {\n            if (!target.buffs.some(b => b.key.startsWith('agoat2:mist:'))) battle.fx('agoat2Mist',{x:target.x,y:target.y,id:unit.id,target:target.id,on:false});\n          };\n          const b = battle.addBuff(t, {\n            key, onExpire:clear, onRemove:clear,");
+  edit(eyja,"          if (b) b.data.atk = unit.s.atk;","          if (b) {\n            b.data.atk = unit.s.atk;\n            if (!already) battle.fx('agoat2Mist',{x:t.x,y:t.y,id:unit.id,target:t.id,on:true});\n          }");
+  edit('public/js/render/vfx/wiring.js',"    if (thorn2Fx(this, kind, x, y, extra ?? {})) return true;","    if (thorn2Fx(this, kind, x, y, extra ?? {})) return true;\n    if (kind === 'agoat2Mist') return this.humanHeldEffect(this.view(extra?.target),'agoat2_recover_01',!!extra?.on);");
+  const app='public/js/render/app.js';
+  edit(app,'bars: new P.Container(), text: new P.Container(), screen: new P.Container(),','bars: new P.Container(), items: new P.Container(), text: new P.Container(), screen: new P.Container(),');
+  edit(app,'  layers.units.sortableChildren = true;','  layers.units.sortableChildren = true;\n  layers.items.sortableChildren = true;');
+  edit(app,'layers.fxAdd, layers.vfxOver, layers.bars, layers.text);','layers.fxAdd, layers.vfxOver, layers.bars, layers.items, layers.text);');
+  edit(app,'    const best = pickOnTile(units, groundTile(x, y))?.entry;',`    // Item plates are drawn above chess models; use the same visible bounds for pointer priority.
+    let itemHit = null, depth = -Infinity;
+    for (const e of prepPieces) {
+      if (e.piece.kind !== 'item') continue;
+      const v = views.get(e.key);
+      if (!v?.placed || !v.alive || v.destroyed || v.lift > 0) continue;
+      const b = v.bounds();
+      if (x >= b.x && x <= b.x + b.width && y >= b.y && y <= b.y + b.height && v.root.zIndex >= depth) {
+        itemHit = e;
+        depth = v.root.zIndex;
+      }
+    }
+    const best = itemHit ?? pickOnTile(units, groundTile(x, y))?.entry;`);
+  edit('public/js/render/units.js',"    ctx.layers.units.addChild(this.root);\n    this.plate = new P.Sprite(itemTexture", "    ctx.layers.items.addChild(this.root);\n    this.plate = new P.Sprite(itemTexture");
+  edit('public/js/screens/title.js',"'REGULATION' : 'ALLIANCE'","'REGULATION' : 'METAMORPHOSIS'");
+  edit('public/js/screens/title.js',"t('规程') : t('盟约')","t('规程') : t('蜕变')");
+  edit('public/js/screens/lobby.js','<b>ALLIANCE</b>','<b>METAMORPHOSIS</b>');
+  edit('public/js/screens/lobby.js',"<em>${t('盟约')}</em>","<em>${t('蜕变')}</em>");
+  edit('public/js/ui/lang.js',"t('卫戍协议：盟约 · STRONGHOLD PROTOCOL')","t('卫戍协议：蜕变 · STRONGHOLD PROTOCOL')");
+  for (const version of ['·{version}','']) edit('public/js/screens/room.js',
+    "{name}邀请你加入卫戍协议：盟约"+version+"【{difficulty}】","{name}邀请你加入卫戍协议：蜕变"+version+"【{difficulty}】");
+  for(const file of ['public/index.html','server/http/boot.js','server/http/common.js']) {
+    const text=read(file);
+    write(file,text.replaceAll('卫戍协议：盟约','卫戍协议：蜕变').replaceAll('Stronghold Protocol: Alliance','Stronghold Protocol: Metamorphosis'));
+  }
+  for(const [file,{original,value}] of Object.entries(data)) {
+    // Retain the original compact or indented serialization style.
+    const pretty=original.trim().includes('\n')?2:undefined;
+    const next=JSON.stringify(value,null,pretty)+(original.endsWith('\n')?'\n':'');
+    if(next!==original) write(file,next);
+    else touched.add(file);
+  }
+  const manifest='rc1-build.json';
+  if(fs.existsSync(path.join(engine,manifest))) {
+    const build=JSON.parse(read(manifest));
+    assert.equal(build.pin,'55f528e9fc4872388360ee85e13eca8594856204');
+    for(const file of touched) build.sha256[file]=createHash('sha256').update(fs.readFileSync(path.join(engine,file))).digest('hex');
+    fs.writeFileSync(path.join(engine,manifest),JSON.stringify(build,null,2)+'\n');
+  }
+  return [...touched];
+}
+

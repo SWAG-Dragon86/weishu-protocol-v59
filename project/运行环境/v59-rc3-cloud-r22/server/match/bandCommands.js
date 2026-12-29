@@ -192,6 +192,14 @@ export function useCommand(ps, effectId, target, ctx) {
  */
 export function openSkillChangeDraft(player, choiceId, ctx = null) {
   if (!['skill_change_1', 'skill_change_2'].includes(choiceId)) return false;
+  if (choiceId === 'skill_change_1' && player.gd.raw.config.weishuHumanPlaytest?.v12Transformation) {
+    const pool = availableStrategies(player);
+    const cards = (ctx?.rng || player.m.rngMeta).shuffle(pool).slice(0, 3);
+    if (!cards.length) return false;
+    (player.commandDrafts ||= []).push({ id: 'command.' + player.m.nextUid(), choiceId, kind: 'band', cards });
+    player.dirty();
+    return true;
+  }
   syncCommand(player);
   if (!player.command && !(choiceId === 'skill_change_1' && diceCommands(player).length)) return false;
   const pool = skillRows(player).filter(s => s.type === 'ACTIVE' && s.effectId !== player.command?.currentEffectId);
@@ -202,10 +210,34 @@ export function openSkillChangeDraft(player, choiceId, ctx = null) {
   return true;
 }
 
+function availableStrategies(ps) {
+  return ps.gd.bandIds().filter(id => id !== ps.bandId &&
+    !ps.m.order.some(other => other !== ps && other.bandId === id));
+}
+
 export function pickCommandDraft(ps, id, idx) {
   const gate = ps._gate(); if (gate) return gate;
   const draft = ps.commandDrafts?.[0];
   if (!draft || draft.id !== id || !Number.isInteger(idx) || !draft.cards[idx]) return fail(ERR.BAD_TARGET);
+  if (draft.kind === 'band') {
+    const next = draft.cards[idx];
+    if (!availableStrategies(ps).includes(next)) {
+      const pool = availableStrategies(ps);
+      draft.cards = ps.m.rngMeta.shuffle(pool).slice(0, 3);
+      ps.dirty();
+      return fail(ERR.BAD_TARGET);
+    }
+    ps.bandId = next;
+    if (ps.m.draft?.picks) ps.m.draft.picks[ps.playerId] = next;
+    // Existing acquired rewards and health remain; future strategy hooks use the new strategy.
+    syncCommand(ps);
+    ps.commandDrafts.shift();
+    ps.recompute();
+    ps.dirty();
+    ps.m.markPrivate(ps);
+    ps.m.markPublic();
+    return OK;
+  }
   const skill = skillRows(ps).find(s => s.effectId === draft.cards[idx]);
   if (!skill) return fail(ERR.BAD_TARGET);
   ps.command ??= { bandId:ps.bandId, currentEffectId:null, records:{}, swapped:false };
@@ -220,6 +252,10 @@ export function pickCommandDraft(ps, id, idx) {
 export function commandDraftView(ps) {
   const draft = ps.commandDrafts?.[0];
   if (!draft) return null;
+  if (draft.kind === 'band') return { ...draft, cards: draft.cards.map(id => {
+    const band = ps.gd.band(id);
+    return { effectId: id, name: band.name, desc: band.desc, descRaw: band.descRaw, iconId: band.iconId };
+  }) };
   return { ...draft, cards: draft.cards.map(id => {
     const s = skillRows(ps).find(row => row.effectId === id);
     return { effectId: id, desc: s.desc, descRaw: s.descRaw, cost: s.cost };

@@ -1,16 +1,29 @@
-# 卫戍协议 V1.1 · 盟约
+# 卫戍协议：蜕变 V1.2
 
 这是自定义卫戍协议的公开开发仓库。当前提供 Windows 完整免安装试玩包。
 
 ## 下载与游玩
 
 - 手机端暂不提供在线试玩。
-- [下载 V1.1 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.1/weishu-protocol-v1.1-windows-portable.zip)
+- [下载 V1.2 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2/weishu-protocol-v1.2-windows-portable.zip)
 - [历史经济 V2 试玩包与研究证据](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v5.9-economy-v2)
 
-下载 V1.1 Windows 完整 ZIP 并解压至独立目录，无需安装 Node.js，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
+下载 V1.2 Windows 完整 ZIP 并解压至独立目录，无需安装 Node.js，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
 
-## V1.1 更新
+## V1.2 蜕变
+
+- 移除远见盟约及相关显示、奖励和叠层入口。
+- 投机骰子可更换当前策略，保留资金、生命值及已合法取得的资源。
+- 荒芜拉普兰德的普通与精锐形态加入奥术。
+- 医疗技能可在出现合法治疗目标时主动释放；遥兼容原有敌人触发条件。
+- 纯烬艾雅法拉恢复氤氲持续治疗特效，S1/S2/S3 使用各自的治疗逻辑与特效。
+- Boss 战允许继续叠层并在结算时保存永久层数。
+- 装备图标绘制在棋子上方，可直接点击拖拽。
+- 蕾缪安原有普通拉特兰、炽天弹幕弹药成长和终末狙击弹药规则保留。
+
+[Windows 与四人联机指南](游玩指南.md)
+
+## V1.1 历史更新
 
 - 同步最新同阶平衡、聚合、W、塞雷娅等阵容调整。
 - 通关第14回合进入无尽模式后，主动退出计为成功并保留实际完成回合数。

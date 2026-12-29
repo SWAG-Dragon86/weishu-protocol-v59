@@ -634,11 +634,11 @@ export function RoomScreen() {
         : html`<span class="t-lo">${t('准备就绪后，创建者即可开始模拟')}</span>`;
 
   const copy = async (what) => {
-    // the copied link carries an invitation line (#103): 「{name}邀请你加入卫戍协议：盟约【{difficulty}】」 — with the
+    // the copied link carries an invitation line (#103): 「{name}邀请你加入卫戍协议：蜕变【{difficulty}】」 — with the
     // version's name for another official version (DESIGN §35.23)
     const params = { name: me.name ?? '', difficulty: DIFFICULTY_NAMES[room.difficulty] ? t(DIFFICULTY_NAMES[room.difficulty]) : '' };
     const invite = roomVersion(room) !== DEFAULT_VERSION
-      ? t('{name}邀请你加入卫戍协议：盟约·{version}【{difficulty}】', { ...params, version: versionLabel(roomVersion(room)) })
+      ? t('{name}邀请你加入卫戍协议：蜕变·{version}【{difficulty}】', { ...params, version: versionLabel(roomVersion(room)) })
       : t('{name}邀请你加入卫戍协议：盟约【{difficulty}】', params);
     const ok = await copyText(what === 'code' ? room.code : `${inviteLink(room.code)} ${invite}`);
     if (ok) toast(what === 'code' ? t('已复制同盟密钥 {code}', { code: room.code }) : t('已复制邀请链接'), 'success');

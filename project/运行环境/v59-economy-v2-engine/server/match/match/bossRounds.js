@@ -43,6 +43,7 @@ export class MatchBoss {
     if (!alive.length) { this.finish({ victory: false, reason: 'eliminated' }); return; }
     this.phase = hidden ? PHASE.HIDDEN_CORE : PHASE.FINAL_ASSAULT;
     this.lastResults = new Map();
+    this._finalSettled = false;
     if (!hidden) this._openTeamLp();
     const bossId = hidden ? this.hiddenBossId : this.bossId;
     // BOSS_HIT tickers ("对敌方领袖造成的伤害超过20% / 50% / 80%"): the player's damage to THIS leader over its pool —
@@ -106,7 +107,7 @@ export class MatchBoss {
         routes: wave.routes,
         sharedBoss: this.bossPool,
         // the round's enemy effects for the leaders' mid-fight summons (server/sim/content/bosses.js summonMods)
-        flags: { layerGainsEnabled: false, ...this.gd.dp, enemyScale: this.gd.enemyScale(this.round) },
+        flags: { layerGainsEnabled: !!this.gd.raw.config.weishuHumanPlaytest?.v12Transformation, ...this.gd.dp, ...(this._v54 ? { bondLayerCap: this._v54.bondLayerCap } : {}), enemyScale: this.gd.enemyScale(this.round) },
         fieldId,
         enemyOverrides: wave.overrides,
         waveId: wave.templateId,
@@ -562,7 +563,8 @@ export class MatchBoss {
 
   /** Every boss field is over: stats, bounties, then the Hidden Core or RESULT. */
   _finishFinal(hidden, resultOf) {
-    if (this.phase !== (hidden ? PHASE.HIDDEN_CORE : PHASE.FINAL_ASSAULT)) return;
+    if (this._finalSettled || this.phase !== (hidden ? PHASE.HIDDEN_CORE : PHASE.FINAL_ASSAULT)) return;
+    this._finalSettled = true;
     this._stopClientCombat();
     // the end condition the server registered first decides (client-side combat: _endFinal — pool 0 → victory, team LP 0
     // → defeat); a boss field's final result may never turn a defeat into a victory (user playtest #6 item 5)
@@ -590,7 +592,19 @@ export class MatchBoss {
             && this._bossLeaksAgree(f, res, pid);
           this._settleBossBounties(ps, pp, perfect);
         }
-        if (pp && ps) this.dispatch(ps, 'onBattleResult', { result: pp, lpLoss: 0, perfect: !!pp.perfect, boss: true });
+        if (pp && ps) {
+          const settleLayers = this.gd.raw.config.weishuHumanPlaytest?.v12Transformation && !res.synthetic;
+          if (settleLayers) {
+            this._applyBattleLayers(ps, pp);
+            this._applyBattleTempLayers(ps, pp);
+          }
+          try {
+            this.dispatch(ps, 'onBattleResult', { result: pp, lpLoss: 0, perfect: !!pp.perfect, boss: true });
+          } finally {
+            if (settleLayers) delete ps.tempLayers;
+          }
+          if (settleLayers) ps.recompute();
+        }
       }
     }
     this._syncTeamLp();

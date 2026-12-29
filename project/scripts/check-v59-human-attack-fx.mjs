@@ -133,6 +133,22 @@ async function probe(fixture, card, catalog) {
     all:[...new Set([...cast,...trail,...impact,...skill])].sort() };
 }
 
+if (process.argv.includes('--v12-eyja')) {
+  const rows=[];
+  for(const form of forms.filter(c=>c.charId==='char_1016_agoat2')) for(const skillIndex of [0,1,2]) {
+    const fixture=attackFixture(form,{skillIndex});
+    const skill=form.skills.find(s=>s.index===skillIndex);
+    const fx=await probe(fixture,{...form,skill},index);
+    rows.push({id:form.chessId,skill:skill.skillId,fx});
+    assert.ok(fx.skillStarts,form.chessId+' '+skill.skillId+' no activation');
+  }
+  const out=new URL('../reports/v1.2-transformation/eyja-fx.json',import.meta.url);
+  fs.mkdirSync(new URL('.',out),{recursive:true});
+  fs.writeFileSync(out,JSON.stringify(rows,null,2)+'\n');
+  console.log(JSON.stringify(rows));
+  process.exit(0);
+}
+
 const rows = [];
 for (const form of forms) {
   const fixture = attackFixture(form);

@@ -2717,7 +2717,7 @@ export class ItemView {
     this.shadow.anchor.set(0.5);
     ctx.layers.shadow.addChild(this.shadow);
     this.root = new P.Container();
-    ctx.layers.units.addChild(this.root);
+    ctx.layers.items.addChild(this.root);
     this.plate = new P.Sprite(itemTexture('none', null, info.color || 0x9aa5a0));
     this.plate.anchor.set(0.5, 1);
     this.root.addChild(this.plate);

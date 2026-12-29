@@ -1,0 +1,234 @@
+[
+  {
+    "id": "chess_char_6_20_a",
+    "skill": "skchr_agoat2_1",
+    "fx": {
+      "attacks": 6,
+      "support": 6,
+      "skillStarts": 1,
+      "skillAttacks": 3,
+      "unitKey": "char_1016_agoat2",
+      "cast": [
+        "agoat2_attack_start_01",
+        "agoat2_skill_01_start_01"
+      ],
+      "trail": [
+        "agoat2_attack_trail_01",
+        "agoat2_skill_01_trail_01"
+      ],
+      "impact": [
+        "agoat2_attack_hit_01",
+        "agoat2_skill_01_hit_01"
+      ],
+      "skill": [
+        "agoat2_recover_01",
+        "agoat2_skill_01_buff_01",
+        "agoat2_skill_01_range_01"
+      ],
+      "all": [
+        "agoat2_attack_hit_01",
+        "agoat2_attack_start_01",
+        "agoat2_attack_trail_01",
+        "agoat2_recover_01",
+        "agoat2_skill_01_buff_01",
+        "agoat2_skill_01_hit_01",
+        "agoat2_skill_01_range_01",
+        "agoat2_skill_01_start_01",
+        "agoat2_skill_01_trail_01",
+        "common_heal_hit_01"
+      ]
+    }
+  },
+  {
+    "id": "chess_char_6_20_a",
+    "skill": "skchr_agoat2_2",
+    "fx": {
+      "attacks": 6,
+      "support": 6,
+      "skillStarts": 2,
+      "skillAttacks": 0,
+      "unitKey": "char_1016_agoat2",
+      "cast": [
+        "agoat2_attack_start_01"
+      ],
+      "trail": [
+        "agoat2_attack_trail_01"
+      ],
+      "impact": [
+        "agoat2_attack_hit_01",
+        "agoat2_skill_02_hit_01"
+      ],
+      "skill": [
+        "agoat2_recover_01",
+        "agoat2_skill_02_range_01",
+        "agoat2_skill_02_range_start_01",
+        "agoat2_skill_02_start_01",
+        "agoat2_skill_02_start_02"
+      ],
+      "all": [
+        "agoat2_attack_hit_01",
+        "agoat2_attack_start_01",
+        "agoat2_attack_trail_01",
+        "agoat2_recover_01",
+        "agoat2_skill_02_hit_01",
+        "agoat2_skill_02_range_01",
+        "agoat2_skill_02_range_start_01",
+        "agoat2_skill_02_start_01",
+        "agoat2_skill_02_start_02",
+        "common_heal_hit_01"
+      ]
+    }
+  },
+  {
+    "id": "chess_char_6_20_a",
+    "skill": "skchr_agoat2_3",
+    "fx": {
+      "attacks": 18,
+      "support": 18,
+      "skillStarts": 1,
+      "skillAttacks": 15,
+      "unitKey": "char_1016_agoat2",
+      "cast": [
+        "agoat2_attack_start_01",
+        "agoat2_skill_03_start_01"
+      ],
+      "trail": [
+        "agoat2_attack_trail_01"
+      ],
+      "impact": [
+        "agoat2_attack_hit_01",
+        "agoat2_skill_03_hit_01"
+      ],
+      "skill": [
+        "agoat2_recover_01",
+        "agoat2_skill_03_buff_01"
+      ],
+      "all": [
+        "agoat2_attack_hit_01",
+        "agoat2_attack_start_01",
+        "agoat2_attack_trail_01",
+        "agoat2_recover_01",
+        "agoat2_skill_03_buff_01",
+        "agoat2_skill_03_hit_01",
+        "agoat2_skill_03_start_01",
+        "common_heal_hit_01"
+      ]
+    }
+  },
+  {
+    "id": "chess_char_6_20_b",
+    "skill": "skchr_agoat2_1",
+    "fx": {
+      "attacks": 6,
+      "support": 6,
+      "skillStarts": 1,
+      "skillAttacks": 3,
+      "unitKey": "char_1016_agoat2",
+      "cast": [
+        "agoat2_attack_start_01",
+        "agoat2_skill_01_start_01"
+      ],
+      "trail": [
+        "agoat2_attack_trail_01",
+        "agoat2_skill_01_trail_01"
+      ],
+      "impact": [
+        "agoat2_attack_hit_01",
+        "agoat2_skill_01_hit_01"
+      ],
+      "skill": [
+        "agoat2_recover_01",
+        "agoat2_skill_01_buff_01",
+        "agoat2_skill_01_range_01"
+      ],
+      "all": [
+        "agoat2_attack_hit_01",
+        "agoat2_attack_start_01",
+        "agoat2_attack_trail_01",
+        "agoat2_recover_01",
+        "agoat2_skill_01_buff_01",
+        "agoat2_skill_01_hit_01",
+        "agoat2_skill_01_range_01",
+        "agoat2_skill_01_start_01",
+        "agoat2_skill_01_trail_01",
+        "common_heal_hit_01"
+      ]
+    }
+  },
+  {
+    "id": "chess_char_6_20_b",
+    "skill": "skchr_agoat2_2",
+    "fx": {
+      "attacks": 6,
+      "support": 6,
+      "skillStarts": 2,
+      "skillAttacks": 0,
+      "unitKey": "char_1016_agoat2",
+      "cast": [
+        "agoat2_attack_start_01"
+      ],
+      "trail": [
+        "agoat2_attack_trail_01"
+      ],
+      "impact": [
+        "agoat2_attack_hit_01",
+        "agoat2_skill_02_hit_01"
+      ],
+      "skill": [
+        "agoat2_recover_01",
+        "agoat2_skill_02_range_01",
+        "agoat2_skill_02_range_start_01",
+        "agoat2_skill_02_start_01",
+        "agoat2_skill_02_start_02"
+      ],
+      "all": [
+        "agoat2_attack_hit_01",
+        "agoat2_attack_start_01",
+        "agoat2_attack_trail_01",
+        "agoat2_recover_01",
+        "agoat2_skill_02_hit_01",
+        "agoat2_skill_02_range_01",
+        "agoat2_skill_02_range_start_01",
+        "agoat2_skill_02_start_01",
+        "agoat2_skill_02_start_02",
+        "common_heal_hit_01"
+      ]
+    }
+  },
+  {
+    "id": "chess_char_6_20_b",
+    "skill": "skchr_agoat2_3",
+    "fx": {
+      "attacks": 18,
+      "support": 18,
+      "skillStarts": 1,
+      "skillAttacks": 15,
+      "unitKey": "char_1016_agoat2",
+      "cast": [
+        "agoat2_attack_start_01",
+        "agoat2_skill_03_start_01"
+      ],
+      "trail": [
+        "agoat2_attack_trail_01"
+      ],
+      "impact": [
+        "agoat2_attack_hit_01",
+        "agoat2_skill_03_hit_01"
+      ],
+      "skill": [
+        "agoat2_recover_01",
+        "agoat2_skill_03_buff_01"
+      ],
+      "all": [
+        "agoat2_attack_hit_01",
+        "agoat2_attack_start_01",
+        "agoat2_attack_trail_01",
+        "agoat2_recover_01",
+        "agoat2_skill_03_buff_01",
+        "agoat2_skill_03_hit_01",
+        "agoat2_skill_03_start_01",
+        "common_heal_hit_01"
+      ]
+    }
+  }
+]

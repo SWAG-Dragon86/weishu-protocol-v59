@@ -424,7 +424,9 @@ export class SkillRuntime {
       // DEFAULT (and unknown rules) for units that cannot attack right now: check the initial range every tick;
       // content trigger ranges are checked every tick for everyone (nothing may be in the unit's own range)
       const prof = u.profile;
-      if (prof && (prof.noAttack || (prof.noAttackUnlessSkill && !this.active))) {
+      if (this.healSkill && (this.isTimed || !this.spec.attack)) {
+        if (this.triggerAllies ? this._allyTriggerSatisfied() : this._defaultCondition()) this.activate('DEFAULT');
+      } else if (prof && (prof.noAttack || (prof.noAttackUnlessSkill && !this.active))) {
         if (this._defaultCondition()) this.activate('DEFAULT');
       } else if (this.triggerRanges.length && !this.healSkill && this._extraTriggerSatisfied(false)) this.activate('DEFAULT');
     }
@@ -477,11 +479,13 @@ export class SkillRuntime {
     if (this.rule === 'CUSTOM_RANGE') {
       if (!this.triggerGrid) return this._defaultCondition();
       const keys = this._triggerKeys();
+      if (this.healSkill) return this._defaultCondition(keys);
       return b.enemiesInKeys(keys, u, { canHitFly: true }).length > 0 || this._allyTargetIn(this._trigSet);
     }
     if (this.rule === 'SKILL_RANGE') {
       if (this.triggerAllies) return this._allyTriggerSatisfied();
       if (!this.triggerGrid) return this._defaultCondition();
+      if (this.healSkill) return this._defaultCondition(this._triggerKeys());
       return b.anyEnemyInKeys(this._triggerKeys(), u) || this._allyTargetIn(this._trigSet);
     }
     if (this.rule === 'ACTIVE_RANGE') return this._defaultCondition(this.triggerGrid ? this._triggerKeys() : null);

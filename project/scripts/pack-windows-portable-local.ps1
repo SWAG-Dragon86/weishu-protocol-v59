@@ -26,6 +26,7 @@ try {
   Add-File $archive $launcher '一键启动游戏.cmd'
   Add-File $archive $launcher '启动经济V2试玩.cmd'
   Add-File $archive (Join-Path $root 'README.md') 'README.md'
+  Add-File $archive (Join-Path $root '游玩指南.md') '游玩指南.md'
   Add-File $archive (Join-Path $project 'scripts/start-v59-economy-v2.mjs') 'project/scripts/start-v59-economy-v2.mjs'
   foreach ($file in @('node.exe','LICENSE','README.md')) {
     Add-File $archive (Join-Path $node $file) "project/运行环境/node-v22.16.0-win-x64/$file"

@@ -1,0 +1,125 @@
+TAP version 13
+# Subtest: major covenants are first on each operator form and are used by both recruiting items
+not ok 1 - major covenants are first on each operator form and are used by both recruiting items
+  ---
+  duration_ms: 1.9685
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v12-baseline-c342fad\\project\\scripts\\check-v59-regulation-equipment.mjs:159:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    264 !== 254
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 254
+  actual: 264
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v12-baseline-c342fad/project/scripts/check-v59-regulation-equipment.mjs:162:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: kit coverage: every selectable skill of every visible tier-6 chess is hand-authored (normal + elite, every module)
+not ok 2 - kit coverage: every selectable skill of every visible tier-6 chess is hand-authored (normal + elite, every module)
+  ---
+  duration_ms: 45.7344
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v12-baseline-c342fad\\project\\运行环境\\v59-economy-v2-engine\\test\\content\\kits_alt_t6.test.js:53:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    21 !== 19
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 19
+  actual: 21
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v12-baseline-c342fad/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_alt_t6.test.js:55:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: every tier-6 skill × module choice (normal + elite) survives a real wave without content errors and casts
+not ok 3 - every tier-6 skill × module choice (normal + elite) survives a real wave without content errors and casts
+  ---
+  duration_ms: 2763.1327
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v12-baseline-c342fad\\project\\运行环境\\v59-economy-v2-engine\\test\\content\\kits_alt_t6.test.js:70:1'
+  failureType: 'testCodeFailure'
+  error: 'chess_x_weishu_rc1_op_110_a 阂断骤雪 (module null) casts'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v12-baseline-c342fad/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_alt_t6.test.js:88:82)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: 异客: S3 storm strikes 8 times over 4 s at the highest-HP enemy; 机理分析 ×1.2 vs ≥80 % HP targets
+not ok 4 - 异客: S3 storm strikes 8 times over 4 s at the highest-HP enemy; 机理分析 ×1.2 vs ≥80 % HP targets
+  ---
+  duration_ms: 54.1687
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v12-baseline-c342fad\\project\\运行环境\\v59-economy-v2-engine\\test\\content\\kits_t6.test.js:364:1'
+  failureType: 'testCodeFailure'
+  error: 'storm on the highest-HP target'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v12-baseline-c342fad/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_t6.test.js:374:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: 异客: the S3 storm stops when she leaves the field
+ok 5 - 异客: the S3 storm stops when she leaves the field
+  ---
+  duration_ms: 7.3964
+  type: 'test'
+  ...
+# Subtest: 异客: the S3 storm is range x-1 — the 13-tile diamond — around the tile of the target's centre (PRTS 备注; GitHub \#322, PR \#329)
+not ok 6 - 异客: the S3 storm is range x-1 — the 13-tile diamond — around the tile of the target's centre (PRTS 备注; GitHub \#322, PR \#329)
+  ---
+  duration_ms: 3.0006
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v12-baseline-c342fad\\project\\运行环境\\v59-economy-v2-engine\\test\\content\\kits_t6.test.js:1186:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading '2')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    strikes (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v12-baseline-c342fad/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_t6.test.js:1198:28)
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v12-baseline-c342fad/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_t6.test.js:1208:111)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 1
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4785.6829

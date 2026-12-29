@@ -1,0 +1,989 @@
+[
+  {
+    "id": "lateranoShip",
+    "name": "拉特兰",
+    "normal": [
+      {
+        "name": "莫斯提马",
+        "elite": false,
+        "tier": 4,
+        "prep": 0,
+        "combat": 49,
+        "scenarios": {
+          "early": 18,
+          "late": 49,
+          "wave": 3
+        },
+        "acquire": 0,
+        "score": 49,
+        "trait": "<战斗中>自身周围4格的干员每消耗6发弹药，使已激活的【拉特兰】层数+1"
+      },
+      {
+        "name": "圣约送葬人",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 28,
+        "scenarios": {
+          "early": 28,
+          "late": 28,
+          "wave": 0
+        },
+        "acquire": 0,
+        "score": 28,
+        "trait": "<战斗中>自身每消耗7发子弹，使已激活的【拉特兰】层数+7（每场战斗至多触发7次）"
+      },
+      {
+        "name": "空弦",
+        "elite": false,
+        "tier": 3,
+        "prep": 6,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 6,
+        "trait": "<进入休整期时>使自身及身前一格干员的已激活盟约分别各层数+3"
+      }
+    ],
+    "elite": [
+      {
+        "name": "莫斯提马",
+        "elite": true,
+        "tier": 4,
+        "prep": 0,
+        "combat": 132,
+        "scenarios": {
+          "early": 74,
+          "late": 132,
+          "wave": 4
+        },
+        "acquire": 0,
+        "score": 132,
+        "trait": "<战斗中>自身周围4格的干员每消耗6发弹药，使已激活的【拉特兰】层数+2"
+      },
+      {
+        "name": "圣约送葬人",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 14,
+        "scenarios": {
+          "early": 14,
+          "late": 14,
+          "wave": 14
+        },
+        "acquire": 0,
+        "score": 14,
+        "trait": "<战斗中>自身每消耗7发子弹，使已激活的【拉特兰】层数+14（每场战斗至多触发7次）"
+      },
+      {
+        "name": "空弦",
+        "elite": true,
+        "tier": 3,
+        "prep": 12,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 12,
+        "trait": "<进入休整期时>使自身及身前一格干员的已激活盟约分别各层数+6"
+      }
+    ],
+    "normalHigh": true,
+    "eliteHigh": true
+  },
+  {
+    "id": "yanShip",
+    "name": "炎",
+    "normal": [
+      {
+        "name": "录武官",
+        "elite": false,
+        "tier": 4,
+        "prep": 12,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 12,
+        "trait": "休整期结束时，本回合每获得1名干员使已激活炎+3，最多18"
+      },
+      {
+        "name": "风絮",
+        "elite": false,
+        "tier": 3,
+        "prep": 8,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 8,
+        "trait": "<休整期结束时>本回合每获得过一名干员(已获得{showtag_value_1}名)，使已激活的【炎】【聚合】层数+2（每回合至多叠加16层）"
+      },
+      {
+        "name": "黍",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 6,
+        "scenarios": {
+          "early": 3,
+          "late": 6,
+          "wave": 3
+        },
+        "acquire": 0,
+        "score": 6,
+        "trait": "每场战斗中，其他友方干员成功开启技能时，若其属于炎，则已激活炎+1，每场最多24"
+      }
+    ],
+    "elite": [
+      {
+        "name": "录武官",
+        "elite": true,
+        "tier": 4,
+        "prep": 24,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 24,
+        "trait": "同普通触发，炎+6，最多36"
+      },
+      {
+        "name": "黍",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 22,
+        "scenarios": {
+          "early": 10,
+          "late": 22,
+          "wave": 6
+        },
+        "acquire": 0,
+        "score": 22,
+        "trait": "同普通，炎+2，每场最多48"
+      },
+      {
+        "name": "星熊",
+        "elite": true,
+        "tier": 3,
+        "prep": 0,
+        "combat": 16,
+        "scenarios": {
+          "early": 0,
+          "late": 0,
+          "wave": 0,
+          "alternate": 16
+        },
+        "acquire": 0,
+        "score": 16,
+        "trait": "<战斗中>开启技能时，使已激活的【炎】层数+8（每场至多32层）"
+      }
+    ],
+    "normalHigh": true,
+    "eliteHigh": true
+  },
+  {
+    "id": "kjeragShip",
+    "name": "谢拉格",
+    "normal": [
+      {
+        "name": "初雪",
+        "elite": false,
+        "tier": 3,
+        "prep": 0,
+        "combat": 10,
+        "scenarios": {
+          "early": 10,
+          "late": 6,
+          "wave": 7
+        },
+        "acquire": 0,
+        "score": 10,
+        "trait": "<战斗中>每当范围内1名敌人进入冻结时，有50%概率使已激活的【谢拉格】层数+1"
+      },
+      {
+        "name": "Mon3tr",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 5,
+        "scenarios": {
+          "early": 5,
+          "late": 5,
+          "wave": 5
+        },
+        "acquire": 0,
+        "score": 5,
+        "trait": "周围八格每名友方干员每场首次有效叠层额外复制该次合法层数1次"
+      },
+      {
+        "name": "银灰",
+        "elite": false,
+        "tier": 4,
+        "prep": 0,
+        "combat": 4,
+        "scenarios": {
+          "early": 4,
+          "late": 4,
+          "wave": 4
+        },
+        "acquire": 0,
+        "score": 4,
+        "trait": "<战斗中>开启技能时，使已激活的【谢拉格】层数+4（每场至多16层）"
+      }
+    ],
+    "elite": [
+      {
+        "name": "初雪",
+        "elite": true,
+        "tier": 3,
+        "prep": 0,
+        "combat": 28,
+        "scenarios": {
+          "early": 28,
+          "late": 6,
+          "wave": 12
+        },
+        "acquire": 0,
+        "score": 28,
+        "trait": "<战斗中>每当范围内1名敌人进入冻结时，有50%概率使已激活的【谢拉格】层数+2"
+      },
+      {
+        "name": "Mon3tr",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 12,
+        "scenarios": {
+          "early": 12,
+          "late": 12,
+          "wave": 12
+        },
+        "acquire": 0,
+        "score": 12,
+        "trait": "同普通；每名友方每场前2次有效叠层各额外复制1次"
+      },
+      {
+        "name": "凛御银灰",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 10,
+        "scenarios": {
+          "early": 10,
+          "late": 10,
+          "wave": 10
+        },
+        "acquire": 0,
+        "score": 10,
+        "trait": "同一目标每次有效叠层额外获得原结算层数的100%"
+      }
+    ],
+    "normalHigh": false,
+    "eliteHigh": true
+  },
+  {
+    "id": "victoriaShip",
+    "name": "维多利亚",
+    "normal": [
+      {
+        "name": "维娜·维多利亚",
+        "elite": false,
+        "tier": 5,
+        "prep": 18,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 18,
+        "trait": "<休整期结束时>场上每有1名不同阶的【维多利亚】干员使已激活的【维多利亚】层数+3 / <休整期结束时>场上每有1名不同阶的【维多利亚】干员使已激活的【维多利亚】层数+3"
+      }
+    ],
+    "elite": [
+      {
+        "name": "维娜·维多利亚",
+        "elite": true,
+        "tier": 5,
+        "prep": 36,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 36,
+        "trait": "<休整期结束时>场上每有1名不同阶的【维多利亚】干员使已激活的【维多利亚】层数+6 / <休整期结束时>场上每有1名不同阶的【维多利亚】干员使已激活的【维多利亚】层数+6"
+      }
+    ],
+    "normalHigh": true,
+    "eliteHigh": true
+  },
+  {
+    "id": "sargonShip",
+    "name": "萨尔贡",
+    "normal": [
+      {
+        "name": "缇缇",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 24,
+        "scenarios": {
+          "early": 24,
+          "late": 24,
+          "wave": 3
+        },
+        "acquire": 0,
+        "score": 24,
+        "trait": "<战斗中>每当范围内有敌人或干员进入沉睡或晕眩时，使已激活的【萨尔贡】【精准】层数+1（每场战斗至多24层）"
+      },
+      {
+        "name": "佩佩",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 24,
+        "scenarios": {
+          "early": 24,
+          "late": 24,
+          "wave": 2
+        },
+        "acquire": 0,
+        "score": 24,
+        "trait": "<战斗中>自身攻击范围内敌人或友方进入睡眠或眩晕时，自身及身后一格干员的已激活盟约各+2，每场每盟约最多24"
+      },
+      {
+        "name": "Mon3tr",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 15,
+        "scenarios": {
+          "early": 15,
+          "late": 15,
+          "wave": 9
+        },
+        "acquire": 0,
+        "score": 15,
+        "trait": "周围八格每名友方干员每场首次有效叠层额外复制该次合法层数1次"
+      }
+    ],
+    "elite": [
+      {
+        "name": "缇缇",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 48,
+        "scenarios": {
+          "early": 48,
+          "late": 48,
+          "wave": 0
+        },
+        "acquire": 0,
+        "score": 48,
+        "trait": "<战斗中>每当范围内有敌人或干员进入沉睡或晕眩时，使已激活的【萨尔贡】【精准】层数+2（每场战斗至多48层）"
+      },
+      {
+        "name": "佩佩",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 48,
+        "scenarios": {
+          "early": 48,
+          "late": 48,
+          "wave": 0
+        },
+        "acquire": 0,
+        "score": 48,
+        "trait": "<战斗中>同普通触发，已激活盟约各+4，每场每盟约最多48"
+      },
+      {
+        "name": "Mon3tr",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 48,
+        "scenarios": {
+          "early": 48,
+          "late": 48,
+          "wave": 36
+        },
+        "acquire": 0,
+        "score": 48,
+        "trait": "同普通；每名友方每场前2次有效叠层各额外复制1次"
+      }
+    ],
+    "normalHigh": true,
+    "eliteHigh": true
+  },
+  {
+    "id": "egirShip",
+    "name": "阿戈尔",
+    "normal": [
+      {
+        "name": "乌尔比安",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 24,
+        "scenarios": {
+          "early": 3,
+          "late": 0,
+          "wave": 24,
+          "pressure": 6
+        },
+        "acquire": 0,
+        "score": 24,
+        "trait": "自身被击倒或自身击倒单位时，已激活阿戈尔+3，每场最多24；不对同一次死亡重复记账"
+      },
+      {
+        "name": "归溟幽灵鲨",
+        "elite": false,
+        "tier": 4,
+        "prep": 0,
+        "combat": 20,
+        "scenarios": {
+          "early": 15,
+          "late": 10,
+          "wave": 5,
+          "pressure": 20
+        },
+        "acquire": 0,
+        "score": 20,
+        "trait": "<战斗中>自身被击倒或替身与本体进行切换时，使已激活的【阿戈尔】层数+5、【不屈】层数+5"
+      },
+      {
+        "name": "斯卡蒂",
+        "elite": false,
+        "tier": 3,
+        "prep": 3,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 3,
+        "trait": "<休整期结束时>使已激活的【阿戈尔】【坚守】【突袭】层数+3"
+      }
+    ],
+    "elite": [
+      {
+        "name": "乌尔比安",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 48,
+        "scenarios": {
+          "early": 6,
+          "late": 0,
+          "wave": 48,
+          "pressure": 6
+        },
+        "acquire": 0,
+        "score": 48,
+        "trait": "自身被击倒或自身击倒单位时，已激活阿戈尔+6，每场最多48；同普通去重"
+      },
+      {
+        "name": "归溟幽灵鲨",
+        "elite": true,
+        "tier": 4,
+        "prep": 0,
+        "combat": 40,
+        "scenarios": {
+          "early": 40,
+          "late": 20,
+          "wave": 20,
+          "pressure": 30
+        },
+        "acquire": 0,
+        "score": 40,
+        "trait": "<战斗中>自身被击倒或替身与本体进行切换时，使已激活的【阿戈尔】层数+10、【不屈】层数+10"
+      },
+      {
+        "name": "斯卡蒂",
+        "elite": true,
+        "tier": 3,
+        "prep": 6,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 6,
+        "trait": "<休整期结束时>使已激活的【阿戈尔】【坚守】【突袭】层数+6"
+      }
+    ],
+    "normalHigh": true,
+    "eliteHigh": true
+  },
+  {
+    "id": "siracusaShip",
+    "name": "叙拉古",
+    "normal": [
+      {
+        "name": "安洁莉娜",
+        "elite": false,
+        "tier": 4,
+        "prep": 0,
+        "combat": 9,
+        "scenarios": {
+          "early": 6,
+          "late": 9,
+          "wave": 6
+        },
+        "acquire": 0,
+        "score": 9,
+        "trait": "<战斗中>开启技能时，使已激活的【叙拉古】层数+3（每场至多12层）"
+      },
+      {
+        "name": "贝洛内",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 6,
+        "scenarios": {
+          "early": 0,
+          "late": 0,
+          "wave": 6
+        },
+        "acquire": 0,
+        "score": 6,
+        "trait": "<战斗中>击倒敌人时，使已激活的【叙拉古】层数+2\n将荒芜拉普兰德合成为精锐即可在战斗中使所有【叙拉古】干员获得该效果"
+      },
+      {
+        "name": "忍冬",
+        "elite": false,
+        "tier": 3,
+        "prep": 4,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 4,
+        "trait": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】层数+4，此干员在整备区时也有效"
+      }
+    ],
+    "elite": [
+      {
+        "name": "贝洛内",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 24,
+        "scenarios": {
+          "early": 0,
+          "late": 0,
+          "wave": 24
+        },
+        "acquire": 0,
+        "score": 24,
+        "trait": "<战斗开始时>使所有【叙拉古】干员获得特质“击倒敌人时，使已激活的【叙拉古】层数+2”"
+      },
+      {
+        "name": "安洁莉娜",
+        "elite": true,
+        "tier": 4,
+        "prep": 0,
+        "combat": 18,
+        "scenarios": {
+          "early": 12,
+          "late": 18,
+          "wave": 18
+        },
+        "acquire": 0,
+        "score": 18,
+        "trait": "<战斗中>开启技能时，使已激活的【叙拉古】层数+6（每场至多24层）"
+      },
+      {
+        "name": "忍冬",
+        "elite": true,
+        "tier": 3,
+        "prep": 8,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 8,
+        "trait": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】层数+8，此干员在整备区时也有效"
+      }
+    ],
+    "normalHigh": false,
+    "eliteHigh": true
+  },
+  {
+    "id": "kazimierzShip",
+    "name": "卡西米尔",
+    "normal": [
+      {
+        "name": "瑕光",
+        "elite": false,
+        "tier": 3,
+        "prep": 0,
+        "combat": 12,
+        "scenarios": {
+          "early": 4,
+          "late": 4,
+          "wave": 4,
+          "pressure": 12
+        },
+        "acquire": 0,
+        "score": 12,
+        "trait": "<部署时>使自身已激活的盟约层数+4（每场作战至多12层）"
+      },
+      {
+        "name": "远牙",
+        "elite": false,
+        "tier": 4,
+        "prep": 0,
+        "combat": 12,
+        "scenarios": {
+          "early": 4,
+          "late": 4,
+          "wave": 4,
+          "pressure": 12
+        },
+        "acquire": 0,
+        "score": 12,
+        "trait": "<战斗开始时>使同一行最右边一名干员获得特质“<部署时>使已激活的【卡西米尔】【精准】层数+4（每场作战至多24层）”"
+      },
+      {
+        "name": "砾",
+        "elite": false,
+        "tier": 2,
+        "prep": 0,
+        "combat": 3,
+        "scenarios": {
+          "early": 1,
+          "late": 1,
+          "wave": 1,
+          "pressure": 3
+        },
+        "acquire": 0,
+        "score": 3,
+        "trait": "<部署时>使已激活的【卡西米尔】层数+1\n<被击倒时>使已激活的【不屈】层数+2 / <部署时>使已激活的【卡西米尔】层数+1"
+      }
+    ],
+    "elite": [
+      {
+        "name": "瑕光",
+        "elite": true,
+        "tier": 3,
+        "prep": 0,
+        "combat": 24,
+        "scenarios": {
+          "early": 8,
+          "late": 8,
+          "wave": 8,
+          "pressure": 24
+        },
+        "acquire": 0,
+        "score": 24,
+        "trait": "<部署时>使自身已激活的盟约层数+8（每场作战至多24层）"
+      },
+      {
+        "name": "远牙",
+        "elite": true,
+        "tier": 4,
+        "prep": 0,
+        "combat": 24,
+        "scenarios": {
+          "early": 8,
+          "late": 8,
+          "wave": 8,
+          "pressure": 24
+        },
+        "acquire": 0,
+        "score": 24,
+        "trait": "<战斗开始时>使同一行最右边一名干员获得特质“<部署时>使已激活的【卡西米尔】【精准】层数+8（每场作战至多48层）”"
+      },
+      {
+        "name": "砾",
+        "elite": true,
+        "tier": 2,
+        "prep": 0,
+        "combat": 2,
+        "scenarios": {
+          "early": 2,
+          "late": 2,
+          "wave": 2,
+          "pressure": 2
+        },
+        "acquire": 0,
+        "score": 2,
+        "trait": "<部署时>使已激活的【卡西米尔】层数+2\n<被击倒时>使已激活的【不屈】层数+4 / <部署时>使已激活的【卡西米尔】层数+2"
+      }
+    ],
+    "normalHigh": true,
+    "eliteHigh": true
+  },
+  {
+    "id": "lethaniaShip",
+    "name": "莱塔尼亚",
+    "normal": [
+      {
+        "name": "纯烬艾雅法拉",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 9,
+        "scenarios": {
+          "early": 0,
+          "late": 9,
+          "wave": 9
+        },
+        "acquire": 0,
+        "score": 9,
+        "trait": "每次成功开启技能时，当前激活且层数最多的盟约+3；同一行每名在场干员额外+1，每场合计最多30"
+      },
+      {
+        "name": "黑键",
+        "elite": false,
+        "tier": 4,
+        "prep": 0,
+        "combat": 8,
+        "scenarios": {
+          "early": 0,
+          "late": 0,
+          "wave": 8
+        },
+        "acquire": 0,
+        "score": 8,
+        "trait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+1（每回合至多叠加8层）"
+      },
+      {
+        "name": "薇薇安娜",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 8,
+        "scenarios": {
+          "early": 4,
+          "late": 8,
+          "wave": 6
+        },
+        "acquire": 0,
+        "score": 8,
+        "trait": "<战斗中>其他友方每次释放技能，若与自身共享至少一个已激活盟约，则每个共享盟约+2，每场每盟约最多28"
+      }
+    ],
+    "elite": [
+      {
+        "name": "薇薇安娜",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 28,
+        "scenarios": {
+          "early": 16,
+          "late": 28,
+          "wave": 16
+        },
+        "acquire": 0,
+        "score": 28,
+        "trait": "<战斗中>同普通，+4，每场每盟约最多56"
+      },
+      {
+        "name": "纯烬艾雅法拉",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 18,
+        "scenarios": {
+          "early": 0,
+          "late": 18,
+          "wave": 18
+        },
+        "acquire": 0,
+        "score": 18,
+        "trait": "每次技能+6、每名额外+2，每场合计最多60"
+      },
+      {
+        "name": "黑键",
+        "elite": true,
+        "tier": 4,
+        "prep": 0,
+        "combat": 16,
+        "scenarios": {
+          "early": 0,
+          "late": 0,
+          "wave": 16
+        },
+        "acquire": 0,
+        "score": 16,
+        "trait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+2（每回合至多叠加16层）"
+      }
+    ],
+    "normalHigh": false,
+    "eliteHigh": true
+  },
+  {
+    "id": "iberiaShip",
+    "name": "伊比利亚",
+    "normal": [
+      {
+        "name": "流明",
+        "elite": false,
+        "tier": 4,
+        "prep": 0,
+        "combat": 12,
+        "scenarios": {
+          "early": 0,
+          "late": 0,
+          "wave": 0,
+          "alternate": 12
+        },
+        "acquire": 0,
+        "score": 12,
+        "trait": "每次成功开启技能时，已激活伊比利亚、助力各+3，每场各最多12"
+      },
+      {
+        "name": "棘刺",
+        "elite": false,
+        "tier": 5,
+        "prep": 8,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 8,
+        "trait": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格的层数（每回合至多叠加12层）"
+      },
+      {
+        "name": "旅骨",
+        "elite": false,
+        "tier": 3,
+        "prep": 2,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 2,
+        "trait": "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格的层数"
+      }
+    ],
+    "elite": [
+      {
+        "name": "流明",
+        "elite": true,
+        "tier": 4,
+        "prep": 0,
+        "combat": 24,
+        "scenarios": {
+          "early": 6,
+          "late": 6,
+          "wave": 6,
+          "alternate": 24
+        },
+        "acquire": 0,
+        "score": 24,
+        "trait": "每次成功开启技能时，已激活伊比利亚、助力各+6，每场各最多24"
+      },
+      {
+        "name": "棘刺",
+        "elite": true,
+        "tier": 5,
+        "prep": 16,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 16,
+        "trait": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加24层）"
+      },
+      {
+        "name": "旅骨",
+        "elite": true,
+        "tier": 3,
+        "prep": 4,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 4,
+        "trait": "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格2倍的层数"
+      }
+    ],
+    "normalHigh": true,
+    "eliteHigh": true
+  },
+  {
+    "id": "ursusShip",
+    "name": "乌萨斯",
+    "normal": [
+      {
+        "name": "冻河",
+        "elite": false,
+        "tier": 5,
+        "prep": 0,
+        "combat": 16,
+        "scenarios": {
+          "early": 0,
+          "late": 0,
+          "wave": 16
+        },
+        "acquire": 0,
+        "score": 16,
+        "trait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+1（每场战斗至多叠加16层）"
+      },
+      {
+        "name": "赫拉格",
+        "elite": false,
+        "tier": 4,
+        "prep": 0,
+        "combat": 8,
+        "scenarios": {
+          "early": 4,
+          "late": 4,
+          "wave": 4,
+          "pressure": 8
+        },
+        "acquire": 0,
+        "score": 8,
+        "trait": "<战斗中>部署时使已激活的【乌萨斯】【突袭】层数+4（每场战斗至多叠加12层）"
+      },
+      {
+        "name": "乌啾",
+        "elite": false,
+        "tier": 3,
+        "prep": 6,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 6,
+        "trait": "<进入休整期时>场上每有一名【乌萨斯】干员，转化1层【乌萨斯】临时层数为固定层数"
+      }
+    ],
+    "elite": [
+      {
+        "name": "冻河",
+        "elite": true,
+        "tier": 5,
+        "prep": 0,
+        "combat": 32,
+        "scenarios": {
+          "early": 0,
+          "late": 0,
+          "wave": 32
+        },
+        "acquire": 0,
+        "score": 32,
+        "trait": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+2（每场战斗至多叠加32层）"
+      },
+      {
+        "name": "乌啾",
+        "elite": true,
+        "tier": 3,
+        "prep": 12,
+        "combat": 0,
+        "scenarios": {},
+        "acquire": 0,
+        "score": 12,
+        "trait": "<进入休整期时>场上每有一名【乌萨斯】干员，转化2层【乌萨斯】临时层数为固定层数"
+      },
+      {
+        "name": "赫拉格",
+        "elite": true,
+        "tier": 4,
+        "prep": 0,
+        "combat": 8,
+        "scenarios": {
+          "early": 8,
+          "late": 8,
+          "wave": 8,
+          "pressure": 8
+        },
+        "acquire": 0,
+        "score": 8,
+        "trait": "<战斗中>部署时使已激活的【乌萨斯】【突袭】层数+8（每场战斗至多叠加24层）"
+      }
+    ],
+    "normalHigh": true,
+    "eliteHigh": true
+  }
+]

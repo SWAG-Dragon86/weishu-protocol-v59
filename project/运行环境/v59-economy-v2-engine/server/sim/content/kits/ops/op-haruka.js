@@ -169,9 +169,9 @@ export default {
       trait: atkTargets > 1 ? { maxTargets: atkTargets } : null,
       skills: {
         // [ASSUMED] her skills' attacks heal: 白铁's 铁钳号 (禁疗, no patient) alone does not open them (skills.js allyTargetsOk)
-        [S1]: { kind: 'duration', mods: { aspd: num(b1.attack_speed) }, attack: healAttack(healTargets), allyTargets: false },
+        [S1]: { kind: 'duration', heal: true, trigger: { rule: 'DEFAULT', enemies: true }, mods: { aspd: num(b1.attack_speed) }, attack: healAttack(healTargets), allyTargets: false },
         [S2]: {
-          kind: 'duration', attack: healAttack(healTargets + Math.max(0, Math.floor(num(b2['attack@max_target_heal_add'])))), allyTargets: false,
+          kind: 'duration', heal: true, trigger: { rule: 'DEFAULT', enemies: true }, attack: healAttack(healTargets + Math.max(0, Math.floor(num(b2['attack@max_target_heal_add'])))), allyTargets: false,
           onStart({ battle, unit }) {
             unit.mem.harukaS2Uses = (unit.mem.harukaS2Uses ?? 0) + 1;
             unit.mem.harukaS2Endless = unit.mem.harukaS2Uses >= 2;
@@ -183,7 +183,7 @@ export default {
           onEnd({ battle, unit }) { battle.removeBuff(unit, 'haruka:s2:atk'); unit.mem.harukaS2Endless = false; },
         },
         [S3]: {
-          kind: 'duration',
+          kind: 'duration', heal: true, trigger: { rule: 'ACTIVE_RANGE', grid: s3?.rangeGrid, enemies: true },
           mods: { atkPct: num(b3.atk), batPct: batMod(b3.base_attack_time, chess) },
           targeting: { rangeGrid: s3?.rangeGrid ?? null },
           allyTargets: false,

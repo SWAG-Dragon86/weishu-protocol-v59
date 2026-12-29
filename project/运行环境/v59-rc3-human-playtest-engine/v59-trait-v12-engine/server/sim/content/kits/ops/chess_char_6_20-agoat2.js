@@ -42,11 +42,14 @@ function agoat2(bb, chess, def) {
         const allies = battle.alliesInGrid(unit);
         for (const a of allies) {
           if (er > 0) battle.healElement({ target: a, amount: unit.s.atk * er });
-          if (a.hp < a.s.maxHp) battle.heal(unit, a, unit.s.atk, { skillHeal: true });
+          if (a.hp < a.s.maxHp) {
+            const healed = battle.heal(unit, a, unit.s.atk, { skillHeal: true });
+            if (healed > 0) battle.fx('heal', { x: a.x, y: a.y, id: a.id });
+          }
         }
         const S = bstate(battle);
         // PRTS: recasting this source refreshes its shared pool instead of adding another shield.
-    S.agoatVeils = (S.agoatVeils ?? []).filter(v => v.src !== unit);
+        S.agoatVeils = (S.agoatVeils ?? []).filter(v => v.src !== unit);
         S.agoatVeils.push({ keys: new Set(unit.rangeKeys || []), pool: unit.s.atk * bv(bb, 'atk_scale', 5), until: battle.time + num(bb.duration, 12), src: unit });
         battle.fx('shield', { x: unit.x, y: unit.y, id: unit.id, duration: num(bb.duration, 12) });
         if (!S.agoatVeilHook) {
@@ -92,7 +95,7 @@ function agoat2(bb, chess, def) {
     talents: [
       { install(battle, unit) { // S3: 5 shots, different targets first
         battle.on('beforeAttack', (ctx) => {
-          if (ctx.attacker !== unit || !unit.skill?.active || !ctx.targets.length || ctx.targets.length >= shots) return;
+          if (ctx.attacker !== unit || unit.skill?.id !== 'skchr_agoat2_3' || !unit.skill.active || !ctx.targets.length || ctx.targets.length >= shots) return;
           const base = ctx.targets.slice();
           const out = [];
           for (let i = 0; i < shots; i++) out.push(base[i % base.length]); // loop-cap: textCount burst
@@ -111,15 +114,23 @@ function agoat2(bb, chess, def) {
           const t = ctx.target;
           if (ctx.source !== unit || ctx.opts?.hot || ctx.opts?.aura || ctx.opts?.regen || ctx.opts?.skillHeal || !t) return;
           // keyed per 纯烬: two of them (co-op) each keep their own stacks, ATK and heal source
+          const key = `agoat2:mist:${unit.id}`;
+          const already = t.buffs.some(b => b.key.startsWith('agoat2:mist:'));
+          const clear = ({ unit: target }) => {
+            if (!target.buffs.some(b => b.key.startsWith('agoat2:mist:'))) battle.fx('agoat2Mist',{x:target.x,y:target.y,id:unit.id,target:target.id,on:false});
+          };
           const b = battle.addBuff(t, {
-            key: `agoat2:mist:${unit.id}`, duration: dur, refresh: 'stack', stacks: 1, maxStacks: max, interval: 1, source: unit, data: {},
+            key, onExpire:clear, onRemove:clear, duration: dur, refresh: 'stack', stacks: 1, maxStacks: max, interval: 1, source: unit, data: {},
             onTick: ({ unit: a, buff }) => {
               const amt = num(buff.data.atk, unit.s.atk) * sc * Math.max(1, buff.stacks);
               battle.reduceElement(a, amt * epRatio());
               if (a.hp < a.s.maxHp) battle.heal(unit, a, amt, { hot: true });
             },
           });
-          if (b) b.data.atk = unit.s.atk;
+          if (b) {
+            b.data.atk = unit.s.atk;
+            if (!already) battle.fx('agoat2Mist',{x:t.x,y:t.y,id:unit.id,target:t.id,on:true});
+          }
         }, { owner: unit });
       } },
       { install(battle, unit) { // 火山灰疗愈 (×talent_scale during S3)

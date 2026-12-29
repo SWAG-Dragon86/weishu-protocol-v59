@@ -1,0 +1,1219 @@
+TAP version 13
+# Subtest: Foresight is removed from active data and Lappland has Arts on both forms
+ok 1 - Foresight is removed from active data and Lappland has Arts on both forms
+  ---
+  duration_ms: 11.3507
+  type: 'test'
+  ...
+# Subtest: strategy dice changes the selected strategy and retains economy and health
+ok 2 - strategy dice changes the selected strategy and retains economy and health
+  ---
+  duration_ms: 65.2158
+  type: 'test'
+  ...
+# Subtest: native boss enables and persists layers from real deploy/skill events
+ok 3 - native boss enables and persists layers from real deploy/skill events
+  ---
+  duration_ms: 62.7422
+  type: 'test'
+  ...
+# boss layers 1001 -> 1002
+# Subtest: Haruka: all three skills cast for an injured, healable ally without an enemy
+ok 4 - Haruka: all three skills cast for an injured, healable ally without an enemy
+  ---
+  duration_ms: 63.4859
+  type: 'test'
+  ...
+# chess_x_weishu_playtest_haruka_a/0 restored 634.5
+# chess_x_weishu_playtest_haruka_a/1 restored 634.5
+# chess_x_weishu_playtest_haruka_a/2 restored 1189.6875
+# chess_x_weishu_playtest_haruka_b/0 restored 1190.25
+# chess_x_weishu_playtest_haruka_b/1 restored 793.5
+# chess_x_weishu_playtest_haruka_b/2 restored 1666.350000000035
+# Subtest: Eyja: skill-specific cast, elemental recovery, shield and global healing
+ok 5 - Eyja: skill-specific cast, elemental recovery, shield and global healing
+  ---
+  duration_ms: 36.5648
+  type: 'test'
+  ...
+# chess_char_6_20_a/0 restored 41077.312000000034 elemental 573.408 attack events 2
+# chess_char_6_20_a/1 restored 41288.71999999997 elemental 615.4000000000001 attack events 0
+# chess_char_6_20_a/2 restored 117739.77199999976 elemental 796.4000000000001 attack events 2
+# chess_char_6_20_b/0 restored 51439.75000000012 elemental 800 attack events 2
+# chess_char_6_20_b/1 restored 51594.80000000016 elemental 800 attack events 0
+# chess_char_6_20_b/2 restored 192770.96499999973 elemental 800 attack events 2
+# Subtest: Lemuen ammo increases on the base bond and salvo, terminal sniper keeps base ammo
+ok 6 - Lemuen ammo increases on the base bond and salvo, terminal sniper keeps base ammo
+  ---
+  duration_ms: 85.9263
+  type: 'test'
+  ...
+# [{"id":"chess_char_6_01_a","skillIndex":0,"samples":[{"layers":0,"base":5,"salvo":5,"sniper":5},{"layers":200,"base":20,"salvo":22,"sniper":5},{"layers":300,"base":23,"salvo":42,"sniper":5},{"layers":1001,"base":43,"salvo":90,"sniper":5},{"layers":1600,"base":59,"salvo":136,"sniper":5},{"layers":10000,"base":290,"salvo":1574,"sniper":5}]},{"id":"chess_char_6_01_a","skillIndex":1,"samples":[{"layers":0,"base":6,"salvo":6,"sniper":6},{"layers":200,"base":24,"salvo":26,"sniper":6},{"layers":300,"base":28,"salvo":51,"sniper":6},{"layers":1001,"base":51,"salvo":106,"sniper":6},{"layers":1600,"base":71,"salvo":164,"sniper":6},{"layers":10000,"base":348,"salvo":1889,"sniper":6}]},{"id":"chess_char_6_01_a","skillIndex":2,"samples":[{"layers":0,"base":5,"salvo":5,"sniper":5},{"layers":200,"base":20,"salvo":22,"sniper":5},{"layers":300,"base":23,"salvo":42,"sniper":5},{"layers":1001,"base":43,"salvo":90,"sniper":5},{"layers":1600,"base":59,"salvo":136,"sniper":5},{"layers":10000,"base":290,"salvo":1574,"sniper":5}]},{"id":"chess_char_6_01_b","skillIndex":0,"samples":[{"layers":0,"base":5,"salvo":5,"sniper":5},{"layers":200,"base":20,"salvo":22,"sniper":5},{"layers":300,"base":23,"salvo":42,"sniper":5},{"layers":1001,"base":43,"salvo":90,"sniper":5},{"layers":1600,"base":59,"salvo":136,"sniper":5},{"layers":10000,"base":290,"salvo":1574,"sniper":5}]},{"id":"chess_char_6_01_b","skillIndex":1,"samples":[{"layers":0,"base":6,"salvo":6,"sniper":6},{"layers":200,"base":24,"salvo":26,"sniper":6},{"layers":300,"base":28,"salvo":51,"sniper":6},{"layers":1001,"base":51,"salvo":106,"sniper":6},{"layers":1600,"base":71,"salvo":164,"sniper":6},{"layers":10000,"base":348,"salvo":1889,"sniper":6}]},{"id":"chess_char_6_01_b","skillIndex":2,"samples":[{"layers":0,"base":5,"salvo":5,"sniper":5},{"layers":200,"base":20,"salvo":22,"sniper":5},{"layers":300,"base":23,"salvo":42,"sniper":5},{"layers":1001,"base":43,"salvo":90,"sniper":5},{"layers":1600,"base":59,"salvo":136,"sniper":5},{"layers":10000,"base":290,"salvo":1574,"sniper":5}]}]
+# Subtest: Eyja skill icons and local skill effects are present
+ok 7 - Eyja skill icons and local skill effects are present
+  ---
+  duration_ms: 5.3571
+  type: 'test'
+  ...
+# Subtest: Lemuen S3 spends its grown ammo but retains the existing 33-shell bombardment window
+ok 8 - Lemuen S3 spends its grown ammo but retains the existing 33-shell bombardment window
+  ---
+  duration_ms: 41.0826
+  type: 'test'
+  ...
+# {"layers":300,"ammo":42,"used":42,"shells":33}
+# Subtest: equipment uses its own rack and the Pegasus pair consumes a single slot
+ok 9 - equipment uses its own rack and the Pegasus pair consumes a single slot
+  ---
+  duration_ms: 70.4386
+  type: 'test'
+  ...
+# Subtest: Pegasus Glory restores health and adds one ATK-based true damage instance
+ok 10 - Pegasus Glory restores health and adds one ATK-based true damage instance
+  ---
+  duration_ms: 50.0727
+  type: 'test'
+  ...
+# Subtest: Doc activation and its regeneration, element recovery and shelter use the native battle
+ok 11 - Doc activation and its regeneration, element recovery and shelter use the native battle
+  ---
+  duration_ms: 23.2088
+  type: 'test'
+  ...
+# Subtest: Degenbrecher uses the larger active Kjerag or Kazimierz total and ignores unrelated bonds
+ok 12 - Degenbrecher uses the larger active Kjerag or Kazimierz total and ignores unrelated bonds
+  ---
+  duration_ms: 13.9351
+  type: 'test'
+  ...
+# Subtest: Degenbrecher S3 applies a single cold effect on its real finisher
+ok 13 - Degenbrecher S3 applies a single cold effect on its real finisher
+  ---
+  duration_ms: 13.0698
+  type: 'test'
+  ...
+# Subtest: a normal death without Indomitable stays dead
+ok 14 - a normal death without Indomitable stays dead
+  ---
+  duration_ms: 3.5257
+  type: 'test'
+  ...
+# Subtest: M3 armor can still revive its wearer without Indomitable
+ok 15 - M3 armor can still revive its wearer without Indomitable
+  ---
+  duration_ms: 2.6822
+  type: 'test'
+  ...
+# Subtest: Raid relocates a living unit without triggering Indomitable
+ok 16 - Raid relocates a living unit without triggering Indomitable
+  ---
+  duration_ms: 13.8207
+  type: 'test'
+  ...
+# Subtest: Gun leader can be blocked while walking
+ok 17 - Gun leader can be blocked while walking
+  ---
+  duration_ms: 4.6816
+  type: 'test'
+  ...
+# Subtest: endless keeps its real round and rotates the encounter before R21 and R28 bosses
+ok 18 - endless keeps its real round and rotates the encounter before R21 and R28 bosses
+  ---
+  duration_ms: 27.9863
+  type: 'test'
+  ...
+# Subtest: the four survivors receive one Personnel Department Document on entering endless
+ok 19 - the four survivors receive one Personnel Department Document on entering endless
+  ---
+  duration_ms: 36.7918
+  type: 'test'
+  ...
+# Subtest: the hidden-core result gives the same first endless reward
+ok 20 - the hidden-core result gives the same first endless reward
+  ---
+  duration_ms: 7.2087
+  type: 'test'
+  ...
+# Subtest: 终末狙击 uses native ammo at every layer while 炽天弹幕 still stacks
+ok 21 - 终末狙击 uses native ammo at every layer while 炽天弹幕 still stacks
+  ---
+  duration_ms: 99.8382
+  type: 'test'
+  ...
+# [{"layers":200,"sniper":50,"paused":50,"salvo":222},{"layers":445,"sniper":50,"paused":50,"salvo":525},{"layers":1001,"sniper":50,"paused":50,"salvo":903},{"layers":10000,"sniper":50,"paused":50,"salvo":15773}]
+# Subtest: the native route choice sends the ammo override even after dropping below six members
+ok 22 - the native route choice sends the ammo override even after dropping below six members
+  ---
+  duration_ms: 51.0842
+  type: 'test'
+  ...
+# Subtest: 奇迹 applies exactly 10% to the current paid refresh and never gains layers
+ok 23 - 奇迹 applies exactly 10% to the current paid refresh and never gains layers
+  ---
+  duration_ms: 13.2564
+  type: 'test'
+  ...
+# Subtest: 能天使 queues one fund per acquisition in both forms and pays it in the next prep
+ok 24 - 能天使 queues one fund per acquisition in both forms and pays it in the next prep
+  ---
+  duration_ms: 10.3967
+  type: 'test'
+  ...
+# Subtest: 异客 uses the regulation reward pool when deployed as a new prep opens
+ok 25 - 异客 uses the regulation reward pool when deployed as a new prep opens
+  ---
+  duration_ms: 56.7022
+  type: 'test'
+  ...
+# Subtest: 车尔尼、奥尔佳 receive the equipment named in their traits
+ok 26 - 车尔尼、奥尔佳 receive the equipment named in their traits
+  ---
+  duration_ms: 29.0466
+  type: 'test'
+  ...
+# Subtest: 终极模拟 scales native enemies from the first wave through endless
+ok 27 - 终极模拟 scales native enemies from the first wave through endless
+  ---
+  duration_ms: 434.4796
+  type: 'test'
+  ...
+# Subtest: 终极模拟 creates one enlarged shared pool for four live boss seats
+ok 28 - 终极模拟 creates one enlarged shared pool for four live boss seats
+  ---
+  duration_ms: 38.3575
+  type: 'test'
+  ...
+# Subtest: 投资人的获得效果只在场上激活，收回整备区立即恢复为一次
+ok 29 - 投资人的获得效果只在场上激活，收回整备区立即恢复为一次
+  ---
+  duration_ms: 6.218
+  type: 'test'
+  ...
+# Subtest: 原生商店只提高本席激活大盟约的出现权重，六名不同成员时进一步提升
+ok 30 - 原生商店只提高本席激活大盟约的出现权重，六名不同成员时进一步提升
+  ---
+  duration_ms: 16.0593
+  type: 'test'
+  ...
+# Subtest: 塔露拉 S3 的火雨跟随原生火浪，命中与落空的波次都正确结束
+ok 31 - 塔露拉 S3 的火雨跟随原生火浪，命中与落空的波次都正确结束
+  ---
+  duration_ms: 75.8255
+  type: 'test'
+  ...
+# Subtest: 移动领袖走到楼梯后离场，再从出怪口以原实体返回
+ok 32 - 移动领袖走到楼梯后离场，再从出怪口以原实体返回
+  ---
+  duration_ms: 478.4414
+  type: 'test'
+  ...
+# Subtest: 悬赏移除枯朽萃聚使徒，单人和四人仍能抽满不同的悬赏
+ok 33 - 悬赏移除枯朽萃聚使徒，单人和四人仍能抽满不同的悬赏
+  ---
+  duration_ms: 39.9946
+  type: 'test'
+  ...
+# {"mode":"mode_single_abyss","drafts":335}
+# {"mode":"mode_multi_abyss","drafts":335}
+# Subtest: 已确认的干员盟约应用到普通、精锐及盟约名录
+ok 34 - 已确认的干员盟约应用到普通、精锐及盟约名录
+  ---
+  duration_ms: 4.5196
+  type: 'test'
+  ...
+# Subtest: all 70 regulation identities resolve to their own values, icons and linked variants
+ok 35 - all 70 regulation identities resolve to their own values, icons and linked variants
+  ---
+  duration_ms: 48.6607
+  type: 'test'
+  ...
+# Subtest: 天马之枪 and 天马之盔 fuse into 天马之耀
+ok 36 - 天马之枪 and 天马之盔 fuse into 天马之耀
+  ---
+  duration_ms: 25.1824
+  type: 'test'
+  ...
+# Subtest: 驱逐者警棍 and 驱逐者瓦斯 fuse into 驱逐者防暴装备
+ok 37 - 驱逐者警棍 and 驱逐者瓦斯 fuse into 驱逐者防暴装备
+  ---
+  duration_ms: 14.0551
+  type: 'test'
+  ...
+# Subtest: 不退者之盾 and 不退者力场 fuse into 不退者卫护系统
+ok 38 - 不退者之盾 and 不退者力场 fuse into 不退者卫护系统
+  ---
+  duration_ms: 6.6567
+  type: 'test'
+  ...
+# Subtest: 动能单手弩 and 动能加速器 fuse into 动能轰击弩
+ok 39 - 动能单手弩 and 动能加速器 fuse into 动能轰击弩
+  ---
+  duration_ms: 8.7867
+  type: 'test'
+  ...
+# Subtest: 汲取者之喙 and 汲取者之心 fuse into 汲取者之镰
+ok 40 - 汲取者之喙 and 汲取者之心 fuse into 汲取者之镰
+  ---
+  duration_ms: 7.8979
+  type: 'test'
+  ...
+# Subtest: an existing advanced Pegasus component uses the same fusion recipe
+ok 41 - an existing advanced Pegasus component uses the same fusion recipe
+  ---
+  duration_ms: 15.2311
+  type: 'test'
+  ...
+# Subtest: every new combat item binds to its native runtime, and prep-only equipment binds its own phase
+ok 42 - every new combat item binds to its native runtime, and prep-only equipment binds its own phase
+  ---
+  duration_ms: 184.7153
+  type: 'test'
+  ...
+# Subtest: dice can replace the live strategy without refunding or resetting LP
+ok 43 - dice can replace the live strategy without refunding or resetting LP
+  ---
+  duration_ms: 9.3816
+  type: 'test'
+  ...
+# Subtest: M3 shares one charge budget across basic, advanced and shadow copies
+ok 44 - M3 shares one charge budget across basic, advanced and shadow copies
+  ---
+  duration_ms: 4.7774
+  type: 'test'
+  ...
+# Subtest: ultimate hammer reads the new electrical hammer while preserving the old steam item
+ok 45 - ultimate hammer reads the new electrical hammer while preserving the old steam item
+  ---
+  duration_ms: 1.8423
+  type: 'test'
+  ...
+# Subtest: major covenants are first on each operator form and are used by both recruiting items
+ok 46 - major covenants are first on each operator form and are used by both recruiting items
+  ---
+  duration_ms: 77.7609
+  type: 'test'
+  ...
+# Subtest: first-aid kits heal each ally immediately once per carrier
+ok 47 - first-aid kits heal each ally immediately once per carrier
+  ---
+  duration_ms: 5.1659
+  type: 'test'
+  ...
+# Subtest: two overlapping riot auras double resistible status duration only once
+ok 48 - two overlapping riot auras double resistible status duration only once
+  ---
+  duration_ms: 1.2398
+  type: 'test'
+  ...
+# Subtest: one watch discount applies while both attack-speed penalties stack
+ok 49 - one watch discount applies while both attack-speed penalties stack
+  ---
+  duration_ms: 1.8107
+  type: 'test'
+  ...
+# Subtest: crossbow raises the input attack before DEF and skips precomputed damage
+ok 50 - crossbow raises the input attack before DEF and skips precomputed damage
+  ---
+  duration_ms: 1.308
+  type: 'test'
+  ...
+# Subtest: kit coverage: every selectable skill of every visible tier-6 chess is hand-authored (normal + elite, every module)
+not ok 51 - kit coverage: every selectable skill of every visible tier-6 chess is hand-authored (normal + elite, every module)
+  ---
+  duration_ms: 53.5626
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\content\\kits_alt_t6.test.js:53:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    21 !== 19
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 19
+  actual: 21
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_alt_t6.test.js:55:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: every tier-6 skill × module choice (normal + elite) survives a real wave without content errors and casts
+not ok 52 - every tier-6 skill × module choice (normal + elite) survives a real wave without content errors and casts
+  ---
+  duration_ms: 3386.4644
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\content\\kits_alt_t6.test.js:70:1'
+  failureType: 'testCodeFailure'
+  error: 'chess_x_weishu_rc1_op_110_a 阂断骤雪 (module null) casts'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_alt_t6.test.js:88:82)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: 6_01 蕾缪安 S1 重逢问候: 5 bullets, each attack hits 2 enemies at attack@atk_scale × ATK
+ok 53 - 6_01 蕾缪安 S1 重逢问候: 5 bullets, each attack hits 2 enemies at attack@atk_scale × ATK
+  ---
+  duration_ms: 9.3847
+  type: 'test'
+  ...
+# Subtest: 6_01 蕾缪安 S2 归乡邀约: ASPD/ATK +; a wanted enemy is aimed at for aim_duration s, then sniped at fin_atk_scale × ATK (no dodge)
+ok 54 - 6_01 蕾缪安 S2 归乡邀约: ASPD/ATK +; a wanted enemy is aimed at for aim_duration s, then sniped at fin_atk_scale × ATK (no dodge)
+  ---
+  duration_ms: 6.8166
+  type: 'test'
+  ...
+# Subtest: 6_01 蕾缪安 S2: a low-HP wanted target is sniped at once (ATK × scale > HP + DEF)
+ok 55 - 6_01 蕾缪安 S2: a low-HP wanted target is sniped at once (ATK × scale > HP + DEF)
+  ---
+  duration_ms: 1.7638
+  type: 'test'
+  ...
+# Subtest: 6_02 圣聆初雪 S1 铃音吹雪: 2 charges (cast with enemies in range); atk_scale × ATK arts + cold on every enemy in range, pushed along her direction, snow spreads 5 tiles forward
+ok 56 - 6_02 圣聆初雪 S1 铃音吹雪: 2 charges (cast with enemies in range); atk_scale × ATK arts + cold on every enemy in range, pushed along her direction, snow spreads 5 tiles forward
+  ---
+  duration_ms: 6.1129
+  type: 'test'
+  ...
+# Subtest: 6_02 圣聆初雪 S2 霜涛覆岭: toggle; group attacks at atk_scale_s2 × ATK; ground enemies on snow take 20 %/s, leaving snow chills, 5 layers on the protection point freeze it (保护目标（冻结状态）), no other tile
+ok 57 - 6_02 圣聆初雪 S2 霜涛覆岭: toggle; group attacks at atk_scale_s2 × ATK; ground enemies on snow take 20 %/s, leaving snow chills, 5 layers on the protection point freeze it (保护目标（冻结状态）), no other tile
+  ---
+  duration_ms: 22.7877
+  type: 'test'
+  ...
+# Subtest: 6_03 余 S1 今日做东: taunt +1 while carried; TAKE_DAMAGE cast, HP/DEF +, every attack taken burns the attacker (ep_damage_ratio × ATK)
+ok 58 - 6_03 余 S1 今日做东: taunt +1 while carried; TAKE_DAMAGE cast, HP/DEF +, every attack taken burns the attacker (ep_damage_ratio × ATK)
+  ---
+  duration_ms: 4.6698
+  type: 'test'
+  ...
+# Subtest: 6_03 余 S2 厚礼上宾: cast with an enemy on its x-1 (SKILL_RANGE — a deliberate deviation from the 重装 TAKE_DAMAGE, DESIGN §22.10); atk_scale × ATK arts around him, reachable ground enemies teleported onto his tile; block +2, HP/ATK +, arts attacks
+ok 59 - 6_03 余 S2 厚礼上宾: cast with an enemy on its x-1 (SKILL_RANGE — a deliberate deviation from the 重装 TAKE_DAMAGE, DESIGN §22.10); atk_scale × ATK arts around him, reachable ground enemies teleported onto his tile; block +2, HP/ATK +, arts attacks
+  ---
+  duration_ms: 3.905
+  type: 'test'
+  ...
+# Subtest: 6_04 浊心斯卡蒂 S1 同归殊途之吟: SP_FULL, full HP + max HP +; trait (生命回复速度) raised; 50 % of the damage of allies in range goes to her
+ok 60 - 6_04 浊心斯卡蒂 S1 同归殊途之吟: SP_FULL, full HP + max HP +; trait (生命回复速度) raised; 50 % of the damage of allies in range goes to her
+  ---
+  duration_ms: 5.4185
+  type: 'test'
+  ...
+# Subtest: 6_04 浊心斯卡蒂 S2 同葬无光之愿: toggle; 鼓舞 ATK and DEF (atk / def × hers) on the other allies of her range, trait 16/17 % (生命回复速度)
+ok 61 - 6_04 浊心斯卡蒂 S2 同葬无光之愿: toggle; 鼓舞 ATK and DEF (atk / def × hers) on the other allies of her range, trait 16/17 % (生命回复速度)
+  ---
+  duration_ms: 2.7137
+  type: 'test'
+  ...
+# Subtest: 6_04 浊心斯卡蒂 S2 同葬无光之愿 (自动触发, effects on her allies only): on as soon as its SP is full — no enemy needed
+ok 62 - 6_04 浊心斯卡蒂 S2 同葬无光之愿 (自动触发, effects on her allies only): on as soon as its SP is full — no enemy needed
+  ---
+  duration_ms: 1.3552
+  type: 'test'
+  ...
+# Subtest: 6_05 异客 S1 电能之触: next attack atk_scale × ATK, 4 bounces with the trait falloff (module: 0.9 / none: 0.85), 1.5 s 停顿
+ok 63 - 6_05 异客 S1 电能之触: next attack atk_scale × ATK, 4 bounces with the trait falloff (module: 0.9 / none: 0.85), 1.5 s 停顿
+  ---
+  duration_ms: 5.3247
+  type: 'test'
+  ...
+# Subtest: 6_05 异客 S2 聚焦指令: range +1, ATK +, base attack time ×0.7/×0.6 (akdata 乘算负数), 5 bounces
+ok 64 - 6_05 异客 S2 聚焦指令: range +1, ATK +, base attack time ×0.7/×0.6 (akdata 乘算负数), 5 bounces
+  ---
+  duration_ms: 6.6541
+  type: 'test'
+  ...
+# Subtest: 6_06 佩佩 S1 盖戳！: next attack atk_scale × ATK; cast while stunned, cleansing the stun
+ok 65 - 6_06 佩佩 S1 盖戳！: next attack atk_scale × ATK; cast while stunned, cleansing the stun
+  ---
+  duration_ms: 3.067
+  type: 'test'
+  ...
+# Subtest: 6_06 佩佩 S2 阻遏混乱锤: skill range, ATK/ASPD +, random targets; every use adds ASPD +attack_speed_extra to later casts (2 stacks)
+ok 66 - 6_06 佩佩 S2 阻遏混乱锤: skill range, ATK/ASPD +, random targets; every use adds ASPD +attack_speed_extra to later casts (2 stacks)
+  ---
+  duration_ms: 2.6889
+  type: 'test'
+  ...
+# Subtest: 6_07 维娜 S1 重铸晖光: next attack adds atk_scale × ATK true damage to every ground enemy around her
+ok 67 - 6_07 维娜 S1 重铸晖光: next attack adds atk_scale × ATK true damage to every ground enemy around her
+  ---
+  duration_ms: 1.8577
+  type: 'test'
+  ...
+# Subtest: 6_07 维娜 S2 进赴故土: passive SP +0.3/0.5 with ≥2 allies around her; toggle: ATK +, range +1, 2 targets
+ok 68 - 6_07 维娜 S2 进赴故土: passive SP +0.3/0.5 with ≥2 allies around her; toggle: ATK +, range +1, 2 targets
+  ---
+  duration_ms: 5.0042
+  type: 'test'
+  ...
+# Subtest: 6_08 焰影苇草 S1 迅捷打击·γ型: ATK / ASPD +
+ok 69 - 6_08 焰影苇草 S1 迅捷打击·γ型: ATK / ASPD +
+  ---
+  duration_ms: 1.2113
+  type: 'test'
+  ...
+# Subtest: 6_08 焰影苇草 S2 枯荣共息: fireballs on ground operators of her range: every 1.5 s atk_scale × her ATK arts, healing only the carrier
+ok 70 - 6_08 焰影苇草 S2 枯荣共息: fireballs on ground operators of her range: every 1.5 s atk_scale × her ATK arts, healing only the carrier
+  ---
+  duration_ms: 3.0337
+  type: 'test'
+  ...
+# Subtest: 6_09 塑心 S2 “安魂的弥撒”: normal attacks allowed; ASPD +, 2 targets; her and the top-ATK ally's damage adds ep_damage_ratio × her ATK 凋亡
+ok 71 - 6_09 塑心 S2 “安魂的弥撒”: normal attacks allowed; ASPD +, 2 targets; her and the top-ATK ally's damage adds ep_damage_ratio × her ATK 凋亡
+  ---
+  duration_ms: 5.0748
+  type: 'test'
+  ...
+# Subtest: 6_09 塑心 S3 “自由的探戈”: no attack, skill range, ATK +; 精神逆构 ×scale_delta_to_one; top max HP / ATK / DEF allies +20/25 %
+ok 72 - 6_09 塑心 S3 “自由的探戈”: no attack, skill range, ATK +; 精神逆构 ×scale_delta_to_one; top max HP / ATK / DEF allies +20/25 %
+  ---
+  duration_ms: 4.4064
+  type: 'test'
+  ...
+# Subtest: 6_11 缪尔赛思 S1 渐进性润化: fake_cost DP gradually over the skill; she and the 流形 ATK / ASPD +
+ok 73 - 6_11 缪尔赛思 S1 渐进性润化: fake_cost DP gradually over the skill; she and the 流形 ATK / ASPD +
+  ---
+  duration_ms: 17.983
+  type: 'test'
+  ...
+# Subtest: 6_11 缪尔赛思 S2 生态耦合: +cost DP; melee copies regenerate and take 庇护, ranged copies double-hit random targets
+ok 74 - 6_11 缪尔赛思 S2 生态耦合: +cost DP; melee copies regenerate and take 庇护, ranged copies double-hit random targets
+  ---
+  duration_ms: 21.4739
+  type: 'test'
+  ...
+# Subtest: 6_12 迷迭香 S1 思维膨大: the next attack adds extra_atk_scale × ATK arts to every enemy it hits
+ok 75 - 6_12 迷迭香 S1 思维膨大: the next attack adds extra_atk_scale × ATK arts to every enemy it hits
+  ---
+  duration_ms: 2.0801
+  type: 'test'
+  ...
+# Subtest: 6_12 迷迭香 S3 “如你所愿”: two 战术装备 in range, base attack time ×0.5 (akdata 乘算负数), ATK +, 2 targets — blocked enemies only
+ok 76 - 6_12 迷迭香 S3 “如你所愿”: two 战术装备 in range, base attack time ×0.5 (akdata 乘算负数), ATK +, 2 targets — blocked enemies only
+  ---
+  duration_ms: 6.8186
+  type: 'test'
+  ...
+# Subtest: 6_13 新约能天使 S1 天空大扫除: 8 bullets at attack@atk_scale × ATK, flyers first; stopped by hand ⇒ the rest is fired at random
+ok 77 - 6_13 新约能天使 S1 天空大扫除: 8 bullets at attack@atk_scale × ATK, flyers first; stopped by hand ⇒ the rest is fired at random
+  ---
+  duration_ms: 9.1505
+  type: 'test'
+  ...
+# Subtest: 6_13 新约能天使 S3 使命必达！: 5 hits per attack spending 5 bullets; 投递坐标 after deploy: bombardment + a knocked-out ground operator delivered with 6 SP
+ok 78 - 6_13 新约能天使 S3 使命必达！: 5 hits per attack spending 5 bullets; 投递坐标 after deploy: bombardment + a knocked-out ground operator delivered with 6 SP
+  ---
+  duration_ms: 9.1612
+  type: 'test'
+  ...
+# Subtest: 6_14 流明 S1 沐雨: the next heal gives its target and the allies around it aura.heal_scale × ATK per second
+ok 79 - 6_14 流明 S1 沐雨: the next heal gives its target and the allies around it aura.heal_scale × ATK per second
+  ---
+  duration_ms: 3.2964
+  type: 'test'
+  ...
+# Subtest: 6_14 流明 S2 沛霖: 2 charges; heals 2 allies for heal_scale × ATK; with full charges also cleanses their 异常状态
+ok 80 - 6_14 流明 S2 沛霖: 2 charges; heals 2 allies for heal_scale × ATK; with full charges also cleanses their 异常状态
+  ---
+  duration_ms: 1.8716
+  type: 'test'
+  ...
+# Subtest: 6_15 仇白 S1 留羽: the next attack binds `duration` s; when it ends the target and its neighbours take aoe_scale × ATK arts
+ok 81 - 6_15 仇白 S1 留羽: the next attack binds `duration` s; when it ends the target and its neighbours take aoe_scale × ATK arts
+  ---
+  duration_ms: 4.6395
+  type: 'test'
+  ...
+# Subtest: 6_15 仇白 S2 承影: begin arts burst, skill range + ATK +, ground enemies in range 停顿, end physical burst
+ok 82 - 6_15 仇白 S2 承影: begin arts burst, skill range + ATK +, ground enemies in range 停顿, end physical burst
+  ---
+  duration_ms: 7.7416
+  type: 'test'
+  ...
+# Subtest: 6_16 溯光星源 S1 星图闪烁: ATK +; every attack bounces 3 more times between enemies (back and forth)
+ok 83 - 6_16 溯光星源 S1 星图闪烁: ATK +; every attack bounces 3 more times between enemies (back and forth)
+  ---
+  duration_ms: 2.5388
+  type: 'test'
+  ...
+# Subtest: 6_16 溯光星源 S2 星束引力: the target farthest from its goal, atk_scale × ATK + 3 s 停顿; up to 2 linked neighbours pulled in and hit
+ok 84 - 6_16 溯光星源 S2 星束引力: the target farthest from its goal, atk_scale × ATK + 3 s 停顿; up to 2 linked neighbours pulled in and hit
+  ---
+  duration_ms: 2.5063
+  type: 'test'
+  ...
+# Subtest: 6_17 耀骑士临光 S1 灿焰长刃: toggle, skill range, ATK / ASPD +
+ok 85 - 6_17 耀骑士临光 S1 灿焰长刃: toggle, skill range, ATK / ASPD +
+  ---
+  duration_ms: 2.1398
+  type: 'test'
+  ...
+# Subtest: 6_17 耀骑士临光 S2 逐夜烁光: on deploy ATK + and 3 护盾 layers for the skill time, then she withdraws; redeploy ×1.25 (×1 after a 卡西米尔 deploy)
+ok 86 - 6_17 耀骑士临光 S2 逐夜烁光: on deploy ATK + and 3 护盾 layers for the skill time, then she withdraws; redeploy ×1.25 (×1 after a 卡西米尔 deploy)
+  ---
+  duration_ms: 22.6772
+  type: 'test'
+  ...
+# Subtest: 6_18 荒芜拉普兰德 S1 慵怠者悲鸣: passive 浮游单元+1 (one body plus two additions); toggled on: ATK + and the drones lock still enemies anywhere
+ok 87 - 6_18 荒芜拉普兰德 S1 慵怠者悲鸣: passive 浮游单元+1 (one body plus two additions); toggled on: ATK + and the drones lock still enemies anywhere
+  ---
+  duration_ms: 10.2146
+  type: 'test'
+  ...
+# Subtest: 6_18 荒芜拉普兰德 S2 逐猎狂飙: 1 + attack@cnt drones lock random enemies of the skill range, ATK +, each drone ramps on its own target
+ok 88 - 6_18 荒芜拉普兰德 S2 逐猎狂飙: 1 + attack@cnt drones lock random enemies of the skill range, ATK +, each drone ramps on its own target
+  ---
+  duration_ms: 5.2272
+  type: 'test'
+  ...
+# Subtest: 6_19 锏 S1 纯粹的武力: the next attack hits up to 5/6 ground enemies around her, twice each, at atk_scale_s1 × ATK
+ok 89 - 6_19 锏 S1 纯粹的武力: the next attack hits up to 5/6 ground enemies around her, twice each, at atk_scale_s1 × ATK
+  ---
+  duration_ms: 2.1242
+  type: 'test'
+  ...
+# Subtest: 6_19 锏 S2 无声的嘲笑: 2 slashes (3 on blocked enemies) of dot_scale × ATK on ≤5 ground enemies in front, talent at 100 %
+ok 90 - 6_19 锏 S2 无声的嘲笑: 2 slashes (3 on blocked enemies) of dot_scale × ATK on ≤5 ground enemies in front, talent at 100 %
+  ---
+  duration_ms: 1.7118
+  type: 'test'
+  ...
+# Subtest: 6_20 纯烬艾雅法拉 S1 无声润物: toggle heal; ATK +, 2 heal targets; allies in range recover ep_heal_ratio × ATK 元素损伤 per second
+ok 91 - 6_20 纯烬艾雅法拉 S1 无声润物: toggle heal; ATK +, 2 heal targets; allies in range recover ep_heal_ratio × ATK 元素损伤 per second
+  ---
+  duration_ms: 6.846
+  type: 'test'
+  ...
+# Subtest: 6_20 纯烬艾雅法拉 S1 无声润物 (自动触发, effects on her allies only): on as soon as its SP is full — nobody injured, no enemy (the owner's decision of 2026-10-05)
+ok 92 - 6_20 纯烬艾雅法拉 S1 无声润物 (自动触发, effects on her allies only): on as soon as its SP is full — nobody injured, no enemy (the owner's decision of 2026-10-05)
+  ---
+  duration_ms: 2.1782
+  type: 'test'
+  ...
+# Subtest: 6_20 纯烬艾雅法拉 S2 云霭荫佑: one heal on every ally of her range, then a barrier absorbing atk_scale × ATK of 元素损伤 for `duration` s
+ok 93 - 6_20 纯烬艾雅法拉 S2 云霭荫佑: one heal on every ally of her range, then a barrier absorbing atk_scale × ATK of 元素损伤 for `duration` s
+  ---
+  duration_ms: 6.3258
+  type: 'test'
+  ...
+# Subtest: default-skill-only hooks do not run under an alternate skill (余 / 维娜 / 焰影苇草 / 流明 / 溯光星源 / 耀骑士临光 / 缪尔赛思)
+ok 94 - default-skill-only hooks do not run under an alternate skill (余 / 维娜 / 焰影苇草 / 流明 / 溯光星源 / 耀骑士临光 / 缪尔赛思)
+  ---
+  duration_ms: 11.4272
+  type: 'test'
+  ...
+# Subtest: module 浊心斯卡蒂 新生代: 捕食习性 ATK +9 % / DEF +8 %, +3 SP when an operator deploys in her range; −30 flat damage for allies in range during her skill
+ok 95 - module 浊心斯卡蒂 新生代: 捕食习性 ATK +9 % / DEF +8 %, +3 SP when an operator deploys in her range; −30 flat damage for allies in range during her skill
+  ---
+  duration_ms: 4.7157
+  type: 'test'
+  ...
+# Subtest: module 异客 王权金币: bounces lose nothing and 机理分析 is ×1.28 from 70 % HP; 特限证章 keeps the 15 % falloff
+ok 96 - module 异客 王权金币: bounces lose nothing and 机理分析 is ×1.28 from 70 % HP; 特限证章 keeps the 15 % falloff
+  ---
+  duration_ms: 9.0305
+  type: 'test'
+  ...
+# Subtest: module 佩佩 特限证章: no ×1.15 when 3 enemies stand in the splash (晴雨 only)
+ok 97 - module 佩佩 特限证章: no ×1.15 when 3 enemies stand in the splash (晴雨 only)
+  ---
+  duration_ms: 1.8508
+  type: 'test'
+  ...
+# Subtest: module 维娜 秩序圣“球”: 战栗 6 s (elite / leader 12 s), ×1.15 on 战栗 targets, 10 % 脆弱 on enemies she blocks
+ok 98 - module 维娜 秩序圣“球”: 战栗 6 s (elite / leader 12 s), ×1.15 on 战栗 targets, 10 % 脆弱 on enemies she blocks
+  ---
+  duration_ms: 3.0251
+  type: 'test'
+  ...
+# Subtest: module 焰影苇草 “独属自己的一隅”: damage ×1.1 while an operator of her range is injured; 灼痕 40 % / 8 s (full potential)
+ok 99 - module 焰影苇草 “独属自己的一隅”: damage ×1.1 while an operator of her range is injured; 灼痕 40 % / 8 s (full potential)
+  ---
+  duration_ms: 1.3491
+  type: 'test'
+  ...
+# Subtest: module 塑心 音乐家的旅程: 精神逆构 field-wide ×1.2 and 150 元素伤害/s during 凋亡 bursts; 10 % 元素脆弱 in her range
+ok 100 - module 塑心 音乐家的旅程: 精神逆构 field-wide ×1.2 and 150 元素伤害/s during 凋亡 bursts; 10 % 元素脆弱 in her range
+  ---
+  duration_ms: 2.254
+  type: 'test'
+  ...
+# Subtest: module 缪尔赛思 落叶四季: copying a 莱茵生命 operator gives her 10 SP;援军 bonus ×1.65
+ok 101 - module 缪尔赛思 落叶四季: copying a 莱茵生命 operator gives her 10 SP;援军 bonus ×1.65
+  ---
+  duration_ms: 4.5634
+  type: 'test'
+  ...
+# Subtest: module 迷迭香 特限证章: two hits (one aftershock) instead of three
+ok 102 - module 迷迭香 特限证章: two hits (one aftershock) instead of three
+  ---
+  duration_ms: 2.5026
+  type: 'test'
+  ...
+# Subtest: module 流明 “幸运”: far heals are not reduced; 应急处理 heals 100 % with an 8 s cooldown (full potential)
+ok 103 - module 流明 “幸运”: far heals are not reduced; 应急处理 heals 100 % with an 8 s cooldown (full potential)
+  ---
+  duration_ms: 1.3973
+  type: 'test'
+  ...
+# Subtest: module 仇白 欲雪时: the first hit on an enemy binds it 3 s; ASPD +12 with ≥2 enemies in range
+ok 104 - module 仇白 欲雪时: the first hit on an enemy binds it 3 s; ASPD +12 with ≥2 enemies in range
+  ---
+  duration_ms: 1.9452
+  type: 'test'
+  ...
+# Subtest: module 耀骑士临光 “骑士家族”: the first knock-out of a deployment keeps her up (max HP −60 %, ASPD +30) and bursts 不畏苦暗 again
+ok 105 - module 耀骑士临光 “骑士家族”: the first knock-out of a deployment keeps her up (max HP −60 %, ASPD +30) and bursts 不畏苦暗 again
+  ---
+  duration_ms: 1.3027
+  type: 'test'
+  ...
+# Subtest: module 锏 新合同: ATK +8 %, ignores 70 DEF, ground enemies entering her range tremble 6 s
+ok 106 - module 锏 新合同: ATK +8 %, ignores 70 DEF, ground enemies entering her range tremble 6 s
+  ---
+  duration_ms: 1.9942
+  type: 'test'
+  ...
+# Subtest: module 纯烬艾雅法拉 想要留下的生命: ASPD +8 while an ally of her range carries 元素损伤
+ok 107 - module 纯烬艾雅法拉 想要留下的生命: ASPD +8 while an ally of her range carries 元素损伤
+  ---
+  duration_ms: 1.2666
+  type: 'test'
+  ...
+# Subtest: module none (elites whose only module is the default): the module-only parts are gone
+ok 108 - module none (elites whose only module is the default): the module-only parts are gone
+  ---
+  duration_ms: 8.2547
+  type: 'test'
+  ...
+# Subtest: module 缪尔赛思 落叶四季: enemies blocked by her 流形 are more likely attacked (token module part taunt_level +1)
+ok 109 - module 缪尔赛思 落叶四季: enemies blocked by her 流形 are more likely attacked (token module part taunt_level +1)
+  ---
+  duration_ms: 12.6655
+  type: 'test'
+  ...
+# Subtest: 6_02 圣聆初雪 S1: the charges are not dumped on an enemy far outside her range (SEARCH ⇒ enemy in range)
+ok 110 - 6_02 圣聆初雪 S1: the charges are not dumped on an enemy far outside her range (SEARCH ⇒ enemy in range)
+  ---
+  duration_ms: 7.0153
+  type: 'test'
+  ...
+# Subtest: 盟约·辅助干员: S1 ASPD +70 & 2 targets, attacks carry 18 % ATK neural damage
+ok 111 - 盟约·辅助干员: S1 ASPD +70 & 2 targets, attacks carry 18 % ATK neural damage
+  ---
+  duration_ms: 67.0674
+  type: 'test'
+  ...
+# Subtest: 盟约·辅助干员 (elite): element damage vs elite enemies uses the module ratio
+ok 112 - 盟约·辅助干员 (elite): element damage vs elite enemies uses the module ratio
+  ---
+  duration_ms: 3.5665
+  type: 'test'
+  ...
+# Subtest: 蕾缪安: S3 locks 5 (+1 talent) targets every 0.5 s, then the shells land one by one every 0.3 s (360 % centre)
+ok 113 - 蕾缪安: S3 locks 5 (+1 talent) targets every 0.5 s, then the shells land one by one every 0.3 s (360 % centre)
+  ---
+  duration_ms: 35.0806
+  type: 'test'
+  ...
+# Subtest: 蕾缪安: S3 lock marks follow a walking target and stay where it died; the outer ring deals 240 %
+ok 114 - 蕾缪安: S3 lock marks follow a walking target and stay where it died; the outer ring deals 240 %
+  ---
+  duration_ms: 12.6963
+  type: 'test'
+  ...
+# Subtest: 蕾缪安: knocked out after S3 ended, the shell in the air still lands and the rest are dropped
+ok 115 - 蕾缪安: knocked out after S3 ended, the shell in the air still lands and the rest are dropped
+  ---
+  duration_ms: 14.1855
+  type: 'test'
+  ...
+# Subtest: 蕾缪安: elite enemies in a Laterano range get wanted (×1.15) and she can shoot them anywhere
+ok 116 - 蕾缪安: elite enemies in a Laterano range get wanted (×1.15) and she can shoot them anywhere
+  ---
+  duration_ms: 16.8939
+  type: 'test'
+  ...
+# Subtest: 圣聆初雪: snow damages walking enemies (75 % ATK) and slows them; S3 lures enemies next to her
+ok 117 - 圣聆初雪: snow damages walking enemies (75 % ATK) and slows them; S3 lures enemies next to her
+  ---
+  duration_ms: 17.226
+  type: 'test'
+  ...
+# Subtest: 圣聆初雪: S3 诱导 — enemies in range become unblockable and WALK (own speed) next to her for attract_time, then resume
+ok 118 - 圣聆初雪: S3 诱导 — enemies in range become unblockable and WALK (own speed) next to her for attract_time, then resume
+  ---
+  duration_ms: 25.4216
+  type: 'test'
+  ...
+# Subtest: 圣聆初雪: S3 180 % group arts attacks; 圣山的祝福 prevents death once and freezes range
+ok 119 - 圣聆初雪: S3 180 % group arts attacks; 圣山的祝福 prevents death once and freezes range
+  ---
+  duration_ms: 22.4758
+  type: 'test'
+  ...
+# Subtest: 余: blocked enemies take 40 % ATK arts + 12 % burn per second, 庇护 while blocking; S3 +50 % HP/ATK/DEF
+ok 120 - 余: blocked enemies take 40 % ATK arts + 12 % burn per second, 庇护 while blocking; S3 +50 % HP/ATK/DEF
+  ---
+  duration_ms: 13.8238
+  type: 'test'
+  ...
+# Subtest: 余: S3 fire wall adds burn to allied arts damage crossing it and clears crossing enemy bullets
+ok 121 - 余: S3 fire wall adds burn to allied arts damage crossing it and clears crossing enemy bullets
+  ---
+  duration_ms: 25.183
+  type: 'test'
+  ...
+# Subtest: 浊心斯卡蒂: heals as a bard, S3 = true damage in her + 海嗣 ranges, 鼓舞 +65 % of her ATK, no death from drain
+ok 122 - 浊心斯卡蒂: heals as a bard, S3 = true damage in her + 海嗣 ranges, 鼓舞 +65 % of her ATK, no death from drain
+  ---
+  duration_ms: 34.3559
+  type: 'test'
+  ...
+# Subtest: 浊心斯卡蒂: 海嗣 expires after its duration (25 s) and comes back after its redeploy time
+ok 123 - 浊心斯卡蒂: 海嗣 expires after its duration (25 s) and comes back after its redeploy time
+  ---
+  duration_ms: 19.73
+  type: 'test'
+  ...
+# Subtest: 异客: S3 storm strikes 8 times over 4 s at the highest-HP enemy; 机理分析 ×1.2 vs ≥80 % HP targets
+not ok 124 - 异客: S3 storm strikes 8 times over 4 s at the highest-HP enemy; 机理分析 ×1.2 vs ≥80 % HP targets
+  ---
+  duration_ms: 3.9151
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\content\\kits_t6.test.js:364:1'
+  failureType: 'testCodeFailure'
+  error: 'storm on the highest-HP target'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_t6.test.js:374:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 佩佩: S3 ATK +150 %, main target stunned, stacks up to 4 with a growing splash; 近卫 aura +16 %
+ok 125 - 佩佩: S3 ATK +150 %, main target stunned, stacks up to 4 with a growing splash; 近卫 aura +16 %
+  ---
+  duration_ms: 13.2341
+  type: 'test'
+  ...
+# Subtest: 维娜·维多利亚: first hit trembles, S3 summons 黄金盟誓 (one per free tile around her), deals true damage to +1 target
+ok 126 - 维娜·维多利亚: first hit trembles, S3 summons 黄金盟誓 (one per free tile around her), deals true damage to +1 target
+  ---
+  duration_ms: 36.2332
+  type: 'test'
+  ...
+# Subtest: 焰影苇草: 灼痕 (ATK −20 %, arts fragile) ; S3 = 100 % application, 2 targets, DoT
+ok 127 - 焰影苇草: 灼痕 (ATK −20 %, arts fragile) ; S3 = 100 % application, 2 targets, DoT
+  ---
+  duration_ms: 8.1402
+  type: 'test'
+  ...
+# Subtest: 焰影苇草: 映耀 — she receives 50 % of the heal she gives
+ok 128 - 焰影苇草: 映耀 — she receives 50 % of the heal she gives
+  ---
+  duration_ms: 4.5657
+  type: 'test'
+  ...
+# Subtest: 塑心: no normal attack; each charge hits 210 % arts + 85 % apoptosis (×1.2 in her range)
+ok 129 - 塑心: no normal attack; each charge hits 210 % arts + 85 % apoptosis (×1.2 in her range)
+  ---
+  duration_ms: 6.6249
+  type: 'test'
+  ...
+# Subtest: 妮芙 (tier 6): S2 = 270 % arts + equal splash, fear, apoptosis 18 % of the damage
+ok 130 - 妮芙 (tier 6): S2 = 270 % arts + equal splash, fear, apoptosis 18 % of the damage
+  ---
+  duration_ms: 5.7418
+  type: 'test'
+  ...
+# Subtest: 妮芙 (tier 6): 失魂 — attacking an enemy in apoptosis burst adds a 40 % ATK element DoT
+ok 131 - 妮芙 (tier 6): 失魂 — attacking an enemy in apoptosis burst adds a 40 % ATK element DoT
+  ---
+  duration_ms: 6.6286
+  type: 'test'
+  ...
+# Subtest: 缪尔赛思: 流形 copies the nearest operator (90 %), S3 gives 13 DP and +22 % ATK to her and 流形
+ok 132 - 缪尔赛思: 流形 copies the nearest operator (90 %), S3 gives 13 DP and +22 % ATK to her and 流形
+  ---
+  duration_ms: 34.9459
+  type: 'test'
+  ...
+# Subtest: 缪尔赛思: a destroyed 流形 comes back after 25 s; melee copy steals ATK/DEF
+ok 133 - 缪尔赛思: a destroyed 流形 comes back after 25 s; melee copy steals ATK/DEF
+  ---
+  duration_ms: 20.9077
+  type: 'test'
+  ...
+# Subtest: 迷迭香: S2 adds 2 aftershocks per attack, ignores 160 DEF (talent)
+ok 134 - 迷迭香: S2 adds 2 aftershocks per attack, ignores 160 DEF (talent)
+  ---
+  duration_ms: 17.5859
+  type: 'test'
+  ...
+# Subtest: 新约能天使 火力电台 (PRTS 备注, DESIGN §35.28): one target per round, a bombing per success 0.1 s apart, radius 1.3
+ok 135 - 新约能天使 火力电台 (PRTS 备注, DESIGN §35.28): one target per round, a bombing per success 0.1 s apart, radius 1.3
+  ---
+  duration_ms: 7.5043
+  type: 'test'
+  ...
+# Subtest: 新约能天使 火力电台: the target among the enemies of the consumer's own grid — a permanent 攻击距离 extension does not count
+ok 136 - 新约能天使 火力电台: the target among the enemies of the consumer's own grid — a permanent 攻击距离 extension does not count
+  ---
+  duration_ms: 2.6908
+  type: 'test'
+  ...
+# Subtest: 新约能天使 火力电台: a module that replaces the consumer's grid defines its own range
+ok 137 - 新约能天使 火力电台: a module that replaces the consumer's grid defines its own range
+  ---
+  duration_ms: 2.6889
+  type: 'test'
+  ...
+# Subtest: 新约能天使: S2 steals 70 ASPD from an ally in range, shields both, 35+5 ammo; 火力电台 heals per ammo
+ok 138 - 新约能天使: S2 steals 70 ASPD from an ally in range, shields both, 35+5 ammo; 火力电台 heals per ammo
+  ---
+  duration_ms: 17.451
+  type: 'test'
+  ...
+# Subtest: 流明: S3 bullets are spent only on abnormal allies (cleansed, 135 % heal); 应急处理 heals on status
+ok 139 - 流明: S3 bullets are spent only on abnormal allies (cleansed, 135 % heal); 应急处理 heals on status
+  ---
+  duration_ms: 4.971
+  type: 'test'
+  ...
+# Subtest: 仇白: S3 arts damage on 3 targets with ASPD stacks; 落英 binds; 入隙 extra 40 % arts on bound targets
+ok 140 - 仇白: S3 arts damage on 3 targets with ASPD stacks; 落英 binds; 入隙 extra 40 % arts on bound targets
+  ---
+  duration_ms: 20.3772
+  type: 'test'
+  ...
+# Subtest: 溯光星源: 能源解析 fragile 10 % → 14 % after 7 s; S3 links 2 targets (15 % transfer)
+ok 141 - 溯光星源: 能源解析 fragile 10 % → 14 % after 7 s; S3 links 2 targets (15 % transfer)
+  ---
+  duration_ms: 33.7743
+  type: 'test'
+  ...
+# Subtest: 耀骑士临光: S3 summons 耀阳 (90 % true + stun 3 s around it), true damage on blocked; 不畏苦暗 on redeploy
+ok 142 - 耀骑士临光: S3 summons 耀阳 (90 % true + stun 3 s around it), true damage on blocked; 不畏苦暗 on redeploy
+  ---
+  duration_ms: 9.3747
+  type: 'test'
+  ...
+# Subtest: 荒芜拉普兰德: S3 drones chase enemies anywhere, fear on catch, 100 % ATK arts per second around them
+ok 143 - 荒芜拉普兰德: S3 drones chase enemies anywhere, fear on catch, 100 % ATK arts per second around them
+  ---
+  duration_ms: 7.8038
+  type: 'test'
+  ...
+# Subtest: 荒芜拉普兰德: 叙拉古的荣幸 +5 initial SP for 叙拉古 operators
+ok 144 - 荒芜拉普兰德: 叙拉古的荣幸 +5 initial SP for 叙拉古 operators
+  ---
+  duration_ms: 1.5756
+  type: 'test'
+  ...
+# Subtest: 锏: S3 = 10 slashes (180 % ×1.6 talent) on ≤5 enemies + a 300 % finisher, pulls enemies in
+ok 145 - 锏: S3 = 10 slashes (180 % ×1.6 talent) on ≤5 enemies + a 300 % finisher, pulls enemies in
+  ---
+  duration_ms: 11.0271
+  type: 'test'
+  ...
+# Subtest: 锏 S3: invulnerable, stun- and freeze-immune during the slashes (PRTS 备注); normal again after them
+ok 146 - 锏 S3: invulnerable, stun- and freeze-immune during the slashes (PRTS 备注); normal again after them
+  ---
+  duration_ms: 6.6119
+  type: 'test'
+  ...
+# Subtest: 纯烬艾雅法拉: S3 heals across the whole field in 5 shots (35 %); 火山灰疗愈 max HP +6 %; 氤氲 HoT
+ok 147 - 纯烬艾雅法拉: S3 heals across the whole field in 5 shots (35 %); 火山灰疗愈 max HP +6 %; 氤氲 HoT
+  ---
+  duration_ms: 8.1551
+  type: 'test'
+  ...
+# Subtest: all tier-6 kits (normal + elite) survive a real wave without content errors
+ok 148 - all tier-6 kits (normal + elite) survive a real wave without content errors
+  ---
+  duration_ms: 1077.4915
+  type: 'test'
+  ...
+# Subtest: tier-6 talent auras: 铳弹协约, 诸王的叹息, 感知稳定, 孤卒, 开源节流, 弥漫莲香
+ok 149 - tier-6 talent auras: 铳弹协约, 诸王的叹息, 感知稳定, 孤卒, 开源节流, 弥漫莲香
+  ---
+  duration_ms: 4.4042
+  type: 'test'
+  ...
+# Subtest: summon tiles skip reserved home tiles: 黄金盟誓 never takes the tile of an operator waiting to redeploy
+ok 150 - summon tiles skip reserved home tiles: 黄金盟誓 never takes the tile of an operator waiting to redeploy
+  ---
+  duration_ms: 10.7604
+  type: 'test'
+  ...
+# Subtest: 余 (elite): 阻挡 ⇒ element ×1.15 (module, elementHit); S3 gives the ×1.14 arts vs burning targets to every operator (≥4 ops)
+ok 151 - 余 (elite): 阻挡 ⇒ element ×1.15 (module, elementHit); S3 gives the ×1.14 arts vs burning targets to every operator (≥4 ops)
+  ---
+  duration_ms: 3.3336
+  type: 'test'
+  ...
+# Subtest: 塑心: 精神逆构 multiplies every apoptosis fill in her range once (two 塑心 do not stack); elite ×1.18 vs elite enemies
+ok 152 - 塑心: 精神逆构 multiplies every apoptosis fill in her range once (two 塑心 do not stack); elite ×1.18 vs elite enemies
+  ---
+  duration_ms: 1.8567
+  type: 'test'
+  ...
+# Subtest: 锏: the S3 finisher (and its pull) uses the skill range, not her normal 1-tile range
+ok 153 - 锏: the S3 finisher (and its pull) uses the skill range, not her normal 1-tile range
+  ---
+  duration_ms: 2.9718
+  type: 'test'
+  ...
+# Subtest: 荒芜拉普兰德: 叙拉古的荣幸 +5 initial SP on every deployment; 头狼 stage 3 = one more drone hit per attack
+ok 154 - 荒芜拉普兰德: 叙拉古的荣幸 +5 initial SP on every deployment; 头狼 stage 3 = one more drone hit per attack
+  ---
+  duration_ms: 28.241
+  type: 'test'
+  ...
+# Subtest: 缪尔赛思: 流形 copies stats/range/damage type but not the attack shape (锏 2-hit); a capped melee copy steals nothing more
+ok 155 - 缪尔赛思: 流形 copies stats/range/damage type but not the attack shape (锏 2-hit); a capped melee copy steals nothing more
+  ---
+  duration_ms: 14.1982
+  type: 'test'
+  ...
+# Subtest: 浊心斯卡蒂: an enemy in the 海嗣 range alone triggers S3; she never keeps a 鼓舞
+ok 156 - 浊心斯卡蒂: an enemy in the 海嗣 range alone triggers S3; she never keeps a 鼓舞
+  ---
+  duration_ms: 1.83
+  type: 'test'
+  ...
+# Subtest: 焰影苇草 / 溯光星源: 灼痕 and 能源解析 use the 法术脆弱 / 脆弱 statuses (同名效果取最高, no stacking)
+ok 157 - 焰影苇草 / 溯光星源: 灼痕 and 能源解析 use the 法术脆弱 / 脆弱 statuses (同名效果取最高, no stacking)
+  ---
+  duration_ms: 3.3541
+  type: 'test'
+  ...
+# Subtest: 流明: stat debuffs (虚弱) are not 异常状态 — no 应急处理 heal, no bullet, not cleansed
+ok 158 - 流明: stat debuffs (虚弱) are not 异常状态 — no 应急处理 heal, no bullet, not cleansed
+  ---
+  duration_ms: 2.4835
+  type: 'test'
+  ...
+# Subtest: 异客: the S3 storm stops when she leaves the field
+ok 159 - 异客: the S3 storm stops when she leaves the field
+  ---
+  duration_ms: 1.7854
+  type: 'test'
+  ...
+# Subtest: 异客: the S3 storm is range x-1 — the 13-tile diamond — around the tile of the target's centre (PRTS 备注; GitHub \#322, PR \#329)
+not ok 160 - 异客: the S3 storm is range x-1 — the 13-tile diamond — around the tile of the target's centre (PRTS 备注; GitHub \#322, PR \#329)
+  ---
+  duration_ms: 4.3381
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\content\\kits_t6.test.js:1186:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading '2')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    strikes (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_t6.test.js:1198:28)
+    TestContext.<anonymous> (file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/kits_t6.test.js:1208:111)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 蕾缪安: 通缉 needs a continuous 8 s stay in a 拉特兰 range (leaving restarts the count)
+ok 161 - 蕾缪安: 通缉 needs a continuous 8 s stay in a 拉特兰 range (leaving restarts the count)
+  ---
+  duration_ms: 4.7524
+  type: 'test'
+  ...
+# Subtest: 缪尔赛思: MLYSS_WTRMAN — an enemy in a copied 流形's range triggers S3 even outside her own range
+ok 162 - 缪尔赛思: MLYSS_WTRMAN — an enemy in a copied 流形's range triggers S3 even outside her own range
+  ---
+  duration_ms: 3.0632
+  type: 'test'
+  ...
+# Subtest: skill stat mods match the official text at both levels (normal Lv4 / elite Lv7)
+ok 163 - skill stat mods match the official text at both levels (normal Lv4 / elite Lv7)
+  ---
+  duration_ms: 17.6185
+  type: 'test'
+  ...
+# Subtest: 蕾缪安 (elite): after 15 s ATK +18 %, own ammo +2 and other 拉特兰 ammo skills +1 (新约能天使 S2)
+ok 164 - 蕾缪安 (elite): after 15 s ATK +18 %, own ammo +2 and other 拉特兰 ammo skills +1 (新约能天使 S2)
+  ---
+  duration_ms: 4.7922
+  type: 'test'
+  ...
+# Subtest: default skills: attack-interval rule of the AK calculator — a shortening is flat seconds, a lengthening scales
+ok 165 - default skills: attack-interval rule of the AK calculator — a shortening is flat seconds, a lengthening scales
+  ---
+  duration_ms: 5.8698
+  type: 'test'
+  ...
+# Subtest: rear player's 蕾缪安 S3 locks and spends ammo on the front player's wanted target (elite=false)
+ok 166 - rear player's 蕾缪安 S3 locks and spends ammo on the front player's wanted target (elite=false)
+  ---
+  duration_ms: 56.9172
+  type: 'test'
+  ...
+# Subtest: rear player's 蕾缪安 S3 locks and spends ammo on the front player's wanted target (elite=true)
+ok 167 - rear player's 蕾缪安 S3 locks and spends ammo on the front player's wanted target (elite=true)
+  ---
+  duration_ms: 11.7272
+  type: 'test'
+  ...
+# Subtest: 通缉 opens S1 outside original range (unite=false)
+ok 168 - 通缉 opens S1 outside original range (unite=false)
+  ---
+  duration_ms: 12.2615
+  type: 'test'
+  ...
+# Subtest: 通缉 opens S1 outside original range (unite=true)
+ok 169 - 通缉 opens S1 outside original range (unite=true)
+  ---
+  duration_ms: 11.2148
+  type: 'test'
+  ...
+# Subtest: 通缉 opens S2 outside original range (unite=false)
+ok 170 - 通缉 opens S2 outside original range (unite=false)
+  ---
+  duration_ms: 9.9159
+  type: 'test'
+  ...
+# Subtest: 通缉 opens S2 outside original range (unite=true)
+ok 171 - 通缉 opens S2 outside original range (unite=true)
+  ---
+  duration_ms: 13.6326
+  type: 'test'
+  ...
+# Subtest: 通缉 opens S3 outside original range (unite=false)
+ok 172 - 通缉 opens S3 outside original range (unite=false)
+  ---
+  duration_ms: 8.8083
+  type: 'test'
+  ...
+# Subtest: 通缉 opens S3 outside original range (unite=true)
+ok 173 - 通缉 opens S3 outside original range (unite=true)
+  ---
+  duration_ms: 7.8605
+  type: 'test'
+  ...
+# Subtest: a new 通缉 timer waits for selectability; an existing timer continues through sleep
+ok 174 - a new 通缉 timer waits for selectability; an existing timer continues through sleep
+  ---
+  duration_ms: 22.5594
+  type: 'test'
+  ...
+# Subtest: each 蕾缪安 clears only her own timer/mark on exit and starts fresh on redeployment
+ok 175 - each 蕾缪安 clears only her own timer/mark on exit and starts fresh on redeployment
+  ---
+  duration_ms: 25.8511
+  type: 'test'
+  ...
+# Subtest: immediate redeployment cannot attack through a cleared wanted range
+ok 176 - immediate redeployment cannot attack through a cleared wanted range
+  ---
+  duration_ms: 11.1216
+  type: 'test'
+  ...
+# Subtest: wanted S1 waits for the next attack, not the next tick
+ok 177 - wanted S1 waits for the next attack, not the next tick
+  ---
+  duration_ms: 5.9018
+  type: 'test'
+  ...
+# Subtest: wanted S2 waits for the next attack, not the next tick
+ok 178 - wanted S2 waits for the next attack, not the next tick
+  ---
+  duration_ms: 6.627
+  type: 'test'
+  ...
+# Subtest: wanted S3 waits for the next attack, not the next tick
+ok 179 - wanted S3 waits for the next attack, not the next tick
+  ---
+  duration_ms: 6.6155
+  type: 'test'
+  ...
+# Subtest: 遥 in every 自选 form: her kit (all three skills authored), the form's stats + module attributes, y-6, 护佑者 (ranged arts, hits air, blocks 1; BLS-Y 2 targets), S1 / S2 DEFAULT, S3 ACTIVE_RANGE on its y-8, ground-targetable, 空构 bond, no 特质
+ok 180 - 遥 in every 自选 form: her kit (all three skills authored), the form's stats + module attributes, y-6, 护佑者 (ranged arts, hits air, blocks 1; BLS-Y 2 targets), S1 / S2 DEFAULT, S3 ACTIVE_RANGE on its y-8, ground-targetable, 空构 bond, no 特质
+  ---
+  duration_ms: 85.8832
+  type: 'test'
+  ...
+# Subtest: a 自选 pick: 遥 is offered at tiers 5 and 6 and a roster with her passes validateDiyPicks
+ok 181 - a 自选 pick: 遥 is offered at tiers 5 and 6 and a roster with her passes validateDiyPicks
+  ---
+  duration_ms: 1.4647
+  type: 'test'
+  ...
+# Subtest: Trait: arts attacks (BLS-Y: two targets); while a skill runs every attack heals the most injured ally (BLS-Y: two) for 75 % of her ATK
+ok 182 - Trait: arts attacks (BLS-Y: two targets); while a skill runs every attack heals the most injured ally (BLS-Y: two) for 75 % of her ATK
+  ---
+  duration_ms: 30.993
+  type: 'test'
+  ...
+# Subtest: T1 浮光泡影: with each attack a bubble goes to the ally of her range with the lowest HP share that holds none (herself too); with nothing to attack the attack becomes the bubble, one per attack interval; 30 % 庇护 on physical and arts, not true; out of range nobody
+ok 183 - T1 浮光泡影: with each attack a bubble goes to the ally of her range with the lowest HP share that holds none (herself too); with nothing to attack the attack becomes the bubble, one per attack interval; 30 % 庇护 on physical and arts, not true; out of range nobody
+  ---
+  duration_ms: 18.9612
+  type: 'test'
+  ...
+# Subtest: T1 / T2: an enemy hit that lowers the holder's HP breaks its bubble 0.5 s later (once; a fully shielded hit does not count) and heals it 28 % of her ATK as it was when she gave it; BLS-Y stage 3: 20 % to give the holder 1 SP; stage 1: never
+ok 184 - T1 / T2: an enemy hit that lowers the holder's HP breaks its bubble 0.5 s later (once; a fully shielded hit does not count) and heals it 28 % of her ATK as it was when she gave it; BLS-Y stage 3: 20 % to give the holder 1 SP; stage 1: never
+  ---
+  duration_ms: 205.5281
+  type: 'test'
+  ...
+# Subtest: S1 夜啼彩羽 (DEFAULT): ASPD +30 / +45 for 19 / 20 s, heals; a bubble breaking meanwhile at once gives a new one to the ally of the 8 around its holder that has none, the lowest HP share first
+ok 185 - S1 夜啼彩羽 (DEFAULT): ASPD +30 / +45 for 19 / 20 s, heals; a bubble breaking meanwhile at once gives a new one to the ally of the 8 around its holder that has none, the lowest HP share first
+  ---
+  duration_ms: 14.142
+  type: 'test'
+  ...
+# Subtest: S2 幽隙栖萤: every heal of hers meanwhile deals heal × 140 % / 200 % arts damage to the 2 / 3 nearest enemies within 1.7 of the healed unit (air units too); rank 7: one more heal target and one more bubble; the first use lasts 22 / 23 s with no ATK bonus, the next ones ATK +20 % / +25 % and endless; the count restarts with a deployment
+ok 186 - S2 幽隙栖萤: every heal of hers meanwhile deals heal × 140 % / 200 % arts damage to the 2 / 3 nearest enemies within 1.7 of the healed unit (air units too); rank 7: one more heal target and one more bubble; the first use lasts 22 / 23 s with no ATK bonus, the next ones ATK +20 % / +25 % and endless; the count restarts with a deployment
+  ---
+  duration_ms: 165.0408
+  type: 'test'
+  ...
+# Subtest: S3 夏末游鳞 (ACTIVE_RANGE): cast with an enemy on its y-8 outside her y-6; range y-8 while on, back after; ATK +25 % / +40 %; interval 1.6 − 0.4 / 0.6 s; heals; her bubbles ×1.4 / ×1.7 (also those given before); an enemy setting one off is 浮空 3 / 4 s (half on 重量 > 3, none when immune) and takes 60 % / 70 % ATK arts each second of it (from 0.5 s)
+ok 187 - S3 夏末游鳞 (ACTIVE_RANGE): cast with an enemy on its y-8 outside her y-6; range y-8 while on, back after; ATK +25 % / +40 %; interval 1.6 − 0.4 / 0.6 s; heals; her bubbles ×1.4 / ×1.7 (also those given before); an enemy setting one off is 浮空 3 / 4 s (half on 重量 > 3, none when immune) and takes 60 % / 70 % ATK arts each second of it (from 0.5 s)
+  ---
+  duration_ms: 45.1173
+  type: 'test'
+  ...
+# Subtest: outside S3 a bubble levitates nobody; a bubble outlasts her leaving and still heals with the ATK of its grant
+ok 188 - outside S3 a bubble levitates nobody; a bubble outlasts her leaving and still heals with the ATK of its grant
+  ---
+  duration_ms: 1.8889
+  type: 'test'
+  ...
+1..188
+# tests 188
+# suites 0
+# pass 184
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5080.9674

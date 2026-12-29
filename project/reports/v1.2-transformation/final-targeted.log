@@ -1,0 +1,169 @@
+TAP version 13
+# Subtest: Foresight is removed from active data and Lappland has Arts on both forms
+ok 1 - Foresight is removed from active data and Lappland has Arts on both forms
+  ---
+  duration_ms: 5.1976
+  type: 'test'
+  ...
+# Subtest: strategy dice changes the selected strategy and retains economy and health
+ok 2 - strategy dice changes the selected strategy and retains economy and health
+  ---
+  duration_ms: 28.3994
+  type: 'test'
+  ...
+# Subtest: native boss enables and persists layers from real deploy/skill events
+ok 3 - native boss enables and persists layers from real deploy/skill events
+  ---
+  duration_ms: 35.294
+  type: 'test'
+  ...
+# boss layers 1001 -> 1002
+# Subtest: Haruka: all three skills cast for an injured, healable ally without an enemy
+ok 4 - Haruka: all three skills cast for an injured, healable ally without an enemy
+  ---
+  duration_ms: 37.0747
+  type: 'test'
+  ...
+# chess_x_weishu_playtest_haruka_a/0 restored 634.5
+# chess_x_weishu_playtest_haruka_a/1 restored 634.5
+# chess_x_weishu_playtest_haruka_a/2 restored 1189.6875
+# chess_x_weishu_playtest_haruka_b/0 restored 1190.25
+# chess_x_weishu_playtest_haruka_b/1 restored 793.5
+# chess_x_weishu_playtest_haruka_b/2 restored 1666.350000000035
+# Subtest: Eyja: skill-specific cast, elemental recovery, shield and global healing
+ok 5 - Eyja: skill-specific cast, elemental recovery, shield and global healing
+  ---
+  duration_ms: 18.6632
+  type: 'test'
+  ...
+# chess_char_6_20_a/0 restored 41077.312000000034 elemental 573.408 attack events 2
+# chess_char_6_20_a/1 restored 41288.71999999997 elemental 615.4000000000001 attack events 0
+# chess_char_6_20_a/2 restored 117739.77199999976 elemental 796.4000000000001 attack events 2
+# chess_char_6_20_b/0 restored 51439.75000000012 elemental 800 attack events 2
+# chess_char_6_20_b/1 restored 51594.80000000016 elemental 800 attack events 0
+# chess_char_6_20_b/2 restored 192770.96499999973 elemental 800 attack events 2
+# Subtest: Lemuen ammo increases on the base bond and salvo, terminal sniper keeps base ammo
+ok 6 - Lemuen ammo increases on the base bond and salvo, terminal sniper keeps base ammo
+  ---
+  duration_ms: 39.3413
+  type: 'test'
+  ...
+# [{"id":"chess_char_6_01_a","skillIndex":0,"samples":[{"layers":0,"base":5,"salvo":5,"sniper":5},{"layers":200,"base":20,"salvo":22,"sniper":5},{"layers":300,"base":23,"salvo":42,"sniper":5},{"layers":1001,"base":43,"salvo":90,"sniper":5},{"layers":1600,"base":59,"salvo":136,"sniper":5},{"layers":10000,"base":290,"salvo":1574,"sniper":5}]},{"id":"chess_char_6_01_a","skillIndex":1,"samples":[{"layers":0,"base":6,"salvo":6,"sniper":6},{"layers":200,"base":24,"salvo":26,"sniper":6},{"layers":300,"base":28,"salvo":51,"sniper":6},{"layers":1001,"base":51,"salvo":106,"sniper":6},{"layers":1600,"base":71,"salvo":164,"sniper":6},{"layers":10000,"base":348,"salvo":1889,"sniper":6}]},{"id":"chess_char_6_01_a","skillIndex":2,"samples":[{"layers":0,"base":5,"salvo":5,"sniper":5},{"layers":200,"base":20,"salvo":22,"sniper":5},{"layers":300,"base":23,"salvo":42,"sniper":5},{"layers":1001,"base":43,"salvo":90,"sniper":5},{"layers":1600,"base":59,"salvo":136,"sniper":5},{"layers":10000,"base":290,"salvo":1574,"sniper":5}]},{"id":"chess_char_6_01_b","skillIndex":0,"samples":[{"layers":0,"base":5,"salvo":5,"sniper":5},{"layers":200,"base":20,"salvo":22,"sniper":5},{"layers":300,"base":23,"salvo":42,"sniper":5},{"layers":1001,"base":43,"salvo":90,"sniper":5},{"layers":1600,"base":59,"salvo":136,"sniper":5},{"layers":10000,"base":290,"salvo":1574,"sniper":5}]},{"id":"chess_char_6_01_b","skillIndex":1,"samples":[{"layers":0,"base":6,"salvo":6,"sniper":6},{"layers":200,"base":24,"salvo":26,"sniper":6},{"layers":300,"base":28,"salvo":51,"sniper":6},{"layers":1001,"base":51,"salvo":106,"sniper":6},{"layers":1600,"base":71,"salvo":164,"sniper":6},{"layers":10000,"base":348,"salvo":1889,"sniper":6}]},{"id":"chess_char_6_01_b","skillIndex":2,"samples":[{"layers":0,"base":5,"salvo":5,"sniper":5},{"layers":200,"base":20,"salvo":22,"sniper":5},{"layers":300,"base":23,"salvo":42,"sniper":5},{"layers":1001,"base":43,"salvo":90,"sniper":5},{"layers":1600,"base":59,"salvo":136,"sniper":5},{"layers":10000,"base":290,"salvo":1574,"sniper":5}]}]
+# Subtest: Eyja skill icons and local skill effects are present
+ok 7 - Eyja skill icons and local skill effects are present
+  ---
+  duration_ms: 3.1795
+  type: 'test'
+  ...
+# Subtest: Lemuen S3 spends its grown ammo but retains the existing 33-shell bombardment window
+ok 8 - Lemuen S3 spends its grown ammo but retains the existing 33-shell bombardment window
+  ---
+  duration_ms: 22.1363
+  type: 'test'
+  ...
+# {"layers":300,"ammo":42,"used":42,"shells":33}
+# Subtest: all 70 regulation identities resolve to their own values, icons and linked variants
+ok 9 - all 70 regulation identities resolve to their own values, icons and linked variants
+  ---
+  duration_ms: 29.9513
+  type: 'test'
+  ...
+# Subtest: 天马之枪 and 天马之盔 fuse into 天马之耀
+ok 10 - 天马之枪 and 天马之盔 fuse into 天马之耀
+  ---
+  duration_ms: 9.8918
+  type: 'test'
+  ...
+# Subtest: 驱逐者警棍 and 驱逐者瓦斯 fuse into 驱逐者防暴装备
+ok 11 - 驱逐者警棍 and 驱逐者瓦斯 fuse into 驱逐者防暴装备
+  ---
+  duration_ms: 6.9858
+  type: 'test'
+  ...
+# Subtest: 不退者之盾 and 不退者力场 fuse into 不退者卫护系统
+ok 12 - 不退者之盾 and 不退者力场 fuse into 不退者卫护系统
+  ---
+  duration_ms: 3.8237
+  type: 'test'
+  ...
+# Subtest: 动能单手弩 and 动能加速器 fuse into 动能轰击弩
+ok 13 - 动能单手弩 and 动能加速器 fuse into 动能轰击弩
+  ---
+  duration_ms: 3.9306
+  type: 'test'
+  ...
+# Subtest: 汲取者之喙 and 汲取者之心 fuse into 汲取者之镰
+ok 14 - 汲取者之喙 and 汲取者之心 fuse into 汲取者之镰
+  ---
+  duration_ms: 4.4203
+  type: 'test'
+  ...
+# Subtest: an existing advanced Pegasus component uses the same fusion recipe
+ok 15 - an existing advanced Pegasus component uses the same fusion recipe
+  ---
+  duration_ms: 2.9914
+  type: 'test'
+  ...
+# Subtest: every new combat item binds to its native runtime, and prep-only equipment binds its own phase
+ok 16 - every new combat item binds to its native runtime, and prep-only equipment binds its own phase
+  ---
+  duration_ms: 105.9519
+  type: 'test'
+  ...
+# Subtest: dice can replace the live strategy without refunding or resetting LP
+ok 17 - dice can replace the live strategy without refunding or resetting LP
+  ---
+  duration_ms: 5.2282
+  type: 'test'
+  ...
+# Subtest: M3 shares one charge budget across basic, advanced and shadow copies
+ok 18 - M3 shares one charge budget across basic, advanced and shadow copies
+  ---
+  duration_ms: 3.1702
+  type: 'test'
+  ...
+# Subtest: ultimate hammer reads the new electrical hammer while preserving the old steam item
+ok 19 - ultimate hammer reads the new electrical hammer while preserving the old steam item
+  ---
+  duration_ms: 1.2654
+  type: 'test'
+  ...
+# Subtest: major covenants are first on each operator form and are used by both recruiting items
+ok 20 - major covenants are first on each operator form and are used by both recruiting items
+  ---
+  duration_ms: 40.0826
+  type: 'test'
+  ...
+# Subtest: first-aid kits heal each ally immediately once per carrier
+ok 21 - first-aid kits heal each ally immediately once per carrier
+  ---
+  duration_ms: 2.9617
+  type: 'test'
+  ...
+# Subtest: two overlapping riot auras double resistible status duration only once
+ok 22 - two overlapping riot auras double resistible status duration only once
+  ---
+  duration_ms: 0.7357
+  type: 'test'
+  ...
+# Subtest: one watch discount applies while both attack-speed penalties stack
+ok 23 - one watch discount applies while both attack-speed penalties stack
+  ---
+  duration_ms: 1.1762
+  type: 'test'
+  ...
+# Subtest: crossbow raises the input attack before DEF and skips precomputed damage
+ok 24 - crossbow raises the input attack before DEF and skips precomputed damage
+  ---
+  duration_ms: 0.8734
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1160.0485

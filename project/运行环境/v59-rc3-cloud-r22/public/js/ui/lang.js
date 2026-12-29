@@ -173,7 +173,7 @@ function applyDocument(lang) {
   doc.documentElement.lang = htmlLang(lang);
   doc.documentElement.dataset.lang = lang;
   doc.documentElement.dataset.script = scriptOf(t('卫戍协议'));
-  doc.title = t('卫戍协议：盟约 · STRONGHOLD PROTOCOL');
+  doc.title = t('卫戍协议：蜕变 · STRONGHOLD PROTOCOL');
   updateRotateHintPwaI18n(doc);
 }
 

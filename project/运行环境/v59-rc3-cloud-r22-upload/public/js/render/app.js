@@ -268,12 +268,13 @@ export async function createFieldView(host, options = {}) {
   const layers = {
     ground: new P.Container(), anim: new P.Container(), overlay: new P.Container(), shadow: new P.Container(),
     groundFx: new P.Container(), fxNormal: new P.Container(), units: new P.Container(), fxAdd: new P.Container(),
-    bars: new P.Container(), text: new P.Container(), screen: new P.Container(),
+    bars: new P.Container(), items: new P.Container(), text: new P.Container(), screen: new P.Container(),
     // the official battle effects (render/vfx): their ground pass under the units, their over pass above them
     vfxGround: new P.Container(), vfxOver: new P.Container(),
   };
   layers.units.sortableChildren = true;
-  world.addChild(layers.ground, layers.anim, layers.overlay, layers.shadow, layers.groundFx, layers.vfxGround, layers.fxNormal, layers.units, layers.fxAdd, layers.vfxOver, layers.bars, layers.text);
+  layers.items.sortableChildren = true;
+  world.addChild(layers.ground, layers.anim, layers.overlay, layers.shadow, layers.groundFx, layers.vfxGround, layers.fxNormal, layers.units, layers.fxAdd, layers.vfxOver, layers.bars, layers.items, layers.text);
   stage.addChild(backdrop, world, layers.screen);
   const bossRouteInk = new P.Graphics();
   layers.overlay.addChild(bossRouteInk);
@@ -1252,7 +1253,19 @@ export async function createFieldView(host, options = {}) {
       const u = pickUnitOf(views.get(e.key));
       if (u) { u.entry = e; units.push(u); }
     }
-    const best = pickOnTile(units, groundTile(x, y))?.entry;
+    // Item plates are drawn above chess models; use the same visible bounds for pointer priority.
+    let itemHit = null, depth = -Infinity;
+    for (const e of prepPieces) {
+      if (e.piece.kind !== 'item') continue;
+      const v = views.get(e.key);
+      if (!v?.placed || !v.alive || v.destroyed || v.lift > 0) continue;
+      const b = v.bounds();
+      if (x >= b.x && x <= b.x + b.width && y >= b.y && y <= b.y + b.height && v.root.zIndex >= depth) {
+        itemHit = e;
+        depth = v.root.zIndex;
+      }
+    }
+    const best = itemHit ?? pickOnTile(units, groundTile(x, y))?.entry;
     if (!best) return null;
     return { uid: best.uid, kind: best.piece.kind, id: best.piece.id, area: best.area, idx: best.idx, row: best.row, col: best.col, piece: best.piece, draggable: true };
   }

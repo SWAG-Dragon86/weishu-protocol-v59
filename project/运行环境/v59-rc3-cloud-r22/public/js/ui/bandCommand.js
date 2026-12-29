@@ -227,9 +227,9 @@ export function BandCommand({ command: c, priv, view, editable }) {
 
 export function CommandDraft({ draft }) {
   const [busy, setBusy] = useState(false);
-  return html`<${Modal} open=${true} title=${t('更换指令')} closeOnBackdrop=${false} width="min(92vw, 48rem)">
+  return html`<${Modal} open=${true} title=${t(draft.kind === 'band' ? '更换策略' : '更换指令')} closeOnBackdrop=${false} width="min(92vw, 48rem)">
     <div class="command-draft">${draft.cards.map((c, idx) => html`<div class="command-draft__card" key=${c.effectId}>
-      <${RichText} as="p" text=${commandText(c)} /><p>${t('消耗 {n}', { n: c.cost })}</p>
+      ${draft.kind === 'band' ? html`<${BandIcon} bandId=${c.effectId} /><b>${data.lookup('bands', c.effectId)?.name || c.name}</b><${RichText} as="p" text=${data.lookup('bands', c.effectId)?.descRaw || c.descRaw || c.desc} />` : html`<${RichText} as="p" text=${commandText(c)} /><p>${t('消耗 {n}', { n: c.cost })}</p>`}
       <${Button} disabled=${busy} onClick=${async () => { setBusy(true); await actions.commandChoice(draft.id, idx); setBusy(false); }}>${t('选择')}</${Button}>
     </div>`)}</div>
   </${Modal}>`;

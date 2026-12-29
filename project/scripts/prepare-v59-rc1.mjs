@@ -16,6 +16,7 @@ import { endlessRetirementPatches } from '../rc3/human-endless-retirement.mjs';
 import { installHumanPlaytestAssets } from '../rc3/human-playtest-assets.mjs';
 import { addHumanKoreanText } from '../rc3/human-playtest-ko.mjs';
 import { installHumanLocalization } from '../rc3/human-localization.mjs';
+import { applyV12Transformation } from '../rc3/v12-transformation.mjs';
 import { applyRequestedRosterChanges, addRosterAdjustmentTranslations, docShopPatches } from '../rc3/human-roster-adjustments.mjs';
 
 import { addThorn2PlaytestModule, THORN2_Y } from '../rc3/thorn2-y.mjs';
@@ -1479,6 +1480,7 @@ export function prepareRc1({reportName=reportFolder} = {}) {
   if(rc3HumanPlaytest) for(const [file,changes] of Object.entries(endlessRetirementPatches)) { patched(file,changes,{existing:true}); playtestFiles.push(file); }
   if(rc3SargonFury)playtestFiles.push(...installSargonFuryCandidate());
   if(rc3HumanPlaytest)playtestFiles.push(...installHumanLocalization(engine));
+  if(rc3HumanPlaytest && !rc3SargonFury)playtestFiles.push(...applyV12Transformation(engine));
   const files=['data/config.json','data/chess.json','data/bonds.json','data/garrisons.json','data/effects.json',
     'data/tokens.json','data/enemies.json','data/bands.json','server/sim/attack/health.js','server/sim/content/enemies.js',
     'server/sim/weishuResearchEvolution.js','server/sim/content/bonds/core.js','server/sim/content/bonds/regulation.js',

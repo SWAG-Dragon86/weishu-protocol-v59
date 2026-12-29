@@ -65,27 +65,9 @@ export class MatchSettle {
       if (coins > 0) { ps.pendingFunds += coins; ps.stats.fundsGained += coins; }
       for (const b of ps.bounties) b.roundsLeft--;
       ps.bounties = ps.bounties.filter((b) => b.roundsLeft > 0);
-      // IN_BATTLE layer gains (normal battles only), at most the room left under BOND_LAYER_CAP (999, as the battle's
-      // live copy: Battle.addLayers); a bond at the cap gains nothing and dispatches nothing
-      for (const [bondId, n] of Object.entries(r.layerGains || {})) {
-        if (!this.gd.bond(bondId) || !(n > 0)) continue;
-        const before = ps.layers[bondId] || 0;
-        const add = layerGainRoom(before, Math.floor(n), this._v54?.bondLayerCap);
-        if (!(add > 0)) continue;
-        ps.layers[bondId] = before + add;
-        this.dispatch(ps, 'onLayers', { bondId, from: before, to: ps.layers[bondId], reason: 'battle' });
-      }
+      this._applyBattleLayers(ps, r);
       this._charDamageTickers(ps, r);
-      // 规程: temporary layers exist only for this dispatch. Converters read and consume them; they are not stored.
-      if (r.tempLayerGains && typeof r.tempLayerGains === 'object') {
-        const bag = {};
-        for (const [bondId, n] of Object.entries(r.tempLayerGains)) {
-          if (!this.gd.bond(bondId) || !(typeof n === 'number' && n > 0)) continue;
-          const add = Math.min(1e4, Math.floor(n));
-          if (add > 0) bag[bondId] = add;
-        }
-        if (Object.keys(bag).length) ps.tempLayers = bag;
-      }
+      this._applyBattleTempLayers(ps, r);
       try {
         this.dispatch(ps, 'onBattleResult', { result: r, lpLoss: loss, perfect: counted === 0 && r.perfect !== false, unite: uniteResult || null });
       } finally {
@@ -99,6 +81,32 @@ export class MatchSettle {
     this.markPublic();
     onSettle(this); // one emote per alive AI per round (enabled by default; SP_BOT_EMOTES=0 silences it)
     this.setDeadline(DELAYS.SETTLE / 1000, () => this.afterSettle(), { silent: this.soloUntimed });
+  }
+
+  _applyBattleLayers(ps, r) {
+    // IN_BATTLE layer gains (normal and enabled boss battles), at most the room left under BOND_LAYER_CAP (999, as the battle's
+    // live copy: Battle.addLayers); a bond at the cap gains nothing and dispatches nothing
+    for (const [bondId, n] of Object.entries(r.layerGains || {})) {
+      if (!this.gd.bond(bondId) || !(n > 0)) continue;
+      const before = ps.layers[bondId] || 0;
+      const add = layerGainRoom(before, Math.floor(n), this._v54?.bondLayerCap);
+      if (!(add > 0)) continue;
+      ps.layers[bondId] = before + add;
+      this.dispatch(ps, 'onLayers', { bondId, from: before, to: ps.layers[bondId], reason: 'battle' });
+    }
+  }
+
+  _applyBattleTempLayers(ps, r) {
+    // 规程: temporary layers exist only for this dispatch. Converters read and consume them; they are not stored.
+    if (r.tempLayerGains && typeof r.tempLayerGains === 'object') {
+      const bag = {};
+      for (const [bondId, n] of Object.entries(r.tempLayerGains)) {
+        if (!this.gd.bond(bondId) || !(typeof n === 'number' && n > 0)) continue;
+        const add = Math.min(1e4, Math.floor(n));
+        if (add > 0) bag[bondId] = add;
+      }
+      if (Object.keys(bag).length) ps.tempLayers = bag;
+    }
   }
 
   /**

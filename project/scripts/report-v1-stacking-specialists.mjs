@@ -7,7 +7,7 @@ Object.assign(process.env,{SP_WEISHU_V54:'1',SP_WEISHU_V57:'1',SP_WEISHU_V58:'1'
 const engine=new URL('../运行环境/v59-economy-v2-engine/',import.meta.url);
 const [{DATA,makeMatch,give},{makeBattle,chessRec,enemyRec},{SharedPool}]=await Promise.all([
   import(new URL('test/match/harness.js',engine)),import(new URL('test/helpers/battleHarness.js',engine)),import(new URL('server/match/pool.js',engine))]);
-const out=path.resolve(fileURLToPath(new URL('../reports/v1-stacking-specialists/',import.meta.url)));
+const out=path.resolve(fileURLToPath(new URL(process.argv.includes('--v12')?'../reports/v1.2-transformation/stacking/':'../reports/v1-stacking-specialists/',import.meta.url)));
 const roster=Object.values(DATA.chess).filter(c=>c.weishuRC1Id&&c.visible&&!c.isGolden&&!c.isDiy&&!c.isHidden);
 const byId=new Map(roster.map(c=>[c.weishuRC1Id,c]));
 const forms=roster.flatMap(c=>[c,DATA.chess[c.goldenId]]);

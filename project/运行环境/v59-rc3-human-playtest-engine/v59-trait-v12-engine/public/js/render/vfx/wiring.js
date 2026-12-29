@@ -1552,6 +1552,7 @@ export class FxWiring {
     if (!this.idx) return false;
     if (fireWaveFx(this, kind, x, y, extra ?? {})) return true;
     if (thorn2Fx(this, kind, x, y, extra ?? {})) return true;
+    if (kind === 'agoat2Mist') return this.humanHeldEffect(this.view(extra?.target),'agoat2_recover_01',!!extra?.on);
     const t = this.talents.fx(kind, extra, x, y);
     // the floating units stand for the kit's 'drone' / 'drones' / 'droneLock' / 'overload' (render/vfx/funnelfx.js)
     const f = this.funnels.simFx(kind, x, y, extra);

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "checks": {
+    "equipment": {
+      "itemLayer": true,
+      "aboveUnits": true,
+      "hit": 7,
+      "bounds": {
+        "x": 1049.3136283118265,
+        "y": 467.30700143710965,
+        "width": 61.3390672830684,
+        "height": 61.3390672830684
+      },
+      "board3d": {
+        "on": true,
+        "calls": 16,
+        "triangles": 17531,
+        "textures": 29,
+        "geometries": 16,
+        "frames": 202,
+        "cpuMs": 0.29,
+        "lost": false,
+        "losses": 0
+      }
+    },
+    "dice": {
+      "old": "band_bldsk",
+      "choice": "band_amiya",
+      "choices": [
+        "阿米娅【众志合一】场上存在3、4或5种以上激活盟约时，所有干员攻击力、生命值分别+20/30/40%选择",
+        "大帝【加急调派】我方干员每次部署后再部署时间减少50%选择",
+        "陈【以己之长】所有干员造成的物理和法术伤害变为弱点伤害（根据敌人的防御力和法术抗性变更伤害类型）选择"
+      ]
+    },
+    "reconnect": true
+  },
+  "problems": []
+}

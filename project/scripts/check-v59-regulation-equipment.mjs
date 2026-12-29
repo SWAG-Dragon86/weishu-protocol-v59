@@ -110,7 +110,7 @@ test('every new combat item binds to its native runtime, and prep-only equipment
   assert.ok(p.gd.item(knife.id).giveBondId==='iberiaShip');
 });
 
-test('dice can select a regulation command while keeping the RC3 strategy',t=>{
+test('dice can replace the live strategy without refunding or resetting LP',t=>{
   const {m,p}=prep(t);
   const strategy=p.bandId;
   const item=p.acquireItem(lookup('投机骰子').id),op=p.acquireChess(carrier);
@@ -120,12 +120,11 @@ test('dice can select a regulation command while keeping the RC3 strategy',t=>{
   assert.equal(draft.cards.length,3);
   assert.equal(p.privateView().commandDraft.cards.length,3);
   assert.deepEqual(m.handle(p.playerId,{t:'g.commandChoice',choiceId:draft.id,idx:0}),{ok:true});
-  assert.equal(p.bandId,strategy);
-  assert.ok(p.command.swapped);
-  assert.ok(p.privateView().command?.effectId);
+  assert.equal(draft.kind,'band');
+  assert.notEqual(p.bandId,strategy);
+  assert.equal(p.bandId,draft.cards[0]);
   m.startRound(2);
-  assert.ok(p.command.swapped);
-  assert.equal(p.bandId,strategy);
+  assert.equal(p.bandId,draft.cards[0]);
   assert.equal(m.errorCount,0);
 });
 
@@ -159,7 +158,7 @@ test('ultimate hammer reads the new electrical hammer while preserving the old s
 test('major covenants are first on each operator form and are used by both recruiting items',t=>{
   const majors=new Set(Object.keys(DATA.config.weishuRC1.bonds));
   const playable=Object.values(DATA.chess).filter(card=>card.weishuRC1Id);
-  assert.equal(playable.length,254);
+  assert.equal(playable.length,264); // V1.1 roster: 132 operators, each with two forms.
   for(const card of Object.values(DATA.chess)) {
     if(card.bonds?.some(id=>majors.has(id)))assert.ok(majors.has(card.bonds[0]),card.chessId);
   }
