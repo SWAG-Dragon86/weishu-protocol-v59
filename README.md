@@ -6,6 +6,7 @@
 
 - 手机端暂不提供在线试玩。
 - [下载 V1.1 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.1/weishu-protocol-v1.1-windows-portable.zip)
+- [中文局域网联机指南（房主与队友）](docs/LAN_GUIDE.md)
 - [历史经济 V2 试玩包与研究证据](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v5.9-economy-v2)
 
 下载 V1.1 Windows 完整 ZIP 并解压至独立目录，无需安装 Node.js，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
