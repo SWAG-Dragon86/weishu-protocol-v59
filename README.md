@@ -1,24 +1,16 @@
-# 卫戍协议：蜕变 V1.2.1
+# 卫戍协议：蜕变 V1.2.2
 
-支持 Windows 单人及最多4人联机。
+支持单人及最多四人联机。Windows、Android 和 iPhone 均可通过房主的 Tailscale 地址进入。
 
-## 当前试玩
-
-V1.2.1 安装包暂时撤回，正在准备 Tailscale 联机。
+## 开始游玩
 
 - [游玩与四人联机指南](游玩指南.md)
-- [历史发行版本](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases)
+- 当前采用 Tailscale 内部试玩。公开安装包暂时撤回，请联系房主取得游戏地址和房间密钥。
 
-## V1.2.1 更新
+## 本次更新
 
-- 贝洛内为所有我方叙拉古干员提供击倒叠层，普通+2、精锐+4。
-- 蕾缪安S3取消33次轰炸限制。
+- 更新保留原有干员技能及模组选择。
+- 从第21回合起，每20回合增加一档敌人强度，生命倍率每档额外+25%、攻击倍率+10%。
+- 固定盟约详情和进化窗口的桌面尺寸，小屏幕支持滚动。
 
-## V1.2 更新
-
-- 修复策略骰子、装备遮挡、医疗技能释放和纯烬艾雅法拉特效。
-- 移除远见，荒芜拉普兰德增加奥术。
-- Boss战继续叠层。
-
-[开发源码](https://github.com/SWAG-Dragon86/weishu-protocol-v59/tree/main) · [原生验证记录](https://github.com/SWAG-Dragon86/weishu-protocol-v59/blob/main/project/reports/v1.2.1-bellone-lemuen/README.md)
-
+[历史资料](历史资料/README.md) · [开发源码](https://github.com/SWAG-Dragon86/weishu-protocol-v59/tree/main)
