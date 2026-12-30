@@ -1,4 +1,4 @@
-# 卫戍协议：蜕变 V1.2.2
+# 卫戍协议：蜕变 V1.2
 
 支持单人及最多四人联机。Windows、Android 和 iPhone 均可通过房主的 Tailscale 地址进入。
 
