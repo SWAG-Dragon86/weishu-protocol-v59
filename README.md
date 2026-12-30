@@ -8,7 +8,7 @@
 - [Windows、Android 与 iPhone 四人联机教程](联机教程.md)
 - 首次游玩：[下载 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2.2/weishu-protocol-v1.2.2-windows-portable.zip)
 - 已有旧版：[下载一键更新器](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2.2/Weishu-Update.cmd)，放入旧游戏目录运行即可。
-- 远程玩家使用 Tailscale 和房主提供的游戏网址联机。
+- 远程联机必备 Tailscale（官方安装入口）：[Windows](https://tailscale.com/download/windows) · [Android](https://tailscale.com/download/android) · [iPhone](https://tailscale.com/download/ios)。安装并登录后，使用房主提供的游戏网址。
 
 ## 本次更新
 
