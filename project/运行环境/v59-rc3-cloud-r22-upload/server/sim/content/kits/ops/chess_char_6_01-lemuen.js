@@ -9,12 +9,11 @@ import { num, tbb, live, isElite, hasBond, ANY, bstate } from '../shared/tier6.j
 // ------------------------------------------------------------------------------------------------------------------
 // 蕾缪安 chess_char_6_01 (神射手) — S3 礼炮·强制追思; 跨境追缉许可; 逃犯引渡手续
 
-/** S3 bombardment: one shell every 0.3 s after the skill ends, for at most 10 s (PRTS S3 note, not in the data). */
+/** S3 fires one shell per stored lock every 0.3 s after the skill ends. */
 const LEMUEN_SHELL_INTERVAL = 0.3;
-const LEMUEN_SHELL_WINDOW = 10;
 /**
- * Shell flight time [ASSUMED]: the first bombardment lands one interval after the skill ends, so every shell of the
- * PRTS count (≤ 33 in the 10 s window) lands inside it; the renderer draws the shell over this time (fx bombardShell).
+ * Shell flight time: each bombardment lands one interval after firing; the renderer draws the shell over this
+ * time (fx bombardShell). The queue preserves every stored lock.
  */
 const LEMUEN_SHELL_FLIGHT = 0.3;
 
@@ -94,7 +93,7 @@ function lemuen(bb, chess, def) {
   // emit_offset 0.2) around its lock mark — the locked enemy while it is on the field ("持续追踪锁定目标"), else the spot
   // it left ("锁定标记会留在原地") — landing LEMUEN_SHELL_FLIGHT s later; each shell hits every enemy within dist_2 once
   // (limited_hit_time 1): proj_atk_scale_1 × ATK within dist_1 of its point, proj_atk_scale_2 × ATK beyond, all with the
-  // ATK cached when the skill ended ("缓存攻击力"); at most LEMUEN_SHELL_WINDOW s of shells ("最多产生33次轰炸").
+  // ATK cached when the skill ended ("缓存攻击力"); the playtest fires all stored locks.
   const spread = Math.max(0, num(bb['attack@emit_offset'], 0.2));
   const markOf = (L) => {
     const e = L.e;
@@ -116,7 +115,7 @@ function lemuen(bb, chess, def) {
   const bombard = (battle, unit, locks) => {
     const atk = unit.s.atk;
     const seq = unit.deploySeq;
-    const n = Math.min(locks.length, Math.floor(LEMUEN_SHELL_WINDOW / LEMUEN_SHELL_INTERVAL + 1e-9));
+    const n = locks.length;
     const fire = (i) => {
       // knocked out / withdrawn after the skill ended: the shells not fired yet are dropped (those in the air land)
       if (!(unit.alive && unit.deployed && unit.deploySeq === seq)) return;

@@ -70,6 +70,35 @@ export function applyV12Transformation(engine) {
   dice.desc='装备时销毁，从3个可选策略中选择1个替换当前策略';
   dice.descRaw='<@ba.vdown>装备时销毁</>，从3个可选策略中选择1个替换当前策略';
 
+  // Bellone shares his kill trait with his own Siracusa team in either form.
+  const belloneRows = [
+    { parent:'trait12_op_103_a_move_garrison_118_a', child:'trait12_op_103_a_group_kill', amount:2, cap:100 },
+    { parent:'trait12_op_103_b_move_garrison_118_b', child:'trait12_op_103_b_move_garrison_117_b', amount:4, cap:200 },
+  ];
+  for(const {parent,child,amount,cap} of belloneRows) {
+    const g=garrisons[parent];
+    assert.ok(g,parent);
+    const payload=garrisons[child] ?? { ...g, garrisonId:child, bb:{...g.bb}, bbStr:{...g.bbStr} };
+    payload.desc='<战斗中>击倒一名敌人时，使已激活的【叙拉古】层数+'+amount+'（每场战斗至多增加'+cap+'层）';
+    payload.descRaw='<战斗中>击倒一名敌人时，使已激活的【叙拉古】层数<@ba.vup>+'+amount+'</>（每场战斗至多增加'+cap+'层）';
+    payload.effectKey='weishu_trait_bellone_group_kill';
+    payload.battleRuneKey='env_gbuff_new_with_verify';
+    payload.bb={check_cnt:1,bond_add_count:amount,max_add_count_per_battle:cap};
+    payload.bbStr={key:payload.effectKey,bond_type:'bond_by_id',bond_id:'siracusaShip',bond_add_type:'by_count',garrison_key:child};
+    garrisons[child]=payload;
+    g.desc='<战斗中>所有我方【叙拉古】干员每击倒一名敌人，使已激活的【叙拉古】层数+'+amount+'（每名干员每场战斗至多增加'+cap+'层）';
+    g.descRaw='<战斗中><@ba.vup>所有</>我方【叙拉古】干员每击倒一名敌人，使已激活的【叙拉古】层数<@ba.vup>+'+amount+'</>（每名干员每场战斗至多增加'+cap+'层）';
+    g.effectKey='ADD_BOND';
+    g.battleRuneKey='give_garrison_to_all';
+    g.bb={};
+    g.bbStr={check_bond_id:'siracusaShip',give_garrison_id:child};
+  }
+  const belloneText = {
+    en:(n,cap,group)=>'<In battle> '+(group?'Whenever one of your [Siracusa] Operators defeats an enemy':'Whenever this Operator defeats an enemy')+', +'+n+' stacks to the active [Siracusa] Alliance (up to '+cap+' stacks per Operator per battle).',
+    ko:(n,cap,group)=>'<전투 중> '+(group?'아군 [시라쿠사] 오퍼레이터가':'자신이')+' 적을 1명 처치할 때마다 활성화된 [시라쿠사] 맹약 중첩 +'+n+' (오퍼레이터당 전투당 최대 '+cap+'중첩).',
+    ja:(n,cap,group)=>'<戦闘中>'+ (group?'味方の【シラクーザ】所属者が':'自身が')+'敵を1体撃破するたび、有効な【シラクーザ】の層数+'+n+'（オペレーター1人につき1戦闘で最大'+cap+'層）。',
+    'zh-TW':(n,cap,group)=>'<戰鬥中>'+(group?'所有我方【敘拉古】幹員':'自身')+'每擊倒一名敵人，使已啟用的【敘拉古】層數+'+n+'（每名幹員每場戰鬥至多增加'+cap+'層）',
+  };
   function updateOverlay(overlay, source, convert) {
     if(!overlay) return overlay;
     const leaves=[];
@@ -92,6 +121,13 @@ export function applyV12Transformation(engine) {
     overlay.files.effects.allybuff_select_2_3=updateOverlay(overlay.files.effects.allybuff_select_2_3,pledge,(parts,old)=>['desc','descRaw'].includes(parts[0])?tr.pledge:old);
     overlay.files.choices.cards=updateOverlay(overlay.files.choices.cards,choices.cards,(parts,old)=>parts[0]==='tactic'&&choices.cards.tactic[Number(parts[1])]?.effectId==='allybuff_select_2_3'&&parts[2]==='desc'?tr.pledge:old);
     overlay.files.items[dice.id]=updateOverlay(overlay.files.items[dice.id],dice,(parts,old)=>['desc','descRaw'].includes(parts[0])?tr.dice:old);
+    for(const {parent,child,amount,cap} of belloneRows) {
+      const p=garrisons[parent],c=garrisons[child],trText=belloneText[lang];
+      const convert=group=>(parts,old)=>['desc','descRaw'].includes(parts[0])?trText(amount,cap,group):old;
+      const prior=overlay.files.garrisons[parent];
+      overlay.files.garrisons[parent]=updateOverlay(prior,p,convert(true));
+      overlay.files.garrisons[child]=updateOverlay(overlay.files.garrisons[child] ?? prior,c,convert(false));
+    }
     const ui=json('public/i18n/'+lang+'.json'); ui['蜕变']=tr.title; ui['更换策略']=tr.strategy;
     for(const key of ['卫戍协议：盟约 · STRONGHOLD PROTOCOL','{name}邀请你加入卫戍协议：盟约·{version}【{difficulty}】','{name}邀请你加入卫戍协议：盟约【{difficulty}】']) {
       const translated=ui[key];
@@ -100,6 +136,14 @@ export function applyV12Transformation(engine) {
 
   }
 
+  edit('server/sim/content/garrisons/battle.js','  act1autochess_gar_event_selfkillenemy(battle, list) {',"  weishu_trait_bellone_group_kill(battle, list) {\n    // A normal and an elite Bellone may coexist. Each recipient uses only the stronger grant.\n    const strongest = new Map();\n    for (const it of list) {\n      const previous = strongest.get(it.unit);\n      if (!previous || it.bb.bond_add_count > previous.bb.bond_add_count) strongest.set(it.unit, it);\n    }\n    battle.on('kill', ({ killer, victim }) => {\n      if (victim?.side !== 'enemy') return;\n      const it = strongest.get(killer);\n      if (it) fireGain(battle, it);\n    });\n  },\n  act1autochess_gar_event_selfkillenemy(battle, list) {");
+
+  const lemuen='server/sim/content/kits/ops/chess_char_6_01-lemuen.js';
+  edit(lemuen,'/** S3 bombardment: one shell every 0.3 s after the skill ends, for at most 10 s (PRTS S3 note, not in the data). */\nconst LEMUEN_SHELL_INTERVAL = 0.3;\nconst LEMUEN_SHELL_WINDOW = 10;','/** S3 fires one shell per stored lock every 0.3 s after the skill ends. */\nconst LEMUEN_SHELL_INTERVAL = 0.3;');
+  edit(lemuen,' * Shell flight time [ASSUMED]: the first bombardment lands one interval after the skill ends, so every shell of the\n * PRTS count (≤ 33 in the 10 s window) lands inside it; the renderer draws the shell over this time (fx bombardShell).',' * Shell flight time: each bombardment lands one interval after firing; the renderer draws the shell over this\n * time (fx bombardShell). The queue preserves every stored lock.');
+  edit(lemuen,'  // ATK cached when the skill ended ("缓存攻击力"); at most LEMUEN_SHELL_WINDOW s of shells ("最多产生33次轰炸").','  // ATK cached when the skill ended ("缓存攻击力"); the playtest fires all stored locks.');
+  edit(lemuen,'const n = Math.min(locks.length, Math.floor(LEMUEN_SHELL_WINDOW / LEMUEN_SHELL_INTERVAL + 1e-9));','const n = locks.length;');
+  edit('public/js/render/fx/locks.js',' * S3: ammo grants / reloads lock far more than the 5 base shots, ≤ 33 shells).',' * S3: ammo grants / reloads lock far more than the 5 base shots).');
   const bandsFile='server/match/bandCommands.js';
   edit(bandsFile,"  syncCommand(player);\n  if (!player.command", "  if (choiceId === 'skill_change_1' && player.gd.raw.config.weishuHumanPlaytest?.v12Transformation) {\n    const pool = availableStrategies(player);\n    const cards = (ctx?.rng || player.m.rngMeta).shuffle(pool).slice(0, 3);\n    if (!cards.length) return false;\n    (player.commandDrafts ||= []).push({ id: 'command.' + player.m.nextUid(), choiceId, kind: 'band', cards });\n    player.dirty();\n    return true;\n  }\n  syncCommand(player);\n  if (!player.command");
   edit(bandsFile,'export function pickCommandDraft(ps, id, idx) {',`function availableStrategies(ps) {

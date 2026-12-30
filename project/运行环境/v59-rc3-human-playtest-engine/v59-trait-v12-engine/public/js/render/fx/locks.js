@@ -9,7 +9,7 @@ import { UF } from '../../../../shared/constants.js';
 /**
  * Lock reticle: how long (game s) a lock outlives the last sign of its shooter's S3 going on — its latest lock, shell or
  * bombard (a lock whose shell / shot never comes) — its fade-out (real s), and the most reticles kept at once (a long
- * S3: ammo grants / reloads lock far more than the 5 base shots, ≤ 33 shells).
+ * S3: ammo grants / reloads lock far more than the 5 base shots).
  */
 const LOCK_T = 5, LOCK_FADE = 0.2, MAX_LOCKS = 48;
 

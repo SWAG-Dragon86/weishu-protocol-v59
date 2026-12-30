@@ -155,18 +155,76 @@ test('Eyja skill icons and local skill effects are present',()=>{
 });
 
 
-test('Lemuen S3 spends its grown ammo but retains the existing 33-shell bombardment window',t=>{
-  const h=makeBattle({players:[{playerId:'p1',seat:0,side:'L',colOffset:0,units:[{chessId:find('蕾缪安').chessId,uid:1,row:10,col:4,skillIndex:2}],bonds:{lateranoShip:{active:true,count:6,tier:2,layers:300}},weishuResearchRoutes:[{routeId:'legacy_rule_012',bondId:'lateranoShip'}]}],autoFinish:false});
-  h.step();
-  const def=enemyRec({key:'v12-lemuen-target',hp:1e9,atk:0,speed:0});
-  h.spawn(def.key,{def,pos:[10,6]});h.step();
-  const u=h.unit(1);assert.ok(u.skill.activate('test',{free:true}));const ammo=u.skill.ammoMax;
-  assert.equal(ammo,42);
-  assert.ok(h.runUntil(()=>!u.skill.active,40));
-  const used=h.hooksOf('ammoUsed').filter(c=>c.unit===u).length;
-  h.run(10.5);
-  const shells=h.eventsOf('fx').filter(e=>e[1]==='bombardShell'&&e[4]?.id===u.id).length;
-  assert.equal(used,ammo);assert.equal(shells,33);assert.equal(h.b.errorCount,0);
-  t.diagnostic(JSON.stringify({layers:300,ammo,used,shells}));
+test('Bellone shares +2/+4 kill layers with own Siracusa members, using the stronger grant once',t=>{
+  const bellone=find('贝洛内');
+  const brother=find('忍冬');
+  const sister=find('伺夜');
+  const def=enemyRec({key:'v12-bellone-victim',hp:10,atk:0,speed:0});
+  const rows=[];
+  for(const form of ['normal','elite','both','inactive','absent']){
+    const band={active:form!=='inactive',count:form==='inactive'?2:3,tier:1,layers:0};
+    const units=[
+      {chessId:brother.chessId,uid:1,row:10,col:4},
+      {chessId:sister.chessId,uid:2,row:11,col:4},
+      {chessId:dummy.chessId,uid:3,row:10,col:5},
+    ];
+    if(form!=='absent')units.push({chessId:form==='elite'?bellone.goldenId:bellone.chessId,uid:4,row:9,col:4});
+    if(form==='both')units.push({chessId:bellone.goldenId,uid:5,row:12,col:4});
+    const h=makeBattle({
+      defs:{chess:{[dummy.chessId]:dummy}}, autoFinish:false,
+      players:[
+        {playerId:'p1',seat:0,side:'L',colOffset:0,units,bonds:{siracusaShip:band}},
+        {playerId:'p2',seat:1,side:'R',colOffset:0,units:[{chessId:brother.chessId,uid:6,row:11,col:7}],bonds:{siracusaShip:{active:true,count:3,tier:1,layers:0}}},
+      ],
+    });
+    h.step();
+    const value=pid=>h.result().perPlayer[pid].layerGains.siracusaShip??0;
+    function defeat(uid){
+      const killer=h.unit(uid);
+      assert.ok(killer?.alive && killer.deployed,form+' '+uid+' is deployed');
+      const victim=h.spawn(def.key,{def,pos:[10,6]});
+      h.b.dealDamage(killer,victim,{amount:100000,type:'true',canDodge:false,isAttack:true});
+      assert.equal(victim.alive,false);
+    }
+    const perKill=form==='normal'?2:form==='elite'||form==='both'?4:0;
+    defeat(1);
+    assert.equal(value('p1'),perKill,form+' teammate kill');
+    defeat(2);
+    assert.equal(value('p1'),2*perKill,form+' another member kill');
+    defeat(3);defeat(6);
+    assert.equal(value('p1'),2*perKill,form+' outside kill');
+    assert.equal(value('p2'),0,form+' other seat');
+    if(perKill){
+      defeat(4);
+      assert.equal(value('p1'),3*perKill,form+' own kill');
+    }
+    // Retain the existing per-recipient caps: normal 100, elite 200.
+    for(let n=1;n<52;n++)defeat(1);
+    const expected=perKill*50+perKill*(perKill?2:0);
+    assert.equal(value('p1'),expected,form+' cap and exclusivity');
+    assert.equal(h.b.errorCount,0);
+    rows.push({form,perKill,total:value('p1'),otherSeat:value('p2')});
+  }
+  t.diagnostic(JSON.stringify(rows));
 });
 
+test('Lemuen S3 fires and lands every grown round of ammunition beyond 33',t=>{
+  for(const [layers,expected] of [[300,42],[1001,90]]){
+    const h=makeBattle({players:[{playerId:'p1',seat:0,side:'L',colOffset:0,units:[{chessId:find('蕾缪安').chessId,uid:1,row:10,col:4,skillIndex:2}],bonds:{lateranoShip:{active:true,count:6,tier:2,layers}},weishuResearchRoutes:[{routeId:'legacy_rule_012',bondId:'lateranoShip'}]}],autoFinish:false,timeLimit:180});
+    h.step();
+    const def=enemyRec({key:'v12-lemuen-target',hp:1e9,atk:0,speed:0});
+    const target=h.spawn(def.key,{def,pos:[10,6]});h.step();
+    const u=h.unit(1);assert.ok(u.skill.activate('test',{free:true}));const ammo=u.skill.ammoMax;
+    assert.equal(ammo,expected);
+    assert.ok(h.runUntil(()=>!u.skill.active,120));
+    const used=h.hooksOf('ammoUsed').filter(c=>c.unit===u).length;
+    const hpBefore=target.hp;
+    h.run(ammo*0.3+0.5);
+    const shells=h.eventsOf('fx').filter(e=>e[1]==='bombardShell'&&e[4]?.id===u.id).length;
+    const impacts=h.eventsOf('fx').filter(e=>e[1]==='bombard'&&e[4]?.id===u.id).length;
+    assert.equal(used,ammo);assert.equal(shells,ammo);assert.equal(impacts,ammo);
+    assert.ok(target.hp<hpBefore);
+    assert.equal(h.b.errorCount,0);
+    t.diagnostic(JSON.stringify({layers,ammo,used,shells,impacts,bombardDamage:hpBefore-target.hp}));
+  }
+});

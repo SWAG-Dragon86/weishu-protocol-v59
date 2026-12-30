@@ -390,6 +390,19 @@ const INSTALLERS = {
     });
   },
 
+  weishu_trait_bellone_group_kill(battle, list) {
+    // A normal and an elite Bellone may coexist. Each recipient uses only the stronger grant.
+    const strongest = new Map();
+    for (const it of list) {
+      const previous = strongest.get(it.unit);
+      if (!previous || it.bb.bond_add_count > previous.bb.bond_add_count) strongest.set(it.unit, it);
+    }
+    battle.on('kill', ({ killer, victim }) => {
+      if (victim?.side !== 'enemy') return;
+      const it = strongest.get(killer);
+      if (it) fireGain(battle, it);
+    });
+  },
   act1autochess_gar_event_selfkillenemy(battle, list) {
     const m = byUnit(list);
     for (const it of list) it.allies = /我方干员/.test(it.g.desc || '');

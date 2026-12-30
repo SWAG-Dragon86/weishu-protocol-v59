@@ -1,0 +1,143 @@
+TAP version 13
+# file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/garrisons_battle.test.js:18
+# for (const g of [...VISIBLE_IDS]) if (GR(g).bbStr.give_garrison_id) VISIBLE_IDS.add(GR(g).bbStr.give_garrison_id);
+#                                                  ^
+# TypeError: Cannot read properties of undefined (reading 'give_garrison_id')
+#     at file:///C:/Users/30912/Desktop/DM/%E4%B8%B9%E9%BA%A6/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_V5.9_RC1/project/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83/v59-economy-v2-engine/test/content/garrisons_battle.test.js:18:50
+# Node.js v22.16.0
+# Subtest: 运行环境\\v59-economy-v2-engine\\test\\content\\garrisons_battle.test.js
+not ok 1 - 运行环境\\v59-economy-v2-engine\\test\\content\\garrisons_battle.test.js
+  ---
+  duration_ms: 1076.3473
+  type: 'test'
+  location: 'C:\\Users\\30912\\Desktop\\DM\\丹麦\\卫戍协议_V5.9_RC1\\project\\运行环境\\v59-economy-v2-engine\\test\\content\\garrisons_battle.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: 6_01 蕾缪安 S1 重逢问候: 5 bullets, each attack hits 2 enemies at attack@atk_scale × ATK
+ok 2 - 6_01 蕾缪安 S1 重逢问候: 5 bullets, each attack hits 2 enemies at attack@atk_scale × ATK
+  ---
+  duration_ms: 53.9121
+  type: 'test'
+  ...
+# Subtest: 6_01 蕾缪安 S2 归乡邀约: ASPD/ATK +; a wanted enemy is aimed at for aim_duration s, then sniped at fin_atk_scale × ATK (no dodge)
+ok 3 - 6_01 蕾缪安 S2 归乡邀约: ASPD/ATK +; a wanted enemy is aimed at for aim_duration s, then sniped at fin_atk_scale × ATK (no dodge)
+  ---
+  duration_ms: 22.3011
+  type: 'test'
+  ...
+# Subtest: 6_01 蕾缪安 S2: a low-HP wanted target is sniped at once (ATK × scale > HP + DEF)
+ok 4 - 6_01 蕾缪安 S2: a low-HP wanted target is sniped at once (ATK × scale > HP + DEF)
+  ---
+  duration_ms: 7.1346
+  type: 'test'
+  ...
+# Subtest: 蕾缪安: S3 locks 5 (+1 talent) targets every 0.5 s, then the shells land one by one every 0.3 s (360 % centre)
+ok 5 - 蕾缪安: S3 locks 5 (+1 talent) targets every 0.5 s, then the shells land one by one every 0.3 s (360 % centre)
+  ---
+  duration_ms: 66.845
+  type: 'test'
+  ...
+# Subtest: 蕾缪安: S3 lock marks follow a walking target and stay where it died; the outer ring deals 240 %
+ok 6 - 蕾缪安: S3 lock marks follow a walking target and stay where it died; the outer ring deals 240 %
+  ---
+  duration_ms: 8.2777
+  type: 'test'
+  ...
+# Subtest: 蕾缪安: knocked out after S3 ended, the shell in the air still lands and the rest are dropped
+ok 7 - 蕾缪安: knocked out after S3 ended, the shell in the air still lands and the rest are dropped
+  ---
+  duration_ms: 9.99
+  type: 'test'
+  ...
+# Subtest: 蕾缪安: elite enemies in a Laterano range get wanted (×1.15) and she can shoot them anywhere
+ok 8 - 蕾缪安: elite enemies in a Laterano range get wanted (×1.15) and she can shoot them anywhere
+  ---
+  duration_ms: 20.7913
+  type: 'test'
+  ...
+# Subtest: 蕾缪安: 通缉 needs a continuous 8 s stay in a 拉特兰 range (leaving restarts the count)
+ok 9 - 蕾缪安: 通缉 needs a continuous 8 s stay in a 拉特兰 range (leaving restarts the count)
+  ---
+  duration_ms: 10.5383
+  type: 'test'
+  ...
+# Subtest: 蕾缪安 (elite): after 15 s ATK +18 %, own ammo +2 and other 拉特兰 ammo skills +1 (新约能天使 S2)
+ok 10 - 蕾缪安 (elite): after 15 s ATK +18 %, own ammo +2 and other 拉特兰 ammo skills +1 (新约能天使 S2)
+  ---
+  duration_ms: 17.6694
+  type: 'test'
+  ...
+# Subtest: 蕾缪安 S3: lock, bombardShell, bombard
+    # Subtest: a lock follows its enemy until the bombard of the shell fired at it
+    ok 1 - a lock follows its enemy until the bombard of the shell fired at it
+      ---
+      duration_ms: 16.9454
+      type: 'test'
+      ...
+    # Subtest: bombard happens at its (x, y), never on the shooter named in `id`; it is a heavy blast
+    ok 2 - bombard happens at its (x, y), never on the shooter named in `id`; it is a heavy blast
+      ---
+      duration_ms: 0.839
+      type: 'test'
+      ...
+    # Subtest: a bombard with no shell (older sims) releases the nearest lock; locks time out; the S2 snipe ends its aim lock
+    ok 3 - a bombard with no shell (older sims) releases the nearest lock; locks time out; the S2 snipe ends its aim lock
+      ---
+      duration_ms: 5.8586
+      type: 'test'
+      ...
+    # Subtest: the shooter knocked out: locks still waiting for a shell go, the one whose shell is in the air stays
+    ok 4 - the shooter knocked out: locks still waiting for a shell go, the one whose shell is in the air stays
+      ---
+      duration_ms: 1.1077
+      type: 'test'
+      ...
+    # Subtest: a long S3 (extra ammo, a stun mid-lock): every reticle stays until the bombard of its own shell
+    ok 5 - a long S3 (extra ammo, a stun mid-lock): every reticle stays until the bombard of its own shell
+      ---
+      duration_ms: 30.5529
+      type: 'test'
+      ...
+    # Subtest: a held S3 lock (fx `hold`) waits as long as her skill runs with nothing in range, then LOCK_T after it ends; an unheld lock still times out
+    ok 6 - a held S3 lock (fx `hold`) waits as long as her skill runs with nothing in range, then LOCK_T after it ends; an unheld lock still times out
+      ---
+      duration_ms: 6.8698
+      type: 'test'
+      ...
+    # Subtest: a lock sticks to the enemy named in `id` even when its view is a little off the event spot
+    ok 7 - a lock sticks to the enemy named in `id` even when its view is a little off the event spot
+      ---
+      duration_ms: 0.4763
+      type: 'test'
+      ...
+    # Subtest: a lock whose shooter goes quiet still times out (S2 aim at an enemy that died)
+    ok 8 - a lock whose shooter goes quiet still times out (S2 aim at an enemy that died)
+      ---
+      duration_ms: 1.7994
+      type: 'test'
+      ...
+    # Subtest: a long shell flight climbs out of the shooter first; a short one only falls
+    ok 9 - a long shell flight climbs out of the shooter first; a short one only falls
+      ---
+      duration_ms: 1.5925
+      type: 'test'
+      ...
+    1..9
+ok 11 - 蕾缪安 S3: lock, bombardShell, bombard
+  ---
+  duration_ms: 174.4859
+  type: 'suite'
+  ...
+1..11
+# tests 19
+# suites 1
+# pass 18
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1262.1047
