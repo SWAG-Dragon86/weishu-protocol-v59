@@ -6,7 +6,9 @@
 
 - [更新指南（保留技能与模组）](游玩指南.md)
 - [Windows、Android 与 iPhone 四人联机教程](联机教程.md)
-- 当前采用 Tailscale 内部试玩。公开安装包暂时撤回，请联系房主取得游戏地址和房间密钥。
+- 首次游玩：[下载 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2.2/weishu-protocol-v1.2.2-windows-portable.zip)
+- 已有旧版：[下载一键更新器](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2.2/Weishu-Update.cmd)，放入旧游戏目录运行即可。
+- 远程玩家使用 Tailscale 和房主提供的游戏网址联机。
 
 ## 本次更新
 
