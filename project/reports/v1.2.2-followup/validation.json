@@ -1,0 +1,283 @@
+{
+  "schema": "weishu.v122.followup/1",
+  "version": "V1.2.2",
+  "roster": {
+    "visibleOperators": 162,
+    "normalElitePairs": 162,
+    "skillModuleCombinations": 1030,
+    "tiers": [
+      22,
+      24,
+      33,
+      34,
+      28,
+      21
+    ],
+    "onlyS3": [
+      "早露"
+    ],
+    "withoutModule": [
+      "蒂比",
+      "风絮",
+      "冻河",
+      "克莱门莎",
+      "塔露拉"
+    ]
+  },
+  "regressions": {
+    "desktop": {
+      "passed": 61,
+      "failed": 0
+    },
+    "humanPlaytest": {
+      "passed": 61,
+      "failed": 0
+    },
+    "nativeEndless": {
+      "passed": 4,
+      "failed": 0,
+      "difficulties": [
+        "FUNNY",
+        "NORMAL",
+        "HARD",
+        "ABYSS"
+      ],
+      "ordinaryRounds": [
+        20,
+        22,
+        40,
+        41,
+        60,
+        61,
+        80,
+        81,
+        100,
+        101
+      ],
+      "ordinarySeatPairs": 160,
+      "bossRounds": [
+        21,
+        28,
+        35,
+        42,
+        49,
+        56,
+        63,
+        70,
+        77,
+        84,
+        91,
+        98
+      ],
+      "bossRoundPairs": 48,
+      "bossFieldPairs": 96,
+      "method": "Controlled transitions through production Match.finish; paired current and no-milestone native Battle spawns; not a natural R1-R101 campaign.",
+      "abyssExamples": {
+        "normal": [
+          {
+            "round": 22,
+            "oldHp": 112342.86,
+            "newHp": 140428.575,
+            "oldAtk": 1485.507177,
+            "newAtk": 1634.0578947000001
+          },
+          {
+            "round": 41,
+            "oldHp": 38196.5724,
+            "newHp": 57294.85859999999,
+            "oldAtk": 887.4458459999998,
+            "newAtk": 1064.9350152
+          },
+          {
+            "round": 101,
+            "oldHp": 68529.1446,
+            "newHp": 154190.57535,
+            "oldAtk": 1234.707264,
+            "newAtk": 1852.060896
+          }
+        ],
+        "boss": [
+          {
+            "round": 21,
+            "oldHp": 23880000,
+            "newHp": 29850000
+          },
+          {
+            "round": 42,
+            "oldHp": 18000000,
+            "newHp": 27000000
+          },
+          {
+            "round": 63,
+            "oldHp": 18000000,
+            "newHp": 31500000
+          },
+          {
+            "round": 84,
+            "oldHp": 21600000,
+            "newHp": 43200000
+          }
+        ]
+      }
+    }
+  },
+  "clientMethod": "Four independent Chrome processes on the existing Tailscale game server; two desktop viewport clients and two touch/mobile viewport clients. No physical Android or iPhone connected.",
+  "coop": {
+    "passed": true,
+    "cases": [
+      {
+        "label": "QA-PC-A",
+        "legacy": true,
+        "mobile": false,
+        "storage": {
+          "skill": 0,
+          "module": "uniequip_003_angel",
+          "skillId": "skchr_angel_1"
+        },
+        "viewport": {
+          "width": 1440,
+          "height": 900,
+          "touch": 10
+        }
+      },
+      {
+        "label": "QA-PC-B",
+        "legacy": false,
+        "mobile": false,
+        "storage": {
+          "skill": 1,
+          "module": "none",
+          "skillId": "skchr_angel_2"
+        },
+        "viewport": {
+          "width": 1600,
+          "height": 900,
+          "touch": 10
+        }
+      },
+      {
+        "label": "QA-Android",
+        "legacy": true,
+        "mobile": true,
+        "storage": {
+          "skill": 1,
+          "module": "uniequip_003_angel",
+          "skillId": "skchr_angel_2"
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390,
+          "touch": 1
+        }
+      },
+      {
+        "label": "QA-iPhone",
+        "legacy": false,
+        "mobile": true,
+        "storage": {
+          "skill": 0,
+          "module": "none",
+          "skillId": "skchr_angel_1"
+        },
+        "viewport": {
+          "width": 844,
+          "height": 390,
+          "touch": 1
+        }
+      }
+    ],
+    "checks": {
+      "serverContent": "1d7278cbf172e76eca2b12a3c4034eb25d535868110730a9d21a0e141f4f50ef",
+      "fourSeatLoadouts": [
+        {
+          "label": "QA-PC-A",
+          "loadout": {
+            "skill": 0,
+            "module": "uniequip_003_angel"
+          }
+        },
+        {
+          "label": "QA-PC-B",
+          "loadout": {
+            "skill": 1,
+            "module": "none"
+          }
+        },
+        {
+          "label": "QA-Android",
+          "loadout": {
+            "skill": 1,
+            "module": "uniequip_003_angel"
+          }
+        },
+        {
+          "label": "QA-iPhone",
+          "loadout": {
+            "skill": 0,
+            "module": "none"
+          }
+        }
+      ],
+      "roomAndMatchReconnect": true,
+      "roundOneReconnect": true,
+      "secondMatch": [
+        {
+          "label": "QA-PC-A",
+          "loadout": {
+            "skill": 0,
+            "module": "uniequip_003_angel"
+          }
+        },
+        {
+          "label": "QA-PC-B",
+          "loadout": {
+            "skill": 1,
+            "module": "none"
+          }
+        },
+        {
+          "label": "QA-Android",
+          "loadout": {
+            "skill": 1,
+            "module": "uniequip_003_angel"
+          }
+        },
+        {
+          "label": "QA-iPhone",
+          "loadout": {
+            "skill": 0,
+            "module": "none"
+          }
+        }
+      ],
+      "clients": [
+        {
+          "label": "QA-PC-A",
+          "problems": []
+        },
+        {
+          "label": "QA-PC-B",
+          "problems": []
+        },
+        {
+          "label": "QA-Android",
+          "problems": []
+        },
+        {
+          "label": "QA-iPhone",
+          "problems": []
+        }
+      ]
+    }
+  },
+  "liveServerAfterCleanup": {
+    "healthy": true,
+    "rooms": 0,
+    "matches": 0,
+    "content": "1d7278cbf172e76eca2b12a3c4034eb25d535868110730a9d21a0e141f4f50ef"
+  },
+  "lockedV50": {
+    "verified": true
+  },
+  "upstreamPin": "55f528e9fc4872388360ee85e13eca8594856204"
+}

@@ -32,15 +32,35 @@ function place(m, ps, chessId, row, col) {
 
 // ---- shared checks -------------------------------------------------------------------------------------------------
 
-test('data carries the §16 choices every visible chess needs (skills at both statuses, elite modules + none)', () => {
-  assert.equal(visible.length, 112);
+test('V1.2.2 roster: every visible operator has its actual normal/elite skill choices and modules', () => {
+  assert.equal(visible.length, 162);
+  assert.equal(new Set(visible.map(c => c.charId)).size, 162);
+  assert.deepEqual([1,2,3,4,5,6].map(tier => visible.filter(c => c.tier === tier).length), [22,24,33,34,28,21]);
+  assert.deepEqual(visible.filter(c => loadoutOptions(c, chess(c.goldenId)).skills.length === 1).map(c => c.weishuRC1Id), ['op_063'], 'current early-release skill set of 早露');
+  assert.deepEqual(visible.filter(c => loadoutOptions(c, chess(c.goldenId)).modules.length === 1).map(c => c.name).sort(), ['蒂比','风絮','冻河','克莱门莎','塔露拉'].sort());
   for (const c of visible) {
     const g = chess(c.goldenId);
     const o = loadoutOptions(c, g);
-    assert.ok(o.skills.length >= 2, `${c.name}: selectable skills`);
+    assert.ok(g?.isGolden && g.baseId === c.chessId && g.charId === c.charId, c.name + ': matching elite form');
+    // 早露 currently has only S3 in both forms. Every other operator still offers multiple skills.
+    if (c.weishuRC1Id === 'op_063') assert.deepEqual(o.skills, [2]);
+    else assert.ok(o.skills.length >= 2, c.name + ': selectable skills');
+    const common = c.skills.filter(s => g.skills.some(alt => alt.index === s.index)).map(s => s.index).sort((a,b) => a-b);
+    assert.deepEqual(o.skills, common, c.name + ': actual common skill indexes');
+    for (const index of o.skills) {
+      const normal = c.skills.find(s => s.index === index);
+      const elite = g.skills.find(s => s.index === index);
+      assert.ok(normal.skillId && normal.skillId === elite.skillId, c.name + ': stable skill identity');
+    }
     assert.ok(o.skills.includes(o.defaultSkill), `${c.name}: default skill is selectable`);
     assert.equal(o.defaultSkill, c.skill.index, `${c.name}: default = defaultSkillIndex`);
     assert.ok(o.modules.includes(MODULE_NONE) && o.modules.includes(o.defaultModule), `${c.name}: modules`);
+    for (const skill of o.skills) for (const module of o.modules) {
+      const checked = checkLoadout({[c.chessId]:{skill,module}}, chess);
+      assert.ok(checked.ok, c.name + ': legal skill/module combination');
+      assert.deepEqual(resolveLoadout(checked.loadout,c,chess),{skillIndex:skill,moduleId:null});
+      assert.deepEqual(resolveLoadout(checked.loadout,g,chess),{skillIndex:skill,moduleId:module});
+    }
   }
   const o = loadoutOptions(chess(INSIDE), chess(chess(INSIDE).goldenId));
   assert.deepEqual(o.skills, [0, 1]);
@@ -50,7 +70,8 @@ test('data carries the §16 choices every visible chess needs (skills at both st
   assert.ok(multiMod, 'a chess with several modules');
 });
 
-test('room.loadout structure: map of ≤160 base ids → { skill?, module? }, nothing else', () => {
+test('room.loadout structure: accepts the full current roster and rejects over-limit or invalid entries', () => {
+  assert.ok(LOADOUT_LIMITS.entries >= visible.length, 'all 162 choices can be sent');
   const ok = (entries) => validateC2S({ t: 'room.loadout', entries }) === null;
   assert.ok(ok({}));
   assert.ok(ok({ [INSIDE]: { skill: 0 } }));

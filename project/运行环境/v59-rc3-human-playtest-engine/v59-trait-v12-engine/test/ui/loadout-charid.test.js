@@ -103,7 +103,7 @@ test('the app\'s views follow the data on screen; a write-back on a stale view i
   assert.deepEqual(loadoutStore.get().notOwned, ['chess_char_2_03_a']);
   // an edit made on the 第二期下半 view after the data changed: chess_char_1_02_a there is 角峰 — never 讯使
   setEntries({ chess_char_1_02_a: { skill: 2 } }, { base: stale });
-  assert.deepEqual(loadoutStore.get().byChar, { [YAK]: { skill: 2 }, [BLACKD]: { skill: 1 } }, 're-based: 角峰 changed');
+  assert.deepEqual(loadoutStore.get().byChar, { [YAK]: { skill: 2 }, [BLACKD]: { skill: 1, skillId: 'skchr_blackd_2' } }, 're-based: 角峰 changed');
   assert.deepEqual(loadoutStore.get().entries, { chess_char_2_03_a: { skill: 2 }, chess_char_1_02_a: { skill: 1 } }, 'the view on screen rebuilt');
   setNotOwned([], { base: staleOwn });
   assert.deepEqual(loadoutStore.get().notOwnedChars, [], '角峰 owned again');
@@ -237,4 +237,30 @@ test('a write-back changes only what the edit changed: an edit made on an older 
   // 干员持有: the older copy marked 角峰 not owned; 能天使 was marked since and stays so
   assert.deepEqual(O.rebaseChars([YAK, ANGEL], ['chess_char_1_02_a'], [], charOf), [ANGEL]);
   assert.deepEqual(O.rebaseChars([ANGEL], [], ['chess_char_1_02_a'], charOf), [ANGEL, YAK].sort());
+});
+
+test('update: stable skill identity survives index changes, absence, and reappearance without changing modules', () => {
+  const card = { charId: 'char_test', chessId: 'chess_test', skills: [{index:0,skillId:'skchr_test_1'},{index:1,skillId:'skchr_test_2'}] };
+  const before = M.charKeyMap([card]);
+  const saved = M.rememberSkillIds({char_test:{skill:1,module:'none'}},before);
+  assert.deepEqual(saved,{char_test:{skill:1,module:'none',skillId:'skchr_test_2'}});
+  const restored = M.parseStoredByChar(M.toStored(saved));
+  assert.deepEqual(restored,saved);
+  assert.deepEqual(M.parseImport(M.serializeExport(saved)).byChar,saved);
+  const updated = M.charKeyMap([{...card,skills:[{index:1,skillId:'skchr_test_1'},{index:0,skillId:'skchr_test_2'}]}]);
+  assert.deepEqual(M.entriesView(restored,updated),{chess_test:{skill:0,module:'none'}});
+  const missing = M.charKeyMap([{...card,skills:[{index:1,skillId:'skchr_test_1'}]}]);
+  assert.deepEqual(M.entriesView(restored,missing),{chess_test:{module:'none'}});
+  const changedModule = M.rebaseByChar(restored,M.entriesView(restored,missing),{chess_test:{module:'uniequip_test'}},id=>missing.toChar.get(id),missing);
+  assert.deepEqual(M.entriesView(changedModule,updated),{chess_test:{skill:0,module:'uniequip_test'}});
+  const repicked = M.rebaseByChar(changedModule,M.entriesView(changedModule,updated),{chess_test:{skill:1,module:'uniequip_test'}},id=>updated.toChar.get(id),updated);
+  assert.equal(repicked.char_test.skillId,'skchr_test_1');
+});
+
+test('update: the loadout capacity covers the expanded visible roster without truncating the last two choices', () => {
+  const count=162;
+  const entries=Object.fromEntries(Array.from({length:count},(_,i)=>['chess_test_'+i,{skill:1}]));
+  const byChar=Object.fromEntries(Array.from({length:count},(_,i)=>['char_test_'+i,{skill:1,skillId:'skchr_test_'+i}]));
+  assert.equal(Object.keys(M.parseStored({entries})).length,count);
+  assert.deepEqual(M.parseStoredByChar(M.toStored(byChar)),byChar);
 });
