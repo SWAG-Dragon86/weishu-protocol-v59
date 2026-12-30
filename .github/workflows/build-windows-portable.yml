@@ -6,7 +6,7 @@ on:
       version:
         description: Release id used in the zip name
         required: false
-        default: v1.2
+        default: v1.2.1
       include_base_assets:
         description: Merge public/assets from the v5.9-economy-v2 Windows base package
         type: boolean
