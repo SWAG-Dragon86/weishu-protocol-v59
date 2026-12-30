@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "health": {
+    "ok": true,
+    "version": 1,
+    "app": "0.4.0",
+    "uptimeSec": 0,
+    "build": "da0a88c80a15",
+    "content": {
+      "vanilla": "1d7278cbf172e76eca2b12a3c4034eb25d535868110730a9d21a0e141f4f50ef",
+      "sets": 0
+    },
+    "sockets": 0,
+    "sessions": 0,
+    "rooms": 0,
+    "matches": 0,
+    "humans": 0,
+    "bots": 0,
+    "spectators": 0
+  },
+  "roundOne": {
+    "before": 6,
+    "after": 3,
+    "hand": 1
+  },
+  "problems": []
+}

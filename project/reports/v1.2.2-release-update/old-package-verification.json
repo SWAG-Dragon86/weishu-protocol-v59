@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "expectedContent": "1d7278cbf172e76eca2b12a3c4034eb25d535868110730a9d21a0e141f4f50ef",
+  "cases": [
+    {
+      "layout": "legacy-v1.0",
+      "oldContent": "d785b0bc096521c05b090be1bb9aae35f52d8ab94c145a49c36aad80411352e5",
+      "newContent": "1d7278cbf172e76eca2b12a3c4034eb25d535868110730a9d21a0e141f4f50ef",
+      "before": {
+        "skill": 0,
+        "module": "none"
+      },
+      "after": {
+        "skill": 0,
+        "module": "none",
+        "skillId": "skchr_angel_1"
+      },
+      "match": {
+        "skill": 0,
+        "module": "none"
+      },
+      "launcherPreserved": true,
+      "nodePreserved": true,
+      "assetDirectoryPreserved": true,
+      "backupCount": 1,
+      "repeatedUpdate": true,
+      "problems": []
+    },
+    {
+      "layout": "project-v1.2.1",
+      "oldContent": "f4fb1f92dc6f96de2aaa7ec0e82b47993b57f79fc7e64718cd618ffd93764d0b",
+      "newContent": "1d7278cbf172e76eca2b12a3c4034eb25d535868110730a9d21a0e141f4f50ef",
+      "before": {
+        "skill": 0,
+        "module": "none"
+      },
+      "after": {
+        "skill": 0,
+        "module": "none",
+        "skillId": "skchr_angel_1"
+      },
+      "match": {
+        "skill": 0,
+        "module": "none"
+      },
+      "launcherPreserved": true,
+      "nodePreserved": true,
+      "assetDirectoryPreserved": true,
+      "backupCount": 1,
+      "repeatedUpdate": true,
+      "problems": []
+    }
+  ]
+}

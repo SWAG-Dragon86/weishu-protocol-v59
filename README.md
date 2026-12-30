@@ -4,7 +4,9 @@
 
 ## 下载与游玩
 
-- 当前采用 Tailscale 内部试玩，公开安装包暂停下载。
+- 首次游玩：[下载 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2.2/weishu-protocol-v1.2.2-windows-portable.zip)
+- 已有旧版：[下载一键更新器](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2.2/Weishu-Update.cmd)，放入旧游戏目录运行即可。
+- 远程玩家使用 Tailscale 和房主提供的游戏网址联机。
 - [更新指南（保留技能与模组）](游玩指南.md)
 - [Windows、Android 与 iPhone 四人联机教程](联机教程.md)
 - [历史资料](https://github.com/SWAG-Dragon86/weishu-protocol-v59/tree/download/历史资料)
@@ -74,7 +76,7 @@
 - `project/运行环境/v59-rc3-cloud-r22-upload/` 为当前手机版的部署源码。
 - `project/data/` 保存 V5.0 锁定数据及批准来源。
 
-开发环境使用 Node.js 22。源码 checkout 中通过当前运行时的 `package-lock.json` 安装依赖。旧版完整 Windows 包包含对应版本的运行环境及资源。当前安装包暂停公开下载。本轮经济研究账本随发布附件提供，已提交的历史报告保存在 Git 记录中，完整历史原始档案保存在本地。
+开发环境使用 Node.js 22。源码 checkout 中通过当前运行时的 `package-lock.json` 安装依赖。Windows 完整包包含运行环境和游戏资源。已安装旧版的玩家可使用一键更新器，无需重新下载完整包。本轮经济研究账本随发布附件提供，已提交的历史报告保存在 Git 记录中，完整历史原始档案保存在本地。
 
 ## 版本与来源
 

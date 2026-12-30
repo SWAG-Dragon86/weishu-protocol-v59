@@ -12,6 +12,13 @@ $cloud = Join-Path $project '运行环境/v59-rc3-cloud-r22'
 $out = Join-Path $project "运行环境/github-release-stage/$Version-full"
 New-Item -ItemType Directory -Path $out -Force | Out-Null
 $zipName = "weishu-protocol-$Version-windows-portable.zip"
+$updateTool = Join-Path $project "运行环境/github-release-stage/$Version-update/Weishu-Update.cmd"
+if (!(Test-Path -LiteralPath $updateTool)) { throw 'Build the one-click update tool before packaging the full release.' }
+# The public package uses generated silence for soundtrack slots; existing installations keep their own audio.
+$silence = Join-Path $out 'silence-placeholder.mp3'
+$ffmpeg = (Get-Command ffmpeg -ErrorAction Stop).Source
+& $ffmpeg -hide_banner -loglevel error -y -f lavfi -i 'anullsrc=channel_layout=stereo:sample_rate=44100' -t 1 -codec:a libmp3lame $silence
+if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $silence)) { throw 'Could not generate silent background-audio placeholder.' }
 $zipPath = Join-Path $out $zipName
 if (Test-Path -LiteralPath $zipPath) { throw "Archive already exists: $zipPath" }
 foreach ($required in @("$runtime/public/assets","$runtime/node_modules/ws","$node/node.exe","$runtime/server/index.js","$runtime/rc1-build.json")) {
@@ -25,6 +32,9 @@ try {
   $launcher = Join-Path $root '启动经济V2试玩.cmd'
   Add-File $archive $launcher '一键启动游戏.cmd'
   Add-File $archive $launcher '启动经济V2试玩.cmd'
+  Add-File $archive (Join-Path $root '启动Tailscale联机服务器.cmd') '启动Tailscale联机服务器.cmd'
+  Add-File $archive $updateTool '一键更新游戏.cmd'
+  Add-File $archive (Join-Path $root '联机教程.md') '联机教程.md'
   Add-File $archive (Join-Path $root 'README.md') 'README.md'
   Add-File $archive (Join-Path $root '游玩指南.md') '游玩指南.md'
   Add-File $archive (Join-Path $project 'scripts/start-v59-economy-v2.mjs') 'project/scripts/start-v59-economy-v2.mjs'
@@ -37,7 +47,8 @@ try {
     if ($relative -match '(^|/)(\.git|\.cache|\.railway|__pycache__|\.venv[^/]*)(/|$)' -or
         $relative -match '(^|/)(\.studio-key|\.env(\.[^/]+)?|auth\.json|credentials\.json|id_rsa|id_ed25519)$' -or
         $relative -match '(^|/)test/e2e/out/' -or $relative -match '\.pyc$') { continue }
-    Add-File $archive $file.FullName "project/运行环境/v59-economy-v2-engine/$relative"
+    $source = if ($relative -match '^public/assets/audio/bgm/') { $silence } else { $file.FullName }
+    Add-File $archive $source "project/运行环境/v59-economy-v2-engine/$relative"
     $count++
     if ($count % 5000 -eq 0) { Write-Output "Packed $count runtime files" }
   }
@@ -56,7 +67,7 @@ try {
     if (!$names.Add($entry.FullName)) { throw "Duplicate ZIP entry: $($entry.FullName)" }
   }
   $prefix = 'project/运行环境/v59-economy-v2-engine/'
-  foreach ($name in @('一键启动游戏.cmd','project/运行环境/node-v22.16.0-win-x64/node.exe','project/scripts/start-v59-economy-v2.mjs',($prefix+'server/index.js'),($prefix+'public/index.html'),($prefix+'node_modules/ws/package.json'),($prefix+'rc1-build.json'))) {
+  foreach ($name in @('一键启动游戏.cmd','一键更新游戏.cmd','联机教程.md','启动Tailscale联机服务器.cmd','project/运行环境/node-v22.16.0-win-x64/node.exe','project/scripts/start-v59-economy-v2.mjs',($prefix+'server/index.js'),($prefix+'public/index.html'),($prefix+'node_modules/ws/package.json'),($prefix+'rc1-build.json'))) {
     if (!$names.Contains($name)) { throw "Missing ZIP entry: $name" }
   }
   $assets = @($read.Entries | Where-Object { $_.FullName.StartsWith($prefix+'public/assets/') }).Count
