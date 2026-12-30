@@ -1,13 +1,12 @@
 # 卫戍协议：蜕变 V1.2.1
 
-支持 Windows 单人及最多4人联机。下载、解压，双击 **一键启动游戏.cmd** 即可开始。
+支持 Windows 单人及最多4人联机。
 
-## 下载
+## 当前试玩
 
-[**V1.2.1 Windows 完整免安装 ZIP**](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2.1/weishu-protocol-v1.2.1-windows-portable.zip)
+V1.2.1 安装包暂时撤回，正在准备 Tailscale 联机。
 
 - [游玩与四人联机指南](游玩指南.md)
-- [完整发布说明及 SHA-256](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v1.2.1)
 - [历史发行版本](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases)
 
 ## V1.2.1 更新
