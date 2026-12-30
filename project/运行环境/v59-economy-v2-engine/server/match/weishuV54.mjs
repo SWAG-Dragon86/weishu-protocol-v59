@@ -158,16 +158,27 @@ export function installWeishuV54(m,policy=V54_POLICY) {
     if(r>=15 && (hiddenSuppressed || r!==hiddenRound))return origRoundCfg(sourceRound(r));
     return origRoundCfg(r);
   });
+  // Additional endless tiers begin after R20, R40, R60, ...; preserve the existing cycle scaling.
+  const milestone = m.gd.raw.config.weishuHumanPlaytest?.endlessMilestones;
+  const stageAt = r => interval && milestone && r > milestone.rounds ? Math.floor((r-1)/milestone.rounds) : 0;
   patch(m.gd,'baseEnemyScale',function(r){
     const growth=this.mode.weishuEndlessGrowth;
     const start=policy.endlessFromRound;
+    let base=origEnemyScale(r>=15 && (hiddenSuppressed||r!==hiddenRound) ? policy.waveReferenceRound : r);
     if (growth && interval && r>=start) {
-      const base=origEnemyScale(start);
+      base=origEnemyScale(start);
       const cycles=Math.floor((r-start)/interval);
-      return {...base,hpMul:base.hpMul*(1+cycles*growth.hpPerCycle),atkMul:base.atkMul*(1+cycles*growth.atkPerCycle)};
+      base={...base,hpMul:base.hpMul*(1+cycles*growth.hpPerCycle),atkMul:base.atkMul*(1+cycles*growth.atkPerCycle)};
     }
-    return origEnemyScale(r>=15 && (hiddenSuppressed||r!==hiddenRound) ? policy.waveReferenceRound : r);
+    const stage=stageAt(r);
+    return stage ? {...base,hpMul:base.hpMul*(1+stage*milestone.hpPerStage),atkMul:base.atkMul*(1+stage*milestone.atkPerStage)} : base;
   });
+  // Share the same growth across every field of the next endless boss; R14/R15 remain unchanged.
+  if (milestone && typeof m.gd.bossPoolShare === 'function') {
+    const nativeShare=patch(m.gd,'bossPoolShare',function(...args){
+      return nativeShare.apply(this,args)*(1+stageAt(m.round)*milestone.hpPerStage);
+    });
+  }
   // The pinned wave setup precomputes only 15 picks. Beyond that, roundPick() returns null
   // and placeholder enemies disappear. Carry a known legal R13 pick into EVERY endless round;
   // never overwrite the original eligible R15 Hidden Core pick.

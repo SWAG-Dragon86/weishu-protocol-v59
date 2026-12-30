@@ -43,7 +43,7 @@ if (autoOpen && Number.isInteger(port) && port > 0 && port <= 65535) {
 }
 const {runMain}=await import(pathToFileURL(path.join(engine,'server/http/boot.js')));
 const {startServer}=await import(pathToFileURL(path.join(engine,'server/index.js')));
-console.log('[WEISHU V1.2.1 METAMORPHOSIS / ECONOMY V2] '+config.weishuEconomyV2.digest);
+console.log('[WEISHU V1.2.2 METAMORPHOSIS / ECONOMY V2] '+config.weishuEconomyV2.digest);
 await runMain(async()=>{
   let server;
   try {

@@ -226,6 +226,19 @@ body:has(.ws-evolution-choice.is-open) .testconsole { visibility:hidden; }
 .ws-evo-idcard > div:last-child { min-width: 0; }
 .ws-evo-idname, .ws-evo-locknote, .ws-evo-idk { position: relative; z-index: 1; }
 .ws-evo-identity { min-height: 72px; }
+
+/* Fixed desktop panel measurements. Narrow screens constrain the scrolling surface, not the text scale. */
+.weishu-info-panel { box-sizing:border-box; font-size:13px; line-height:1.5; width:420px; height:560px; max-width:calc(100vw - 24px); max-height:calc(100dvh - 210px); }
+.ws-evolution-choice .spov__inner.ws-evo-modal { box-sizing:border-box; width:1140px; height:760px; max-width:calc(100vw - 24px); max-height:calc(100dvh - 24px); gap:0; margin:0; }
+@media(max-height:650px), (max-width:650px) {
+  .weishu-info-panel { position:fixed; top:12px; right:12px; max-height:calc(100dvh - 24px); }
+}
+@media(max-width:900px), (max-height:520px) {
+  .ws-evolution-choice .ws-evo-title.spov__title { font-size:32px !important; }
+  .ws-evo-route-name, .ws-evo-idname, .ws-evo-seg-name { font-size:22px; }
+  .ws-evo-desc, .ws-evo-rule { font-size:13px; }
+  .ws-evo-confirm { min-width:168px; height:40px; }
+}
 .ws-evo-locknote { white-space: normal; }
 @media (max-height: 520px) {
   .ws-evo-rule { display: none; }

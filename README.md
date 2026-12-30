@@ -1,14 +1,18 @@
-# 卫戍协议：蜕变 V1.2.1
+# 卫戍协议：蜕变 V1.2.2
 
-这是自定义卫戍协议的公开开发仓库。当前提供 Windows 完整免安装试玩包。
+这是自定义卫戍协议的公开开发仓库。
 
 ## 下载与游玩
 
-- 手机端暂不提供在线试玩。
-- [下载 V1.2.1 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2.1/weishu-protocol-v1.2.1-windows-portable.zip)
-- [历史经济 V2 试玩包与研究证据](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v5.9-economy-v2)
+- 当前采用 Tailscale 内部试玩，公开安装包暂停下载。
+- [游玩与四人联机指南](游玩指南.md)
+- [历史资料](https://github.com/SWAG-Dragon86/weishu-protocol-v59/tree/download/历史资料)
 
-下载 V1.2.1 Windows 完整 ZIP 并解压至独立目录，无需安装 Node.js，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
+## V1.2.2 调整
+
+- 保存旧技能和模组选择，增加技能身份记录，兼容原有浏览器配置。
+- R21、R41、R61等回合增加无尽成长档位，每档额外生命倍率+25%、攻击倍率+10%，Boss共享血池增加相同生命倍率。
+- 盟约窗口固定桌面尺寸，小屏幕支持滚动。
 
 ## V1.2.1 调整
 
@@ -69,7 +73,7 @@
 - `project/运行环境/v59-rc3-cloud-r22-upload/` 为当前手机版的部署源码。
 - `project/data/` 保存 V5.0 锁定数据及批准来源。
 
-开发环境使用 Node.js 22。源码 checkout 中通过当前运行时的 `package-lock.json` 安装依赖。大型模型、音频、贴图和免安装 Node.js 由 GitHub 公开发布附件提供，完整 Windows 包可直接运行。本轮经济研究账本随发布附件提供，已提交的历史报告保存在 Git 记录中，完整历史原始档案保存在本地。
+开发环境使用 Node.js 22。源码 checkout 中通过当前运行时的 `package-lock.json` 安装依赖。旧版完整 Windows 包包含对应版本的运行环境及资源。当前安装包暂停公开下载。本轮经济研究账本随发布附件提供，已提交的历史报告保存在 Git 记录中，完整历史原始档案保存在本地。
 
 ## 版本与来源
 

@@ -97,7 +97,15 @@ export function parseStoredOps(raw) {
  * @returns {Record<string, { skill?: number, module?: string }>}
  */
 export function parseStoredByChar(raw) {
-  return isObj(raw) && raw.v === 2 && isObj(raw.byChar) ? parseStored({ entries: raw.byChar }) : {};
+  if (!isObj(raw) || raw.v !== 2 || !isObj(raw.byChar)) return {};
+  const out = parseStored({ entries: raw.byChar });
+  for (const [id, entry] of Object.entries(raw.byChar)) {
+    if (UNSAFE_IDS.has(id) || !/^[A-Za-z0-9_\-.:]{1,64}$/.test(id) || !isObj(entry)) continue;
+    if (typeof entry.skillId !== 'string' || !/^[A-Za-z0-9_\-.:]{1,64}$/.test(entry.skillId)) continue;
+    if (!Object.hasOwn(out, id) && Object.keys(out).length >= LOADOUT_LIMITS.entries) continue;
+    out[id] = { ...out[id], skillId: entry.skillId };
+  }
+  return out;
 }
 
 /**
@@ -123,7 +131,8 @@ export function charKeyMap(list) {
   const toChar = new Map(normal.map((c) => [c.chessId, c.charId]));
   const toChess = new Map();
   for (const c of [...normal.filter(isLoadoutSlot), ...normal.filter((x) => !isLoadoutSlot(x))]) if (!toChess.has(c.charId)) toChess.set(c.charId, c.chessId);
-  return { toChar, toChess };
+  const records = new Map(normal.map((c) => [c.chessId, c]));
+  return { toChar, toChess, records };
 }
 
 /**
@@ -152,7 +161,15 @@ export function entriesView(byChar, map) {
   const out = {};
   for (const [charId, e] of Object.entries(byChar || {})) {
     const id = map?.toChess?.get(charId);
-    if (id && isObj(e)) out[id] = { ...e };
+    if (!id || !isObj(e)) continue;
+    const { skillId, ...choice } = e;
+    const card = map.records?.get(id);
+    if (skillId && card) {
+      const skill = [...(card.skills || []), card.skill].find((s) => s?.skillId === skillId);
+      if (skill) choice.skill = skill.index;
+      else delete choice.skill;
+    }
+    if (Object.keys(choice).length) out[id] = choice;
   }
   return out;
 }
@@ -166,14 +183,36 @@ export function entriesView(byChar, map) {
  * @param {(chessId: string) => string|null|undefined} charOf
  * @returns {Record<string, any>} a new map
  */
-export function rebaseByChar(byChar, prev, next, charOf) {
+export function rebaseByChar(byChar, prev, next, charOf, map = null) {
   const out = { ...(byChar || {}) };
   const before = prev || {};
   for (const id of Object.keys(before)) if (!Object.hasOwn(next || {}, id)) { const c = charOf(id); if (c) delete out[c]; }
   for (const [id, e] of Object.entries(next || {})) {
     if (Object.hasOwn(before, id) && JSON.stringify(before[id]) === JSON.stringify(e)) continue;
     const c = charOf(id);
-    if (typeof c === 'string' && c && !UNSAFE_IDS.has(c) && isObj(e)) out[c] = { ...e };
+    if (typeof c !== 'string' || !c || UNSAFE_IDS.has(c) || !isObj(e)) continue;
+    const choice = { ...e };
+    const saved = out[c];
+    // A module-only edit keeps the saved skill identity, even if that skill is currently unavailable.
+    if (saved?.skillId && before[id]?.skill === e.skill) {
+      choice.skillId = saved.skillId;
+      if (saved.skill !== undefined) choice.skill = saved.skill;
+    } else {
+      const record = skillRecord(map?.records?.get(id), e.skill);
+      if (record?.skillId) choice.skillId = record.skillId;
+    }
+    out[c] = choice;
+  }
+  return out;
+}
+
+// Attach stable identities to old index-only choices while the original data is available.
+export function rememberSkillIds(byChar, map) {
+  const out = { ...(byChar || {}) };
+  for (const [charId, choice] of Object.entries(out)) {
+    if (choice.skillId || !Number.isInteger(choice.skill)) continue;
+    const record = skillRecord(map?.records?.get(map.toChess.get(charId)), choice.skill);
+    if (record?.skillId) out[charId] = { ...choice, skillId: record.skillId };
   }
   return out;
 }

@@ -39,7 +39,7 @@ import { createStore, loadPref, savePref, store } from '../store.js';
 import { data, buildIndex } from '../data.js';
 import { contentSet as appContentSet, pageVersion } from '../content.js';
 import { LOADOUT_PREF, parseStored, parseStoredOps, parseStoredByChar, toStored, toStoredV1, sanitizeEntries, sanitizeOps, charKeyMap, entriesToChar,
-  entriesView, rebaseByChar } from './loadoutModel.js';
+  entriesView, rebaseByChar, rememberSkillIds } from './loadoutModel.js';
 import { cultivationCharIds, charPotentialChanges, loadoutOptions, operatorCharIds } from '../../../shared/protocol.js';
 import { PHASE } from '../../../shared/constants.js';
 import { POTENTIAL_DEFAULT, CULTIVATE_DEFAULT } from '../../../shared/potential.js';
@@ -119,7 +119,16 @@ export function refreshViews({ target = loadoutStore } = {}) {
   const patch = {};
   const map = shownCharMap();
   if (map && s.byChar) {
-    const view = entriesView(s.byChar, map);
+    let choices = s.byChar;
+    if (target === loadoutStore && appContentSet.get().kind == null && pageVersion() === DEFAULT_VERSION) {
+      const remembered = rememberSkillIds(choices, map);
+      if (!same(remembered, choices)) {
+        choices = remembered;
+        patch.byChar = choices;
+        storeLoadout(choices, s.ops);
+      }
+    }
+    const view = entriesView(choices, map);
     if (!same(view, s.entries)) patch.entries = view;
     viewMaps.set(patch.entries || s.entries, map);
   }
@@ -249,7 +258,7 @@ export function setEntries(entries, { base, lookup } = {}) {
     return;
   }
   const map = viewMaps.get(from) || (from === s.entries ? shownCharMap() : null);
-  const byChar = rebaseByChar(s.byChar, from, next, charOfFor(map, lookup));
+  const byChar = rebaseByChar(s.byChar, from, next, charOfFor(map, lookup), map);
   storeLoadout(byChar, s.ops);
   if (from === s.entries) {
     if (map) viewMaps.set(next, map);

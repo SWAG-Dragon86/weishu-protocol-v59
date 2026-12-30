@@ -7,7 +7,7 @@ export const PROTOCOL_VERSION = 1;
  * (test/version.test.js); PROTOCOL_VERSION above is the separate wire-format number. */
 export const APP_VERSION = '0.4.0';
 /** Player-facing release name for this playtest build. Plugin checks still use APP_VERSION. */
-export const RELEASE_LABEL = 'V1.0';
+export const RELEASE_LABEL = 'V1.2.2';
 /** A development build (the public `dev` branch): the title screen, the boot banner and the README say so, and
  * tools/package.mjs refuses to build a release zip from it without --allow-dev. */
 export const DEV_BUILD = /-dev$/.test(APP_VERSION);
