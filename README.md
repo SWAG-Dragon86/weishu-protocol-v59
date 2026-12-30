@@ -1,14 +1,20 @@
-# 卫戍协议：蜕变 V1.2
+# 卫戍协议：蜕变 V1.2.1
 
 这是自定义卫戍协议的公开开发仓库。当前提供 Windows 完整免安装试玩包。
 
 ## 下载与游玩
 
 - 手机端暂不提供在线试玩。
-- [下载 V1.2 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2/weishu-protocol-v1.2-windows-portable.zip)
+- [下载 V1.2.1 Windows 完整免安装包](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/download/v1.2.1/weishu-protocol-v1.2.1-windows-portable.zip)
 - [历史经济 V2 试玩包与研究证据](https://github.com/SWAG-Dragon86/weishu-protocol-v59/releases/tag/v5.9-economy-v2)
 
-下载 V1.2 Windows 完整 ZIP 并解压至独立目录，无需安装 Node.js，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
+下载 V1.2.1 Windows 完整 ZIP 并解压至独立目录，无需安装 Node.js，双击 `一键启动游戏.cmd` 即可启动。默认端口27592，支持四人联机。
+
+## V1.2.1 调整
+
+- 贝洛内普通与精锐均在战斗中向所有我方叙拉古干员提供击倒叠层，普通每次2层，精锐每次4层。两形态同时上场时采用精锐效果，原每名干员单场100/200层限制保留。
+- 蕾缪安S3解除33次轰炸限制，所有已锁定弹药逐发发射，仍每0.3秒一发。300层和1001层原生战斗分别实际落地42、90发。
+- 谢拉格、莱塔尼亚及其他数值维持现状。
 
 ## V1.2 蜕变
 
